@@ -1,0 +1,437 @@
+{
+  "name": "global-pathfinder-agent",
+  "private": true,
+  "version": "0.1.0",
+  "author": "Global PathFinder",
+  "description": "Privacy-first multi-country university planning workspace for international K12 students.",
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "data:catalog:murdoch": "node --import tsx scripts/adapters/murdoch-undergraduate-catalog.ts",
+    "data:catalog:copenhagen": "node --import tsx scripts/adapters/copenhagen-undergraduate-catalog.ts",
+    "data:catalog:mcgill": "node --import tsx scripts/adapters/mcgill-undergraduate-catalog.ts",
+    "data:catalog:nus": "node --import tsx scripts/adapters/nus-undergraduate-catalog.ts",
+    "data:catalog:uottawa": "node --import tsx scripts/adapters/uottawa-undergraduate-catalog.ts",
+    "data:catalog:bonn": "node --import tsx scripts/adapters/bonn-official-undergraduate-catalog.ts --import-catalog",
+    "data:catalog:tuebingen": "node --import tsx scripts/adapters/tuebingen-undergraduate-catalog.ts",
+    "data:catalog:gothenburg": "node --import tsx scripts/adapters/gothenburg-undergraduate-catalog.ts",
+    "data:catalog:sciences-po": "node --import tsx scripts/adapters/sciences-po-undergraduate-catalog.ts",
+    "data:catalog:sdu": "node --import tsx scripts/adapters/sdu-undergraduate-catalog.ts",
+    "data:catalog:aalborg": "node --import tsx scripts/adapters/aalborg-undergraduate-catalog.ts",
+    "data:catalog:dtu": "node --import tsx scripts/adapters/dtu-undergraduate-catalog.ts",
+    "data:catalog:mannheim": "node --import tsx scripts/adapters/mannheim-undergraduate-catalog.ts",
+    "data:catalog:basel": "node --import tsx scripts/adapters/basel-undergraduate-catalog.ts",
+    "data:catalog:st-gallen": "node --import tsx scripts/adapters/st-gallen-undergraduate-catalog.ts",
+    "data:catalog:memorial": "node --import tsx scripts/adapters/memorial-undergraduate-catalog.ts",
+    "data:catalog:suss": "node --import tsx scripts/adapters/suss-undergraduate-catalog.ts",
+    "data:catalog:brock": "node --import tsx scripts/adapters/brock-undergraduate-catalog.ts",
+    "data:generate-runtime-hosts": "node --import tsx scripts/generate-runtime-source-hosts.ts",
+    "data:generate-freshness": "node --import tsx scripts/generate-data-freshness-manifest.ts",
+    "data:generate-shards": "node --import tsx scripts/generate-evidence-shards.ts",
+    "data:prepare-runtime": "npm run data:generate-runtime-hosts && npm run data:generate-freshness && npm run data:generate-shards",
+    "predev": "npm run data:prepare-runtime",
+    "dev": "vite",
+    "app:start": "node scripts/local-dev-server.cjs start",
+    "app:status": "node scripts/local-dev-server.cjs status",
+    "app:stop": "node scripts/local-dev-server.cjs stop",
+    "prebuild": "npm run data:prepare-runtime",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "tsc -b --pretty false",
+    "test": "node --import tsx --import ./scripts/test-evidence-setup.ts --test tests/**/*.test.ts",
+    "preelectron:dev": "npm run data:prepare-runtime",
+    "electron:dev": "concurrently -k \"vite --host 127.0.0.1\" \"wait-on http://127.0.0.1:5173 && cross-env VITE_DEV_SERVER_URL=http://127.0.0.1:5173 electron .\"",
+    "electron:pack": "npm run build && electron-builder --dir",
+    "electron:dist": "npm run build && electron-builder",
+    "data:validate": "tsx scripts/validate-schools.ts",
+    "data:verify-institutions": "tsx scripts/verify-institutions.ts --refresh",
+    "data:discover-programs": "tsx scripts/discover-undergraduate-programs.ts"
+    ,"data:discover-programs:refresh": "tsx scripts/discover-undergraduate-programs.ts --refresh"
+    ,"data:fill-program-coverage": "tsx scripts/fill-program-coverage.ts"
+    ,"data:import-program-catalog": "tsx scripts/import-undergraduate-catalog.ts"
+    ,"data:catalog:qut": "tsx scripts/adapters/qut-fixed-point-catalog.ts"
+    ,"data:catalog:qut:legacy-study-areas": "tsx scripts/adapters/qut-undergraduate-catalog.ts"
+    ,"data:catalog:qut:correct-current": "tsx scripts/adapters/qut-current-catalog-corrections.ts"
+    ,"data:catalog:qut:fixed-point": "tsx scripts/adapters/qut-fixed-point-catalog.ts"
+    ,"data:catalog:uq": "tsx scripts/adapters/uq-undergraduate-catalog.ts"
+    ,"data:catalog:mit": "tsx scripts/adapters/mit-undergraduate-catalog.ts"
+    ,"data:catalog:purdue": "tsx scripts/adapters/purdue-undergraduate-catalog.ts"
+    ,"data:catalog:cornell": "tsx scripts/adapters/courseleaf-programs-catalog.ts --institution=cornell"
+    ,"data:catalog:penn": "tsx scripts/adapters/courseleaf-programs-catalog.ts --institution=penn"
+    ,"data:catalog:usc": "tsx scripts/adapters/acalog-program-list.ts --institution=usc"
+    ,"data:catalog:stanford": "tsx scripts/adapters/courseleaf-programs-catalog.ts --institution=stanford"
+    ,"data:catalog:yale": "tsx scripts/adapters/official-major-list.ts --institution=yale"
+    ,"data:catalog:princeton": "tsx scripts/adapters/official-major-list.ts --institution=princeton"
+    ,"data:catalog:ucdavis": "tsx scripts/adapters/courseleaf-programs-catalog.ts --institution=ucdavis"
+    ,"data:catalog:michiganstate": "tsx scripts/adapters/official-major-list.ts --institution=michiganstate"
+    ,"data:catalog:iowastate": "tsx scripts/adapters/official-major-list.ts --institution=iowastate"
+    ,"data:catalog:wisconsin": "tsx scripts/adapters/official-major-list.ts --institution=wisconsin"
+    ,"data:catalog:minnesota": "tsx scripts/adapters/official-major-list.ts --institution=minnesota"
+    ,"data:catalog:anu": "tsx scripts/adapters/anu-undergraduate-catalog.ts"
+    ,"data:catalog:eduhk": "tsx scripts/adapters/hong-kong-official-program-list.ts --institution=eduhk"
+    ,"data:catalog:hkust": "tsx scripts/adapters/hong-kong-official-program-list.ts --institution=hkust"
+    ,"data:catalog:cityu": "tsx scripts/adapters/cityu-undergraduate-catalog.ts"
+    ,"data:catalog:uci": "tsx scripts/adapters/courseleaf-collapsible-program-list.ts --institution=uci"
+    ,"data:catalog:stonybrook": "tsx scripts/adapters/acalog-majors-directory.ts --institution=stonybrook"
+    ,"data:catalog:delaware": "tsx scripts/adapters/delaware-undergraduate-catalog.ts"
+    ,"data:catalog:michigan": "tsx scripts/adapters/michigan-undergraduate-catalog.ts"
+    ,"data:catalog:virginia-tech": "tsx scripts/adapters/virginia-tech-undergraduate-catalog.ts"
+    ,"data:catalog:rochester": "tsx scripts/adapters/rochester-undergraduate-catalog.ts"
+    ,"data:catalog:american": "tsx scripts/adapters/american-university-undergraduate-catalog.ts"
+    ,"data:catalog:rpi": "tsx scripts/adapters/rpi-undergraduate-catalog.ts"
+    ,"data:catalog:fordham": "tsx scripts/adapters/fordham-undergraduate-catalog.ts"
+    ,"data:catalog:tufts": "tsx scripts/adapters/tufts-undergraduate-catalog.ts"
+    ,"data:catalog:emory": "tsx scripts/adapters/emory-undergraduate-catalog.ts"
+    ,"data:catalog:temple": "tsx scripts/adapters/temple-undergraduate-catalog.ts"
+    ,"data:catalog:buffalo": "tsx scripts/adapters/buffalo-undergraduate-catalog.ts"
+    ,"data:catalog:cmu": "tsx scripts/adapters/cmu-undergraduate-catalog.ts"
+    ,"data:catalog:columbia": "tsx scripts/adapters/columbia-undergraduate-catalog.ts"
+    ,"data:catalog:rutgers": "tsx scripts/adapters/rutgers-undergraduate-catalog.ts"
+    ,"data:fields:mit": "tsx scripts/adapters/mit-program-fields.ts"
+    ,"data:catalog:drexel": "tsx scripts/adapters/drexel-undergraduate-catalog.ts"
+    ,"data:catalog:brandeis": "tsx scripts/adapters/official-major-section.ts --institution=brandeis"
+    ,"data:catalog:gatech": "tsx scripts/adapters/courseleaf-structured-undergraduate-catalog.ts --institution=gatech"
+    ,"data:catalog:pennstate": "tsx scripts/adapters/courseleaf-structured-undergraduate-catalog.ts --institution=pennstate"
+    ,"data:catalog:gwu": "tsx scripts/adapters/courseleaf-structured-undergraduate-catalog.ts --institution=gwu"
+    ,"data:catalog:umd": "tsx scripts/adapters/courseleaf-structured-undergraduate-catalog.ts --institution=umd"
+    ,"data:catalog:colorado": "tsx scripts/adapters/courseleaf-complete-undergraduate-directory.ts --institution=colorado"
+    ,"data:catalog:miami": "tsx scripts/adapters/courseleaf-complete-undergraduate-directory.ts --institution=miami"
+    ,"data:catalog:rice": "tsx scripts/adapters/courseleaf-complete-undergraduate-directory.ts --institution=rice"
+    ,"data:catalog:ut-austin": "tsx scripts/adapters/ut-austin-complete-undergraduate-directory.ts"
+    ,"data:catalog:aston": "tsx scripts/adapters/paginated-official-undergraduate-directory.ts --institution=aston"
+    ,"data:catalog:aberdeen": "tsx scripts/adapters/paginated-official-undergraduate-directory.ts --institution=aberdeen"
+    ,"data:pages:aberdeen": "node --import tsx scripts/adapters/aberdeen-course-page-cache.ts"
+    ,"data:pages:aberdeen:refresh": "node --import tsx scripts/adapters/aberdeen-course-page-cache.ts --refresh"
+    ,"data:fields:aberdeen": "node --import tsx scripts/adapters/aberdeen-program-fields.ts"
+    ,"data:fields:southampton": "node --import tsx scripts/adapters/southampton-program-fields.ts"
+    ,"data:fields:durham": "node --import tsx scripts/import-durham-staged-package.ts"
+    ,"data:fields:exeter-current": "node --import tsx scripts/migrate-exeter-evidence-to-current-catalog.ts"
+    ,"data:pages:saskatchewan-admissions": "node --import tsx scripts/adapters/saskatchewan-admissions-cache.ts"
+    ,"data:pages:saskatchewan-admissions:refresh": "node --import tsx scripts/adapters/saskatchewan-admissions-cache.ts --refresh"
+    ,"data:fields:saskatchewan": "node --import tsx scripts/adapters/saskatchewan-program-fields.ts"
+    ,"data:pages:bulk-priority": "node --import tsx scripts/adapters/bulk-exact-program-page-cache.ts"
+    ,"data:pages:bulk-priority:refresh": "node --import tsx scripts/adapters/bulk-exact-program-page-cache.ts --refresh"
+    ,"data:fields:adelaide": "node --import tsx scripts/adapters/adelaide-program-fields.ts"
+    ,"data:fields:strathclyde": "node --import tsx scripts/adapters/strathclyde-program-fields.ts"
+    ,"data:fields:swinburne": "node --import tsx scripts/adapters/swinburne-program-fields.ts"
+    ,"data:pages:us-priority": "node --import tsx scripts/adapters/us-priority-program-page-cache.ts"
+    ,"data:pages:us-priority:refresh": "node --import tsx scripts/adapters/us-priority-program-page-cache.ts --refresh"
+    ,"data:pages:us-priority-shared": "node --import tsx scripts/adapters/us-priority-shared-page-cache.ts"
+    ,"data:pages:us-priority-shared:refresh": "node --import tsx scripts/adapters/us-priority-shared-page-cache.ts --refresh"
+    ,"data:fields:indiana": "node --import tsx scripts/adapters/indiana-program-fields.ts"
+    ,"data:fields:penn-state": "node --import tsx scripts/adapters/penn-state-program-fields.ts"
+    ,"data:fields:northeastern": "node --import tsx scripts/adapters/northeastern-program-fields.ts"
+    ,"data:fields:birmingham": "node --import tsx scripts/adapters/birmingham-program-fields.ts"
+    ,"data:catalog:constructor": "tsx scripts/adapters/constructor-undergraduate-catalog.ts"
+    ,"data:catalog:dalhousie": "tsx scripts/adapters/dalhousie-undergraduate-catalog.ts"
+    ,"data:catalog:bond": "tsx scripts/adapters/bond-undergraduate-catalog.ts"
+    ,"data:pages:bond": "node --import tsx scripts/adapters/bond-program-page-cache.ts"
+    ,"data:fields:bond": "node --import tsx scripts/adapters/bond-program-fields.ts"
+    ,"data:catalog:swinburne": "tsx scripts/adapters/swinburne-undergraduate-catalog.ts"
+    ,"data:catalog:unsw": "tsx scripts/adapters/unsw-undergraduate-catalog.ts"
+    ,"data:catalog:uow": "tsx scripts/adapters/uow-undergraduate-catalog.ts"
+    ,"data:catalog:sydney": "tsx scripts/adapters/sydney-undergraduate-catalog.ts"
+    ,"data:catalog:melbourne": "tsx scripts/adapters/melbourne-undergraduate-catalog.ts"
+    ,"data:catalog:uwa": "tsx scripts/adapters/uwa-undergraduate-catalog.ts"
+    ,"data:catalog:macquarie": "tsx scripts/adapters/macquarie-undergraduate-catalog.ts"
+    ,"data:catalog:curtin": "tsx scripts/adapters/curtin-undergraduate-catalog.ts"
+    ,"data:catalog:latrobe": "tsx scripts/adapters/latrobe-undergraduate-catalog.ts"
+    ,"data:catalog:newcastle": "tsx scripts/adapters/newcastle-undergraduate-catalog.ts"
+    ,"data:catalog:canberra": "tsx scripts/adapters/canberra-undergraduate-catalog.ts"
+    ,"data:catalog:tasmania": "tsx scripts/adapters/tasmania-undergraduate-catalog.ts"
+    ,"data:catalog:western-sydney": "tsx scripts/adapters/western-sydney-undergraduate-catalog.ts"
+    ,"data:catalog:griffith": "tsx scripts/adapters/griffith-undergraduate-catalog.ts"
+    ,"data:catalog:edith-cowan": "tsx scripts/adapters/edith-cowan-undergraduate-catalog.ts"
+    ,"data:catalog:charles-darwin": "tsx scripts/adapters/charles-darwin-undergraduate-catalog.ts"
+    ,"data:catalog:flinders": "tsx scripts/adapters/flinders-undergraduate-catalog.ts",
+    "data:catalog:unbc": "tsx scripts/adapters/unbc-undergraduate-catalog.ts"
+    ,"data:catalog:harvard": "tsx scripts/adapters/harvard-undergraduate-concentrations.ts"
+    ,"data:catalog:audencia": "tsx scripts/adapters/audencia-undergraduate-catalog.ts"
+    ,"data:catalog:neoma": "tsx scripts/adapters/neoma-undergraduate-catalog.ts"
+    ,"data:catalog:dcu": "tsx scripts/adapters/dcu-undergraduate-catalog.ts"
+    ,"data:catalog:erasmus": "tsx scripts/adapters/drupal-study-finder-undergraduate-catalog.ts --institution=erasmus"
+    ,"data:catalog:radboud": "tsx scripts/adapters/drupal-study-finder-undergraduate-catalog.ts --institution=radboud"
+    ,"data:catalog:epfl": "tsx scripts/adapters/epfl-undergraduate-catalog.ts"
+    ,"data:catalog:glasgow": "tsx scripts/adapters/glasgow-undergraduate-catalog.ts"
+    ,"data:catalog:cambridge": "tsx scripts/adapters/cambridge-undergraduate-catalog.ts"
+    ,"data:catalog:liverpool": "tsx scripts/adapters/liverpool-undergraduate-catalog.ts"
+    ,"data:catalog:strathclyde": "tsx scripts/adapters/strathclyde-undergraduate-catalog.ts"
+    ,"data:catalog:sussex": "tsx scripts/adapters/sussex-undergraduate-catalog.ts"
+    ,"data:catalog:polyu": "tsx scripts/adapters/polyu-undergraduate-catalog.ts"
+    ,"data:pages:lancaster": "node --import tsx scripts/adapters/lancaster-course-page-cache.ts"
+    ,"data:pages:lancaster:refresh": "node --import tsx scripts/adapters/lancaster-course-page-cache.ts --refresh"
+    ,"data:fields:lancaster": "node --import tsx scripts/adapters/lancaster-program-fields.ts"
+    ,"data:pages:polyu": "node --import tsx scripts/adapters/polyu-course-page-cache.ts"
+    ,"data:pages:polyu:refresh": "node --import tsx scripts/adapters/polyu-course-page-cache.ts --refresh"
+    ,"data:admissions:polyu": "node --import tsx scripts/adapters/polyu-shared-admissions-cache.ts"
+    ,"data:admissions:polyu:refresh": "node --import tsx scripts/adapters/polyu-shared-admissions-cache.ts --refresh"
+    ,"data:cost:polyu": "node --import tsx scripts/adapters/polyu-program-costs.ts"
+    ,"data:fields:polyu": "node --import tsx scripts/adapters/polyu-program-fields.ts"
+    ,"data:catalog:adelaide": "tsx scripts/adapters/adelaide-university-undergraduate-catalog.ts"
+    ,"data:catalog:trinity": "tsx scripts/adapters/trinity-undergraduate-catalog.ts"
+    ,"data:catalog:sfu": "tsx scripts/adapters/sfu-undergraduate-catalog.ts"
+    ,"data:catalog:loughborough": "tsx scripts/adapters/loughborough-undergraduate-catalog.ts"
+    ,"data:catalog:stirling": "tsx scripts/adapters/stirling-undergraduate-catalog.ts"
+    ,"data:catalog:exeter": "tsx scripts/adapters/exeter-undergraduate-catalog.ts"
+    ,"data:fields:audencia": "tsx scripts/adapters/audencia-program-fields.ts"
+    ,"data:fields:batch": "tsx scripts/program-field-batch.ts"
+    ,"data:audit-pages:bond": "tsx scripts/adapters/exact-program-page-evidence-audit.ts --institution=bond"
+    ,"data:audit-pages:exeter": "tsx scripts/adapters/exact-program-page-evidence-audit.ts --institution=exeter"
+    ,"data:audit-pages:ontario-tech": "tsx scripts/adapters/exact-program-page-evidence-audit.ts --institution=ontario-tech"
+    ,"data:audit-pages:edinburgh": "tsx scripts/adapters/exact-program-page-evidence-audit.ts --institution=edinburgh"
+    ,"data:audit-pages:imperial": "tsx scripts/adapters/exact-program-page-evidence-audit.ts --institution=imperial"
+    ,"data:fetch-shared:exeter": "tsx scripts/fetch-exeter-shared-evidence.ts"
+    ,"data:fields:exeter": "tsx scripts/adapters/exeter-program-fields.ts"
+    ,"data:fields:edinburgh": "tsx scripts/adapters/uk-program-fields.ts --institution=edinburgh"
+    ,"data:fields:imperial": "tsx scripts/adapters/uk-program-fields.ts --institution=imperial"
+    ,"data:audit-pages:uci": "tsx scripts/adapters/courseleaf-exact-program-page-audit.ts --institution=uci"
+    ,"data:audit-pages:colorado": "tsx scripts/adapters/courseleaf-exact-program-page-audit.ts --institution=colorado"
+    ,"data:audit-pages:miami": "tsx scripts/adapters/courseleaf-exact-program-page-audit.ts --institution=miami"
+    ,"data:audit-pages:rice": "tsx scripts/adapters/courseleaf-exact-program-page-audit.ts --institution=rice"
+    ,"data:audit-pages:ut-austin": "tsx scripts/adapters/courseleaf-exact-program-page-audit.ts --institution=ut-austin"
+    ,"data:audit-pages:batch": "tsx scripts/cached-program-audit-batch.ts"
+    ,"data:fields:uci": "tsx scripts/adapters/uci-program-fields.ts"
+    ,"data:fields:brandeis": "tsx scripts/adapters/brandeis-program-fields.ts"
+    ,"data:audit-fields:anu": "tsx scripts/adapters/anu-requirement-audit.ts"
+    ,"data:fields:anu": "tsx scripts/adapters/anu-program-fields.ts"
+    ,"data:audit-fields:uq": "tsx scripts/adapters/uq-requirement-audit.ts"
+    ,"data:fields:uq": "tsx scripts/adapters/uq-program-fields.ts"
+    ,"data:cache-pages:qut": "tsx scripts/adapters/qut-course-page-cache.ts"
+    ,"data:audit-fields:qut": "tsx scripts/adapters/qut-requirement-audit.ts"
+    ,"data:fields:qut": "tsx scripts/adapters/qut-program-fields.ts"
+    ,"data:fields:cityu": "tsx scripts/adapters/cityu-program-fields.ts"
+    ,"data:audit-program-catalogs": "tsx scripts/audit-program-catalogs.ts"
+    ,"data:catalog:batch": "tsx scripts/catalog-batch.ts"
+    ,"data:catalog:waterloo": "tsx scripts/adapters/waterloo-undergraduate-catalog.ts"
+    ,"data:catalog:aalto": "tsx scripts/adapters/aalto-undergraduate-catalog.ts"
+    ,"data:catalog:han": "tsx scripts/adapters/han-undergraduate-catalog.ts"
+    ,"data:catalog:eth": "tsx scripts/adapters/eth-undergraduate-catalog.ts"
+    ,"data:fields:eth": "tsx scripts/adapters/eth-program-fields.ts"
+    ,"data:stage-fields:tsukuba": "node --import tsx scripts/adapters/tsukuba-program-fields.ts"
+    ,"data:cost:tsukuba": "node --import tsx scripts/adapters/tsukuba-program-costs.ts"
+    ,"data:cost:tamabi": "node --import tsx scripts/adapters/tamabi-program-costs.ts"
+    ,"data:fields:tamabi": "node --import tsx scripts/adapters/tamabi-program-fields.ts"
+    ,"data:cost:musabi": "node --import tsx scripts/adapters/musabi-program-costs.ts"
+    ,"data:fields:musabi": "node --import tsx scripts/adapters/musabi-program-fields.ts"
+    ,"data:cost:science-tokyo": "node --import tsx scripts/adapters/science-tokyo-program-costs.ts"
+    ,"data:fields:science-tokyo": "node --import tsx scripts/adapters/science-tokyo-program-fields.ts"
+    ,"data:cost:chiba": "node --import tsx scripts/adapters/chiba-program-costs.ts"
+    ,"data:cost:icu": "node --import tsx scripts/adapters/icu-program-costs.ts"
+    ,"data:fields:icu": "node --import tsx scripts/adapters/icu-program-fields.ts"
+    ,"data:fields:chiba": "node --import tsx scripts/adapters/chiba-program-fields.ts"
+    ,"data:catalog:utokyo": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=utokyo"
+    ,"data:cost:utokyo": "node --import tsx scripts/adapters/utokyo-program-costs.ts"
+    ,"data:fields:utokyo": "node --import tsx scripts/adapters/utokyo-program-fields.ts"
+    ,"data:catalog:kyoto": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=kyoto"
+    ,"data:cost:kyoto": "node --import tsx scripts/adapters/kyoto-program-costs.ts"
+    ,"data:fields:kyoto": "node --import tsx scripts/adapters/kyoto-program-fields.ts"
+    ,"data:catalog:osaka": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=osaka"
+    ,"data:cost:osaka": "node --import tsx scripts/adapters/osaka-program-costs.ts"
+    ,"data:fields:osaka": "node --import tsx scripts/adapters/osaka-program-fields.ts"
+    ,"data:catalog:hitotsubashi": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=hitotsubashi"
+    ,"data:cost:hitotsubashi": "node --import tsx scripts/adapters/hitotsubashi-program-costs.ts"
+    ,"data:fields:hitotsubashi": "node --import tsx scripts/adapters/hitotsubashi-program-fields.ts"
+    ,"data:catalog:ochanomizu": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=ochanomizu"
+    ,"data:catalog:doshisha": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=doshisha"
+    ,"data:catalog:tohoku": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=tohoku"
+    ,"data:catalog:nagoya": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=nagoya"
+    ,"data:catalog:hokkaido": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=hokkaido"
+    ,"data:catalog:hiroshima": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=hiroshima"
+    ,"data:catalog:waseda": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=waseda"
+    ,"data:catalog:sophia": "node --import tsx scripts/adapters/japan-official-undergraduate-hierarchy.ts --institution=sophia"
+    ,"data:cost:nagoya": "node --import tsx scripts/adapters/nagoya-program-costs.ts"
+    ,"data:requirements:nagoya": "node --import tsx scripts/adapters/nagoya-program-fields.ts"
+    ,"data:catalog:ntu-sg": "node --import tsx scripts/adapters/ntu-singapore-undergraduate-catalog.ts"
+    ,"data:catalog:alberta": "node --import tsx scripts/adapters/alberta-undergraduate-catalog.ts"
+    ,"data:catalog:toronto": "node --import tsx scripts/adapters/toronto-undergraduate-catalog.ts"
+    ,"data:catalog:ubc": "node --import tsx scripts/adapters/ubc-undergraduate-catalog.ts"
+    ,"data:catalog:victoria": "node --import tsx scripts/adapters/victoria-undergraduate-catalog.ts"
+    ,"data:catalog:guelph": "node --import tsx scripts/adapters/guelph-undergraduate-catalog.ts"
+    ,"data:cost:tohoku": "node --import tsx scripts/adapters/tohoku-program-costs.ts"
+    ,"data:fields:tohoku": "node --import tsx scripts/adapters/tohoku-program-fields.ts"
+    ,"data:catalog:kyushu": "node --import tsx scripts/adapters/kyushu-undergraduate-catalog.ts"
+    ,"data:cost:kyushu": "node --import tsx scripts/adapters/kyushu-program-costs.ts"
+    ,"data:fields:kyushu": "node --import tsx scripts/adapters/kyushu-program-fields.ts"
+    ,"data:rankings:japan-batch": "node --import tsx scripts/adapters/japan-qs-ranking-history.ts && node --import tsx scripts/import-institution-rankings.ts --input=docs/qs-world-rankings-2023-2027.verified.json"
+    ,"data:cost:hku": "node --import tsx scripts/adapters/hku-program-costs.ts"
+    ,"data:fields:hku": "node --import tsx scripts/adapters/hku-program-fields.ts"
+    ,"data:cost:hkbu": "node --import tsx scripts/adapters/hkbu-program-costs.ts"
+    ,"data:fields:hkbu": "node --import tsx scripts/adapters/hkbu-program-fields.ts"
+    ,"data:cost:lingnan": "node --import tsx scripts/adapters/lingnan-program-costs.ts"
+    ,"data:fields:lingnan": "node --import tsx scripts/adapters/lingnan-program-fields.ts"
+    ,"data:cost:hkust": "node --import tsx scripts/adapters/hkust-program-costs.ts"
+    ,"data:fields:hkust": "node --import tsx scripts/adapters/hkust-program-fields.ts"
+    ,"data:cost:doshisha": "node --import tsx scripts/adapters/doshisha-program-costs.ts"
+    ,"data:fields:doshisha": "node --import tsx scripts/adapters/doshisha-program-fields.ts"
+    ,"data:rankings:doshisha": "node --import tsx scripts/adapters/doshisha-ranking-history.ts && node --import tsx scripts/import-institution-rankings.ts --input=docs/qs-world-rankings-2023-2027.verified.json"
+    ,"data:cost:ochanomizu": "node --import tsx scripts/adapters/ochanomizu-program-costs.ts"
+    ,"data:fields:ochanomizu": "node --import tsx scripts/adapters/ochanomizu-program-fields.ts"
+    ,"data:catalog:uzh": "tsx scripts/adapters/uzh-undergraduate-catalog.ts"
+    ,"data:fields:uzh": "tsx scripts/adapters/uzh-program-fields.ts"
+    ,"data:catalog:tudelft": "tsx scripts/adapters/tudelft-undergraduate-catalog.ts"
+    ,"data:cost:tudelft": "tsx scripts/adapters/tudelft-program-costs.ts"
+    ,"data:cache-pages:tudelft": "tsx scripts/fetch-tudelft-program-pages.ts"
+    ,"data:fields:tudelft": "tsx scripts/adapters/tudelft-program-fields.ts"
+    ,"data:catalog:warwick": "tsx scripts/adapters/warwick-undergraduate-catalog.ts"
+    ,"data:cache-pages:warwick": "tsx scripts/fetch-warwick-program-pages.ts"
+    ,"data:cost:warwick": "tsx scripts/adapters/warwick-program-costs.ts"
+    ,"data:fields:warwick": "tsx scripts/adapters/warwick-program-fields.ts"
+    ,"data:catalog:indiana": "tsx scripts/adapters/indiana-undergraduate-catalog.ts"
+    ,"data:catalog:smu": "tsx scripts/adapters/smu-undergraduate-catalog.ts"
+    ,"data:fields:newcastle": "tsx scripts/adapters/newcastle-program-fields.ts"
+    ,"data:catalog:nottingham": "tsx scripts/adapters/nottingham-undergraduate-catalog.ts --refresh"
+    ,"data:pages:nottingham": "tsx scripts/adapters/nottingham-course-page-cache.ts --refresh"
+    ,"data:fields:nottingham": "tsx scripts/adapters/nottingham-program-fields.ts"
+    ,"data:catalog:st-andrews": "tsx scripts/adapters/st-andrews-undergraduate-catalog.ts --refresh"
+    ,"data:pages:st-andrews": "tsx scripts/adapters/st-andrews-course-page-cache.ts --refresh"
+    ,"data:fields:st-andrews": "tsx scripts/adapters/st-andrews-program-fields.ts"
+    ,"data:catalog:goldsmiths": "tsx scripts/adapters/goldsmiths-undergraduate-catalog.ts --refresh"
+    ,"data:pages:goldsmiths": "tsx scripts/adapters/goldsmiths-course-page-cache.ts --refresh"
+    ,"data:fields:goldsmiths": "tsx scripts/adapters/goldsmiths-program-fields.ts"
+    ,"data:catalog:ucc": "tsx scripts/adapters/ucc-undergraduate-catalog.ts --refresh"
+    ,"data:pages:ucc": "tsx scripts/adapters/ucc-course-page-cache.ts --refresh"
+    ,"data:fields:ucc": "tsx scripts/adapters/ucc-program-fields.ts"
+    ,"data:catalog:limerick": "tsx scripts/adapters/limerick-undergraduate-catalog.ts --refresh"
+    ,"data:pages:limerick": "tsx scripts/adapters/limerick-course-page-cache.ts --refresh"
+    ,"data:catalog:qmul": "tsx scripts/adapters/qmul-undergraduate-catalog.ts"
+    ,"data:fields:qmul": "tsx scripts/adapters/qmul-program-fields.ts"
+    ,"data:fields:smu": "tsx scripts/adapters/smu-program-fields.ts"
+    ,"data:fields:aalto": "tsx scripts/adapters/aalto-program-fields.ts"
+    ,"data:fields:waterloo": "tsx scripts/adapters/waterloo-program-fields.ts"
+    ,"data:cost:qut": "tsx scripts/adapters/qut-program-costs.ts"
+    ,"data:cost:qut:refresh": "tsx scripts/adapters/qut-program-costs.ts --fetch-unresolved"
+    ,"data:cost:uq": "tsx scripts/adapters/uq-program-costs.ts"
+    ,"data:cost:uq:refresh": "tsx scripts/adapters/uq-program-costs.ts --fetch-unresolved --limit=12"
+    ,"data:fields:eduhk": "tsx scripts/adapters/eduhk-program-fields.ts"
+    ,"data:import-rankings": "tsx scripts/import-institution-rankings.ts"
+    ,"data:rankings:qs": "tsx scripts/import-institution-rankings.ts --input=docs/qs-world-rankings-2023-2027.verified.json"
+    ,"data:rankings:qs:audit-entities": "tsx scripts/audit-ranking-entities.ts"
+    ,"data:rankings:qs:apply-entities": "tsx scripts/apply-ranking-entities.ts"
+    ,"data:rankings:the:build": "tsx scripts/adapters/the-world-rankings.ts"
+    ,"data:rankings:the:refresh": "tsx scripts/adapters/the-world-rankings.ts --refresh"
+    ,"data:rankings:the": "tsx scripts/import-institution-rankings.ts --input=docs/the-world-rankings-2022-2026.verified.json"
+    ,"data:rankings:usnews:build": "tsx scripts/adapters/usnews-global-rankings.ts"
+    ,"data:rankings:usnews": "tsx scripts/import-institution-rankings.ts --input=docs/usnews-best-global-universities-2021-2026.verified.json"
+    ,"data:coverage-ledger": "tsx scripts/build-data-coverage-ledger.ts"
+    ,"data:catalog:leeds": "tsx scripts/adapters/leeds-undergraduate-catalog.ts"
+    ,"data:catalog:oxford": "tsx scripts/adapters/oxford-undergraduate-catalog.ts"
+    ,"data:fields:oxford": "tsx scripts/adapters/oxford-program-fields.ts"
+    ,"data:catalog:kcl": "tsx scripts/adapters/kcl-undergraduate-catalog.ts"
+    ,"data:catalog:ucl": "tsx scripts/adapters/ucl-undergraduate-catalog.ts"
+    ,"data:catalog:manchester": "tsx scripts/adapters/manchester-undergraduate-catalog.ts"
+    ,"data:catalog:leicester": "tsx scripts/adapters/leicester-undergraduate-catalog.ts"
+    ,"data:catalog:brunel": "tsx scripts/adapters/brunel-undergraduate-catalog.ts"
+    ,"data:catalog:cardiff": "tsx scripts/adapters/cardiff-undergraduate-catalog.ts"
+    ,"data:catalog:kent": "tsx scripts/adapters/kent-undergraduate-catalog.ts"
+    ,"data:catalog:surrey": "tsx scripts/adapters/surrey-undergraduate-catalog.ts"
+    ,"data:catalog:heriot-watt": "node --import tsx scripts/adapters/heriot-watt-undergraduate-catalog.ts"
+    ,"data:catalog:japan-directory": "node --import tsx scripts/adapters/japan-official-undergraduate-directory.ts"
+    ,"data:catalog:soas": "tsx scripts/adapters/soas-undergraduate-catalog.ts"
+    ,"data:catalog:sheffield": "tsx scripts/adapters/sheffield-undergraduate-catalog.ts"
+    ,"data:catalog:bath": "tsx scripts/adapters/bath-undergraduate-catalog.ts"
+    ,"data:fields:bath": "tsx scripts/adapters/bath-program-fields.ts"
+    ,"data:acquisition-queue": "tsx scripts/build-institution-acquisition-queue.ts"
+    ,"data:platform-batches": "tsx scripts/build-catalog-platform-work-batches.ts"
+    ,"data:field-exception-queues": "tsx scripts/build-program-field-exception-queue.ts"
+    ,"data:identify-platforms": "tsx scripts/identify-catalog-platforms.ts"
+    ,"data:identify-platforms:retry": "tsx scripts/identify-catalog-platforms.ts --retry-unresolved"
+    ,"data:identify-platforms:reclassify": "tsx scripts/identify-catalog-platforms.ts --reclassify-cache"
+    ,"data:fetch-priority-catalogs": "tsx scripts/fetch-priority-catalog-directories.ts"
+    ,"data:cache-pages:tu-dublin": "tsx scripts/fetch-tu-dublin-program-pages.ts"
+    ,"data:catalog:tu-dublin": "tsx scripts/adapters/tu-dublin-undergraduate-catalog.ts"
+    ,"data:catalog:ontario-tech": "tsx scripts/adapters/ontario-tech-undergraduate-catalog.ts"
+    ,"data:catalog:binghamton": "tsx scripts/adapters/binghamton-undergraduate-catalog.ts"
+    ,"data:catalog:ucalgary": "tsx scripts/adapters/ucalgary-undergraduate-catalog.ts"
+    ,"data:catalog:umanitoba": "tsx scripts/adapters/umanitoba-undergraduate-catalog.ts"
+    ,"data:catalog:lethbridge": "tsx scripts/adapters/lethbridge-undergraduate-catalog.ts"
+    ,"data:catalog:mount-allison": "tsx scripts/adapters/mount-allison-undergraduate-catalog.ts"
+    ,"data:catalog:regina": "tsx scripts/adapters/regina-undergraduate-catalog.ts"
+    ,"data:catalog:saint-marys": "tsx scripts/adapters/saint-marys-undergraduate-catalog.ts"
+    ,"data:catalog:saskatchewan": "tsx scripts/adapters/saskatchewan-undergraduate-catalog.ts"
+    ,"data:catalog:stevens": "tsx scripts/adapters/coursedog-undergraduate-catalog.ts --institution=stevens"
+    ,"data:catalog:berkeley": "tsx scripts/adapters/coursedog-undergraduate-catalog.ts --institution=berkeley"
+    ,"data:catalog:boston-university": "tsx scripts/adapters/boston-university-undergraduate-catalog.ts"
+    ,"data:catalog:university-washington": "tsx scripts/adapters/university-washington-undergraduate-catalog.ts"
+    ,"data:catalog:uc-san-diego": "tsx scripts/adapters/ucsd-undergraduate-catalog.ts"
+    ,"data:catalog:ucla": "tsx scripts/adapters/ucla-undergraduate-catalog.ts"
+    ,"data:catalog:uiuc": "tsx scripts/adapters/uiuc-undergraduate-catalog.ts"
+    ,"data:catalog:ohio-state": "tsx scripts/adapters/ohio-state-undergraduate-catalog.ts"
+    ,"data:catalog:asu": "tsx scripts/adapters/asu-undergraduate-catalog.ts"
+    ,"data:catalog:university-arizona": "tsx scripts/adapters/university-arizona-undergraduate-catalog.ts"
+    ,"data:fields:boston-university": "tsx scripts/adapters/boston-university-program-fields.ts"
+    ,"data:catalog:mines": "tsx scripts/adapters/wordpress-program-catalog.ts --institution=mines"
+    ,"data:catalog:lasalle": "tsx scripts/adapters/wordpress-program-catalog.ts --institution=lasalle"
+    ,"data:catalog:carleton": "tsx scripts/adapters/wordpress-program-catalog.ts --institution=carleton"
+    ,"data:catalog:northeastern": "tsx scripts/adapters/courseleaf-a-z-undergraduate-catalog.ts"
+    ,"data:catalog:york": "tsx scripts/adapters/york-undergraduate-catalog.ts"
+    ,"data:catalog:sutd": "tsx scripts/adapters/sutd-undergraduate-catalog.ts"
+    ,"data:catalog:unb": "tsx scripts/adapters/unb-undergraduate-catalog.ts"
+    ,"data:catalog:wilfrid-laurier": "tsx scripts/adapters/wilfrid-laurier-undergraduate-catalog.ts"
+    ,"data:catalog:wpi": "tsx scripts/adapters/wpi-undergraduate-catalog.ts"
+    ,"data:catalog:bocconi": "tsx scripts/adapters/bocconi-undergraduate-catalog.ts"
+    ,"data:catalog:utah": "tsx scripts/adapters/coursedog-undergraduate-catalog.ts --institution=utah"
+    ,"data:catalog:hkmu": "tsx scripts/adapters/hkmu-undergraduate-catalog.ts"
+    ,"data:catalog:uconn": "tsx scripts/adapters/uconn-undergraduate-catalog.ts"
+    ,"data:catalog:edinburgh": "tsx scripts/adapters/edinburgh-undergraduate-catalog.ts"
+    ,"data:catalog:lancaster": "tsx scripts/adapters/lancaster-undergraduate-catalog.ts"
+    ,"data:catalog:syracuse": "tsx scripts/adapters/syracuse-undergraduate-catalog.ts"
+    ,"data:catalog:tmu": "tsx scripts/adapters/tmu-undergraduate-catalog.ts"
+    ,"data:audit-pages:tmu": "tsx scripts/adapters/exact-program-page-evidence-audit.ts --institution=tmu"
+    ,"data:fields:tmu": "tsx scripts/adapters/tmu-program-fields.ts"
+    ,"data:catalog:imperial": "tsx scripts/adapters/imperial-undergraduate-catalog.ts"
+    ,"data:catalog:courseleaf-filter": "tsx scripts/adapters/courseleaf-filter-undergraduate-catalog.ts"
+    ,"data:catalog:courseleaf-filter:batch": "node --import tsx scripts/catalog-batch.ts --platform=courseleaf-filter-directory --concurrency=3"
+    ,"data:catalog:uea": "node --import tsx scripts/adapters/uea-undergraduate-catalog.ts"
+    ,"data:catalog:lse": "node --import tsx scripts/adapters/lse-undergraduate-catalog.ts"
+    ,"data:catalog:uva": "node --import tsx scripts/adapters/uva-undergraduate-catalog.ts"
+    ,"data:catalog:fontys": "node --import tsx scripts/adapters/fontys-undergraduate-catalog.ts"
+    ,"data:fields:uea": "node --import tsx scripts/adapters/uea-program-fields.ts"
+    ,"data:fields:lse": "node --import tsx scripts/adapters/lse-program-fields.ts"
+    ,"data:fields:uva": "node --import tsx scripts/adapters/uva-program-fields.ts"
+    ,"data:fields:fontys": "node --import tsx scripts/adapters/fontys-program-fields.ts"
+    ,"data:cache-pages:ontario-tech": "tsx scripts/fetch-ontario-tech-program-pages.ts"
+    ,"data:reconcile:unisa-merger": "tsx scripts/reconcile-unisa-merger.ts"
+    ,"data:repair:unisa-ranking-entity": "tsx scripts/repair-unisa-ranking-entity.ts"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-markdown": "latest",
+    "remark-gfm": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@eslint/js": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "autoprefixer": "latest",
+    "concurrently": "latest",
+    "cross-env": "latest",
+    "electron": "43.2.0",
+    "electron-builder": "latest",
+    "eslint": "latest",
+    "eslint-plugin-react-hooks": "latest",
+    "eslint-plugin-react-refresh": "latest",
+    "globals": "latest",
+    "postcss": "latest",
+    "tailwindcss": "3.4.17",
+    "tsx": "latest",
+    "typescript": "6.0.2",
+    "typescript-eslint": "latest",
+    "wait-on": "latest"
+  },
+  "build": {
+    "appId": "app.globalpathfinder.desktop",
+    "productName": "Global PathFinder Agent",
+    "files": ["dist/**/*", "electron/**/*", "package.json"],
+    "npmRebuild": false,
+    "directories": { "output": "release" },
+    "mac": { "category": "public.app-category.education", "icon": "build/pathfinder-icon.png", "target": ["dmg", "zip"] },
+    "win": { "icon": "build/pathfinder-icon.png", "target": ["nsis"] },
+    "linux": { "icon": "build/pathfinder-icon.png", "target": ["AppImage"] }
+  }
+}

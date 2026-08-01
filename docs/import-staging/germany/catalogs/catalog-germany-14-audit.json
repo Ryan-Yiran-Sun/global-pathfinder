@@ -1,0 +1,195 @@
+{
+  "schoolId": "catalog-germany-14",
+  "schoolName": "TU Dresden",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start",
+  "expectedDomains": [
+    "tu-dresden.de"
+  ],
+  "catalogAcademicYear": "Information valid through May 2027",
+  "platform": "Official SINS result endpoint with Bachelor + undergraduate-entry filters and exact autoid pages",
+  "discoveredCount": 28,
+  "verifiedCount": 28,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Called the same public sins_start_results endpoint used by the official SINS page with studientyp=1 (undergraduate entry), abschluss=2 (Bachelor), and alphabetical listView=1. Deduplicated every official autoid, cached every exact sins_studiengang page with three controlled workers, and required each exact page to publish a Bachelor credential.",
+  "note": "28 official Bachelor-filtered SINS autoids = 28 verified exact identities + 0 excluded + 0 unresolved.",
+  "sourceUrls": [
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=297",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=10160",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=315",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=277",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=33352",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=279",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=317",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=31451",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=24362",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=281",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=439",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=289",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13043",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13041",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=323",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=34645",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=313",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=327",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=329",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=445",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13015",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=34840",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=21782",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=331",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=22950",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=30023",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=24395",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=337"
+  ],
+  "records": [
+    {
+      "officialName": "Angewandte Informatik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=297"
+    },
+    {
+      "officialName": "Bauingenieurwesen Fernstudium (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=10160"
+    },
+    {
+      "officialName": "Chemie (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=315"
+    },
+    {
+      "officialName": "Forstwissenschaften (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=277"
+    },
+    {
+      "officialName": "Geistes-, Kultur- und Sozialwissenschaften (Bachelor)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=33352"
+    },
+    {
+      "officialName": "Geodäsie und Geoinformation (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=279"
+    },
+    {
+      "officialName": "Geographie (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=317"
+    },
+    {
+      "officialName": "Hebammenkunde (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=31451"
+    },
+    {
+      "officialName": "Hydrowissenschaften: Wasserwirtschaft, Hydrologie und Kreislaufwirtschaft (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=24362"
+    },
+    {
+      "officialName": "Informatik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=281"
+    },
+    {
+      "officialName": "Internationale Beziehungen (Bachelor)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=439"
+    },
+    {
+      "officialName": "Landschaftsarchitektur (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=289"
+    },
+    {
+      "officialName": "Maschinenbau (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13043"
+    },
+    {
+      "officialName": "Maschinenbau Fernstudium (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13041"
+    },
+    {
+      "officialName": "Mathematik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=323"
+    },
+    {
+      "officialName": "Mobilität und Verkehrssysteme (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=34645"
+    },
+    {
+      "officialName": "Molekulare Biologie und Biotechnologie (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=313"
+    },
+    {
+      "officialName": "Physik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=327"
+    },
+    {
+      "officialName": "Psychologie (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=329"
+    },
+    {
+      "officialName": "Sozialpädagogik, Sozialarbeit und Wohlfahrtswissenschaften (Bachelor)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=445"
+    },
+    {
+      "officialName": "Sprach-, Literatur- und Kulturwissenschaften (Bachelor)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13015"
+    },
+    {
+      "officialName": "Umweltinformatik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=34840"
+    },
+    {
+      "officialName": "Verfahrenstechnik und Naturstofftechnik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=21782"
+    },
+    {
+      "officialName": "Verkehrswirtschaft (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=331"
+    },
+    {
+      "officialName": "Werkstoffwissenschaft (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=22950"
+    },
+    {
+      "officialName": "Wirtschaftsmathematik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=30023"
+    },
+    {
+      "officialName": "Wirtschaftspädagogik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=24395"
+    },
+    {
+      "officialName": "Wirtschaftswissenschaften (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=337"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

@@ -1,0 +1,5 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import { parseTumPage, parseTumResults } from '../scripts/adapters/tum-official-undergraduate-catalog'
+test('TUM result parser retains exact course id, award and URL',()=>{const html='<article id="course-509" class="list-teaser"><p class="roofline">Bachelor of Science (B.Sc.)</p><h3>Aerospace</h3><a href="/en/studies/degree-programs/detail/aerospace-bachelor-of-science-bsc#course-509">read</a></article>';assert.deepEqual(parseTumResults(html),[{courseId:'509',officialName:'Aerospace',degreeType:'Bachelor of Science (B.Sc.)',programUrl:'https://www.tum.de/en/studies/degree-programs/detail/aerospace-bachelor-of-science-bsc'}])})
+test('TUM exact parser requires Bachelor Course JSON-LD',()=>{const html='<script type="application/ld+json">{"@type":"Course","name":"Aerospace","educationalCredentialAwarded":"Bachelor of Science (B.Sc.)"}</script>';assert.deepEqual(parseTumPage(html),{officialName:'Aerospace',degreeType:'Bachelor of Science (B.Sc.)'})})

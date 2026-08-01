@@ -1,0 +1,2897 @@
+{
+  "schoolId": "catalog-australia-4",
+  "schoolName": "Adelaide University",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://adelaide.edu.au/search/?collection=uosa%7Esp-aem-prod&profile=site-search&f.Tabs%7Ctype=Degrees+%26+Courses",
+  "expectedDomains": [
+    "adelaide.edu.au",
+    "uosa-search.funnelback.squiz.cloud"
+  ],
+  "catalogAcademicYear": "2026",
+  "platform": "Adelaide University AEM Degrees & Courses search backed by first-party configured Funnelback",
+  "discoveredCount": 570,
+  "verifiedCount": 315,
+  "excludedCount": 255,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official Degree search result classified by Adelaide University as Research, not an undergraduate degree.": 3,
+    "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree.": 217,
+    "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree.": 19,
+    "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree.": 16
+  },
+  "methodology": "Fetched all 13 pages of the official Degrees & Courses search concurrently, asserted the 6090-row published all-result denominator and continuous pagination, then used only the university-published resultType=Degree and studyLevel fields. All 570 Degree rows were reconciled: every one of the 315 rows explicitly classified Undergraduate carries a Bachelor title, exact URL, degree code and composite ID; the remaining non-undergraduate degree rows are explicit exclusions.",
+  "note": "570 official Degree results = 315 exact Undergraduate Bachelor identities + 255 explicit non-undergraduate exclusions + 0 unresolved. The surrounding 6090-row search collection was also fully paginated to prove no Degree result was omitted.",
+  "sourceUrls": [
+    "https://adelaide.edu.au/search/?collection=uosa%7Esp-aem-prod&profile=site-search&f.Tabs%7Ctype=Degrees+%26+Courses",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=1",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=501",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=1001",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=1501",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=2001",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=2501",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=3001",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=3501",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=4001",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=4501",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=5001",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=5501",
+    "https://uosa-search.funnelback.squiz.cloud/s/search.html?profile=site-search&collection=uosa~sp-aem-prod&form=json&f.Tabs%7Ctype=Degrees%20%26%20Courses&num_ranks=500&start_rank=6001"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Nursing",
+      "degreeType": "Bachelor of Nursing",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-nursing"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Chemical) (Honours)",
+      "degreeType": "Bachelor of Engineering (Chemical) (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-engineering-chemical-honours"
+    },
+    {
+      "officialName": "Bachelor of Illustration and Animation",
+      "degreeType": "Bachelor of Illustration and Animation",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-illustration-and-animation"
+    },
+    {
+      "officialName": "Bachelor of Graphic Communication Design",
+      "degreeType": "Bachelor of Graphic Communication Design",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-graphic-communication-design"
+    },
+    {
+      "officialName": "Bachelor of Software Engineering (Honours) (Apprenticeship)",
+      "degreeType": "Bachelor of Software Engineering (Honours) (Apprenticeship)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-software-engineering-honours-apprenticeship"
+    },
+    {
+      "officialName": "Bachelor of Psychology (Counselling and Interpersonal Skills)",
+      "degreeType": "Bachelor of Psychology (Counselling and Interpersonal Skills)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-psychology-counselling-and-interpersonal-skills"
+    },
+    {
+      "officialName": "Bachelor of Visual Effects",
+      "degreeType": "Bachelor of Visual Effects",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-visual-effects"
+    },
+    {
+      "officialName": "Bachelor of Journalism",
+      "degreeType": "Bachelor of Journalism",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-journalism"
+    },
+    {
+      "officialName": "Bachelor of Commerce majoring in Accounting",
+      "degreeType": "Bachelor of Commerce majoring in Accounting",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-commerce-accounting"
+    },
+    {
+      "officialName": "Bachelor of Psychology",
+      "degreeType": "Bachelor of Psychology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-psychology"
+    },
+    {
+      "officialName": "Bachelor of Accounting",
+      "degreeType": "Bachelor of Accounting",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-accounting"
+    },
+    {
+      "officialName": "Bachelor of Health Science majoring in Healthy Ageing",
+      "degreeType": "Bachelor of Health Science majoring in Healthy Ageing",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-health-science-healthy-ageing"
+    },
+    {
+      "officialName": "Bachelor of Psychology (Honours)",
+      "degreeType": "Bachelor of Psychology (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-psychology-honours"
+    },
+    {
+      "officialName": "Bachelor of Industrial Design",
+      "degreeType": "Bachelor of Industrial Design",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-industrial-design"
+    },
+    {
+      "officialName": "Bachelor of Pharmaceutical Science",
+      "degreeType": "Bachelor of Pharmaceutical Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-pharmaceutical-science"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication majoring in Media Cultures",
+      "degreeType": "Bachelor of Media and Communication majoring in Media Cultures",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-media-and-communication-media-cultures"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication majoring in Screen Studies",
+      "degreeType": "Bachelor of Media and Communication majoring in Screen Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-media-and-communication-screen-studies"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Biochemistry",
+      "degreeType": "Bachelor of Science majoring in Biochemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-biochemistry"
+    },
+    {
+      "officialName": "Bachelor of Aviation majoring in Management",
+      "degreeType": "Bachelor of Aviation majoring in Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-aviation-management"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in History",
+      "degreeType": "Bachelor of Arts majoring in History",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-history"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Animal Behaviour",
+      "degreeType": "Bachelor of Science majoring in Animal Behaviour",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-animal-behaviour"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Politics",
+      "degreeType": "Bachelor of Arts majoring in Politics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-politics"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Geology",
+      "degreeType": "Bachelor of Science majoring in Geology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-geology"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Geography",
+      "degreeType": "Bachelor of Arts majoring in Geography",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-geography"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Sociology",
+      "degreeType": "Bachelor of Arts majoring in Sociology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-sociology"
+    },
+    {
+      "officialName": "Bachelor of Psychology (Honours) (Counselling and Interpersonal Skills)",
+      "degreeType": "Bachelor of Psychology (Honours) (Counselling and Interpersonal Skills)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-psychology-honours-counselling-and-interpersonal-skills"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Chemistry",
+      "degreeType": "Bachelor of Science majoring in Chemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Philosophy",
+      "degreeType": "Bachelor of Arts majoring in Philosophy",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-philosophy"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Geophysics",
+      "degreeType": "Bachelor of Science majoring in Geophysics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-geophysics"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Anthropology",
+      "degreeType": "Bachelor of Arts majoring in Anthropology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-anthropology"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Marketing",
+      "degreeType": "Bachelor of Business majoring in Marketing",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-marketing"
+    },
+    {
+      "officialName": "Bachelor of Midwifery",
+      "degreeType": "Bachelor of Midwifery",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-midwifery"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Management",
+      "degreeType": "Bachelor of Business majoring in Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-management"
+    },
+    {
+      "officialName": "Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Journalism majoring in Politics",
+      "degreeType": "Bachelor of Journalism majoring in Politics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-journalism-politics"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Electrical) (Honours)",
+      "degreeType": "Bachelor of Engineering (Electrical) (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-engineering-electrical-honours"
+    },
+    {
+      "officialName": "Bachelor of Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Soil Science",
+      "degreeType": "Bachelor of Science majoring in Soil Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-soil-science"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication",
+      "degreeType": "Bachelor of Media and Communication",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-media-and-communication"
+    },
+    {
+      "officialName": "Bachelor of Business",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Plant Biology",
+      "degreeType": "Bachelor of Science majoring in Plant Biology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-plant-biology"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in French Studies",
+      "degreeType": "Bachelor of Arts majoring in French Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-french-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in German Studies",
+      "degreeType": "Bachelor of Arts majoring in German Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-german-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Screen Studies",
+      "degreeType": "Bachelor of Arts majoring in Screen Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-screen-studies"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Animal Science",
+      "degreeType": "Bachelor of Science majoring in Animal Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-animal-science"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Chinese Studies",
+      "degreeType": "Bachelor of Arts majoring in Chinese Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-chinese-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Italian Studies",
+      "degreeType": "Bachelor of Arts majoring in Italian Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-italian-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Spanish Studies",
+      "degreeType": "Bachelor of Arts majoring in Spanish Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-spanish-studies"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Animal Behaviour",
+      "degreeType": "Bachelor of Science (Honours) majoring in Animal Behaviour",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-animal-behaviour"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Kaurna Languages",
+      "degreeType": "Bachelor of Arts majoring in Kaurna Languages",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-kaurna-languages"
+    },
+    {
+      "officialName": "Bachelor of Economics",
+      "degreeType": "Bachelor of Economics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-economics"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Creative Writing",
+      "degreeType": "Bachelor of Arts majoring in Creative Writing",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-creative-writing"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Cultural Studies",
+      "degreeType": "Bachelor of Arts majoring in Cultural Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-cultural-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Japanese Studies",
+      "degreeType": "Bachelor of Arts majoring in Japanese Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-japanese-studies"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Ecology",
+      "degreeType": "Bachelor of Science (Honours) majoring in Ecology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-ecology"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Geology",
+      "degreeType": "Bachelor of Science (Honours) majoring in Geology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-geology"
+    },
+    {
+      "officialName": "Bachelor of Journalism",
+      "degreeType": "Bachelor of Journalism",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-journalism"
+    },
+    {
+      "officialName": "Bachelor of Psychology",
+      "degreeType": "Bachelor of Psychology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-psychology"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts majoring in Festivals",
+      "degreeType": "Bachelor of Creative Arts majoring in Festivals",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-creative-arts-festivals"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Nuclear Chemistry",
+      "degreeType": "Bachelor of Science majoring in Nuclear Chemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-nuclear-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Mathematics",
+      "degreeType": "Bachelor of Mathematics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Aboriginal Studies",
+      "degreeType": "Bachelor of Arts majoring in Aboriginal Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-aboriginal-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in English Literature",
+      "degreeType": "Bachelor of Arts majoring in English Literature",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-english-literature"
+    },
+    {
+      "officialName": "Bachelor of Mathematics majoring in Data Science",
+      "degreeType": "Bachelor of Mathematics majoring in Data Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-mathematics-data-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Genetics",
+      "degreeType": "Bachelor of Science (Honours) majoring in Genetics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-genetics"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Sport Management",
+      "degreeType": "Bachelor of Business majoring in Sport Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-sport-management"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Chemistry",
+      "degreeType": "Bachelor of Science (Honours) majoring in Chemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Biotechnology",
+      "degreeType": "Bachelor of Science (Honours) majoring in Biotechnology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-biotechnology"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Digital Business",
+      "degreeType": "Bachelor of Business majoring in Digital Business",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-digital-business"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-fine-arts"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Theoretical Physics",
+      "degreeType": "Bachelor of Science majoring in Theoretical Physics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-theoretical-physics"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Geophysics",
+      "degreeType": "Bachelor of Science (Honours) majoring in Geophysics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-geophysics"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Evolutionary Biology",
+      "degreeType": "Bachelor of Science majoring in Evolutionary Biology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-evolutionary-biology"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Analytical Chemistry",
+      "degreeType": "Bachelor of Science majoring in Analytical Chemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-analytical-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Experimental Physics",
+      "degreeType": "Bachelor of Science majoring in Experimental Physics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-experimental-physics"
+    },
+    {
+      "officialName": "Bachelor of Journalism majoring in Immersive Media",
+      "degreeType": "Bachelor of Journalism majoring in Immersive Media",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-journalism-immersive-media"
+    },
+    {
+      "officialName": "Bachelor of Economics majoring in Advanced Analysis",
+      "degreeType": "Bachelor of Economics majoring in Advanced Analysis",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-economics-advanced-analysis"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Linguistics and Applied Linguistics",
+      "degreeType": "Bachelor of Arts majoring in Linguistics and Applied Linguistics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-linguistics-and-applied-linguistics"
+    },
+    {
+      "officialName": "Bachelor of Human Nutrition",
+      "degreeType": "Bachelor of Human Nutrition",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-human-nutrition"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Environmental Science",
+      "degreeType": "Bachelor of Science majoring in Environmental Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-environmental-science"
+    },
+    {
+      "officialName": "Bachelor of Social Work",
+      "degreeType": "Bachelor of Social Work",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-social-work"
+    },
+    {
+      "officialName": "Bachelor of Oral Health",
+      "degreeType": "Bachelor of Oral Health",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-oral-health"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Project Management",
+      "degreeType": "Bachelor of Business majoring in Project Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-project-management"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours)",
+      "degreeType": "Bachelor of Laws (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Mathematics majoring in Pure Mathematics",
+      "degreeType": "Bachelor of Mathematics majoring in Pure Mathematics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-mathematics-pure-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in International Security",
+      "degreeType": "Bachelor of Arts majoring in International Security",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-international-security"
+    },
+    {
+      "officialName": "Bachelor of Journalism majoring in Creative Writing",
+      "degreeType": "Bachelor of Journalism majoring in Creative Writing",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-journalism-creative-writing"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Biochemistry",
+      "degreeType": "Bachelor of Science (Honours) majoring in Biochemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-biochemistry"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts",
+      "degreeType": "Bachelor of Creative Arts",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-creative-arts"
+    },
+    {
+      "officialName": "Bachelor of Music Theatre",
+      "degreeType": "Bachelor of Music Theatre",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-music-theatre"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Animal Science",
+      "degreeType": "Bachelor of Science (Honours) majoring in Animal Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-animal-science"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Ecology",
+      "degreeType": "Bachelor of Science majoring in Ecology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-ecology"
+    },
+    {
+      "officialName": "Bachelor of Public Health",
+      "degreeType": "Bachelor of Public Health",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-public-health"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Environmental Management",
+      "degreeType": "Bachelor of Arts majoring in Environmental Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-environmental-management"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Genetics",
+      "degreeType": "Bachelor of Science majoring in Genetics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-genetics"
+    },
+    {
+      "officialName": "Bachelor of Cyber Security",
+      "degreeType": "Bachelor of Cyber Security",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-cyber-security"
+    },
+    {
+      "officialName": "Bachelor of Dental Surgery",
+      "degreeType": "Bachelor of Dental Surgery",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-dental-surgery"
+    },
+    {
+      "officialName": "Bachelor of Aviation majoring in Pilot",
+      "degreeType": "Bachelor of Aviation majoring in Pilot",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-aviation-pilot"
+    },
+    {
+      "officialName": "Bachelor of Mathematics (Honours) majoring in Statistics",
+      "degreeType": "Bachelor of Mathematics (Honours) majoring in Statistics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-mathematics-honours-statistics"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Soil Science",
+      "degreeType": "Bachelor of Science (Honours) majoring in Soil Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-soil-science"
+    },
+    {
+      "officialName": "Bachelor of Computer Science",
+      "degreeType": "Bachelor of Computer Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in International Business",
+      "degreeType": "Bachelor of Business majoring in International Business",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-international-business"
+    },
+    {
+      "officialName": "Bachelor of Medical Studies",
+      "degreeType": "Bachelor of Medical Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-medical-studies"
+    },
+    {
+      "officialName": "Bachelor of Pharmacy (Honours)",
+      "degreeType": "Bachelor of Pharmacy (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-pharmacy-honours"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in History",
+      "degreeType": "Bachelor of International Relations majoring in History",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-history"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Physics and Geophysics",
+      "degreeType": "Bachelor of Science majoring in Physics and Geophysics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-physics-and-geophysics"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Plant Biology",
+      "degreeType": "Bachelor of Science (Honours) majoring in Plant Biology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-plant-biology"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Marketing and Design",
+      "degreeType": "Bachelor of Business majoring in Marketing and Design",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-marketing-and-design"
+    },
+    {
+      "officialName": "Bachelor of Commerce majoring in Property",
+      "degreeType": "Bachelor of Commerce majoring in Property",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-commerce-property"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in Politics",
+      "degreeType": "Bachelor of International Relations majoring in Politics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-politics"
+    },
+    {
+      "officialName": "Bachelor of Economics (Honours)",
+      "degreeType": "Bachelor of Economics (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-economics-honours"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts majoring in Immersive Media",
+      "degreeType": "Bachelor of Creative Arts majoring in Immersive Media",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-creative-arts-immersive-media"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts majoring in Performing Arts",
+      "degreeType": "Bachelor of Creative Arts majoring in Performing Arts",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-creative-arts-performing-arts"
+    },
+    {
+      "officialName": "Bachelor of Podiatry (Honours)",
+      "degreeType": "Bachelor of Podiatry (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-podiatry-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Environmental) (Honours)",
+      "degreeType": "Bachelor of Engineering (Environmental) (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-engineering-environmental-honours"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Geology and Palaeontology",
+      "degreeType": "Bachelor of Science majoring in Geology and Palaeontology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-geology-and-palaeontology"
+    },
+    {
+      "officialName": "Bachelor of Mathematics (Honours)",
+      "degreeType": "Bachelor of Mathematics (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-mathematics-honours"
+    },
+    {
+      "officialName": "Bachelor of Teaching (Primary) (Honours)",
+      "degreeType": "Bachelor of Teaching (Primary) (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-teaching-primary-honours"
+    },
+    {
+      "officialName": "Bachelor of Journalism majoring in Strategic Communication",
+      "degreeType": "Bachelor of Journalism majoring in Strategic Communication",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-journalism-strategic-communication"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Biotechnology",
+      "degreeType": "Bachelor of Science majoring in Biotechnology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-biotechnology"
+    },
+    {
+      "officialName": "Bachelor of Architectural Design",
+      "degreeType": "Bachelor of Architectural Design",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-architectural-design"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts majoring in Comicbook Creation",
+      "degreeType": "Bachelor of Creative Arts majoring in Comicbook Creation",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-creative-arts-comicbook-creation"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Nuclear Chemistry",
+      "degreeType": "Bachelor of Science (Honours) majoring in Nuclear Chemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-nuclear-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Computational Physics",
+      "degreeType": "Bachelor of Science (Honours) majoring in Computational Physics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-computational-physics"
+    },
+    {
+      "officialName": "Bachelor of Communication",
+      "degreeType": "Bachelor of Communication",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-communication"
+    },
+    {
+      "officialName": "Bachelor of Occupational Therapy (Honours)",
+      "degreeType": "Bachelor of Occupational Therapy (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-occupational-therapy-honours"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts majoring in Creative Industries",
+      "degreeType": "Bachelor of Creative Arts majoring in Creative Industries",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-creative-arts-creative-industries"
+    },
+    {
+      "officialName": "Bachelor of Sustainability and Climate Change",
+      "degreeType": "Bachelor of Sustainability and Climate Change",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-sustainability-and-climate-change"
+    },
+    {
+      "officialName": "Bachelor of Teaching (Secondary) (Honours)",
+      "degreeType": "Bachelor of Teaching (Secondary) (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-teaching-secondary-honours"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication majoring in Screen Production",
+      "degreeType": "Bachelor of Media and Communication majoring in Screen Production",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-media-and-communication-screen-production"
+    },
+    {
+      "officialName": "Bachelor of Agricultural Sciences",
+      "degreeType": "Bachelor of Agricultural Sciences",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-agricultural-sciences"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Human Resource Management",
+      "degreeType": "Bachelor of Business majoring in Human Resource Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-human-resource-management"
+    },
+    {
+      "officialName": "Bachelor of Veterinary Technology",
+      "degreeType": "Bachelor of Veterinary Technology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-veterinary-technology"
+    },
+    {
+      "officialName": "Bachelor of Mathematics majoring in Statistics",
+      "degreeType": "Bachelor of Mathematics majoring in Statistics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-mathematics-statistics"
+    },
+    {
+      "officialName": "Bachelor of Physiotherapy (Honours)",
+      "degreeType": "Bachelor of Physiotherapy (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-physiotherapy-honours"
+    },
+    {
+      "officialName": "Bachelor of Architectural Design majoring in Urban Planning",
+      "degreeType": "Bachelor of Architectural Design majoring in Urban Planning",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-architectural-design-urban-planning"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Theoretical Physics",
+      "degreeType": "Bachelor of Science (Honours) majoring in Theoretical Physics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-theoretical-physics"
+    },
+    {
+      "officialName": "Bachelor of Information Technology",
+      "degreeType": "Bachelor of Information Technology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-information-technology"
+    },
+    {
+      "officialName": "Bachelor of Film and Television",
+      "degreeType": "Bachelor of Film and Television",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-film-and-television"
+    },
+    {
+      "officialName": "Bachelor of Social Work (Honours)",
+      "degreeType": "Bachelor of Social Work (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-social-work-honours"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Pure and Applied Chemistry",
+      "degreeType": "Bachelor of Science majoring in Pure and Applied Chemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-pure-and-applied-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Analytical Chemistry",
+      "degreeType": "Bachelor of Science (Honours) majoring in Analytical Chemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-analytical-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Evolutionary Biology",
+      "degreeType": "Bachelor of Science (Honours) majoring in Evolutionary Biology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-evolutionary-biology"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Experimental Physics",
+      "degreeType": "Bachelor of Science (Honours) majoring in Experimental Physics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-experimental-physics"
+    },
+    {
+      "officialName": "Bachelor of Music majoring in Music Education",
+      "degreeType": "Bachelor of Music majoring in Music Education",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-music-music-education"
+    },
+    {
+      "officialName": "Bachelor of Construction Management",
+      "degreeType": "Bachelor of Construction Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-construction-management"
+    },
+    {
+      "officialName": "Bachelor of International Relations",
+      "degreeType": "Bachelor of International Relations",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations"
+    },
+    {
+      "officialName": "Bachelor of Public Health",
+      "degreeType": "Bachelor of Public Health",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-public-health"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Real Estate",
+      "degreeType": "Bachelor of Business majoring in Real Estate",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-real-estate"
+    },
+    {
+      "officialName": "Bachelor of Digital Media",
+      "degreeType": "Bachelor of Digital Media",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-digital-media"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Food Science and Technology",
+      "degreeType": "Bachelor of Science majoring in Food Science and Technology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-food-science-and-technology"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Gender and Sexuality Studies",
+      "degreeType": "Bachelor of Arts majoring in Gender and Sexuality Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-gender-and-sexuality-studies"
+    },
+    {
+      "officialName": "Bachelor of Mathematics (Honours) majoring in Pure Mathematics",
+      "degreeType": "Bachelor of Mathematics (Honours) majoring in Pure Mathematics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-mathematics-honours-pure-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Environmental Science",
+      "degreeType": "Bachelor of Science (Honours) majoring in Environmental Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-environmental-science"
+    },
+    {
+      "officialName": "Bachelor of Data Analytics",
+      "degreeType": "Bachelor of Data Analytics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of International Business",
+      "degreeType": "Bachelor of International Business",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-international-business"
+    },
+    {
+      "officialName": "Bachelor of Information Technology majoring in Data Analytics",
+      "degreeType": "Bachelor of Information Technology majoring in Data Analytics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-information-technology-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Health Science",
+      "degreeType": "Bachelor of Health Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-health-science"
+    },
+    {
+      "officialName": "Bachelor of Music majoring in Jazz Performance",
+      "degreeType": "Bachelor of Music majoring in Jazz Performance",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-music-jazz-performance"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in French Studies",
+      "degreeType": "Bachelor of International Relations majoring in French Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-french-studies"
+    },
+    {
+      "officialName": "Bachelor of Music majoring in Creative Practice",
+      "degreeType": "Bachelor of Music majoring in Creative Practice",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-music-creative-practice"
+    },
+    {
+      "officialName": "Bachelor of Biomedical and Health Sciences majoring in Public Health",
+      "degreeType": "Bachelor of Biomedical and Health Sciences majoring in Public Health",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-biomedical-and-health-sciences-public-health"
+    },
+    {
+      "officialName": "Bachelor of Digital Business",
+      "degreeType": "Bachelor of Digital Business",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-digital-business"
+    },
+    {
+      "officialName": "Bachelor of Community Health",
+      "degreeType": "Bachelor of Community Health",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-community-health"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in Chinese Studies",
+      "degreeType": "Bachelor of International Relations majoring in Chinese Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-chinese-studies"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in Italian Studies",
+      "degreeType": "Bachelor of International Relations majoring in Italian Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-italian-studies"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in Spanish Studies",
+      "degreeType": "Bachelor of International Relations majoring in Spanish Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-spanish-studies"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Honours)",
+      "degreeType": "Bachelor of Computer Science (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-computer-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Space Science and Astrophysics",
+      "degreeType": "Bachelor of Science majoring in Space Science and Astrophysics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-space-science-and-astrophysics"
+    },
+    {
+      "officialName": "Bachelor of Psychology (Cognitive Neuroscience)",
+      "degreeType": "Bachelor of Psychology (Cognitive Neuroscience)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-psychology-cognitive-neuroscience"
+    },
+    {
+      "officialName": "Bachelor of Mathematics (Honours) majoring in Applied Mathematics",
+      "degreeType": "Bachelor of Mathematics (Honours) majoring in Applied Mathematics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-mathematics-honours-applied-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Psychology (Honours) 1-year",
+      "degreeType": "Bachelor of Psychology (Honours) 1-year",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-psychology-honours-1-year"
+    },
+    {
+      "officialName": "Bachelor of Viticulture and Oenology",
+      "degreeType": "Bachelor of Viticulture and Oenology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-viticulture-and-oenology"
+    },
+    {
+      "officialName": "Bachelor of Information Technology majoring in Games Development",
+      "degreeType": "Bachelor of Information Technology majoring in Games Development",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-information-technology-games-development"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in Japanese Studies",
+      "degreeType": "Bachelor of International Relations majoring in Japanese Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-japanese-studies"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Civil) (Honours)",
+      "degreeType": "Bachelor of Engineering (Civil) (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-engineering-civil-honours"
+    },
+    {
+      "officialName": "Bachelor of Speech Pathology (Honours)",
+      "degreeType": "Bachelor of Speech Pathology (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-speech-pathology-honours"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Population and Migration Studies",
+      "degreeType": "Bachelor of Arts majoring in Population and Migration Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-population-and-migration-studies"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Physics and Geophysics",
+      "degreeType": "Bachelor of Science (Honours) majoring in Physics and Geophysics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-physics-and-geophysics"
+    },
+    {
+      "officialName": "Bachelor of Business (Marketing)",
+      "degreeType": "Bachelor of Business (Marketing)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-business-marketing"
+    },
+    {
+      "officialName": "Bachelor of Commerce majoring in Business Analytics",
+      "degreeType": "Bachelor of Commerce majoring in Business Analytics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-commerce-business-analytics"
+    },
+    {
+      "officialName": "Bachelor of Commerce majoring in Financial Planning",
+      "degreeType": "Bachelor of Commerce majoring in Financial Planning",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-commerce-financial-planning"
+    },
+    {
+      "officialName": "Bachelor of Cyber Security majoring in Technology",
+      "degreeType": "Bachelor of Cyber Security majoring in Technology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-cyber-security-technology"
+    },
+    {
+      "officialName": "Bachelor of Biomedical and Health Sciences majoring in Genetics",
+      "degreeType": "Bachelor of Biomedical and Health Sciences majoring in Genetics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-biomedical-and-health-sciences-genetics"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Archaeology and Classical Studies",
+      "degreeType": "Bachelor of Arts majoring in Archaeology and Classical Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-archaeology-and-classical-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Art History and Visual Culture",
+      "degreeType": "Bachelor of Arts majoring in Art History and Visual Culture",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-art-history-and-visual-culture"
+    },
+    {
+      "officialName": "Bachelor of Business (Management)",
+      "degreeType": "Bachelor of Business (Management)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-business-management"
+    },
+    {
+      "officialName": "Bachelor of Music majoring in Classical Performance",
+      "degreeType": "Bachelor of Music majoring in Classical Performance",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-music-classical-performance"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication majoring in Immersive Media",
+      "degreeType": "Bachelor of Media and Communication majoring in Immersive Media",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-media-and-communication-immersive-media"
+    },
+    {
+      "officialName": "Bachelor of Computer Science majoring in Human-Centred Computing",
+      "degreeType": "Bachelor of Computer Science majoring in Human-Centred Computing",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-computer-science-human-centred-computing"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Computational Physics",
+      "degreeType": "Bachelor of Science majoring in Computational Physics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-computational-physics"
+    },
+    {
+      "officialName": "Bachelor of Laboratory Medicine (Honours)",
+      "degreeType": "Bachelor of Laboratory Medicine (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laboratory-medicine-honours"
+    },
+    {
+      "officialName": "Bachelor of Health Service Management",
+      "degreeType": "Bachelor of Health Service Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-health-service-management"
+    },
+    {
+      "officialName": "Bachelor of Information Technology majoring in Software Development",
+      "degreeType": "Bachelor of Information Technology majoring in Software Development",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-information-technology-software-development"
+    },
+    {
+      "officialName": "Bachelor of Software Engineering (Honours)",
+      "degreeType": "Bachelor of Software Engineering (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-software-engineering-honours"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Medicinal and Biological Chemistry",
+      "degreeType": "Bachelor of Science majoring in Medicinal and Biological Chemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-medicinal-and-biological-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice majoring in History",
+      "degreeType": "Bachelor of Criminology and Criminal Justice majoring in History",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-criminology-and-criminal-justice-history"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Geology and Palaeontology",
+      "degreeType": "Bachelor of Science (Honours) majoring in Geology and Palaeontology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-geology-and-palaeontology"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice majoring in Politics",
+      "degreeType": "Bachelor of Criminology and Criminal Justice majoring in Politics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-criminology-and-criminal-justice-politics"
+    },
+    {
+      "officialName": "Bachelor of Teaching (Early Childhood Education)",
+      "degreeType": "Bachelor of Teaching (Early Childhood Education)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-teaching-early-childhood-education"
+    },
+    {
+      "officialName": "Bachelor of Science (Veterinary Bioscience)",
+      "degreeType": "Bachelor of Science (Veterinary Bioscience)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-veterinary-bioscience"
+    },
+    {
+      "officialName": "Bachelor of Information Technology",
+      "degreeType": "Bachelor of Information Technology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-information-technology"
+    },
+    {
+      "officialName": "Bachelor of Commerce majoring in Banking and Finance",
+      "degreeType": "Bachelor of Commerce majoring in Banking and Finance",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-commerce-banking-and-finance"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Mechanical) (Honours)",
+      "degreeType": "Bachelor of Engineering (Mechanical) (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-engineering-mechanical-honours"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice majoring in Sociology",
+      "degreeType": "Bachelor of Criminology and Criminal Justice majoring in Sociology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-criminology-and-criminal-justice-sociology"
+    },
+    {
+      "officialName": "Bachelor of Sustainability and Climate Change majoring in Politics",
+      "degreeType": "Bachelor of Sustainability and Climate Change majoring in Politics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-sustainability-and-climate-change-politics"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Environmental and Geospatial Science",
+      "degreeType": "Bachelor of Science majoring in Environmental and Geospatial Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-environmental-and-geospatial-science"
+    },
+    {
+      "officialName": "Bachelor of Interior Architecture (Honours)",
+      "degreeType": "Bachelor of Interior Architecture (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-interior-architecture-honours"
+    },
+    {
+      "officialName": "Bachelor of Biomedical and Health Sciences majoring in Biochemistry",
+      "degreeType": "Bachelor of Biomedical and Health Sciences majoring in Biochemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-biomedical-and-health-sciences-biochemistry"
+    },
+    {
+      "officialName": "Bachelor of Biomedical and Health Sciences majoring in Neuroscience",
+      "degreeType": "Bachelor of Biomedical and Health Sciences majoring in Neuroscience",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-biomedical-and-health-sciences-neuroscience"
+    },
+    {
+      "officialName": "Bachelor of Exercise and Sport Science",
+      "degreeType": "Bachelor of Exercise and Sport Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-exercise-and-sport-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Microbiology and Immunology",
+      "degreeType": "Bachelor of Science (Honours) majoring in Microbiology and Immunology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-microbiology-and-immunology"
+    },
+    {
+      "officialName": "Bachelor of Construction Management",
+      "degreeType": "Bachelor of Construction Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-construction-management"
+    },
+    {
+      "officialName": "Bachelor of Construction Management (Honours)",
+      "degreeType": "Bachelor of Construction Management (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-construction-management-honours"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in International Security",
+      "degreeType": "Bachelor of International Relations majoring in International Security",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-international-security"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in International Development",
+      "degreeType": "Bachelor of Arts majoring in International Development",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-international-development"
+    },
+    {
+      "officialName": "Bachelor of Mathematics majoring in Applied Mathematics",
+      "degreeType": "Bachelor of Mathematics majoring in Applied Mathematics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-mathematics-applied-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Sustainability and Climate Change majoring in Geography",
+      "degreeType": "Bachelor of Sustainability and Climate Change majoring in Geography",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-sustainability-and-climate-change-geography"
+    },
+    {
+      "officialName": "Bachelor of Sustainability and Climate Change majoring in Sociology",
+      "degreeType": "Bachelor of Sustainability and Climate Change majoring in Sociology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-sustainability-and-climate-change-sociology"
+    },
+    {
+      "officialName": "Bachelor of Arts majoring in Social Research and Policy Analysis",
+      "degreeType": "Bachelor of Arts majoring in Social Research and Policy Analysis",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-arts-social-research-and-policy-analysis"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Evolutionary Biology and Palaeontology",
+      "degreeType": "Bachelor of Science majoring in Evolutionary Biology and Palaeontology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-evolutionary-biology-and-palaeontology"
+    },
+    {
+      "officialName": "Bachelor of Human Movement majoring in Sport Coaching",
+      "degreeType": "Bachelor of Human Movement majoring in Sport Coaching",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-human-movement-sport-coaching"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts majoring in Games Design and Production",
+      "degreeType": "Bachelor of Creative Arts majoring in Games Design and Production",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-creative-arts-games-design-and-production"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Pure and Applied Chemistry",
+      "degreeType": "Bachelor of Science (Honours) majoring in Pure and Applied Chemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-pure-and-applied-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice majoring in Anthropology",
+      "degreeType": "Bachelor of Criminology and Criminal Justice majoring in Anthropology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-criminology-and-criminal-justice-anthropology"
+    },
+    {
+      "officialName": "Bachelor of Social Science majoring in Human Services",
+      "degreeType": "Bachelor of Social Science majoring in Human Services",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-social-science-human-services"
+    },
+    {
+      "officialName": "Bachelor of Biomedical and Health Sciences",
+      "degreeType": "Bachelor of Biomedical and Health Sciences",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-biomedical-and-health-sciences"
+    },
+    {
+      "officialName": "Bachelor of Human Movement majoring in Human Nutrition",
+      "degreeType": "Bachelor of Human Movement majoring in Human Nutrition",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-human-movement-human-nutrition"
+    },
+    {
+      "officialName": "Bachelor of Music (Honours) majoring in Music Education",
+      "degreeType": "Bachelor of Music (Honours) majoring in Music Education",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-music-honours-music-education"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Food Science and Technology",
+      "degreeType": "Bachelor of Science (Honours) majoring in Food Science and Technology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-food-science-and-technology"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Geology and Earth Resources",
+      "degreeType": "Bachelor of Science (Honours) majoring in Geology and Earth Resources",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-geology-and-earth-resources"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts majoring in Creative Writing",
+      "degreeType": "Bachelor of Creative Arts majoring in Creative Writing",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-creative-arts-creative-writing"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in International Development",
+      "degreeType": "Bachelor of International Relations majoring in International Development",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-international-development"
+    },
+    {
+      "officialName": "Bachelor of Sustainability and Climate Change majoring in Anthropology",
+      "degreeType": "Bachelor of Sustainability and Climate Change majoring in Anthropology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-sustainability-and-climate-change-anthropology"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Honours) majoring in Programming Languages",
+      "degreeType": "Bachelor of Computer Science (Honours) majoring in Programming Languages",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-computer-science-honours-programming-languages"
+    },
+    {
+      "officialName": "Bachelor of Music (Honours) majoring in Jazz Performance",
+      "degreeType": "Bachelor of Music (Honours) majoring in Jazz Performance",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-music-honours-jazz-performance"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication majoring in Games Design and Production",
+      "degreeType": "Bachelor of Media and Communication majoring in Games Design and Production",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-media-and-communication-games-design-and-production"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts majoring in Screen Production",
+      "degreeType": "Bachelor of Creative Arts majoring in Screen Production",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-creative-arts-screen-production"
+    },
+    {
+      "officialName": "Bachelor of Psychological Science and Sociology",
+      "degreeType": "Bachelor of Psychological Science and Sociology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-psychological-science-and-sociology"
+    },
+    {
+      "officialName": "Bachelor of Music (Honours) majoring in Creative Practice",
+      "degreeType": "Bachelor of Music (Honours) majoring in Creative Practice",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-music-honours-creative-practice"
+    },
+    {
+      "officialName": "Bachelor of Psychology (Honours) (Cognitive Neuroscience)",
+      "degreeType": "Bachelor of Psychology (Honours) (Cognitive Neuroscience)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-psychology-honours-cognitive-neuroscience"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Nuclear and Radiation Physics",
+      "degreeType": "Bachelor of Science (Honours) majoring in Nuclear and Radiation Physics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-nuclear-and-radiation-physics"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice",
+      "degreeType": "Bachelor of Criminology and Criminal Justice",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-criminology-and-criminal-justice"
+    },
+    {
+      "officialName": "Bachelor of Cyber Security majoring in Governance, Risk and Compliance",
+      "degreeType": "Bachelor of Cyber Security majoring in Governance, Risk and Compliance",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-cyber-security-governance-risk-and-compliance"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts majoring in Digital Media and Web Design",
+      "degreeType": "Bachelor of Creative Arts majoring in Digital Media and Web Design",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-creative-arts-digital-media-and-web-design"
+    },
+    {
+      "officialName": "Bachelor of Mathematics (Honours) majoring in Data Science",
+      "degreeType": "Bachelor of Mathematics (Honours) majoring in Data Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-mathematics-honours-data-science"
+    },
+    {
+      "officialName": "Bachelor of Biomedical and Health Sciences majoring in Clinical Trials",
+      "degreeType": "Bachelor of Biomedical and Health Sciences majoring in Clinical Trials",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-biomedical-and-health-sciences-clinical-trials"
+    },
+    {
+      "officialName": "Bachelor of Biomedical and Health Sciences majoring in Medical Science",
+      "degreeType": "Bachelor of Biomedical and Health Sciences majoring in Medical Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-biomedical-and-health-sciences-medical-science"
+    },
+    {
+      "officialName": "Bachelor of Outdoor and Environmental Leadership",
+      "degreeType": "Bachelor of Outdoor and Environmental Leadership",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-outdoor-and-environmental-leadership"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours), Bachelor of Arts",
+      "degreeType": "Bachelor of Laws (Honours), Bachelor of Arts",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laws-honours-bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Space Science and Astrophysics",
+      "degreeType": "Bachelor of Science (Honours) majoring in Space Science and Astrophysics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-space-science-and-astrophysics"
+    },
+    {
+      "officialName": "Bachelor of Marketing and Communication",
+      "degreeType": "Bachelor of Marketing and Communication",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-marketing-and-communication"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Microbiology and Immunology",
+      "degreeType": "Bachelor of Science majoring in Microbiology and Immunology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-microbiology-and-immunology"
+    },
+    {
+      "officialName": "Bachelor of Philosophy, Politics and Economics",
+      "degreeType": "Bachelor of Philosophy, Politics and Economics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-philosophy-politics-and-economics"
+    },
+    {
+      "officialName": "Bachelor of Business (Financial Planning)",
+      "degreeType": "Bachelor of Business (Financial Planning)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-business-financial-planning"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Marketing and Communication",
+      "degreeType": "Bachelor of Business majoring in Marketing and Communication",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-marketing-and-communication"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Flexible Entry)",
+      "degreeType": "Bachelor of Engineering (Honours) (Flexible Entry)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-engineering-honours-flexible-entry"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Marine and Wildlife Conservation",
+      "degreeType": "Bachelor of Science (Honours) majoring in Marine and Wildlife Conservation",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-marine-and-wildlife-conservation"
+    },
+    {
+      "officialName": "Bachelor of Music (Honours) majoring in Classical Performance",
+      "degreeType": "Bachelor of Music (Honours) majoring in Classical Performance",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-music-honours-classical-performance"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Procurement and Supply Chain Management",
+      "degreeType": "Bachelor of Business majoring in Procurement and Supply Chain Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-procurement-and-supply-chain-management"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Honours) majoring in Human-Centred Computing",
+      "degreeType": "Bachelor of Computer Science (Honours) majoring in Human-Centred Computing",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-computer-science-honours-human-centred-computing"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Tourism, Events and Hospitality Management",
+      "degreeType": "Bachelor of Business majoring in Tourism, Events and Hospitality Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-tourism-events-and-hospitality-management"
+    },
+    {
+      "officialName": "Bachelor of Journalism majoring in Digital and Social Media Storytelling",
+      "degreeType": "Bachelor of Journalism majoring in Digital and Social Media Storytelling",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-journalism-digital-and-social-media-storytelling"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Geology and Earth Resources",
+      "degreeType": "Bachelor of Science majoring in Geology and Earth Resources",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-geology-and-earth-resources"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours), Bachelor of Commerce",
+      "degreeType": "Bachelor of Laws (Honours), Bachelor of Commerce",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laws-honours-bachelor-of-commerce"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours), Bachelor of Business",
+      "degreeType": "Bachelor of Laws (Honours), Bachelor of Business",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laws-honours-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Clinical Exercise Physiology (Honours)",
+      "degreeType": "Bachelor of Clinical Exercise Physiology (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-clinical-exercise-physiology-honours"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Medicinal and Biological Chemistry",
+      "degreeType": "Bachelor of Science (Honours) majoring in Medicinal and Biological Chemistry",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-medicinal-and-biological-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Computer Science majoring in Programming Languages",
+      "degreeType": "Bachelor of Computer Science majoring in Programming Languages",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-computer-science-programming-languages"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours), Bachelor of Economics",
+      "degreeType": "Bachelor of Laws (Honours), Bachelor of Economics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laws-honours-bachelor-of-economics"
+    },
+    {
+      "officialName": "Bachelor of Construction Management (Honours)",
+      "degreeType": "Bachelor of Construction Management (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-construction-management-honours"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in German Studies",
+      "degreeType": "Bachelor of International Relations majoring in German Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-german-studies"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Nuclear and Radiation Physics",
+      "degreeType": "Bachelor of Science majoring in Nuclear and Radiation Physics",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-nuclear-and-radiation-physics"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice majoring in Aboriginal Studies",
+      "degreeType": "Bachelor of Criminology and Criminal Justice majoring in Aboriginal Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-criminology-and-criminal-justice-aboriginal-studies"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours), Bachelor of Psychology",
+      "degreeType": "Bachelor of Laws (Honours), Bachelor of Psychology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laws-honours-bachelor-of-psychology"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours), Bachelor of Journalism",
+      "degreeType": "Bachelor of Laws (Honours), Bachelor of Journalism",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laws-honours-bachelor-of-journalism"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Environmental and Geospatial Science",
+      "degreeType": "Bachelor of Science (Honours) majoring in Environmental and Geospatial Science",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-environmental-and-geospatial-science"
+    },
+    {
+      "officialName": "Bachelor of Sustainability and Climate Change majoring in Aboriginal Studies",
+      "degreeType": "Bachelor of Sustainability and Climate Change majoring in Aboriginal Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-sustainability-and-climate-change-aboriginal-studies"
+    },
+    {
+      "officialName": "Bachelor of Information Technology majoring in Networking and Cyber Security",
+      "degreeType": "Bachelor of Information Technology majoring in Networking and Cyber Security",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-information-technology-networking-and-cyber-security"
+    },
+    {
+      "officialName": "Bachelor of Social Science majoring in Ageing and Disability",
+      "degreeType": "Bachelor of Social Science majoring in Ageing and Disability",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-social-science-ageing-and-disability"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) majoring in Evolutionary Biology and Palaeontology",
+      "degreeType": "Bachelor of Science (Honours) majoring in Evolutionary Biology and Palaeontology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-honours-evolutionary-biology-and-palaeontology"
+    },
+    {
+      "officialName": "Bachelor of Science majoring in Marine and Wildlife Conservation",
+      "degreeType": "Bachelor of Science majoring in Marine and Wildlife Conservation",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-science-marine-and-wildlife-conservation"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice",
+      "degreeType": "Bachelor of Criminology and Criminal Justice",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-criminology-and-criminal-justice"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in Population and Migration Studies",
+      "degreeType": "Bachelor of International Relations majoring in Population and Migration Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-population-and-migration-studies"
+    },
+    {
+      "officialName": "Bachelor of Sustainability and Climate Change majoring in International Security",
+      "degreeType": "Bachelor of Sustainability and Climate Change majoring in International Security",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-sustainability-and-climate-change-international-security"
+    },
+    {
+      "officialName": "Bachelor of Business (Human Resource Management)",
+      "degreeType": "Bachelor of Business (Human Resource Management)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-business-human-resource-management"
+    },
+    {
+      "officialName": "Bachelor of Sustainability and Climate Change majoring in Environmental Management",
+      "degreeType": "Bachelor of Sustainability and Climate Change majoring in Environmental Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-sustainability-and-climate-change-environmental-management"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication majoring in Digital Media and Web Design",
+      "degreeType": "Bachelor of Media and Communication majoring in Digital Media and Web Design",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-media-and-communication-digital-media-and-web-design"
+    },
+    {
+      "officialName": "Bachelor of Biomedical and Health Sciences majoring in Reproductive and Childhood Health",
+      "degreeType": "Bachelor of Biomedical and Health Sciences majoring in Reproductive and Childhood Health",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-biomedical-and-health-sciences-reproductive-and-childhood-health"
+    },
+    {
+      "officialName": "Bachelor of Sustainability and Climate Change majoring in International Development",
+      "degreeType": "Bachelor of Sustainability and Climate Change majoring in International Development",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-sustainability-and-climate-change-international-development"
+    },
+    {
+      "officialName": "Bachelor of Biomedical and Health Sciences majoring in Microbiology and Immunology",
+      "degreeType": "Bachelor of Biomedical and Health Sciences majoring in Microbiology and Immunology",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-biomedical-and-health-sciences-microbiology-and-immunology"
+    },
+    {
+      "officialName": "Bachelor of International Relations majoring in Environmental Management",
+      "degreeType": "Bachelor of International Relations majoring in Environmental Management",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-international-relations-environmental-management"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours), Bachelor of Economics (Honours)",
+      "degreeType": "Bachelor of Laws (Honours), Bachelor of Economics (Honours)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laws-honours-bachelor-of-economics-honours"
+    },
+    {
+      "officialName": "Bachelor of Business (Economics, Finance and Trade)",
+      "degreeType": "Bachelor of Business (Economics, Finance and Trade)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-business-economics-finance-and-trade"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication majoring in Strategic Communication",
+      "degreeType": "Bachelor of Media and Communication majoring in Strategic Communication",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-media-and-communication-strategic-communication"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Nutrition and Exercise)",
+      "degreeType": "Bachelor of Health Science (Nutrition and Exercise)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-health-science-nutrition-and-exercise"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Innovation, Entrepreneurship and Strategy",
+      "degreeType": "Bachelor of Business majoring in Innovation, Entrepreneurship and Strategy",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-business-innovation-entrepreneurship-and-strategy"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours), Bachelor of International Relations",
+      "degreeType": "Bachelor of Laws (Honours), Bachelor of International Relations",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laws-honours-bachelor-of-international-relations"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication majoring in Digital and Social Media Storytelling",
+      "degreeType": "Bachelor of Media and Communication majoring in Digital and Social Media Storytelling",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-media-and-communication-digital-and-social-media-storytelling"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice majoring in Gender and Sexuality Studies",
+      "degreeType": "Bachelor of Criminology and Criminal Justice majoring in Gender and Sexuality Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-criminology-and-criminal-justice-gender-and-sexuality-studies"
+    },
+    {
+      "officialName": "Bachelor of Medical Radiation Science (Honours) majoring in Medical Imaging",
+      "degreeType": "Bachelor of Medical Radiation Science (Honours) majoring in Medical Imaging",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-medical-radiation-science-honours-medical-imaging"
+    },
+    {
+      "officialName": "Bachelor of Medical Radiation Science (Honours) majoring in Nuclear Medicine",
+      "degreeType": "Bachelor of Medical Radiation Science (Honours) majoring in Nuclear Medicine",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-medical-radiation-science-honours-nuclear-medicine"
+    },
+    {
+      "officialName": "Bachelor of Medical Radiation Science (Honours) majoring in Radiation Therapy",
+      "degreeType": "Bachelor of Medical Radiation Science (Honours) majoring in Radiation Therapy",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-medical-radiation-science-honours-radiation-therapy"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice majoring in Population and Migration Studies",
+      "degreeType": "Bachelor of Criminology and Criminal Justice majoring in Population and Migration Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-criminology-and-criminal-justice-population-and-migration-studies"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice majoring in International Security",
+      "degreeType": "Bachelor of Criminology and Criminal Justice majoring in International Security",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-criminology-and-criminal-justice-international-security"
+    },
+    {
+      "officialName": "Bachelor of Human Movement majoring in Secondary Health and Physical Education",
+      "degreeType": "Bachelor of Human Movement majoring in Secondary Health and Physical Education",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-human-movement-secondary-health-and-physical-education"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Honours) majoring in Artificial Intelligence and Machine Learning",
+      "degreeType": "Bachelor of Computer Science (Honours) majoring in Artificial Intelligence and Machine Learning",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-computer-science-honours-artificial-intelligence-and-machine-learning"
+    },
+    {
+      "officialName": "Bachelor of Psychology, Bachelor of Criminology and Criminal Justice",
+      "degreeType": "Bachelor of Psychology, Bachelor of Criminology and Criminal Justice",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-psychology-bachelor-of-criminology-and-criminal-justice"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice majoring in Social Research and Policy Analysis",
+      "degreeType": "Bachelor of Criminology and Criminal Justice majoring in Social Research and Policy Analysis",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-criminology-and-criminal-justice-social-research-and-policy-analysis"
+    },
+    {
+      "officialName": "Bachelor of Business (Tourism, Events and Hospitality Management)",
+      "degreeType": "Bachelor of Business (Tourism, Events and Hospitality Management)",
+      "programUrl": "https://adelaide.edu.au/study/degrees/online/bachelor-of-business-tourism-events-and-hospitality-management"
+    },
+    {
+      "officialName": "Bachelor of Computer Science majoring in Artificial Intelligence and Machine Learning",
+      "degreeType": "Bachelor of Computer Science majoring in Artificial Intelligence and Machine Learning",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-computer-science-artificial-intelligence-and-machine-learning"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours), Bachelor of Criminology and Criminal Justice",
+      "degreeType": "Bachelor of Laws (Honours), Bachelor of Criminology and Criminal Justice",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laws-honours-bachelor-of-criminology-and-criminal-justice"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours), Bachelor of Sustainability and Climate Change",
+      "degreeType": "Bachelor of Laws (Honours), Bachelor of Sustainability and Climate Change",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-laws-honours-bachelor-of-sustainability-and-climate-change"
+    },
+    {
+      "officialName": "Bachelor of Sustainability and Climate Change majoring in Population and Migration Studies",
+      "degreeType": "Bachelor of Sustainability and Climate Change majoring in Population and Migration Studies",
+      "programUrl": "https://adelaide.edu.au/study/degrees/bachelor-of-sustainability-and-climate-change-population-and-migration-studies"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Master of Research",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-research/",
+      "reason": "Official Degree search result classified by Adelaide University as Research, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Business Administration specialising in Human Resource Management",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-business-administration-human-resource-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Doctor of Veterinary Medicine",
+      "url": "https://adelaide.edu.au/study/degrees/doctor-of-veterinary-medicine/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Psychology (Clinical)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-psychology-clinical/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Engineering (Maritime)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-engineering-maritime/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Design specialising in Illustration and Animation",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-design-illustration-and-animation/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Management",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Engineering (Materials)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-engineering-materials/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Diploma in Mathematical Studies",
+      "url": "https://adelaide.edu.au/study/degrees/diploma-in-mathematical-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "UniStart",
+      "url": "https://adelaide.edu.au/study/degrees/online/unistart/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Business Administration specialising in Finance",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-business-administration-finance/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Doctor of Medicine",
+      "url": "https://adelaide.edu.au/study/degrees/doctor-of-medicine/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Business Administration specialising in Marketing",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-business-administration-marketing/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Foundation Studies",
+      "url": "https://adelaide.edu.au/study/degrees/foundation-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Design specialising in Fine Arts",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-design-fine-arts/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Public Health",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-public-health/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Laws",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-laws/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Design",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-design/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Business Administration",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-business-administration/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Finance",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-finance/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Nursing",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-nursing/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Philosophy",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-philosophy/",
+      "reason": "Official Degree search result classified by Adelaide University as Research, not an undergraduate degree."
+    },
+    {
+      "officialName": "Doctor of Philosophy",
+      "url": "https://adelaide.edu.au/study/degrees/doctor-of-philosophy/",
+      "reason": "Official Degree search result classified by Adelaide University as Research, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Pharmacy",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-pharmacy/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Design specialising in Fine Arts",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-design-fine-arts/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Education",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-education/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Marketing",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-marketing/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Midwifery",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-midwifery/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in 3D Animation",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-3d-animation/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Accounting",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-accounting/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Management",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Statistics",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-statistics/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Teaching (Primary)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-teaching-primary/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Design specialising in Industrial Design",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-design-industrial-design/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Design",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-design/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Nursing specialising in Mental Health",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-nursing-mental-health/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Architecture",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-architecture/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Biostatistics",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-biostatistics/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Teaching (Secondary)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-teaching-secondary/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Diploma in Legal Studies",
+      "url": "https://adelaide.edu.au/study/degrees/diploma-in-legal-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Business Administration specialising in Sustainable Futures",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-business-administration-sustainable-futures/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Nursing specialising in Education",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-nursing-education/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Project Management",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-project-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Social Work",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-social-work/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Design specialising in Interior Architecture",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-design-interior-architecture/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Statistics",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-statistics/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Data Science",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-data-science/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Allergy Nursing",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-allergy-nursing/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Design specialising in Industrial Design",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-design-industrial-design/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Cyber Security",
+      "url": "https://adelaide.edu.au/study/degrees/online/graduate-diploma-in-cyber-security/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Nursing specialising in Critical Care",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-nursing-critical-care/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Diploma in Health",
+      "url": "https://adelaide.edu.au/study/degrees/online/diploma-in-health/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Applied Finance",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-applied-finance/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Advisory Services",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-advisory-services/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Medical Sonography (Cardiac)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-medical-sonography-cardiac/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Medical Sonography (General)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-medical-sonography-general/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Clinical Education",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-clinical-education/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Biostatistics",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-biostatistics/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Medical Sonography (Vascular)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-medical-sonography-vascular/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Diploma in Building Studies",
+      "url": "https://adelaide.edu.au/study/degrees/diploma-in-building-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Space Law",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-space-law/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Computer Science",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-computer-science/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Nursing",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-nursing/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Aviation",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-aviation/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Clinical Dermoscopy",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-clinical-dermoscopy/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Design specialising in Interior Architecture",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-design-interior-architecture/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Psychology (Health)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-psychology-health/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Financial Planning",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-financial-planning/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Project Management",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-project-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Business Analytics",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-business-analytics/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Aboriginal Studies",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-aboriginal-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Cyber Security",
+      "url": "https://adelaide.edu.au/study/degrees/online/graduate-certificate-in-cyber-security/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Public Health",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-public-health/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Nursing specialising in Acute Nursing",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-nursing-acute-nursing/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Nursing specialising in Critical Care",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-nursing-critical-care/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Nuclear Law",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-nuclear-law/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Engineering (Systems)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-engineering-systems/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Marketing",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-marketing/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Doctor of Clinical Dentistry",
+      "url": "https://adelaide.edu.au/study/degrees/doctor-of-clinical-dentistry/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Nursing (Graduate Entry)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-nursing-graduate-entry/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Midwifery",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-midwifery/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Arbitration",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-arbitration/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Biostatistics",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-biostatistics/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Pain Sciences",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-pain-sciences/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Nursing",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-nursing/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Midwifery (Graduate Entry)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-midwifery-graduate-entry/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Counselling and Psychotherapy specialising in Research",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-counselling-and-psychotherapy-research/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Commerce",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-commerce/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Business",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-business/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Science specialising in Biotechnology",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-science-biotechnology/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of International Business",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-international-business/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Landscape Architecture",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-landscape-architecture/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Design specialising in Graphic Communication Design",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-design-graphic-communication-design/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Professional Accounting",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-professional-accounting/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Construction Management",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-construction-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Education",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-education/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Midwifery",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-midwifery/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Nursing (Nurse Practitioner)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-nursing-nurse-practitioner/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Minimally Invasive Surgery",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-minimally-invasive-surgery/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Data Science (Applied)",
+      "url": "https://adelaide.edu.au/study/degrees/online/graduate-diploma-in-data-science-applied/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Strategic Communication",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-strategic-communication/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Statistics",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-statistics/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Accounting and Finance",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-accounting-and-finance/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Design specialising in Illustration and Animation",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-design-illustration-and-animation/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Physiotherapy (Graduate Entry)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-physiotherapy-graduate-entry/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Education (Islamic Education)",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-education-islamic-education/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Counselling and Psychotherapy",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-counselling-and-psychotherapy/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Nursing specialising in Perioperative Nursing",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-nursing-perioperative-nursing/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Building Surveying",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-building-surveying/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Data Science (Applied)",
+      "url": "https://adelaide.edu.au/study/degrees/online/graduate-certificate-in-data-science-applied/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Design specialising in Graphic Communication Design",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-design-graphic-communication-design/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Diploma in Digital Business",
+      "url": "https://adelaide.edu.au/study/degrees/online/diploma-in-digital-business/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Viticulture and Oenology",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-viticulture-and-oenology/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Human Resource Management",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-human-resource-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Music (Performance Studies)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-music-performance-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Wine and Food Business",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-wine-and-food-business/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Engineering (Biopharmaceutical)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-engineering-biopharmaceutical/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Public Health",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-public-health/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Education Studies",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-education-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Associate Degree in Engineering",
+      "url": "https://adelaide.edu.au/study/degrees/online/associate-degree-in-engineering/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Undergraduate Certificate in Business",
+      "url": "https://adelaide.edu.au/study/degrees/online/undergraduate-certificate-in-business/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Pharmacist Prescribing",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-pharmacist-prescribing/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Psychology",
+      "url": "https://adelaide.edu.au/study/degrees/online/graduate-diploma-in-psychology/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Counselling and Psychotherapy",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-counselling-and-psychotherapy/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Occupational Therapy (Graduate Entry)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-occupational-therapy-graduate-entry/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Immersive Media Technologies",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-immersive-media-technologies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Building Surveying",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-building-surveying/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Breast Imaging",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-breast-imaging/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Teaching (Early Childhood Education)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-teaching-early-childhood-education/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Counselling and Psychotherapy",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-counselling-and-psychotherapy/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Undergraduate Certificate in Psychology",
+      "url": "https://adelaide.edu.au/study/degrees/online/undergraduate-certificate-in-psychology/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Business Administration",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-business-administration/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Research Design",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-research-design/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Business Administration",
+      "url": "https://adelaide.edu.au/study/degrees/online/master-of-business-administration/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Forensic Odontology",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-forensic-odontology/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Research Skills",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-research-skills/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Professional Engineering (Civil)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-professional-engineering-civil/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Science in Addiction Studies",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-science-in-addiction-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Urban and Regional Planning",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-urban-and-regional-planning/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Creature Effects",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-creature-effects/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Medical Sonography (Cardiac)",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-medical-sonography-cardiac/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Medical Sonography (General)",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-medical-sonography-general/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Defence Contracting Law",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-defence-contracting-law/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Professional Engineering (Mining)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-professional-engineering-mining/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Project Management",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-project-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Aboriginal Studies",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-aboriginal-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in International Business",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-international-business/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Pharmacy Practice",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-pharmacy-practice/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Curatorial and Museum Studies",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-curatorial-and-museum-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Economics and Resource Policy",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-economics-and-resource-policy/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Engineering (Management)",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-engineering-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Medical Sonography (Vascular)",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-medical-sonography-vascular/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Science specialising in Sustainable Georesources",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-science-sustainable-georesources/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Professional Engineering (Chemical)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-professional-engineering-chemical/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Music (Performance and Pedagogy)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-music-performance-and-pedagogy/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Finance and Business Analytics",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-finance-and-business-analytics/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Immersive Media Technologies",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-immersive-media-technologies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Viticulture and Oenology",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-viticulture-and-oenology/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Engineering (Engineering Management)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-engineering-engineering-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of International and Security Law",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-international-and-security-law/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Aboriginal and Torres Strait Islander Pathway",
+      "url": "https://adelaide.edu.au/study/degrees/aboriginal-and-torres-strait-islander-pathway/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Professional Engineering (Structural)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-professional-engineering-structural/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Professional Engineering (Mechanical)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-professional-engineering-mechanical/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Professional Engineering (Electrical)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-professional-engineering-electrical/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Associate Degree in Data Analytics",
+      "url": "https://adelaide.edu.au/study/degrees/online/associate-degree-in-data-analytics/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Undergraduate Certificate in Mental Health",
+      "url": "https://adelaide.edu.au/study/degrees/online/undergraduate-certificate-in-mental-health/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Integrated Logistics Support",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-integrated-logistics-support/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Professional Engineering (Mechatronic)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-professional-engineering-mechatronic/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Information Management",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-information-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Accounting and Business Analytics",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-accounting-and-business-analytics/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Engineering specialising in Systems Engineering",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-engineering-systems-engineering/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "International Master of Business Administration",
+      "url": "https://adelaide.edu.au/study/degrees/international-master-of-business-administration/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Science specialising in Medical Radiation Physics",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-science-medical-radiation-physics/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Film and Television",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-film-and-television/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Oral Health Science",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-oral-health-science/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Engineering specialising in Maritime Engineering",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-engineering-maritime-engineering/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Understanding Childhood Trauma",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-understanding-childhood-trauma/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Curatorial and Museum Studies",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-curatorial-and-museum-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Environmental Policy and Management",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-environmental-policy-and-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Human Resource Management",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-human-resource-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Wine and Food Business",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-wine-and-food-business/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Economics and Resource Policy specialising in Economic Analysis",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-economics-and-resource-policy-economic-analysis/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Science (Radiation Management)",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-science-radiation-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Construction Contract Management",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-construction-contract-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Psychology (Advanced)",
+      "url": "https://adelaide.edu.au/study/degrees/online/graduate-diploma-in-psychology-advanced/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Science specialising in Environment and Conservation",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-science-environment-and-conservation/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Engineering specialising in Systems Engineering",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-engineering-systems-engineering/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Economics and Resource Policy specialising in International Trade",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-economics-and-resource-policy-international-trade/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Counselling and Psychotherapy specialising in Clinical Trauma Practice",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-counselling-and-psychotherapy-clinical-trauma-practice/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Childhood Trauma",
+      "url": "https://adelaide.edu.au/study/degrees/online/graduate-certificate-in-childhood-trauma/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Information Technology (Cyber Security)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-information-technology-cyber-security/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Engineering specialising in Maritime Engineering",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-engineering-maritime-engineering/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Compositing and Tracking",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-compositing-and-tracking/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Curatorial and Museum Studies",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-curatorial-and-museum-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Advanced Clinical Physiotherapy specialising in Sports",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-advanced-clinical-physiotherapy-sports/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Wine and Food Business",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-wine-and-food-business/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Associate Degree in Information Technology",
+      "url": "https://adelaide.edu.au/study/degrees/online/associate-degree-in-information-technology/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Professional Engineering (Telecommunications)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-professional-engineering-telecommunications/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Education (Digital Learning)",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-education-digital-learning/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in International Addiction Studies",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-international-addiction-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Addiction and Mental Health",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-addiction-and-mental-health/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Business Administration",
+      "url": "https://adelaide.edu.au/study/degrees/online/graduate-diploma-in-business-administration/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Sonographic Principles and Theory",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-sonographic-principles-and-theory/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Principles of Systems Engineering",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-principles-of-systems-engineering/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Professional Engineering (Energy Resources)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-professional-engineering-energy-resources/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Nursing specialising in Infection Prevention and Control",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-nursing-infection-prevention-and-control/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Undergraduate Certificate in Information Technology",
+      "url": "https://adelaide.edu.au/study/degrees/online/undergraduate-certificate-in-information-technology/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Technology, Innovation and Entrepreneurship",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-technology-innovation-and-entrepreneurship/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Immersive Media Technologies",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-immersive-media-technologies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Alcohol and Drug Studies",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-alcohol-and-drug-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Procurement and Supply Chain Management",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-procurement-and-supply-chain-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Undergraduate Certificate in Construction Management",
+      "url": "https://adelaide.edu.au/study/degrees/online/undergraduate-certificate-in-construction-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in International Addiction Studies",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-international-addiction-studies/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Business Administration",
+      "url": "https://adelaide.edu.au/study/degrees/online/graduate-certificate-in-business-administration/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Urban and Regional Planning",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-urban-and-regional-planning/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Information Technology (Enterprise Management)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-information-technology-enterprise-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "International Master of Business Administration specialising in Finance",
+      "url": "https://adelaide.edu.au/study/degrees/international-master-of-business-administration-finance/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Mathematical Sciences specialising in Artificial Intelligence",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-mathematical-sciences-artificial-intelligence/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Tourism, Events and Hospitality Management",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-tourism-events-and-hospitality-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Dynamic Effects and Lighting",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-dynamic-effects-and-lighting/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Counselling and Psychotherapy specialising in Clinical Practice",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-counselling-and-psychotherapy-clinical-practice/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Psychology (Organisational and Human Factors)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-psychology-organisational-and-human-factors/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Pragmatic Adaptive Educational Design",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-pragmatic-adaptive-educational-design/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "International Master of Business Administration specialising in Marketing",
+      "url": "https://adelaide.edu.au/study/degrees/international-master-of-business-administration-marketing/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Artificial Intelligence and Machine Learning",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-artificial-intelligence-and-machine-learning/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Advanced Clinical Physiotherapy specialising in Musculoskeletal",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-advanced-clinical-physiotherapy-musculoskeletal/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Environmental Policy and Management",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-environmental-policy-and-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Science specialising in Global Food and Nutrition Science",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-science-global-food-and-nutrition-science/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Maternal, Child and Family Health",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-maternal-child-and-family-health/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Undergraduate Certificate in Business (Digital Innovation)",
+      "url": "https://adelaide.edu.au/study/degrees/online/undergraduate-certificate-in-business-digital-innovation/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Information Technology (Computing and Innovation)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-information-technology-computing-and-innovation/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Economics and Resource Policy specialising in Public Economics and Policy",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-economics-and-resource-policy-public-economics-and-policy/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Pragmatic Adaptive Educational Leadership",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-pragmatic-adaptive-educational-leadership/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Business Administration (Health Management)",
+      "url": "https://adelaide.edu.au/study/degrees/online/master-of-business-administration-health-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Environmental Policy and Management",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-environmental-policy-and-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Economics and Resource Policy specialising in Global Food and Agribusiness",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-economics-and-resource-policy-global-food-and-agribusiness/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Centre for Aboriginal Studies in Music (CASM) Foundation Year",
+      "url": "https://adelaide.edu.au/study/degrees/centre-for-aboriginal-studies-in-music-casm-foundation-year/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Technology, Innovation and Entrepreneurship",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-technology-innovation-and-entrepreneurship/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Procurement and Supply Chain Management",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-procurement-and-supply-chain-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Business (Digital Transformation)",
+      "url": "https://adelaide.edu.au/study/degrees/online/graduate-certificate-in-business-digital-transformation/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Undergraduate Certificate in Digital Technology for Business",
+      "url": "https://adelaide.edu.au/study/degrees/online/undergraduate-certificate-in-digital-technology-for-business/",
+      "reason": "Official Degree search result classified by Adelaide University as Pre-degree, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Tourism, Events and Hospitality Management",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-tourism-events-and-hospitality-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Information Technology (Applied Artificial Intelligence)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-information-technology-applied-artificial-intelligence/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "International Master of Business Administration specialising in Business Analytics",
+      "url": "https://adelaide.edu.au/study/degrees/international-master-of-business-administration-business-analytics/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "International Master of Business Administration specialising in Project Management",
+      "url": "https://adelaide.edu.au/study/degrees/international-master-of-business-administration-project-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Information Management specialising in Archives and Records Management",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-information-management-archives-and-records-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Professional Certificate in Conservative Management of Pelvic Organ Prolapse",
+      "url": "https://adelaide.edu.au/study/degrees/professional-certificate-in-conservative-management-of-pelvic-organ-prolapse/",
+      "reason": "Official Degree search result classified by Adelaide University as Non-Award, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Information Management specialising in Library and Information Management",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-information-management-library-and-information-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Global Executive Master of Business Administration (Defence and Space)",
+      "url": "https://adelaide.edu.au/study/degrees/global-executive-master-of-business-administration-defence-and-space/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Information Management specialising in Archives and Records Management",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-information-management-archives-and-records-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "International Master of Business Administration specialising in Human Resource Management",
+      "url": "https://adelaide.edu.au/study/degrees/international-master-of-business-administration-human-resource-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Information Management specialising in Library and Information Management",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-diploma-in-information-management-library-and-information-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Master of Professional Engineering (Environmental and Water Resources Management)",
+      "url": "https://adelaide.edu.au/study/degrees/master-of-professional-engineering-environmental-and-water-resources-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Global Executive Business Administration in Defence and Space",
+      "url": "https://adelaide.edu.au/study/degrees/graduate-certificate-in-global-executive-business-administration-in-defence-and-space/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    },
+    {
+      "officialName": "International Master of Business Administration specialising in Procurement and Supply Chain Management",
+      "url": "https://adelaide.edu.au/study/degrees/international-master-of-business-administration-procurement-and-supply-chain-management/",
+      "reason": "Official Degree search result classified by Adelaide University as Postgraduate, not an undergraduate degree."
+    }
+  ],
+  "unresolved": []
+}

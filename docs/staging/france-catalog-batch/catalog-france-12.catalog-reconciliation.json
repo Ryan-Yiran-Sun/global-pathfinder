@@ -1,0 +1,95 @@
+{
+  "schoolId": "catalog-france-12",
+  "schoolName": "KEDGE Business School",
+  "catalogUrl": "https://student.kedge.edu/programmes",
+  "expectedDomains": [
+    "student.kedge.edu"
+  ],
+  "catalogAcademicYear": "2026 live official directory",
+  "platform": "KEDGE official Discover our programmes directory",
+  "sourceUrls": [
+    "https://student.kedge.edu/programmes",
+    "https://student.kedge.edu/programmes/kedge-bachelor",
+    "https://student.kedge.edu/programmes/international-bba",
+    "https://student.kedge.edu/programmes/ebp-international"
+  ],
+  "checkedAt": "2026-07-30",
+  "discoveredCount": 3,
+  "records": [
+    {
+      "id": "program-catalog-france-12-kedge-bachelor-001",
+      "schoolId": "catalog-france-12",
+      "officialName": "KEDGE Bachelor",
+      "degreeType": "Three-year Bachelor",
+      "subjectAreas": [
+        "kedge"
+      ],
+      "programUrl": "https://student.kedge.edu/programmes/kedge-bachelor",
+      "sourceUrl": "https://student.kedge.edu/programmes",
+      "sourceName": "KEDGE Business School official undergraduate directory",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-course-catalog",
+      "confidence": 0.99,
+      "note": "Current award retained from the institution’s official undergraduate programme denominator.",
+      "canonicalProgramKey": "https://student.kedge.edu/programmes/kedge-bachelor",
+      "catalogAcademicYear": "2026 live official directory",
+      "catalogSourceUrl": "https://student.kedge.edu/programmes",
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-france-12-international-bba-002",
+      "schoolId": "catalog-france-12",
+      "officialName": "International BBA",
+      "degreeType": "Four-year International Bachelor",
+      "subjectAreas": [
+        "international",
+        "bba"
+      ],
+      "programUrl": "https://student.kedge.edu/programmes/international-bba",
+      "sourceUrl": "https://student.kedge.edu/programmes",
+      "sourceName": "KEDGE Business School official undergraduate directory",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-course-catalog",
+      "confidence": 0.99,
+      "note": "Current award retained from the institution’s official undergraduate programme denominator.",
+      "canonicalProgramKey": "https://student.kedge.edu/programmes/international-bba",
+      "catalogAcademicYear": "2026 live official directory",
+      "catalogSourceUrl": "https://student.kedge.edu/programmes",
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-france-12-ebp-international-003",
+      "schoolId": "catalog-france-12",
+      "officialName": "EBP International",
+      "degreeType": "Five-year post-baccalaureate international programme with International Bachelor and Master Grade",
+      "subjectAreas": [
+        "ebp",
+        "international"
+      ],
+      "programUrl": "https://student.kedge.edu/programmes/ebp-international",
+      "sourceUrl": "https://student.kedge.edu/programmes",
+      "sourceName": "KEDGE Business School official undergraduate directory",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-course-catalog",
+      "confidence": 0.99,
+      "note": "Current award retained from the institution’s official undergraduate programme denominator.",
+      "canonicalProgramKey": "https://student.kedge.edu/programmes/ebp-international",
+      "catalogAcademicYear": "2026 live official directory",
+      "catalogSourceUrl": "https://student.kedge.edu/programmes",
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    }
+  ],
+  "exclusions": [],
+  "unresolved": [],
+  "methodology": "Scoped the official programme navigation to the group explicitly labelled “Undergraduate programmes - Bachelor & Master”. Retained all three named post-baccalaureate programmes. Postgraduate MSc, short-term, MBA, executive and doctoral groups are outside this denominator.",
+  "note": "The official undergraduate group contains exactly KEDGE Bachelor, International BBA and EBP International; 3 verified + 0 excluded + 0 unresolved."
+}

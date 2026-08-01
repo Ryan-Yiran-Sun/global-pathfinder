@@ -1,0 +1,1144 @@
+{
+  "schoolId": "ntu-sg",
+  "schoolName": "Nanyang Technological University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.ntu.edu.sg/admissions/undergraduate-programmes",
+  "expectedDomains": [
+    "ntu.edu.sg"
+  ],
+  "catalogAcademicYear": "Current live undergraduate finder checked 2026-07-31",
+  "platform": "Official Sitefinity undergraduate-programmes API",
+  "discoveredCount": 219,
+  "verifiedCount": 219,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Called the public JSON endpoint configured by NTU’s official Undergraduate Programmes finder, asserted its totalItems=219 and totalPages=22 denominator on every page, retrieved all 22 pages concurrently, and retained every row because the endpoint is already scoped by NTU to Undergraduate Programmes. Exact same-domain programme URLs are unique across all 219 rows. No graduate, short-course or generic site-search results are mixed into this endpoint.",
+  "note": "219 official Undergraduate Programmes rows = 219 verified exact programme identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=1",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=2",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=3",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=4",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=5",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=6",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=7",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=8",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=9",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=10",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=11",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=12",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=13",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=14",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=15",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=16",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=17",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=18",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=19",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=20",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=21",
+    "https://www.ntu.edu.sg/admissions/undergraduate-programmes/GetProgrammes/?page=22"
+  ],
+  "records": [
+    {
+      "officialName": "Accountancy for Future Leaders - Bachelor of Accountancy (Sustainability Management and Analytics)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/accountancy-for-future-leaders-bachelor-of-accountancy-in-sustainability-management-and-analytics"
+    },
+    {
+      "officialName": "Bachelor of Accountancy",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-accountancy"
+    },
+    {
+      "officialName": "Bachelor of Accountancy with Minor in Digitalisation and Data Analytics (DDA)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-accountancy-with-minor-in-digitalisation-and-data-analytics-(dda)"
+    },
+    {
+      "officialName": "Bachelor of Accountancy with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-accountancy-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Accountancy with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-accountancy-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Applied Computing in Finance",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-applied-computing-in-finance"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Chinese",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-chinese"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - Chinese and English",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---chinese-and-english"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - Chinese and Linguistics and Multilingual Studies",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---chinese-and-linguistics-and-multilingual-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - English Literature and Art History",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---english-literature-and-art-history"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - English and History",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---english-and-history"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - English and Philosophy",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---english-and-philosophy"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - History and Chinese",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---history-and-chinese"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - History and Linguistics and Multilingual Studies",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---history-and-linguistics-and-multilingual-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - Linguistics and Multilingual Studies and English",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---linguistics-and-multilingual-studies-and-english"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - Linguistics and Multilingual Studies and Philosophy",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---linguistics-and-multilingual-studies-and-philosophy"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - Philosophy and Chinese",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---philosophy-and-chinese"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - Philosophy and History",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---philosophy-and-history"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Double Major - Psychology and Linguistics & Multilingual Studies",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major---psychology-and-linguistics-multilingual-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in English",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-english"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in History",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-history"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Linguistics and Multilingual Studies​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-linguistics-and-multilingual-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Philosophy​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-philosophy"
+    },
+    {
+      "officialName": "Bachelor of Arts in Art and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-art-and-education"
+    },
+    {
+      "officialName": "Bachelor of Arts in Chinese Studies and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-chinese-studies-and-education"
+    },
+    {
+      "officialName": "Bachelor of Arts in English Language & Linguistics and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-english-language-and-education"
+    },
+    {
+      "officialName": "Bachelor of Arts in English Literature and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-english-literature-and-education"
+    },
+    {
+      "officialName": "Bachelor of Arts in Geography and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-geography-and-education"
+    },
+    {
+      "officialName": "Bachelor of Arts in History and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-history-and-education"
+    },
+    {
+      "officialName": "Bachelor of Arts in Malay Studies and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-malay-studies-and-education"
+    },
+    {
+      "officialName": "Bachelor of Arts in Music and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-music-and-education"
+    },
+    {
+      "officialName": "Bachelor of Arts in Tamil Studies and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-in-tamil-studies-and-education"
+    },
+    {
+      "officialName": "Bachelor of Arts in an Academic Discipline and in Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-arts-(hons)-in-double-major-academic-major-and-education-major"
+    },
+    {
+      "officialName": "Bachelor of Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Business with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-business-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Business with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-business-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Chinese Medicine",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-chinese-medicine"
+    },
+    {
+      "officialName": "Bachelor of Communication Studies",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-communication-studies"
+    },
+    {
+      "officialName": "Bachelor of Communication Studies with Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-communication-studies-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Communication Studies with Second Major in Governance and International Relations",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-communication-studies-with-second-major-in-governance-and-international-relations"
+    },
+    {
+      "officialName": "Bachelor of Computing (Hons) in Artificial Intelligence (AI) and Society",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-computing-hons-in-artificial-intelligence-and-society"
+    },
+    {
+      "officialName": "Bachelor of Computing (Hons) in Computer Science",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-computing-in-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Computing (Hons) in Computer Science with a Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-computing-(hons)-in-computer-science-with-a-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Computing (Hons) in Computer Science with a Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-computing-(hons)-in-computer-science-with-a-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Computing (Hons) in Data Science and Artificial Intelligence",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-data-science-artificial-intelligence"
+    },
+    {
+      "officialName": "Bachelor of Computing (Hons) in Data Science and Artificial Intelligence with a Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-computing-(hons)-in-data-science-and-artificial-intelligence-with-a-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Computing in Computer Science with Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-computing-in-computer-science-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Computing in Computer Science with Second Major in Business (International Trading)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-computing-in-computer-science-with-second-major-in-business-(international-trading)"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Hons) in Computer Engineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-computer-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Hons) in Computer Engineering with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-(hons)-in-computer-engineering-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Hons) in Computer Engineering with a Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-(hons)-in-computer-engineering-with-a-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Hons) in Computer Engineering with a Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-(hons)-in-computer-engineering-with-a-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Engineering Science with Double Major in Process Engineering and Synthetic Chemistry",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-science-with-double-majors-in-process-engineering-and-synthetic-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Aerospace Engineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-aerospace-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Aerospace Engineering with Second Major in Business​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-aerospace-engineering-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Aerospace Engineering with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-aerospace-engineering-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Bioengineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-bioengineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Bioengineering with Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bioengineering-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Bioengineering with Second Major in Business (International Trading)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bioengineering-with-second-major-in-business-(international-trading)"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Bioengineering with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bioengineering-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Bioengineering with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bioengineering-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Bioengineering with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-bioengineering-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Bioengineering with Second Major in Future Foods",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-bioengineering-with-second-major-in-future-foods"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Bioengineering with Second Major in Pharmaceutical Engineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-bioengineering-with-second-major-in-pharmaceutical-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Bioengineering with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-bioengineering-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Chemical & Biomolecular Engineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-chemical-and-biomolecular-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Chemical & Biomolecular Engineering with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/chemical-biomolecular-engineering-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Chemical & Biomolecular Engineering with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-chemical-biomolecular-engineering-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Chemical & Biomolecular Engineering with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-chemical---biomolecular-engineering-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Chemical and Biomolecular Engineering with Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/chemical-and-biomolecular-engineering-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Chemical and Biomolecular Engineering with Second Major in Business (International Trading)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/chemical-and-biomolecular-engineering-with-second-major-in-business-(international-trading)"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Chemical and Biomolecular Engineering with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/chemical-and-biomolecular-engineering-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Chemical and Biomolecular Engineering with Second Major in Future Foods",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-chemical-and-biomolecular-engineering-with-second-major-in-future-foods"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Civil Engineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-civil-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Civil Engineering SkillsFuture Work-Study Degree Programme",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-civil-engineering-with-work-study-programme"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Civil Engineering with Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-civil-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Civil Engineering with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-(civil)-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Civil Engineering with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-civil-engineering-with-a-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Civil Engineering with Second Major in Society & Urban Systems",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-civil-engineering-with-a-second-major-in-society-urban-systems"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Civil Engineering with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-civil-engineering-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Computer Engineering with Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-computer-engineering-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Computer Engineering with Second Major in Business (International Trading)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-computer-engineering-with-second-major-in-business-(international-trading)"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Electrical & Electronic Engineering with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-electrical---electronic-engineering-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Electrical & Electronic Engineering with Second Major in Society and Urban Systems",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-electrical-electronic-engineering-with-second-major-in-society-and-urban-systems"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Electrical & Electronic Engineering with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-electrical---electronic-engineering-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Electrical and Electronic Engineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-electrical-and-electronic-engineering-(eee)"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Electrical and Electronic Engineering (Part-Time)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-electrical-and-electronic-engineering-(part-time)"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Electrical and Electronic Engineering with Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-electrical-and-electronic-engineering-(eee)-and-second-major-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Electrical and Electronic Engineering with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-electrical-and-electronic-engineering-(eee)-and-second-major-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Environmental Engineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-environmental-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Environmental Engineering SkillsFuture Work-Study Degree Programme",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-environmental-engineering-with-work-study-programme"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Environmental Engineering with Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-environmental-engineering-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Environmental Engineering with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-(environmental-engineering)-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Environmental Engineering with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-environmental-engineering-with-a-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Environmental Engineering with Second Major in Future Foods",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-environmental-engineering-with-second-major-in-future-foods"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Environmental Engineering with Second Major in Society & Urban Systems",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-environmental-engineering-with-second-major-in-society-urban-systems"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Environmental Engineering with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-environmental-engineering-with-a-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Information Engineering and Media (IEM)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-information-engineering-and-media-iem"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Information Engineering and Media (IEM) and Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-information-engineering-and-media-(iem)-and-second-major-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Information Engineering and Media (IEM) with Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-information-engineering-and-media-(iem)-and-second-major-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Information Engineering and Media (IEM) with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-information-engineering-and-media-(iem)-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Information Engineering and Media (IEM) with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-information-engineering-and-media-(iem)-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Materials Engineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-materials-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Materials Engineering with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-materials-engineering-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Materials Engineering with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-materials-engineering-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Materials Engineering with Second Major in Medical Biology",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-materials-engineering-with-a-second-major-in-medical-biology"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Materials Engineering with Second Major in Pharmaceutical Engineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-materials-engineering-with-second-major-in-pharmaceutical-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Materials Engineering with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-materials-engineering-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Materials Engineering with a Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-materials-engineering-with-a-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Materials Engineering with a Second Major in Future Foods",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-materials-engineering-with-a-second-major-in-future-foods"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Mechanical Engineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-mechanical-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Mechanical Engineering (Part-Time)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-mechanical-engineering-(part-time)"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Mechanical Engineering with Second Major in Business​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-mechanical-engineering-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Mechanical Engineering with a Second Major in Society & Urban Systems",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-mechanical-engineering-with-a-second-major-in-society-urban-systems"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Robotics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-robotics"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Robotics with Second Major in Business​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-robotics-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Robotics with a Second Major in Society & Urban Systems",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-robotics-with-a-second-major-in-society-urban-systems"
+    },
+    {
+      "officialName": "Bachelor of Engineering in ​Mechanical Engineering with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-mechanical-engineering-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Engineering in ​Robotics with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in--robotics-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Engineering in ​​​Aerospace Engineering with Second Major in Entrepreneurship​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-aerospace-engineering-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in ​​​Mechanical Engineering with Second Major in Entrepreneurship​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-mechanical-engineering-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in ​​​Robotics with Second Major in Entrepreneurship​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in----robotics-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Engineering in ​​​​​Aerospace Engineering with Second Major in Sustainability​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-aerospace-engineering-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Engineering in ​​​​​Mechanical Engineering with Second Major in Sustainability​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-mechanical-engineering-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Engineering in ​​​​​Robotics with Second Major in Sustainability​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-engineering-in-robotics-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-finearts-design-media"
+    },
+    {
+      "officialName": "Bachelor of Medicine and Bachelor of Surgery (MBBS)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-medicine-and-bachelor-of-surgery-(mbbs)"
+    },
+    {
+      "officialName": "Bachelor of Science in Applied Physics with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-applied-physics-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Science in Applied Physics with Second Major in Medical Physics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-applied-physics-with-second-major-in-medical-physics"
+    },
+    {
+      "officialName": "Bachelor of Science in Applied Physics with Second Major in Microelectronics Engineering",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-applied-physics-with-second-major-in-microelectronics-engineering"
+    },
+    {
+      "officialName": "Bachelor of Science in Biological Sciences",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biological-sciences"
+    },
+    {
+      "officialName": "Bachelor of Science in Biological Sciences (Accelerated Bachelor Programme)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biological-sciences-accelerated-bachelor-programme"
+    },
+    {
+      "officialName": "Bachelor of Science in Biological Sciences and Psychology",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biological-sciences-and-psychology"
+    },
+    {
+      "officialName": "Bachelor of Science in Biological Sciences with Second Major in Biomedical Structural Biology",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biological-sciences-with-second-major-in-biomedical-structural-biology"
+    },
+    {
+      "officialName": "Bachelor of Science in Biological Sciences with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biological-sciences-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Science in Biological Sciences with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biological-sciences-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Science in Biological Sciences with Second Major in Food Science and Technology",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biological-sciences-with-second-major-in-food-science-and-technology"
+    },
+    {
+      "officialName": "Bachelor of Science in Biological Sciences with Second Major in Future Foods",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biological-sciences-with-second-major-in-future-foods"
+    },
+    {
+      "officialName": "Bachelor of Science in Biological Sciences with Second Major in Medicinal Chemistry and Pharmacology",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biological-sciences-with-second-major-in-medicinal-chemistry-and-pharmacology"
+    },
+    {
+      "officialName": "Bachelor of Science in Biological Sciences with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biological-sciences-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Science in Biology and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biology-and-education"
+    },
+    {
+      "officialName": "Bachelor of Science in Biomedical Sciences and BioBusiness",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-biomedical-sciences-and-biobusiness"
+    },
+    {
+      "officialName": "Bachelor of Science in Chemistry and Biological Chemistry",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-chemistry-and-biological-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Science in Chemistry and Biological Chemistry with Second Major in Business (International Trading)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-chemistry-and-biological-chemistry-with-second-major-in-business-(international-trading)"
+    },
+    {
+      "officialName": "Bachelor of Science in Chemistry and Biological Chemistry with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-chemistry-and-biological-chemistry-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Science in Chemistry and Biological Chemistry with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-chemistry-and-biological-chemistry-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Science in Chemistry and Biological Chemistry with Second Major in Environmental Science",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-chemistry-and-biological-chemistry-with-second-major-in-environmental-science"
+    },
+    {
+      "officialName": "Bachelor of Science in Chemistry and Biological Chemistry with Second Major in Future Foods",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-chemistry-and-biological-chemistry-with-second-major-in-future-foods"
+    },
+    {
+      "officialName": "Bachelor of Science in Chemistry and Biological Chemistry with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-chemistry-and-biological-chemistry-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Science in Chemistry and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-chemistry-and-education"
+    },
+    {
+      "officialName": "Bachelor of Science in Economics and Data Science",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-economics-and-data-science"
+    },
+    {
+      "officialName": "Bachelor of Science in Environmental Earth Systems Science",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-environmental-earth-systems-science"
+    },
+    {
+      "officialName": "Bachelor of Science in Environmental Earth Systems Science and Public Policy and Global Affairs",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-environmental-earth-systems-science-and-public-policy-and-global-affairs"
+    },
+    {
+      "officialName": "Bachelor of Science in Environmental Earth Systems Science with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-environmental-earth-systems-science-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Science in Environmental Earth Systems Science with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-environmental-earth-systems-science-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Science in Environmental Earth Systems Science with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-environmental-earth-systems-science-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Science in Maritime Studies",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-maritime-studies"
+    },
+    {
+      "officialName": "Bachelor of Science in Maritime Studies SkillsFuture Work-Study Degree Programme",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-maritime-studies-with-work-study-programme"
+    },
+    {
+      "officialName": "Bachelor of Science in Maritime Studies with Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-maritime-studies-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Science in Maritime Studies with Second Major in Business (International Trading)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-maritime-studies-with-a-second-major-in-business-(international-trading)"
+    },
+    {
+      "officialName": "Bachelor of Science in Maritime Studies with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-maritime-studies-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Science in Maritime Studies with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-maritime-studies-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Science in Mathematical Sciences",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-mathematical-sciences"
+    },
+    {
+      "officialName": "Bachelor of Science in Mathematical Sciences and Economics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-mathematical-sciences-and-economics"
+    },
+    {
+      "officialName": "Bachelor of Science in Mathematical Sciences with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-mathematical-sciences-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Science in Mathematical Sciences with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-mathematical-sciences-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Science in Mathematical Sciences with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-mathematical-sciences-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Science in Mathematical and Computer Sciences",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-mathematical-and-computer-sciences"
+    },
+    {
+      "officialName": "Bachelor of Science in Mathematics & Computational Thinking and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-mathematics-computational-thinking-and-education"
+    },
+    {
+      "officialName": "Bachelor of Science in Physics & Energy Studies and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-physics-energy-studies-and-education"
+    },
+    {
+      "officialName": "Bachelor of Science in Physics / Applied Physics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-physics-applied-physics"
+    },
+    {
+      "officialName": "Bachelor of Science in Physics / Applied Physics with Second Major in Astrophysics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-physics-applied-physics-with-second-major-in-astrophysics"
+    },
+    {
+      "officialName": "Bachelor of Science in Physics / Applied Physics with Second Major in Data Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-physics-applied-physics-with-second-major-in-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Science in Physics / Applied Physics with Second Major in Material Physics and Technologies",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-physics---applied-physics-with-second-major-in-material-physics-and-technologies"
+    },
+    {
+      "officialName": "Bachelor of Science in Physics / Applied Physics with Second Major in Quantum Technologies",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-applied-physics-with-second-major-in-quantum-technologies"
+    },
+    {
+      "officialName": "Bachelor of Science in Physics / Applied Physics with Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-physics-applied-physics-with-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Science in Physics and Mathematical Sciences",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-physics-and-mathematical-sciences"
+    },
+    {
+      "officialName": "Bachelor of Science in Sport Science & Management",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-sport-science-management"
+    },
+    {
+      "officialName": "Bachelor of Science in Sport Science & Management with a Second Major in Sustainability",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-sport-science---management-with-a-second-major-in-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Science in Sport Science and Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-in-sport-science-and-education"
+    },
+    {
+      "officialName": "Bachelor of Science in an Academic Discipline and in Education",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-science-(hons)-in-double-major-academic-major-and-education-major"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences (Hons) in Double Major - Economics and Media Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-sciences-(hons)-in-double-major---economics-and-media-analytics"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences (Hons) in Double Major - Economics and Psychology",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-sciences-(hons)-in-double-major---economics-and-psychology"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences (Hons) in Double Major - Economics and Public Policy & Global Affairs",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-sciences-(hons)-in-double-major---economics-and-public-policy-global-affairs"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences (Hons) in Double Major - Psychology and Media Analytics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-sciences-(hons)-in-double-major---psychology-and-media-analytics"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences in Economics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-sciences-in-economics-(honours)"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences in Economics with Second Major in Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-sciences-in-economics-with-second-major-in-business"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences in Psychology",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-sciences-in-psychology-(honours)"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences in Psychology with a Second Major in Biological Sciences",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-sciences-in-psychology-with-second-major-in-biological-sciences"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences in Public Policy and Global Affairs",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-sciences-in-public-policy-and-global-affairs-(honours)"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences in Public Policy and Global Affairs with a Second Major in Media and Journalism Studies",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-sciences-in-public-policy-and-global-affairs-with-a-second-major-in-media-and-journalism-studies"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences in Sociology",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-sciences-in-sociology-(honours)"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences in Philosophy, Politics and Economics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-social-science-in-philosophy-politics-and-economics"
+    },
+    {
+      "officialName": "Bachelor of Technology in Computing (A SkillsFuture Work-Study Degree)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-technology-in-computing-skillsfuture-work-study-degree"
+    },
+    {
+      "officialName": "CN Yang Scholars Programme (CNYSP)",
+      "degreeType": "Undergraduate programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/cn-yang-scholars-programme"
+    },
+    {
+      "officialName": "Double Degree in Accountancy & Business",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-accountancy-business"
+    },
+    {
+      "officialName": "Double Degree in Accountancy & Business with Minor in International Trading",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-accountancy-business-with-minor-in-international-trading"
+    },
+    {
+      "officialName": "Double Degree in Accountancy & Business with Second Major in Entrepreneurship",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-accountancy-and-business-with-second-major-in-entrepreneurship"
+    },
+    {
+      "officialName": "Double Degree in Accountancy & Data Science and Artificial Intelligence",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-accountancy-and-science"
+    },
+    {
+      "officialName": "Double Degree in Bachelor of Engineering (Bioengineering) and Bachelor of Social Science (Economics)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-bachelor-of-engineering-(bioengineering)-and-bachelor-of-social-science-(economics)"
+    },
+    {
+      "officialName": "Double Degree in Bachelor of Engineering (Chemical and Biomolecular Engineering) and Bachelor of Social Science (Economics)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-bachelor-of-engineering-(chemical-and-biomolecular-engineering)-and-bachelor-of-social-science-(economics)"
+    },
+    {
+      "officialName": "Double Degree in Bachelor of Engineering in Civil Engineering and Bachelor of Social Science in Economics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-civil-engineering-and-economics"
+    },
+    {
+      "officialName": "Double Degree in Bachelor of Engineering in Electrical and Electronic Engineering (EEE) and Social Sciences (Economics)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-electrical-and-electronic-engineering-and-social-sciences-(economics)"
+    },
+    {
+      "officialName": "Double Degree in Bachelor of Engineering in Environmental Engineering and Bachelor of Social Science in Economics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-environmental-engineering-and-economics"
+    },
+    {
+      "officialName": "Double Degree in Bachelor of Engineering in Information Engineering and Media (IEM) and Social Sciences (Economics)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-information-engineering-and-media-and-social-sciences-(economics)"
+    },
+    {
+      "officialName": "Double Degree in Bachelor of Engineering in Materials Engineering and Bachelor of Social Sciences in Economics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-materials-engineering-and-in-economics"
+    },
+    {
+      "officialName": "Double Degree in Business (with specialisation in Business Analytics) and Computer Engineering/Computer Science",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-business-(with-specialisation-in-business-analytics)-computer-engineering-computer-science"
+    },
+    {
+      "officialName": "Double Degree in Computer Engineering and Business (specialisation in Business Analytics)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-computer-engineering-and-business"
+    },
+    {
+      "officialName": "Double Degree in Computer Engineering and Economics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-computer-engineering-and-economics"
+    },
+    {
+      "officialName": "Double Degree in Computer Science and Business (specialisation in Business Analytics)",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-computer-science-and-business"
+    },
+    {
+      "officialName": "Double Degree in Computer Science and Economics",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-computer-science-and-economics"
+    },
+    {
+      "officialName": "NBS Global Leaders Programme (NGL)",
+      "degreeType": "Undergraduate programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/nbs-global-leaders-programme-ngl"
+    },
+    {
+      "officialName": "NTU-NIE Teaching Scholars Programme",
+      "degreeType": "Undergraduate programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/ntu-nie-teaching-scholars-programme"
+    },
+    {
+      "officialName": "NTU-University Scholars Programme (NTU-USP)",
+      "degreeType": "Undergraduate programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/ntu-university-scholars-programme-(ntu-usp)"
+    },
+    {
+      "officialName": "NTU–SJTU Dual Degree Programme",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/eee-sjtu-dual-degree-programme"
+    },
+    {
+      "officialName": "Renaissance Engineering Programme (REP)",
+      "degreeType": "Undergraduate programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/renaissance-engineering-programme-(rep)"
+    },
+    {
+      "officialName": "Turing AI Scholars Programme (TAISP)",
+      "degreeType": "Undergraduate programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/turing-ai-scholars-programme"
+    },
+    {
+      "officialName": "​​Double Degree in Aerospace Engineering and Economics​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-aerospace-engineering-and-economics"
+    },
+    {
+      "officialName": "​​Double Degree in Mechanical Engineering and Economics​",
+      "degreeType": "Undergraduate degree programme",
+      "programUrl": "https://www.ntu.edu.sg/education/undergraduate-programme/double-degree-in-mechanical-engineering-and-economics"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

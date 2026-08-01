@@ -1,0 +1,339 @@
+{
+  "schoolId": "catalog-hong-kong-4",
+  "schoolName": "Hong Kong Metropolitan University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://admissions.hkmu.edu.hk/ug/programmes/",
+  "expectedDomains": [
+    "hkmu.edu.hk"
+  ],
+  "catalogAcademicYear": "2026 undergraduate admissions",
+  "platform": "HKMU official embedded undergraduate programme dataset",
+  "discoveredCount": 52,
+  "verifiedCount": 52,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Parsed the complete UGProgramList embedded by the official HKMU Undergraduate Programme Search page, asserted every row has an exact Bachelor award title and official project URL, retained applicant-route identifiers without merging Year 1 and senior-entry identities, and reconciled all 52 unique records.",
+  "note": "52 official undergraduate programme rows = 52 verified exact Bachelor identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://admissions.hkmu.edu.hk/ug/programmes/",
+    "https://admissions.hkmu.edu.hk/ug/st/analytical-testing-science",
+    "https://www.hkmu.edu.hk/ca/programmes/undergraduate-programmes/bfa-hons-animation-and-visual-effects",
+    "https://www.hkmu.edu.hk/el/tc/programmes-courses/undergraduate/chinese",
+    "https://www.hkmu.edu.hk/ba/baphbmj1",
+    "https://www.hkmu.edu.hk/ba/bbahasmj1",
+    "https://admissions.hkmu.edu.hk/ug/st/biomedical-sciences-and-biotechnology",
+    "https://admissions.hkmu.edu.hk/ug/st/bachelor-of-science-with-honours-in-building-engineering-and-management",
+    "https://admissions.hkmu.edu.hk/ug/st/building-services-engineering-and-sustainable-development",
+    "https://www.hkmu.edu.hk/ba/bbahmgtj1",
+    "https://www.hkmu.edu.hk/hlt/bahcllj1",
+    "https://www.hkmu.edu.hk/el/tc/programmes-courses/undergraduate/bedchi",
+    "https://admissions.hkmu.edu.hk/ug/st/civil-engineering",
+    "https://www.hkmu.edu.hk/st/engsc/bachelor-of-science-with-honours-in-computer-engineering-bschcef3",
+    "https://www.hkmu.edu.hk/st/computing/programmes/full-time/3-credit-unit/bschcsj1",
+    "https://www.hkmu.edu.hk/st/computing/programmes/full-time/3-credit-unit/bschcompf3",
+    "https://admissions.hkmu.edu.hk/ug/st/construction-management-and-quantity-surveying",
+    "https://www.hkmu.edu.hk/ca/programmes/undergraduate-programmes/ba-hons-in-creative-advertising-and-media-design",
+    "https://www.hkmu.edu.hk/ca/programmes/undergraduate-programmes/ba-hons-creative-writing-and-film-arts",
+    "https://www.hkmu.edu.hk/st/engsc/bachelor-of-science-with-honours-in-cyber-and-computer-security-bschccsj1-jupas-code-9719-3-credit",
+    "https://www.hkmu.edu.hk/st/computing/programmes/full-time/3-credit-unit/bschdsaij1",
+    "https://www.hkmu.edu.hk/nhs/programmes-courses/nursing-and-health-studies/undergraduate-programmes/bachelor-of-science-with-honours-in-diagnostic-radiography",
+    "https://www.hkmu.edu.hk/el/tc/programmes-courses/undergraduate/ece",
+    "https://www.hkmu.edu.hk/st/engsc/bachelor-of-engineering-with-honours-in-electronic-and-computer-engineering-benghecej1-jupas-code-9720-3-credit",
+    "https://www.hkmu.edu.hk/el/programmes-courses/undergraduate/english",
+    "https://www.hkmu.edu.hk/el/programmes-courses/undergraduate/bedeng",
+    "https://www.hkmu.edu.hk/hlt/bachelor-of-arts-with-honours-in-english-language-and-culture",
+    "https://admissions.hkmu.edu.hk/ug/st/environmental-science-and-green-management",
+    "https://www.hkmu.edu.hk/ba/bbahfftj1",
+    "https://admissions.hkmu.edu.hk/ug/st/food-testing-science",
+    "https://www.hkmu.edu.hk/ba/bbahgbj1",
+    "https://www.hkmu.edu.hk/ba/bbahgmsmj1",
+    "https://www.hkmu.edu.hk/ba/bbahhrmj1",
+    "https://www.hkmu.edu.hk/ca/programmes/undergraduate-programmes/bfa-hons-imaging-design-and-digital-art",
+    "https://admissions.hkmu.edu.hk/ug/st/integrated-testing-inspection-and-certification",
+    "https://www.hkmu.edu.hk/ba/bbahihamj1",
+    "https://www.hkmu.edu.hk/hlt/bahltj1",
+    "https://www.hkmu.edu.hk/ba/bbahmktj1",
+    "https://www.hkmu.edu.hk/nhs/programmes-and-courses/bachelor-of-science-with-honours-in-medical-laboratory-science",
+    "https://www.hkmu.edu.hk/ca/programmes/undergraduate-programmes/ba-hons-in-new-music-and-interactive-entertainment",
+    "https://www.hkmu.edu.hk/nhs/programmes-courses/nursing-and-health-studies/undergraduate-programmes/bnhgj1",
+    "https://www.hkmu.edu.hk/nhs/programmes-courses/nursing-and-health-studies/undergraduate-programmes/bnhmj1",
+    "https://www.hkmu.edu.hk/physio/programmes/undergraduate-programme",
+    "https://www.hkmu.edu.hk/ba/bbahpaj1",
+    "https://www.hkmu.edu.hk/ss/programmes/undergraduate/bachelor-of-social-sciences-with-honours-in-psychology",
+    "https://www.hkmu.edu.hk/el/tc/programmes-courses/undergraduate/bedhpcls",
+    "https://www.hkmu.edu.hk/ba/bbahresj1",
+    "https://admissions.hkmu.edu.hk/ug/st/bachelor-of-applied-science-with-honours-in-robotics-and-automation-engineering",
+    "https://admissions.hkmu.edu.hk/ug/st/steam",
+    "https://www.hkmu.edu.hk/ss/programmes/undergraduate/bachelor-of-social-sciences-with-honours-with-streams",
+    "https://www.hkmu.edu.hk/ba/bbahsrmj1",
+    "https://www.hkmu.edu.hk/ba/bbahsemj1",
+    "https://www.hkmu.edu.hk/ba/bbahsthmj1"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Science with Honours in Analytical Testing Science",
+      "degreeType": "Bachelor of Science with Honours in Analytical Testing Science",
+      "programUrl": "https://admissions.hkmu.edu.hk/ug/st/analytical-testing-science"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts with Honours in Animation and Visual Effects",
+      "degreeType": "Bachelor of Fine Arts with Honours in Animation and Visual Effects",
+      "programUrl": "https://www.hkmu.edu.hk/ca/programmes/undergraduate-programmes/bfa-hons-animation-and-visual-effects"
+    },
+    {
+      "officialName": "Bachelor of Language Studies with Honours (Applied Chinese Language Studies)",
+      "degreeType": "Bachelor of Language Studies with Honours",
+      "programUrl": "https://www.hkmu.edu.hk/el/tc/programmes-courses/undergraduate/chinese"
+    },
+    {
+      "officialName": "Bachelor of Applied Psychology with Honours, Bachelor of Business Management with Honours",
+      "degreeType": "Bachelor of Applied Psychology with Honours",
+      "programUrl": "https://www.hkmu.edu.hk/ba/baphbmj1"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Aviation Services Management",
+      "degreeType": "Bachelor of Business Administration with Honours in Aviation Services Management",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahasmj1"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Biomedical Sciences and Biotechnology",
+      "degreeType": "Bachelor of Science with Honours in Biomedical Sciences and Biotechnology",
+      "programUrl": "https://admissions.hkmu.edu.hk/ug/st/biomedical-sciences-and-biotechnology"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Building Engineering and Management",
+      "degreeType": "Bachelor of Science with Honours in Building Engineering and Management",
+      "programUrl": "https://admissions.hkmu.edu.hk/ug/st/bachelor-of-science-with-honours-in-building-engineering-and-management"
+    },
+    {
+      "officialName": "Bachelor of Engineering with Honours in Building Services Engineering and Sustainable Development",
+      "degreeType": "Bachelor of Engineering with Honours in Building Services Engineering and Sustainable Development",
+      "programUrl": "https://admissions.hkmu.edu.hk/ug/st/building-services-engineering-and-sustainable-development"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Business Management",
+      "degreeType": "Bachelor of Business Administration with Honours in Business Management",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahmgtj1"
+    },
+    {
+      "officialName": "Bachelor of Arts with Honours in Chinese",
+      "degreeType": "Bachelor of Arts with Honours in Chinese",
+      "programUrl": "https://www.hkmu.edu.hk/hlt/bahcllj1"
+    },
+    {
+      "officialName": "Bachelor of Education with Honours (Chinese Language Teaching) and Bachelor of Language Studies with Honours (Applied Chinese Language Studies)",
+      "degreeType": "Bachelor of Education with Honours",
+      "programUrl": "https://www.hkmu.edu.hk/el/tc/programmes-courses/undergraduate/bedchi"
+    },
+    {
+      "officialName": "Bachelor of Engineering with Honours in Civil Engineering",
+      "degreeType": "Bachelor of Engineering with Honours in Civil Engineering",
+      "programUrl": "https://admissions.hkmu.edu.hk/ug/st/civil-engineering"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Computer Engineering",
+      "degreeType": "Bachelor of Science with Honours in Computer Engineering",
+      "programUrl": "https://www.hkmu.edu.hk/st/engsc/bachelor-of-science-with-honours-in-computer-engineering-bschcef3"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Computer Science",
+      "degreeType": "Bachelor of Science with Honours in Computer Science",
+      "programUrl": "https://www.hkmu.edu.hk/st/computing/programmes/full-time/3-credit-unit/bschcsj1"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Computing",
+      "degreeType": "Bachelor of Science with Honours in Computing",
+      "programUrl": "https://www.hkmu.edu.hk/st/computing/programmes/full-time/3-credit-unit/bschcompf3"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Construction Management and Quantity Surveying",
+      "degreeType": "Bachelor of Science with Honours in Construction Management and Quantity Surveying",
+      "programUrl": "https://admissions.hkmu.edu.hk/ug/st/construction-management-and-quantity-surveying"
+    },
+    {
+      "officialName": "Bachelor of Arts with Honours in Creative Advertising and Media Design",
+      "degreeType": "Bachelor of Arts with Honours in Creative Advertising and Media Design",
+      "programUrl": "https://www.hkmu.edu.hk/ca/programmes/undergraduate-programmes/ba-hons-in-creative-advertising-and-media-design"
+    },
+    {
+      "officialName": "Bachelor of Arts with Honours in Creative Writing and Film Arts",
+      "degreeType": "Bachelor of Arts with Honours in Creative Writing and Film Arts",
+      "programUrl": "https://www.hkmu.edu.hk/ca/programmes/undergraduate-programmes/ba-hons-creative-writing-and-film-arts"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Cyber and Computer Security",
+      "degreeType": "Bachelor of Science with Honours in Cyber and Computer Security",
+      "programUrl": "https://www.hkmu.edu.hk/st/engsc/bachelor-of-science-with-honours-in-cyber-and-computer-security-bschccsj1-jupas-code-9719-3-credit"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Data Science and Artificial Intelligence",
+      "degreeType": "Bachelor of Science with Honours in Data Science and Artificial Intelligence",
+      "programUrl": "https://www.hkmu.edu.hk/st/computing/programmes/full-time/3-credit-unit/bschdsaij1"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Diagnostic Radiography",
+      "degreeType": "Bachelor of Science with Honours in Diagnostic Radiography",
+      "programUrl": "https://www.hkmu.edu.hk/nhs/programmes-courses/nursing-and-health-studies/undergraduate-programmes/bachelor-of-science-with-honours-in-diagnostic-radiography"
+    },
+    {
+      "officialName": "Bachelor of Education with Honours in Early Childhood Education (Leadership and Special Educational Needs)",
+      "degreeType": "Bachelor of Education with Honours in Early Childhood Education",
+      "programUrl": "https://www.hkmu.edu.hk/el/tc/programmes-courses/undergraduate/ece"
+    },
+    {
+      "officialName": "Bachelor of Engineering with Honours in Electronic and Computer Engineering",
+      "degreeType": "Bachelor of Engineering with Honours in Electronic and Computer Engineering",
+      "programUrl": "https://www.hkmu.edu.hk/st/engsc/bachelor-of-engineering-with-honours-in-electronic-and-computer-engineering-benghecej1-jupas-code-9720-3-credit"
+    },
+    {
+      "officialName": "Bachelor of English Language Studies with Honours",
+      "degreeType": "Bachelor of English Language Studies with Honours",
+      "programUrl": "https://www.hkmu.edu.hk/el/programmes-courses/undergraduate/english"
+    },
+    {
+      "officialName": "Bachelor of Education with Honours in English Language Teaching and Bachelor of English Language Studies with Honours",
+      "degreeType": "Bachelor of Education with Honours in English Language Teaching and Bachelor of English Language Studies with Honours",
+      "programUrl": "https://www.hkmu.edu.hk/el/programmes-courses/undergraduate/bedeng"
+    },
+    {
+      "officialName": "Bachelor of Arts with Honours in English Language and Culture",
+      "degreeType": "Bachelor of Arts with Honours in English Language and Culture",
+      "programUrl": "https://www.hkmu.edu.hk/hlt/bachelor-of-arts-with-honours-in-english-language-and-culture"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Environmental Science and Green Management",
+      "degreeType": "Bachelor of Science with Honours in Environmental Science and Green Management",
+      "programUrl": "https://admissions.hkmu.edu.hk/ug/st/environmental-science-and-green-management"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Finance and Financial Technology",
+      "degreeType": "Bachelor of Business Administration with Honours in Finance and Financial Technology",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahfftj1"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Food Testing Science",
+      "degreeType": "Bachelor of Science with Honours in Food Testing Science",
+      "programUrl": "https://admissions.hkmu.edu.hk/ug/st/food-testing-science"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Global Business",
+      "degreeType": "Bachelor of Business Administration with Honours in Global Business",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahgbj1"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Global Marketing and Supply Chain Management",
+      "degreeType": "Bachelor of Business Administration with Honours in Global Marketing and Supply Chain Management",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahgmsmj1"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Human Resource Management",
+      "degreeType": "Bachelor of Business Administration with Honours in Human Resource Management",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahhrmj1"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts with Honours in Imaging Design and Digital Art",
+      "degreeType": "Bachelor of Fine Arts with Honours in Imaging Design and Digital Art",
+      "programUrl": "https://www.hkmu.edu.hk/ca/programmes/undergraduate-programmes/bfa-hons-imaging-design-and-digital-art"
+    },
+    {
+      "officialName": "Bachelor of Applied Science with Honours in Integrated Testing, Inspection and Certification",
+      "degreeType": "Bachelor of Applied Science with Honours in Integrated Testing",
+      "programUrl": "https://admissions.hkmu.edu.hk/ug/st/integrated-testing-inspection-and-certification"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in International Hospitality and Attractions Management",
+      "degreeType": "Bachelor of Business Administration with Honours in International Hospitality and Attractions Management",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahihamj1"
+    },
+    {
+      "officialName": "Bachelor of Arts with Honours in Language Studies and Translation",
+      "degreeType": "Bachelor of Arts with Honours in Language Studies and Translation",
+      "programUrl": "https://www.hkmu.edu.hk/hlt/bahltj1"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Marketing",
+      "degreeType": "Bachelor of Business Administration with Honours in Marketing",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahmktj1"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Medical Laboratory Science",
+      "degreeType": "Bachelor of Science with Honours in Medical Laboratory Science",
+      "programUrl": "https://www.hkmu.edu.hk/nhs/programmes-and-courses/bachelor-of-science-with-honours-in-medical-laboratory-science"
+    },
+    {
+      "officialName": "Bachelor of Arts with Honours in New Music and Interactive Entertainment",
+      "degreeType": "Bachelor of Arts with Honours in New Music and Interactive Entertainment",
+      "programUrl": "https://www.hkmu.edu.hk/ca/programmes/undergraduate-programmes/ba-hons-in-new-music-and-interactive-entertainment"
+    },
+    {
+      "officialName": "Bachelor of Nursing with Honours in General Health Care",
+      "degreeType": "Bachelor of Nursing with Honours in General Health Care",
+      "programUrl": "https://www.hkmu.edu.hk/nhs/programmes-courses/nursing-and-health-studies/undergraduate-programmes/bnhgj1"
+    },
+    {
+      "officialName": "Bachelor of Nursing with Honours in Mental Health Care",
+      "degreeType": "Bachelor of Nursing with Honours in Mental Health Care",
+      "programUrl": "https://www.hkmu.edu.hk/nhs/programmes-courses/nursing-and-health-studies/undergraduate-programmes/bnhmj1"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Physiotherapy",
+      "degreeType": "Bachelor of Science with Honours in Physiotherapy",
+      "programUrl": "https://www.hkmu.edu.hk/physio/programmes/undergraduate-programme"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Professional Accounting",
+      "degreeType": "Bachelor of Business Administration with Honours in Professional Accounting",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahpaj1"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences with Honours in Psychology",
+      "degreeType": "Bachelor of Social Sciences with Honours in Psychology",
+      "programUrl": "https://www.hkmu.edu.hk/ss/programmes/undergraduate/bachelor-of-social-sciences-with-honours-in-psychology"
+    },
+    {
+      "officialName": "Bachelor of Education with Honours (Putonghua and Chinese Language Education) and Bachelor of Language Studies with Honours (Chinese Linguistic Studies)",
+      "degreeType": "Bachelor of Education with Honours",
+      "programUrl": "https://www.hkmu.edu.hk/el/tc/programmes-courses/undergraduate/bedhpcls"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Real Estate and Surveying",
+      "degreeType": "Bachelor of Business Administration with Honours in Real Estate and Surveying",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahresj1"
+    },
+    {
+      "officialName": "Bachelor of Applied Science with Honours in Robotics and Automation Engineering",
+      "degreeType": "Bachelor of Applied Science with Honours in Robotics and Automation Engineering",
+      "programUrl": "https://admissions.hkmu.edu.hk/ug/st/bachelor-of-applied-science-with-honours-in-robotics-and-automation-engineering"
+    },
+    {
+      "officialName": "Bachelor of Science with Honours in Science (STEAM)",
+      "degreeType": "Bachelor of Science with Honours in Science",
+      "programUrl": "https://admissions.hkmu.edu.hk/ug/st/steam"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences with Honours",
+      "degreeType": "Bachelor of Social Sciences with Honours",
+      "programUrl": "https://www.hkmu.edu.hk/ss/programmes/undergraduate/bachelor-of-social-sciences-with-honours-with-streams"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Sports and Recreation Management",
+      "degreeType": "Bachelor of Business Administration with Honours in Sports and Recreation Management",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahsrmj1"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Sports and eSports Management",
+      "degreeType": "Bachelor of Business Administration with Honours in Sports and eSports Management",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahsemj1"
+    },
+    {
+      "officialName": "Bachelor of Business Administration with Honours in Sustainable Tourism and Hospitality Management",
+      "degreeType": "Bachelor of Business Administration with Honours in Sustainable Tourism and Hospitality Management",
+      "programUrl": "https://www.hkmu.edu.hk/ba/bbahsthmj1"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

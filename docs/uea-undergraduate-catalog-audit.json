@@ -1,0 +1,2282 @@
+{
+  "schoolId": "catalog-united-kingdom-25",
+  "schoolName": "University of East Anglia",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.uea.ac.uk/search/courses?primaryCategory%5B0%5D=Undergraduate",
+  "expectedDomains": [
+    "uea.ac.uk",
+    "algolia.net"
+  ],
+  "catalogAcademicYear": "2026/27",
+  "platform": "UEA official Next.js course finder backed by its public Algolia crawler_courses index",
+  "discoveredCount": 375,
+  "verifiedCount": 374,
+  "excludedCount": 1,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official directory row is a Diploma of Higher Education, not a bachelor or integrated undergraduate degree.": 1
+  },
+  "methodology": "Queried the exact public search index and undergraduate facet used by UEA’s official Find your course interface. Reconciled every 2026/27 row, asserted unique exact URLs and required identity fields, retained bachelor and integrated-master routes, and excluded only the non-degree DipHE row.",
+  "note": "375 official 2026/27 undergraduate search rows = 374 exact degree identities + 1 explicit non-degree exclusion + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.uea.ac.uk/search/courses?primaryCategory%5B0%5D=Undergraduate",
+    "https://ceb2jycr23-dsn.algolia.net/1/indexes/crawler_courses/query",
+    "https://www.uea.ac.uk/course/undergraduate/msci-human-geography-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics",
+    "https://www.uea.ac.uk/course/undergraduate/msci-human-geography",
+    "https://www.uea.ac.uk/course/undergraduate/msci-geophysics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/msci-geophysics",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-business-economics",
+    "https://www.uea.ac.uk/course/undergraduate/msci-geology-with-geography-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/msci-geology-with-geography",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-paramedic-science",
+    "https://www.uea.ac.uk/course/undergraduate/msci-geography-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/msci-geography",
+    "https://www.uea.ac.uk/course/undergraduate/msci-environmental-sciences-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/msci-environmental-sciences",
+    "https://www.uea.ac.uk/course/undergraduate/msci-biological-sciences",
+    "https://www.uea.ac.uk/course/undergraduate/msci-biochemistry-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/msci-biochemistry",
+    "https://www.uea.ac.uk/course/undergraduate/mphys-physics",
+    "https://www.uea.ac.uk/course/undergraduate/mpharm-pharmacy-with-a-preparatory-year",
+    "https://www.uea.ac.uk/course/undergraduate/mpharm-pharmacy",
+    "https://www.uea.ac.uk/course/undergraduate/mmath-master-of-mathematics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/mmath-master-of-mathematics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/mmath-master-of-mathematics",
+    "https://www.uea.ac.uk/course/undergraduate/meng-mechanical-engineering-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/meng-mechanical-engineering",
+    "https://www.uea.ac.uk/course/undergraduate/meng-engineering-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/meng-engineering",
+    "https://www.uea.ac.uk/course/undergraduate/meng-energy-engineering-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/meng-energy-engineering",
+    "https://www.uea.ac.uk/course/undergraduate/meng-electrical-and-electronic-engineering-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/meng-electrical-and-electronic-engineering",
+    "https://www.uea.ac.uk/course/undergraduate/mcomp-computing-science-with-study-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/mcomp-computing-science-with-cyber-security",
+    "https://www.uea.ac.uk/course/undergraduate/mcomp-computing-science",
+    "https://www.uea.ac.uk/course/undergraduate/mcomp-artificial-intelligence",
+    "https://www.uea.ac.uk/course/undergraduate/mchem-medicinal-chemistry-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/mchem-medicinal-chemistry",
+    "https://www.uea.ac.uk/course/undergraduate/mchem-chemistry-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/mchem-chemistry-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/mchem-chemistry",
+    "https://www.uea.ac.uk/course/undergraduate/mbbs-medicine-with-a-gateway-year",
+    "https://www.uea.ac.uk/course/undergraduate/mbbs-medicine-graduate-entry",
+    "https://www.uea.ac.uk/course/undergraduate/mbbs-medicine",
+    "https://www.uea.ac.uk/course/undergraduate/llb-law-with-european-legal-systems",
+    "https://www.uea.ac.uk/course/undergraduate/llb-law-with-criminology",
+    "https://www.uea.ac.uk/course/undergraduate/llb-law-with-american-law",
+    "https://www.uea.ac.uk/course/undergraduate/llb-law",
+    "https://www.uea.ac.uk/course/undergraduate/digital-business-and-information-systems-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/certhe-therapeutic-fostering",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-sustainable-development-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-sustainable-development-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-sustainable-development",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-sports-development-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-sports-development",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-speech-and-language-therapy",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-social-psychology-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-social-psychology-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-social-psychology",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-psychology-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-psychology-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-psychology",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-physiotherapy",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-physics-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-physics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-physics-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-physics",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-physical-education-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-physical-education-sport-and-health-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-physical-education-sport-and-health",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-physical-education",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-physical-activity-and-health-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-physical-activity-and-health",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-pharmacology-and-drug-discovery-with-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-pharmacology-and-drug-discovery",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-occupational-therapy",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-nursing-mental-health",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-nursing-children-and-young-people",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-nursing-adult",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-molecular-biology-and-genetics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-molecular-biology-and-genetics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-molecular-biology-and-genetics",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-midwifery",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-microbiology-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-microbiology-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-microbiology",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-medicinal-chemistry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-with-finance-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-with-finance",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-with-education",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-and-statistics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-and-statistics",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-marketing-and-data-analytics-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-marketing-and-data-analytics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-marketing-and-data-analytics",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-international-finance-final-year-entry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-geophysics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-geophysics",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-geology-with-geography-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-geology-with-geography",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-geography-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-geography",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-financial-economics-and-banking-final-year-entry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-finance-and-management-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-finance-and-management-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-finance-and-management",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-environmental-sciences-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-environmental-sciences-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-environmental-sciences",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics-with-accountancy-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics-with-accountancy-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics-with-accountancy",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics-behaviour-and-data-science-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics-behaviour-and-data-science-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics-behaviour-and-data-science",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics-and-finance-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics-and-finance-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-economics-and-finance",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-ecology-and-conservation-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-ecology-and-conservation-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-ecology-and-conservation-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-ecology-and-conservation",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-digital-media-and-creative-computing-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-digital-media-and-creative-computing-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-digital-media-and-creative-computing",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-digital-business-and-information-systems-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-digital-business-and-information-systems",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-developmental-psychology-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-developmental-psychology-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-developmental-psychology",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science-with-software-development-final-year-entry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science-with-cyber-security-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science-with-cyber-security",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-cognitive-psychology-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-cognitive-psychology-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-cognitive-psychology",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-chemistry-with-education",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-chemistry-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-chemistry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-business-finance-and-economics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-business-finance-and-economics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-business-finance-and-economics",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-business-economics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-business-economics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-business-analytics-and-management-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-business-analytics-and-management-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-business-analytics-and-management",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biomedicine-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biomedicine-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biomedicine-and-biomedical-science-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biomedicine",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biomedical-science-with-a-placement-year-in-nhs",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biomedical-science",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biological-sciences-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biological-sciences-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biological-sciences-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biological-sciences",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biological-science-with-education",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biochemistry-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biochemistry-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biochemistry-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-biochemistry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-artificial-intelligence-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-artificial-intelligence-final-year-entry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-artificial-intelligence",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-actuarial-science-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-actuarial-science-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-actuarial-science",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-management-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-management-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-management",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-finance-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-finance-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-finance-final-year-entry",
+    "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-finance",
+    "https://www.uea.ac.uk/course/undergraduate/beng-mechanical-engineering-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/beng-mechanical-engineering-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/beng-mechanical-engineering",
+    "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-management-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-management-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-management",
+    "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-entrepreneurship-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-entrepreneurship-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-entrepreneurship",
+    "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/beng-engineering",
+    "https://www.uea.ac.uk/course/undergraduate/beng-energy-engineering-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/beng-energy-engineering-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/beng-energy-engineering",
+    "https://www.uea.ac.uk/course/undergraduate/beng-electrical-and-electronic-engineering-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/beng-electrical-and-electronic-engineering-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/beng-electrical-and-electronic-engineering",
+    "https://www.uea.ac.uk/course/undergraduate/beng-computer-systems-engineering-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/beng-computer-systems-engineering",
+    "https://www.uea.ac.uk/course/undergraduate/ba-translation-media-and-modern-languages",
+    "https://www.uea.ac.uk/course/undergraduate/ba-translation-media-and-modern-language-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-translation-and-interpreting-with-modern-languages",
+    "https://www.uea.ac.uk/course/undergraduate/ba-sociology-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-sociology",
+    "https://www.uea.ac.uk/course/undergraduate/ba-social-work",
+    "https://www.uea.ac.uk/course/undergraduate/ba-politics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-politics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-politics",
+    "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-politics-and-economics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-politics-and-economics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-politics-and-economics",
+    "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-and-politics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-and-politics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-and-politics",
+    "https://www.uea.ac.uk/course/undergraduate/ba-philosophy",
+    "https://www.uea.ac.uk/course/undergraduate/ba-modern-languages-with-management-studies",
+    "https://www.uea.ac.uk/course/undergraduate/ba-modern-languages",
+    "https://www.uea.ac.uk/course/undergraduate/ba-modern-language-with-management-studies",
+    "https://www.uea.ac.uk/course/undergraduate/ba-modern-language-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-modern-language",
+    "https://www.uea.ac.uk/course/undergraduate/ba-modern-history-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-modern-history-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-modern-history",
+    "https://www.uea.ac.uk/course/undergraduate/ba-media-studies-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-media-studies-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-media-studies-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-media-studies",
+    "https://www.uea.ac.uk/course/undergraduate/ba-marketing-and-management-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/ba-marketing-and-management-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-marketing-and-management-final-year-entry",
+    "https://www.uea.ac.uk/course/undergraduate/ba-marketing-and-management",
+    "https://www.uea.ac.uk/course/undergraduate/ba-liberal-arts-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-liberal-arts-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-liberal-arts-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-liberal-arts",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-politics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-politics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-politics-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-politics",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-modern-language",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-modern-history-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-modern-history-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-modern-history",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-relations",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-business-management-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-business-management-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-business-management-final-year-entry",
+    "https://www.uea.ac.uk/course/undergraduate/ba-international-business-management",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-gallery-and-museum-studies-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-gallery-and-museum-studies-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-gallery-and-museum-studies",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-archaeology-and-anthropology-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-archaeology-and-anthropology-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-archaeology-and-anthropology",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-and-literature-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-and-literature-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-and-literature",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-and-politics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-and-politics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-and-politics",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-and-history-of-art-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-and-history-of-art-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-and-history-of-art",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-and-film-studies-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-and-film-studies-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history-and-film-studies",
+    "https://www.uea.ac.uk/course/undergraduate/ba-history",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-politics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-politics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-politics",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-economics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-economics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-economics",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-development",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-communication-with-business-management-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-communication-with-business-management-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-communication-with-business-management-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-communication-with-business-management-final-year-entry",
+    "https://www.uea.ac.uk/course/undergraduate/ba-global-communication-with-business-management",
+    "https://www.uea.ac.uk/course/undergraduate/ba-geography-with-global-development-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-geography-with-global-development-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-geography-with-global-development-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-geography-with-global-development",
+    "https://www.uea.ac.uk/course/undergraduate/ba-geography-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-geography",
+    "https://www.uea.ac.uk/course/undergraduate/ba-film-studies-and-english-literature-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-film-studies-and-english-literature-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-film-studies-and-english-literature",
+    "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-studies-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-studies-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-studies-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-studies",
+    "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-production-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-production-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-production-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-production",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-creative-writing-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-creative-writing-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-creative-writing-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-creative-writing",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-philosophy-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-philosophy-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-philosophy",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-history-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-history-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-history",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-drama-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-drama-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-drama",
+    "https://www.uea.ac.uk/course/undergraduate/ba-english-literature",
+    "https://www.uea.ac.uk/course/undergraduate/ba-education-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-education-studies-final-year-entry",
+    "https://www.uea.ac.uk/course/undergraduate/ba-education-special-educational-needs-and-inclusion-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-education-special-educational-needs-and-inclusion",
+    "https://www.uea.ac.uk/course/undergraduate/ba-education-learning-and-teaching-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-education-learning-and-teaching",
+    "https://www.uea.ac.uk/course/undergraduate/ba-education-childhood-and-culture-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-education-childhood-and-culture",
+    "https://www.uea.ac.uk/course/undergraduate/ba-education",
+    "https://www.uea.ac.uk/course/undergraduate/ba-economics-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-economics-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-economics",
+    "https://www.uea.ac.uk/course/undergraduate/ba-drama-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-drama-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-drama-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-drama-and-creative-writing-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-drama-and-creative-writing-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-drama-and-creative-writing",
+    "https://www.uea.ac.uk/course/undergraduate/ba-drama",
+    "https://www.uea.ac.uk/course/undergraduate/ba-digital-media-final-year-entry",
+    "https://www.uea.ac.uk/course/undergraduate/ba-digital-marketing-and-strategy-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/ba-digital-marketing-and-strategy-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-digital-marketing-and-strategy",
+    "https://www.uea.ac.uk/course/undergraduate/ba-criminology",
+    "https://www.uea.ac.uk/course/undergraduate/ba-creative-writing-and-english-literature-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-creative-writing-and-english-literature-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-creative-writing-and-english-literature",
+    "https://www.uea.ac.uk/course/undergraduate/ba-business-management-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/ba-business-management-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-business-management",
+    "https://www.uea.ac.uk/course/undergraduate/ba-business-and-human-resource-management-with-a-year-in-industry",
+    "https://www.uea.ac.uk/course/undergraduate/ba-business-and-human-resource-management-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-business-and-human-resource-management",
+    "https://www.uea.ac.uk/course/undergraduate/ba-broadcast-and-multimedia-journalism-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-broadcast-and-multimedia-journalism-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-broadcast-and-multimedia-journalism",
+    "https://www.uea.ac.uk/course/undergraduate/ba-american-studies-with-a-year-abroad",
+    "https://www.uea.ac.uk/course/undergraduate/ba-american-studies-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-american-studies-with-a-foundation-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-american-studies-3-years",
+    "https://www.uea.ac.uk/course/undergraduate/ba-american-history-with-a-placement-year",
+    "https://www.uea.ac.uk/course/undergraduate/ba-american-history-three-years",
+    "https://www.uea.ac.uk/course/undergraduate/ba-american-history",
+    "https://www.uea.ac.uk/course/undergraduate/diphe-clinical-sciences"
+  ],
+  "records": [
+    {
+      "officialName": "MSci Human Geography with a Year Abroad — G15A",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-human-geography-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Economics — L100",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics"
+    },
+    {
+      "officialName": "MSci Human Geography — G150",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-human-geography"
+    },
+    {
+      "officialName": "MSci Geophysics with a Year Abroad — F67A",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-geophysics-with-a-year-abroad"
+    },
+    {
+      "officialName": "MSci Geophysics — F661",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-geophysics"
+    },
+    {
+      "officialName": "BSc (Hons) Business Economics — L111",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-business-economics"
+    },
+    {
+      "officialName": "MSci Geology with Geography with a Year Abroad — F64B",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-geology-with-geography-with-a-year-abroad"
+    },
+    {
+      "officialName": "MSci Geology with Geography — F647",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-geology-with-geography"
+    },
+    {
+      "officialName": "BSc (Hons) Paramedic Science",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-paramedic-science"
+    },
+    {
+      "officialName": "MSci Geography with a Year Abroad — F80A",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-geography-with-a-year-abroad"
+    },
+    {
+      "officialName": "MSci Geography — F802",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-geography"
+    },
+    {
+      "officialName": "MSci Environmental Sciences with a Year Abroad — F76A",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-environmental-sciences-with-a-year-abroad"
+    },
+    {
+      "officialName": "MSci Environmental Sciences — F750",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-environmental-sciences"
+    },
+    {
+      "officialName": "MSci Biological Sciences — C105",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-biological-sciences"
+    },
+    {
+      "officialName": "MSci Biochemistry with a Year Abroad — C72A",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-biochemistry-with-a-year-abroad"
+    },
+    {
+      "officialName": "MSci Biochemistry — C701",
+      "degreeType": "MSci",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/msci-biochemistry"
+    },
+    {
+      "officialName": "MPhys Physics — F303",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mphys-physics"
+    },
+    {
+      "officialName": "MPharm Pharmacy with a Preparatory Year — 8B23",
+      "degreeType": "MPharm",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mpharm-pharmacy-with-a-preparatory-year"
+    },
+    {
+      "officialName": "MPharm Pharmacy — B230",
+      "degreeType": "MPharm",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mpharm-pharmacy"
+    },
+    {
+      "officialName": "MMath Master of Mathematics with a Year Abroad — G10A",
+      "degreeType": "MMath",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mmath-master-of-mathematics-with-a-year-abroad"
+    },
+    {
+      "officialName": "MMath Master of Mathematics with a Placement Year — G10P",
+      "degreeType": "MMath",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mmath-master-of-mathematics-with-a-placement-year"
+    },
+    {
+      "officialName": "MMath Master of Mathematics — G103",
+      "degreeType": "MMath",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mmath-master-of-mathematics"
+    },
+    {
+      "officialName": "MEng Mechanical Engineering  with a Year in Industry — H1MN",
+      "degreeType": "MEng",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/meng-mechanical-engineering-with-a-year-in-industry"
+    },
+    {
+      "officialName": "MEng Mechanical Engineering — H11M",
+      "degreeType": "MEng",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/meng-mechanical-engineering"
+    },
+    {
+      "officialName": "MEng Engineering with a Year in Industry — H10N",
+      "degreeType": "MEng",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/meng-engineering-with-a-year-in-industry"
+    },
+    {
+      "officialName": "MEng Engineering — H101",
+      "degreeType": "MEng",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/meng-engineering"
+    },
+    {
+      "officialName": "MEng Energy Engineering with a Year in Industry — H81N",
+      "degreeType": "MEng",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/meng-energy-engineering-with-a-year-in-industry"
+    },
+    {
+      "officialName": "MEng Energy Engineering — H801",
+      "degreeType": "MEng",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/meng-energy-engineering"
+    },
+    {
+      "officialName": "MEng Electrical and Electronic Engineering with a Year in Industry — H20N",
+      "degreeType": "MEng",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/meng-electrical-and-electronic-engineering-with-a-year-in-industry"
+    },
+    {
+      "officialName": "MEng Electrical and Electronic Engineering — H201",
+      "degreeType": "MEng",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/meng-electrical-and-electronic-engineering"
+    },
+    {
+      "officialName": "MComp Computing Science with Study Abroad — G409",
+      "degreeType": "MComp",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mcomp-computing-science-with-study-abroad"
+    },
+    {
+      "officialName": "MComp Computing Science with Cyber Security — GG49",
+      "degreeType": "MComp",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mcomp-computing-science-with-cyber-security"
+    },
+    {
+      "officialName": "MComp Computing Science — G407",
+      "degreeType": "MComp",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mcomp-computing-science"
+    },
+    {
+      "officialName": "MComp Artificial Intelligence — G62N",
+      "degreeType": "MComp",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mcomp-artificial-intelligence"
+    },
+    {
+      "officialName": "MChem Medicinal Chemistry with a Year in Industry — F15N",
+      "degreeType": "MChem",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mchem-medicinal-chemistry-with-a-year-in-industry"
+    },
+    {
+      "officialName": "MChem Medicinal Chemistry — F151",
+      "degreeType": "MChem",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mchem-medicinal-chemistry"
+    },
+    {
+      "officialName": "MChem Chemistry with a Year in Industry — F104",
+      "degreeType": "MChem",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mchem-chemistry-with-a-year-in-industry"
+    },
+    {
+      "officialName": "MChem Chemistry with a Year Abroad — F103",
+      "degreeType": "MChem",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mchem-chemistry-with-a-year-abroad"
+    },
+    {
+      "officialName": "MChem Chemistry — F101",
+      "degreeType": "MChem",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mchem-chemistry"
+    },
+    {
+      "officialName": "MBBS Medicine with a Gateway Year — A104",
+      "degreeType": "MBBS",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mbbs-medicine-with-a-gateway-year"
+    },
+    {
+      "officialName": "MBBS Medicine (Graduate Entry) — A101",
+      "degreeType": "MBBS",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mbbs-medicine-graduate-entry"
+    },
+    {
+      "officialName": "MBBS Medicine — A100",
+      "degreeType": "MBBS",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/mbbs-medicine"
+    },
+    {
+      "officialName": "LLB (Hons) Law with European Legal Systems — M120",
+      "degreeType": "LLB (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/llb-law-with-european-legal-systems"
+    },
+    {
+      "officialName": "LLB (Hons) Law with Criminology — M2L3",
+      "degreeType": "LLB (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/llb-law-with-criminology"
+    },
+    {
+      "officialName": "LLB (Hons) Law with American Law — M123",
+      "degreeType": "LLB (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/llb-law-with-american-law"
+    },
+    {
+      "officialName": "LLB (Hons) Law — M100",
+      "degreeType": "LLB (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/llb-law"
+    },
+    {
+      "officialName": "BSc (Hons) Digital Business and Information Systems with a Year Abroad — N2GA",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/digital-business-and-information-systems-with-a-year-abroad"
+    },
+    {
+      "officialName": "CertHE Therapeutic Fostering",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/certhe-therapeutic-fostering"
+    },
+    {
+      "officialName": "BSc (Hons) Sustainable Development with a Year Abroad — L80A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-sustainable-development-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Sustainable Development with a Placement Year — L80P",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-sustainable-development-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Sustainable Development — L800",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-sustainable-development"
+    },
+    {
+      "officialName": "BSc (Hons) Sports Development with a Year Abroad — C62A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-sports-development-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Sports Development — C620",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-sports-development"
+    },
+    {
+      "officialName": "BSc (Hons) Speech and Language Therapy — B620",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-speech-and-language-therapy"
+    },
+    {
+      "officialName": "BSc (Hons) Social Psychology with a Year Abroad — C88A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-social-psychology-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Social Psychology with a Placement Year — C820",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-social-psychology-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Social Psychology — C880",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-social-psychology"
+    },
+    {
+      "officialName": "BSc (Hons) Psychology with a Year Abroad — C80A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-psychology-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Psychology with a Placement Year — C810",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-psychology-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Psychology — C800",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-psychology"
+    },
+    {
+      "officialName": "BSc (Hons) Physiotherapy — B160",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-physiotherapy"
+    },
+    {
+      "officialName": "BSc (Hons) Physics with a Year in Industry — F302",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-physics-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BSc (Hons) Physics with a Year Abroad — F30A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-physics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Physics with a Foundation Year — F301",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-physics-with-a-foundation-year"
+    },
+    {
+      "officialName": "BSc (Hons) Physics — F300",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-physics"
+    },
+    {
+      "officialName": "BSc (Hons) Physical Education with a Year Abroad — C60A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-physical-education-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Physical Education, Sport and Health with a Year Abroad — C64A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-physical-education-sport-and-health-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Physical Education, Sport and Health — C640",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-physical-education-sport-and-health"
+    },
+    {
+      "officialName": "BSc (Hons) Physical Education — C600",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-physical-education"
+    },
+    {
+      "officialName": "BSc (Hons) Physical Activity and Health with a Year Abroad — C63A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-physical-activity-and-health-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Physical Activity and Health — C630",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-physical-activity-and-health"
+    },
+    {
+      "officialName": "BSc (Hons) Pharmacology and Drug Discovery with Foundation Year — 8B21",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-pharmacology-and-drug-discovery-with-foundation-year"
+    },
+    {
+      "officialName": "BSc (Hons) Pharmacology and Drug Discovery — B210",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-pharmacology-and-drug-discovery"
+    },
+    {
+      "officialName": "BSc (Hons) Occupational Therapy — B920",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-occupational-therapy"
+    },
+    {
+      "officialName": "BSc (Hons) Nursing (Mental Health) — B760",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-nursing-mental-health"
+    },
+    {
+      "officialName": "BSc (Hons) Nursing (Children and Young People) — B730",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-nursing-children-and-young-people"
+    },
+    {
+      "officialName": "BSc (Hons) Nursing (Adult) — B740",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-nursing-adult"
+    },
+    {
+      "officialName": "BSc (Hons) Molecular Biology and Genetics with a Year Abroad — CC7A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-molecular-biology-and-genetics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Molecular Biology and Genetics with a Placement Year — CC7P",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-molecular-biology-and-genetics-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Molecular Biology and Genetics — CC74",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-molecular-biology-and-genetics"
+    },
+    {
+      "officialName": "BSc (Hons) Midwifery — B720",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-midwifery"
+    },
+    {
+      "officialName": "BSc (Hons) Microbiology with a Year Abroad — C50A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-microbiology-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Microbiology with a Placement Year — C50P",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-microbiology-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Microbiology — C500",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-microbiology"
+    },
+    {
+      "officialName": "BSc (Hons) Medicinal Chemistry — F150",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-medicinal-chemistry"
+    },
+    {
+      "officialName": "BSc (Hons) Mathematics with Finance with a Placement Year — G1NP",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-with-finance-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Mathematics with Finance — G1N3",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-with-finance"
+    },
+    {
+      "officialName": "BSc (Hons) Mathematics with Education — G11X",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-with-education"
+    },
+    {
+      "officialName": "BSc (Hons) Mathematics with a Placement Year — G10N",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Mathematics with a Foundation Year — G10F",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-with-a-foundation-year"
+    },
+    {
+      "officialName": "BSc (Hons) Mathematics and Statistics with a Placement Year — G1GP",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-and-statistics-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Mathematics and Statistics — G1G3",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics-and-statistics"
+    },
+    {
+      "officialName": "BSc (Hons) Mathematics — G100",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-mathematics"
+    },
+    {
+      "officialName": "BSc (Hons) Marketing and Data Analytics with a Year in Industry — N55N",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-marketing-and-data-analytics-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BSc (Hons) Marketing and Data Analytics with a Year Abroad — N55A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-marketing-and-data-analytics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Marketing and Data Analytics — N550",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-marketing-and-data-analytics"
+    },
+    {
+      "officialName": "BSc (Hons) International Finance (Final Year Entry) — L11C",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-international-finance-final-year-entry"
+    },
+    {
+      "officialName": "BSc (Hons) Geophysics with a Placement Year — F660",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-geophysics-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Geophysics — F663",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-geophysics"
+    },
+    {
+      "officialName": "BSc (Hons) Geology with Geography with a Placement Year — F645",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-geology-with-geography-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Geology with Geography — F630",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-geology-with-geography"
+    },
+    {
+      "officialName": "BSc (Hons) Geography with a Placement Year — F801",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-geography-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Geography — F800",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-geography"
+    },
+    {
+      "officialName": "BSc (Hons) Financial Economics and Banking (Final Year Entry) — L11I",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-financial-economics-and-banking-final-year-entry"
+    },
+    {
+      "officialName": "BSc (Hons) Finance and Management with a Year in Industry — NN3N",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-finance-and-management-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BSc (Hons) Finance and Management with a Year Abroad — NN3A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-finance-and-management-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Finance and Management — NN32",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-finance-and-management"
+    },
+    {
+      "officialName": "BSc (Hons) Environmental Sciences with a Placement Year — F850",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-environmental-sciences-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Environmental Sciences with a Foundation Year — 8F90",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-environmental-sciences-with-a-foundation-year"
+    },
+    {
+      "officialName": "BSc (Hons) Environmental Sciences — F900",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-environmental-sciences"
+    },
+    {
+      "officialName": "BSc (Hons) Economics with Accountancy with a Year Abroad — L1NA",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics-with-accountancy-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Economics with Accountancy with a Placement Year — L1NP",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics-with-accountancy-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Economics with Accountancy — L1N4",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics-with-accountancy"
+    },
+    {
+      "officialName": "BSc (Hons) Economics with a Year Abroad — L10A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Economics with a Placement Year — L10P",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Economics, Behaviour and Data Science with a Year Abroad — L1IA",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics-behaviour-and-data-science-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Economics, Behaviour and Data Science with a Placement Year — L1IP",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics-behaviour-and-data-science-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Economics, Behaviour and Data Science — L1I1",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics-behaviour-and-data-science"
+    },
+    {
+      "officialName": "BSc (Hons) Economics and Finance with a Year Abroad — LN3A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics-and-finance-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Economics and Finance with a Placement Year — LN1P",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics-and-finance-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Economics and Finance — LN13",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-economics-and-finance"
+    },
+    {
+      "officialName": "BSc (Hons) Ecology and Conservation with a Year Abroad — C18A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-ecology-and-conservation-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Ecology and Conservation with a Placement Year — C18P",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-ecology-and-conservation-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Ecology and Conservation with a Foundation Year — C18F",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-ecology-and-conservation-with-a-foundation-year"
+    },
+    {
+      "officialName": "BSc (Hons) Ecology and Conservation — C180",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-ecology-and-conservation"
+    },
+    {
+      "officialName": "BSc (Hons) Digital Media and Creative Computing with a Year Abroad — W1GA",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-digital-media-and-creative-computing-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Digital Media and Creative Computing with a Placement Year — W1GP",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-digital-media-and-creative-computing-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Digital Media and Creative Computing — W1G4",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-digital-media-and-creative-computing"
+    },
+    {
+      "officialName": "BSc (Hons) Digital Business and Information Systems with a Year in Industry — N2GP",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-digital-business-and-information-systems-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BSc (Hons) Digital Business and Information systems — N2G5",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-digital-business-and-information-systems"
+    },
+    {
+      "officialName": "BSc (Hons) Developmental Psychology with a Year Abroad — C86A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-developmental-psychology-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Developmental Psychology with a Placement Year — C840",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-developmental-psychology-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Developmental Psychology — C860",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-developmental-psychology"
+    },
+    {
+      "officialName": "BSc (Hons) Computing Science with Software Development (Final Year Entry) — G4G5",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science-with-software-development-final-year-entry"
+    },
+    {
+      "officialName": "BSc (Hons) Computing Science with Cyber Security with a Year in Industry — G4GP",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science-with-cyber-security-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BSc (Hons) Computing Science with Cyber Security — G4G4",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science-with-cyber-security"
+    },
+    {
+      "officialName": "BSc (Hons) Computing Science with a Year in Industry — G401",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BSc (Hons) Computing Science with a Foundation Year — G414",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science-with-a-foundation-year"
+    },
+    {
+      "officialName": "BSc (Hons) Computing Science — G400",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-computing-science"
+    },
+    {
+      "officialName": "BSc (Hons) Cognitive Psychology with a Year Abroad — C85A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-cognitive-psychology-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Cognitive Psychology with a Placement Year — C830",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-cognitive-psychology-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Cognitive Psychology — C850",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-cognitive-psychology"
+    },
+    {
+      "officialName": "BSc (Hons) Chemistry with Education — F11X",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-chemistry-with-education"
+    },
+    {
+      "officialName": "BSc (Hons) Chemistry with a Foundation Year — 8F10",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-chemistry-with-a-foundation-year"
+    },
+    {
+      "officialName": "BSc (Hons) Chemistry — F100",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-chemistry"
+    },
+    {
+      "officialName": "BSc (Hons) Business Finance and Economics with a Year Abroad — NL4A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-business-finance-and-economics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Business Finance and Economics with a Placement Year — NL4P",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-business-finance-and-economics-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Business Finance and Economics — NL41",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-business-finance-and-economics"
+    },
+    {
+      "officialName": "BSc (Hons) Business Economics with a Year Abroad — L11A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-business-economics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Business Economics with a Placement Year — L11P",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-business-economics-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Business Analytics and Management with a Year in Industry — N1NN",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-business-analytics-and-management-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BSc (Hons) Business Analytics and Management with a Year Abroad — N1NA",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-business-analytics-and-management-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Business Analytics and Management — N1N2",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-business-analytics-and-management"
+    },
+    {
+      "officialName": "BSc (Hons) Biomedicine with a Year Abroad — C93A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biomedicine-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Biomedicine with a Placement Year — C93P",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biomedicine-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Biomedicine and Biomedical Science with a Foundation Year — C94F",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biomedicine-and-biomedical-science-with-a-foundation-year"
+    },
+    {
+      "officialName": "BSc (Hons) Biomedicine — C930",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biomedicine"
+    },
+    {
+      "officialName": "BSc (Hons) Biomedical Science with a Placement Year in NHS — C52P",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biomedical-science-with-a-placement-year-in-nhs"
+    },
+    {
+      "officialName": "BSc (Hons) Biomedical Science — C520",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biomedical-science"
+    },
+    {
+      "officialName": "BSc (Hons) Biological Sciences with a Year Abroad — C10C",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biological-sciences-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Biological Sciences with a Placement Year — C104",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biological-sciences-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Biological Sciences with a Foundation Year — 8C91",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biological-sciences-with-a-foundation-year"
+    },
+    {
+      "officialName": "BSc (Hons) Biological Sciences — C100",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biological-sciences"
+    },
+    {
+      "officialName": "BSc (Hons) Biological Science with Education — C11X",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biological-science-with-education"
+    },
+    {
+      "officialName": "BSc (Hons) Biochemistry with a Year Abroad — C73A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biochemistry-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Biochemistry with a Placement Year — C720",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biochemistry-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc (Hons) Biochemistry with a Foundation Year — 8C70",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biochemistry-with-a-foundation-year"
+    },
+    {
+      "officialName": "BSc (Hons) Biochemistry — C700",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-biochemistry"
+    },
+    {
+      "officialName": "BSc (Hons) Artificial Intelligence with a Year in Industry — G61N",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-artificial-intelligence-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BSc (Hons) Artificial Intelligence (Final Year Entry) — G61C",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-artificial-intelligence-final-year-entry"
+    },
+    {
+      "officialName": "BSc (Hons) Artificial Intelligence — G610",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-artificial-intelligence"
+    },
+    {
+      "officialName": "BSc (Hons) Actuarial Science with a Year in Industry — N323",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-actuarial-science-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BSc (Hons) Actuarial Science with a Year Abroad — N32A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-actuarial-science-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Actuarial Science — N324",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-actuarial-science"
+    },
+    {
+      "officialName": "BSc (Hons) Accounting and Management with a Year in Industry — NN4N",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-management-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BSc (Hons) Accounting and Management with a Year Abroad — NN4A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-management-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Accounting and Management — NN42",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-management"
+    },
+    {
+      "officialName": "BSc (Hons) Accounting and Finance with a Year in Industry — N40N",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-finance-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BSc (Hons) Accounting and Finance with a Year Abroad — N40A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-finance-with-a-year-abroad"
+    },
+    {
+      "officialName": "BSc (Hons) Accounting and Finance (Final Year Entry) — N40C",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-finance-final-year-entry"
+    },
+    {
+      "officialName": "BSc (Hons) Accounting and Finance — N400",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/bsc-accounting-and-finance"
+    },
+    {
+      "officialName": "BEng (Hons) Mechanical Engineering with a Year in Industry — H12M",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-mechanical-engineering-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BEng (Hons) Mechanical Engineering with a Year Abroad — H11A",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-mechanical-engineering-with-a-year-abroad"
+    },
+    {
+      "officialName": "BEng (Hons) Mechanical Engineering — H10M",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-mechanical-engineering"
+    },
+    {
+      "officialName": "BEng (Hons) Engineering with Management with a Year in Industry — H2NP",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-management-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BEng (Hons) Engineering with Management with a Year Abroad — H2NA",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-management-with-a-year-abroad"
+    },
+    {
+      "officialName": "BEng (Hons) Engineering with Management — H2N9",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-management"
+    },
+    {
+      "officialName": "BEng (Hons) Engineering with Entrepreneurship with a Year in Industry — H1NP",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-entrepreneurship-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BEng (Hons) Engineering with Entrepreneurship with a Year Abroad — H1NA",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-entrepreneurship-with-a-year-abroad"
+    },
+    {
+      "officialName": "BEng (Hons) Engineering with Entrepreneurship — H1N9",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-entrepreneurship"
+    },
+    {
+      "officialName": "BEng (Hons) Engineering with a Year in Industry — H102",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BEng (Hons) Engineering with a Year Abroad — H10A",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-a-year-abroad"
+    },
+    {
+      "officialName": "BEng (Hons) Engineering with a Foundation Year — H10F",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-engineering-with-a-foundation-year"
+    },
+    {
+      "officialName": "BEng (Hons) Engineering — H100",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-engineering"
+    },
+    {
+      "officialName": "BEng (Hons) Energy Engineering with a Year in Industry — H80N",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-energy-engineering-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BEng (Hons) Energy Engineering with a Year Abroad — H80A",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-energy-engineering-with-a-year-abroad"
+    },
+    {
+      "officialName": "BEng (Hons) Energy Engineering — H800",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-energy-engineering"
+    },
+    {
+      "officialName": "BEng (Hons) Electrical and Electronic Engineering with a Year in Industry — H202",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-electrical-and-electronic-engineering-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BEng (Hons) Electrical and Electronic Engineering with a Year Abroad — H20A",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-electrical-and-electronic-engineering-with-a-year-abroad"
+    },
+    {
+      "officialName": "BEng (Hons) Electrical and Electronic Engineering — H200",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-electrical-and-electronic-engineering"
+    },
+    {
+      "officialName": "BEng (Hons) Computer Systems Engineering with a Year in Industry — HG6M",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-computer-systems-engineering-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BEng (Hons) Computer Systems Engineering — HG65",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/beng-computer-systems-engineering"
+    },
+    {
+      "officialName": "BA (Hons) Translation, Media and Modern Languages — QP9D",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-translation-media-and-modern-languages"
+    },
+    {
+      "officialName": "BA (Hons) Translation, Media and Modern Language (with a year abroad) — QP9H",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-translation-media-and-modern-language-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Translation and Interpreting with Modern Languages — Q9R8",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-translation-and-interpreting-with-modern-languages"
+    },
+    {
+      "officialName": "BA (Hons) Sociology with a Year Abroad — L30A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-sociology-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Sociology — L302",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-sociology"
+    },
+    {
+      "officialName": "BA (Hons) Social Work — L501",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-social-work"
+    },
+    {
+      "officialName": "BA (Hons) Politics with a Year Abroad — L20A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-politics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Politics with a Placement Year — L22P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-politics-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Politics — L200",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-politics"
+    },
+    {
+      "officialName": "BA (Hons) Philosophy with a Year Abroad — V50A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Philosophy with a Placement Year — V50P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Philosophy with a Foundation Year — V50F",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) Philosophy, Politics and Economics with a Year Abroad — L0VA",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-politics-and-economics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Philosophy, Politics and Economics with a Placement Year — L0VP",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-politics-and-economics-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Philosophy, Politics and Economics — L0V0",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-politics-and-economics"
+    },
+    {
+      "officialName": "BA (Hons) Philosophy and Politics with a Year Abroad — LV5A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-and-politics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Philosophy and Politics with a Placement Year — LV5P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-and-politics-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Philosophy and Politics — LV25",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-philosophy-and-politics"
+    },
+    {
+      "officialName": "BA (Hons) Philosophy — V500",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-philosophy"
+    },
+    {
+      "officialName": "BA (Hons) Modern Languages with Management Studies — R9ND",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-modern-languages-with-management-studies"
+    },
+    {
+      "officialName": "BA (Hons) Modern Languages — T90D",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-modern-languages"
+    },
+    {
+      "officialName": "BA (Hons) Modern Language with Management Studies — R9N2",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-modern-language-with-management-studies"
+    },
+    {
+      "officialName": "BA (Hons) Modern Language with a Foundation Year — T90F",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-modern-language-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) Modern Language — T901",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-modern-language"
+    },
+    {
+      "officialName": "BA (Hons) Modern History with a Year Abroad — V14A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-modern-history-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Modern History with a Placement Year — V14P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-modern-history-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Modern History — V140",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-modern-history"
+    },
+    {
+      "officialName": "BA (Hons) Media Studies with a Year Abroad — P30A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-media-studies-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Media Studies with a Placement Year — P30P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-media-studies-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Media Studies with a Foundation Year — P30F",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-media-studies-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) Media Studies — P300",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-media-studies"
+    },
+    {
+      "officialName": "BA (Hons) Marketing and Management with a Year in Industry — NN5N",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-marketing-and-management-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BA (Hons) Marketing and Management with a Year Abroad — NN5A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-marketing-and-management-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Marketing and Management (Final Year Entry) — NN5C",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-marketing-and-management-final-year-entry"
+    },
+    {
+      "officialName": "BA (Hons) Marketing and Management — NN52",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-marketing-and-management"
+    },
+    {
+      "officialName": "BA (Hons) Liberal Arts with a Year Abroad — Y00A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-liberal-arts-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Liberal Arts with a Placement Year — Y00P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-liberal-arts-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Liberal Arts with a Foundation Year — Y00F",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-liberal-arts-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) Liberal Arts — Y000",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-liberal-arts"
+    },
+    {
+      "officialName": "BA (Hons) International Relations with a Year Abroad — L25A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) International Relations with a Placement Year — L25P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) International Relations and Politics with a Year Abroad — L29A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-politics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) International Relations and Politics with a Placement Year — L20P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-politics-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) International Relations and Politics with a Foundation Year — L25F",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-politics-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) International Relations and Politics — L290",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-politics"
+    },
+    {
+      "officialName": "BA (Hons) International Relations and Modern Language — LT29",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-modern-language"
+    },
+    {
+      "officialName": "BA (Hons) International Relations and Modern History with a Year Abroad — LV2A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-modern-history-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) International Relations and Modern History with a Placement Year — LV2P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-modern-history-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) International Relations and Modern History — LV2C",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations-and-modern-history"
+    },
+    {
+      "officialName": "BA (Hons) International Relations — L250",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations"
+    },
+    {
+      "officialName": "BA (Hons) International Business Management with a Year in Industry — N12N",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-business-management-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BA (Hons) International Business Management with a Year Abroad — N12A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-business-management-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) International Business Management (Final Year Entry) — N12C",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-business-management-final-year-entry"
+    },
+    {
+      "officialName": "BA (Hons) International Business Management — N120",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-international-business-management"
+    },
+    {
+      "officialName": "BA (Hons) History with a Year Abroad — V10A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) History with a Placement Year — V10P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) History (with a Foundation Year) — V10F",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) History of Art with Gallery and Museum Studies with a Year Abroad — V3PA",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-gallery-and-museum-studies-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) History of Art with Gallery and Museum Studies with a Placement Year — V3PP",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-gallery-and-museum-studies-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) History of Art with Gallery and Museum Studies — V3P1",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-gallery-and-museum-studies"
+    },
+    {
+      "officialName": "BA (Hons) History of Art with Archaeology and Anthropology with a Year Abroad — V0LX",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-archaeology-and-anthropology-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) History of Art with Archaeology and Anthropology with a Placement Year — V0LP",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-archaeology-and-anthropology-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) History of Art with a Year Abroad — V354",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) History of Art with a Placement Year — V35P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) History of Art (with a Foundation Year) — V35F",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) History of Art with Archaeology and Anthropology — V0L0",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-archaeology-and-anthropology"
+    },
+    {
+      "officialName": "BA (Hons) History of Art and Literature with a Year Abroad — VQ3A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-and-literature-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) History of Art and Literature with a Placement Year — VQ3P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-and-literature-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) History of Art and Literature — VQ32",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art-and-literature"
+    },
+    {
+      "officialName": "BA (Hons) History of Art — V350",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-of-art"
+    },
+    {
+      "officialName": "BA (Hons) History and Politics with a Year Abroad — VL1A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-and-politics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) History and Politics with a Placement Year — VL1P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-and-politics-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) History and Politics — VL12",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-and-politics"
+    },
+    {
+      "officialName": "BA (Hons) History and History of Art with a Year Abroad — VV1A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-and-history-of-art-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) History and History of Art with a Placement Year — VV1P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-and-history-of-art-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) History and History of Art — VV13",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-and-history-of-art"
+    },
+    {
+      "officialName": "BA (Hons) History and Film Studies with a Year Abroad — WV6A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-and-film-studies-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) History and Film Studies with a Placement Year — WV6P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-and-film-studies-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) History and Film Studies — WV61",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history-and-film-studies"
+    },
+    {
+      "officialName": "BA (Hons) History — V100",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-history"
+    },
+    {
+      "officialName": "BA (Hons) Global Development with Politics with a Year Abroad — LL6A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-politics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Global Development with Politics with a Placement Year — L29P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-politics-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Global Development with Politics — L2L6",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-politics"
+    },
+    {
+      "officialName": "BA (Hons) Global Development with Economics with a Year Abroad — L2LA",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-economics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Global Development with Economics with a Placement Year — LL2P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-economics-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Global Development with Economics — L2L1",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-economics"
+    },
+    {
+      "officialName": "BA (Hons) Global Development with a Year Abroad — L92A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Global Development with a Placement Year — L92P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Global Development with a Foundation Year — 8FL9",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-development-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) Global Development — L921",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-development"
+    },
+    {
+      "officialName": "BA (Hons) Global Communication with Business Management with a Year Abroad — Q9NA",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-communication-with-business-management-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Global Communication with Business Management with a Placement Year — Q9NP",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-communication-with-business-management-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Global Communication with Business Management with a Foundation Year — Q9NF",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-communication-with-business-management-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) Global Communication with Business Management (Final Year Entry) — Q9NI",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-communication-with-business-management-final-year-entry"
+    },
+    {
+      "officialName": "BA (Hons) Global Communication with Business Management — Q9N2",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-global-communication-with-business-management"
+    },
+    {
+      "officialName": "BA (Hons) Geography with Global Development with a Year Abroad — LL7A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-geography-with-global-development-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Geography with Global Development with a Placement Year — L97P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-geography-with-global-development-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Geography with Global Development with a Foundation Year — 8FLL",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-geography-with-global-development-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) Geography with Global Development — LL78",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-geography-with-global-development"
+    },
+    {
+      "officialName": "BA (Hons) Geography with a Placement Year — L704",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-geography-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Geography — L700",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-geography"
+    },
+    {
+      "officialName": "BA (Hons) Film Studies and English Literature with a Year Abroad — QW3A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-film-studies-and-english-literature-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Film Studies and English Literature with a Placement Year — QW3P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-film-studies-and-english-literature-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Film Studies and English Literature — QW36",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-film-studies-and-english-literature"
+    },
+    {
+      "officialName": "BA (Hons) Film and Television Studies with a Year Abroad — W61A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-studies-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Film and Television Studies with a Placement Year — W61P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-studies-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Film and Television Studies (with a Foundation Year) — W61F",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-studies-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) Film and Television Studies — W610",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-studies"
+    },
+    {
+      "officialName": "BA (Hons) Film and Television Production with a Year Abroad — W6PA",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-production-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Film and Television Production with a Placement Year — W6PP",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-production-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Film and Television Production with a Foundation Year — W6PF",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-production-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) Film and Television Production — W6P3",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-film-and-television-production"
+    },
+    {
+      "officialName": "BA (Hons) English Literature with Creative Writing with a Year Abroad — Q3WA",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-creative-writing-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) English Literature with Creative Writing with a Placement Year — Q3WP",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-creative-writing-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) English Literature with Creative Writing with a Foundation Year — Q3WF",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-creative-writing-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) English Literature with Creative Writing — Q3W8",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-creative-writing"
+    },
+    {
+      "officialName": "BA (Hons) English Literature with a Year Abroad — Q30A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) English Literature with a Placement Year — Q30P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) English Literature (with a Foundation Year) — Q30F",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) English Literature and Philosophy with a Year Abroad — VQ5A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-philosophy-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) English Literature and Philosophy with a Placement Year — VQ5P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-philosophy-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) English Literature and Philosophy — VQ53",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-philosophy"
+    },
+    {
+      "officialName": "BA (Hons) English Literature and History with a Year Abroad — QV3A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-history-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) English Literature and History with a Placement Year — QV3P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-history-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) English Literature and History — QV31",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-history"
+    },
+    {
+      "officialName": "BA (Hons) English Literature and Drama with a Year Abroad — WQ4A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-drama-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) English Literature and Drama with a Placement Year — WQ4P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-drama-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) English Literature and Drama — WQ43",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature-and-drama"
+    },
+    {
+      "officialName": "BA (Hons) English Literature — Q300",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-english-literature"
+    },
+    {
+      "officialName": "BA (Hons) Education with a Year Abroad — X30A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-education-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Education Studies (Final Year Entry) — X30C",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-education-studies-final-year-entry"
+    },
+    {
+      "officialName": "BA (Hons) Education, Special Educational Needs, and Inclusion with a Year Abroad — X61A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-education-special-educational-needs-and-inclusion-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Education, Special Educational Needs, and Inclusion — X610",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-education-special-educational-needs-and-inclusion"
+    },
+    {
+      "officialName": "BA (Hons) Education, Learning and Teaching with a Year Abroad — X00A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-education-learning-and-teaching-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Education, Learning and Teaching — X000",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-education-learning-and-teaching"
+    },
+    {
+      "officialName": "BA (Hons) Education, Childhood and Culture with a Year Abroad — X01A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-education-childhood-and-culture-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Education, Childhood and Culture — X010",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-education-childhood-and-culture"
+    },
+    {
+      "officialName": "BA (Hons) Education — X300",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-education"
+    },
+    {
+      "officialName": "BA (Hons) Economics with a Year Abroad — L12A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-economics-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Economics with a Placement Year — L12P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-economics-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Economics — L110",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-economics"
+    },
+    {
+      "officialName": "BA (Hons) Drama with a Year Abroad — W40A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-drama-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Drama with a Placement Year — W40P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-drama-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Drama with a Foundation Year — W40F",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-drama-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) Drama and Creative Writing with a Year Abroad — WW8A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-drama-and-creative-writing-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Drama and Creative Writing with a Placement Year — WW4P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-drama-and-creative-writing-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Drama and Creative Writing — WW84",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-drama-and-creative-writing"
+    },
+    {
+      "officialName": "BA (Hons) Drama — W400",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-drama"
+    },
+    {
+      "officialName": "BA (Hons) Digital Media (Final Year Entry) — W200",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-digital-media-final-year-entry"
+    },
+    {
+      "officialName": "BA (Hons) Digital Marketing and Strategy with a Year in Industry — N2NP",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-digital-marketing-and-strategy-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BA (Hons) Digital Marketing and Strategy with a Year Abroad — N2NA",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-digital-marketing-and-strategy-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Digital Marketing and Strategy — N2N1",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-digital-marketing-and-strategy"
+    },
+    {
+      "officialName": "BA (Hons) Criminology — L311",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-criminology"
+    },
+    {
+      "officialName": "BA (Hons) Creative Writing and English Literature with a Year Abroad — W8QA",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-creative-writing-and-english-literature-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Creative Writing and English Literature with a Placement Year — W8QP",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-creative-writing-and-english-literature-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Creative Writing and English Literature — W8Q3",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-creative-writing-and-english-literature"
+    },
+    {
+      "officialName": "BA (Hons) Business Management with a Year in Industry — N20N",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-business-management-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BA (Hons) Business Management with a Year Abroad — N20A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-business-management-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Business Management — N200",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-business-management"
+    },
+    {
+      "officialName": "BA (Hons) Business and Human Resource Management with a Year in Industry — N16N",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-business-and-human-resource-management-with-a-year-in-industry"
+    },
+    {
+      "officialName": "BA (Hons) Business and Human Resource Management with a Year Abroad — N16A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-business-and-human-resource-management-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Business and Human Resource Management — N1N6",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-business-and-human-resource-management"
+    },
+    {
+      "officialName": "BA (Hons) Broadcast and Multimedia Journalism with a Year Abroad — P50A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-broadcast-and-multimedia-journalism-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) Broadcast and Multimedia Journalism with a Placement Year — P50P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-broadcast-and-multimedia-journalism-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) Broadcast and Multimedia Journalism — P500",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-broadcast-and-multimedia-journalism"
+    },
+    {
+      "officialName": "BA (Hons) American Studies — T700",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-american-studies-with-a-year-abroad"
+    },
+    {
+      "officialName": "BA (Hons) American Studies with a Placement Year — T70P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-american-studies-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) American Studies (with a Foundation Year) — T70A",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-american-studies-with-a-foundation-year"
+    },
+    {
+      "officialName": "BA (Hons) American Studies (3 years) — T701",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-american-studies-3-years"
+    },
+    {
+      "officialName": "BA (Hons) American History with a Placement Year — V23P",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-american-history-with-a-placement-year"
+    },
+    {
+      "officialName": "BA (Hons) American History (Three Years) — V231",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-american-history-three-years"
+    },
+    {
+      "officialName": "BA (Hons) American History — V230",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.uea.ac.uk/course/undergraduate/ba-american-history"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Dip HE Clinical Sciences",
+      "url": "https://www.uea.ac.uk/course/undergraduate/diphe-clinical-sciences",
+      "reason": "Official directory row is a Diploma of Higher Education, not a bachelor or integrated undergraduate degree."
+    }
+  ],
+  "unresolved": []
+}

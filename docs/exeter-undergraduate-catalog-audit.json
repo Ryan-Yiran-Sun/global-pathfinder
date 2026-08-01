@@ -1,0 +1,1426 @@
+{
+  "schoolId": "catalog-united-kingdom-14",
+  "schoolName": "University of Exeter",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://www.exeter.ac.uk/undergraduate-degrees/",
+  "expectedDomains": [
+    "exeter.ac.uk"
+  ],
+  "catalogAcademicYear": "2027 entry",
+  "platform": "University of Exeter official subject-grouped undergraduate A-Z",
+  "discoveredCount": 279,
+  "verifiedCount": 223,
+  "excludedCount": 56,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "The official A-Z links this named foundation/pathway route, but it is not an independent bachelor or integrated undergraduate degree": 2,
+    "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity": 54
+  },
+  "methodology": "Parsed all course rows from every official 2027-entry subject accordion, asserted the full 279-row rendered denominator, reconciled 225 unique exact URLs and classified 54 cross-subject repeats without inflating the course count. Where the same Cornwall URL appears once with and once without the campus suffix, the more specific printed name is retained. No fee or admissions field was inferred.",
+  "note": "279 official subject rows = 223 unique exact undergraduate-entry course identities + 56 cross-subject duplicate exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.exeter.ac.uk/undergraduate-degrees/"
+  ],
+  "records": [
+    {
+      "officialName": "BSc Accounting and Business",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-accounting-and-business"
+    },
+    {
+      "officialName": "BSc Accounting and Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-accounting-and-finance"
+    },
+    {
+      "officialName": "BSc Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-finance"
+    },
+    {
+      "officialName": "BSc Finance: Business Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-finance-business-management"
+    },
+    {
+      "officialName": "BSc Finance: Data Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-finance-data-science"
+    },
+    {
+      "officialName": "BSc Finance: Investment Banking",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-finance-investment-banking"
+    },
+    {
+      "officialName": "BA Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-anthropology"
+    },
+    {
+      "officialName": "BA Archaeology and Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-archaeology-and-anthropology"
+    },
+    {
+      "officialName": "BA Sociology and Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-sociology-and-anthropology"
+    },
+    {
+      "officialName": "Undergraduate MArabic (Master of Arabic and Islamic studies)",
+      "degreeType": "Official undergraduate-entry degree",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/marabic-arab-and-islamic-studies"
+    },
+    {
+      "officialName": "BA Arabic and Politics",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-arabic-and-politics"
+    },
+    {
+      "officialName": "BA Middle East Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-middle-east-studies"
+    },
+    {
+      "officialName": "BA Modern Languages and Arabic",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-modern-languages-and-arabic"
+    },
+    {
+      "officialName": "BA Archaeology",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-archaeology"
+    },
+    {
+      "officialName": "BSc Archaeological Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-archaeological-science"
+    },
+    {
+      "officialName": "BSc Archaeology with Forensic Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-archaeology-with-forensic-science"
+    },
+    {
+      "officialName": "BA Ancient History and Archaeology",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-ancient-history-and-archaeology"
+    },
+    {
+      "officialName": "BA History and Archaeology",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-archaeology"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and Classical Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-classical-studies"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and Drama",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-drama"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and English",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-english"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and Film & Television Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-film-and-television-studies"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and History",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-history"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-modern-languages"
+    },
+    {
+      "officialName": "BSc Artificial Intelligence",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-artificial-intelligence"
+    },
+    {
+      "officialName": "BSc Artificial Intelligence (Defence)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-artificial-intelligence-defence"
+    },
+    {
+      "officialName": "MSci Artificial Intelligence",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-artificial-intelligence"
+    },
+    {
+      "officialName": "BSc Artificial Intelligence with Foundation Year",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-artificial-intelligence-with-foundation-year"
+    },
+    {
+      "officialName": "BSc Biomedical Sciences",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-biomedical-sciences"
+    },
+    {
+      "officialName": "BSc Biochemistry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-biochemistry"
+    },
+    {
+      "officialName": "MSci Biochemistry",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-biochemistry"
+    },
+    {
+      "officialName": "BSc Biological Sciences",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-biological-sciences"
+    },
+    {
+      "officialName": "MSci Biological Sciences",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-biological-sciences"
+    },
+    {
+      "officialName": "BBL Bachelor of Business and Laws (Cornwall)",
+      "degreeType": "Official undergraduate-entry degree",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bbl-bachelor-of-business-and-laws-cornwall"
+    },
+    {
+      "officialName": "BSc Business (Cornwall)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-business-cornwall"
+    },
+    {
+      "officialName": "BSc Business Analytics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-business-analytics"
+    },
+    {
+      "officialName": "BSc Business and Environment (Cornwall)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-business-and-environment-cornwall"
+    },
+    {
+      "officialName": "BSc Business and Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-business-and-management"
+    },
+    {
+      "officialName": "BA International Business and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-international-business-and-modern-languages"
+    },
+    {
+      "officialName": "LLB Law with Business (Cornwall)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/llb-law-with-business-cornwall"
+    },
+    {
+      "officialName": "BSc Marketing and Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-marketing-and-management"
+    },
+    {
+      "officialName": "BSc Politics and Business (Cornwall)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-politics-and-business-cornwall"
+    },
+    {
+      "officialName": "BA Ancient History",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-ancient-history"
+    },
+    {
+      "officialName": "BA Classics",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-classics"
+    },
+    {
+      "officialName": "BA Classical Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-classical-studies"
+    },
+    {
+      "officialName": "BA Classical Studies and English",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-classical-studies-and-english"
+    },
+    {
+      "officialName": "BA Classical Studies and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-classical-studies-and-modern-languages"
+    },
+    {
+      "officialName": "BA Classical Studies and Philosophy",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-classical-studies-and-philosophy"
+    },
+    {
+      "officialName": "BA Classical Studies and Religion",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-classical-studies-and-religion"
+    },
+    {
+      "officialName": "BA History and Ancient History",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-ancient-history"
+    },
+    {
+      "officialName": "BA Modern Languages and Latin",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-modern-languages-and-latin"
+    },
+    {
+      "officialName": "BA Comparative Literatures and Cultures",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-comparative-literatures-and-cultures"
+    },
+    {
+      "officialName": "BA Comparative Literatures and Cultures and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-comparative-literatures-and-cultures-and-modern-languages"
+    },
+    {
+      "officialName": "BSc Computer Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-computer-science"
+    },
+    {
+      "officialName": "BSc Computer Science (Defence)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-computer-science-defence"
+    },
+    {
+      "officialName": "MSci Computer Science",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-computer-science"
+    },
+    {
+      "officialName": "BSc Computer Science with Foundation Year",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-computer-science-with-foundation-year"
+    },
+    {
+      "officialName": "BSc Computer Science and Mathematics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-computer-science-and-mathematics"
+    },
+    {
+      "officialName": "MSci Computer Science and Mathematics",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-computer-science-and-mathematics"
+    },
+    {
+      "officialName": "BSc Digital Media Technology (at ZJUT, China)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-digital-media-technology-zjut-china"
+    },
+    {
+      "officialName": "BSc Criminology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-criminology"
+    },
+    {
+      "officialName": "BA Sociology and Criminology",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-sociology-and-criminology"
+    },
+    {
+      "officialName": "BSc Data Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-data-science"
+    },
+    {
+      "officialName": "BSc Data Science (Defence)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-data-science-defence"
+    },
+    {
+      "officialName": "MSci Data Science",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-data-science"
+    },
+    {
+      "officialName": "BSc Data Science with Foundation Year",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-data-science-with-foundation-year"
+    },
+    {
+      "officialName": "BSc Data Science (at ZJUT, China)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-data-science-zjut-china"
+    },
+    {
+      "officialName": "BA Drama",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-drama"
+    },
+    {
+      "officialName": "BA Drama and Film & Television Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-drama-and-film-and-television-studies"
+    },
+    {
+      "officialName": "BA English and Drama",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-and-drama"
+    },
+    {
+      "officialName": "BSc Animal Behaviour",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-animal-behaviour"
+    },
+    {
+      "officialName": "MSci Animal Behaviour",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-animal-behaviour"
+    },
+    {
+      "officialName": "BSc Conservation Biology and Ecology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-conservation-biology-and-ecology"
+    },
+    {
+      "officialName": "MSci Conservation Biology and Ecology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-conservation-biology-and-ecology"
+    },
+    {
+      "officialName": "BSc Evolutionary Biology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-evolutionary-biology"
+    },
+    {
+      "officialName": "MSci Evolutionary Biology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-evolutionary-biology"
+    },
+    {
+      "officialName": "BA/BSc Global Sustainability",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-bsc-global-sustainability"
+    },
+    {
+      "officialName": "BSc Zoology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-zoology"
+    },
+    {
+      "officialName": "MSci Zoology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-zoology"
+    },
+    {
+      "officialName": "BSc Business Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-business-economics"
+    },
+    {
+      "officialName": "BSc Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-economics"
+    },
+    {
+      "officialName": "BSc Economics and Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-economics-and-finance"
+    },
+    {
+      "officialName": "BSc Economics and Politics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-economics-and-politics"
+    },
+    {
+      "officialName": "BEng Biomedical Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-biomedical-engineering"
+    },
+    {
+      "officialName": "MEng Biomedical Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-biomedical-engineering"
+    },
+    {
+      "officialName": "BEng Biomedical Engineering with Foundation Year",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-biomedical-engineering-with-foundation-year"
+    },
+    {
+      "officialName": "BEng Chemical Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-chemical-engineering"
+    },
+    {
+      "officialName": "MEng Chemical Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-chemical-engineering"
+    },
+    {
+      "officialName": "BEng Chemical Engineering with Foundation Year",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-chemical-engineering-with-foundation-year"
+    },
+    {
+      "officialName": "BEng Civil Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-civil-engineering"
+    },
+    {
+      "officialName": "MEng Civil Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-civil-engineering"
+    },
+    {
+      "officialName": "BEng Civil Engineering with Foundation Year",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-civil-engineering-with-foundation-year"
+    },
+    {
+      "officialName": "BEng Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-engineering"
+    },
+    {
+      "officialName": "MEng Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-engineering"
+    },
+    {
+      "officialName": "BEng Engineering with Foundation Year",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-engineering-with-foundation-year"
+    },
+    {
+      "officialName": "BEng Electrical and Electronic Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-electrical-and-electronic-engineering"
+    },
+    {
+      "officialName": "MEng Electrical and Electronic Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-electrical-and-electronic-engineering"
+    },
+    {
+      "officialName": "BEng Electrical and Electronic Engineering with Foundation Year",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-electrical-and-electronic-engineering-with-foundation-year"
+    },
+    {
+      "officialName": "BEng Engineering and Entrepreneurship",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-engineering-and-entrepreneurship"
+    },
+    {
+      "officialName": "MEng Engineering and Entrepreneurship",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-engineering-and-entrepreneurship"
+    },
+    {
+      "officialName": "BEng Engineering and Management",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-engineering-and-management"
+    },
+    {
+      "officialName": "MEng Engineering and Management",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-engineering-and-management"
+    },
+    {
+      "officialName": "BEng Environmental Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-environmental-engineering"
+    },
+    {
+      "officialName": "MEng Environmental Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-environmental-engineering"
+    },
+    {
+      "officialName": "BEng Environmental Engineering with Foundation Year",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-environmental-engineering-with-foundation-year"
+    },
+    {
+      "officialName": "BEng Mechanical Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-mechanical-engineering"
+    },
+    {
+      "officialName": "MEng Mechanical Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-mechanical-engineering"
+    },
+    {
+      "officialName": "BEng Mechanical Engineering with Foundation Year",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-mechanical-engineering-with-foundation-year"
+    },
+    {
+      "officialName": "BEng Renewable Energy Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-renewable-energy-engineering"
+    },
+    {
+      "officialName": "MEng Renewable Energy Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-renewable-energy-engineering"
+    },
+    {
+      "officialName": "BEng Renewable Energy Engineering with Foundation Year",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-renewable-energy-engineering-with-foundation-year"
+    },
+    {
+      "officialName": "BEng Robotics and Artificial Intelligence",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-robotics-and-artificial-intelligence"
+    },
+    {
+      "officialName": "MEng Robotics and Artificial Intelligence",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-robotics-and-artificial-intelligence"
+    },
+    {
+      "officialName": "BEng Robotics and Artificial Intelligence with Foundation Year",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-robotics-and-artificial-intelligence-with-foundation-year"
+    },
+    {
+      "officialName": "BEng Systems Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-systems-engineering"
+    },
+    {
+      "officialName": "MEng Systems Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-systems-engineering"
+    },
+    {
+      "officialName": "BEng Systems Engineering with Foundation Year",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-systems-engineering-with-foundation-year"
+    },
+    {
+      "officialName": "BEng Energy and Environmental Engineering (at ZJUT, China)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-energy-and-environmental-engineering-zjut-china"
+    },
+    {
+      "officialName": "BA English",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english"
+    },
+    {
+      "officialName": "BA English and Creative Writing",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-and-creative-writing"
+    },
+    {
+      "officialName": "BA English and Film & Television Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-and-film-and-television-studies"
+    },
+    {
+      "officialName": "BA English and History",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-and-history"
+    },
+    {
+      "officialName": "BA English and Media & Communications",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-and-media-and-communications"
+    },
+    {
+      "officialName": "BA English and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-and-modern-languages"
+    },
+    {
+      "officialName": "BA English with Study in North America",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-with-study-in-north-america"
+    },
+    {
+      "officialName": "BA Environmental Humanities",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-environmental-humanities"
+    },
+    {
+      "officialName": "BSc Environmental Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-environmental-science"
+    },
+    {
+      "officialName": "BA Film & Television Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-film-and-television-studies"
+    },
+    {
+      "officialName": "BA Film & Television Studies and Media & Communications",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-film-and-television-studies-and-media-and-communications"
+    },
+    {
+      "officialName": "BA Film & Television Studies and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-film-and-television-studies-and-modern-languages"
+    },
+    {
+      "officialName": "BA Geography",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-geography"
+    },
+    {
+      "officialName": "BSc Geography",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-geography"
+    },
+    {
+      "officialName": "BA/BSc Geography",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-bsc-geography-cornwall"
+    },
+    {
+      "officialName": "BSc Geography with Applied GIS",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-geography-with-applied-gis"
+    },
+    {
+      "officialName": "BA Politics and Geography (Cornwall)",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-politics-and-geography-cornwall"
+    },
+    {
+      "officialName": "BSc Engineering Geology and Geotechnics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-engineering-geology-and-geotechnics"
+    },
+    {
+      "officialName": "MSci Engineering Geology and Geotechnics",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-engineering-geology-and-geotechnics"
+    },
+    {
+      "officialName": "BSc Environmental Geoscience",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-environmental-geoscience"
+    },
+    {
+      "officialName": "MSci Environmental Geoscience",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-environmental-geoscience"
+    },
+    {
+      "officialName": "BSc Geology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-geology"
+    },
+    {
+      "officialName": "MSci Geology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-geology"
+    },
+    {
+      "officialName": "BSc Resource and Exploration Geology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-resource-and-exploration-geology"
+    },
+    {
+      "officialName": "MSci Resource and Exploration Geology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-resource-and-exploration-geology"
+    },
+    {
+      "officialName": "BA History",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history"
+    },
+    {
+      "officialName": "BA History (Cornwall)",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-cornwall"
+    },
+    {
+      "officialName": "BA History and Business",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-business-cornwall"
+    },
+    {
+      "officialName": "BA History and Geography",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-geography-cornwall"
+    },
+    {
+      "officialName": "BA History and International Relations (Cornwall)",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-international-relations-cornwall"
+    },
+    {
+      "officialName": "BA History and Politics (Cornwall)",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-politics-cornwall"
+    },
+    {
+      "officialName": "BA History and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-modern-languages"
+    },
+    {
+      "officialName": "BA Philosophy and History",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-philosophy-and-history"
+    },
+    {
+      "officialName": "LLB Law",
+      "degreeType": "LLB",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/llb-law"
+    },
+    {
+      "officialName": "LLB Law with Professional Placement",
+      "degreeType": "LLB",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/llb-law-with-professional-placement"
+    },
+    {
+      "officialName": "LLB Law with European Study",
+      "degreeType": "LLB",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/llb-law-with-european-study"
+    },
+    {
+      "officialName": "LLB English Law and French Law/Master 1 (Maîtrise en Droit)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/llb-english-law-and-french-law"
+    },
+    {
+      "officialName": "LLB Law with Politics (Cornwall)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/llb-law-with-politics"
+    },
+    {
+      "officialName": "Graduate Law LLB",
+      "degreeType": "Official undergraduate-entry degree",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/llb-graduate-law"
+    },
+    {
+      "officialName": "Dual LLB / Juris Doctor (JD) with the Chinese University of Hong Kong",
+      "degreeType": "Official undergraduate-entry degree",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/dual-llb-juris-doctor-with-cuhk"
+    },
+    {
+      "officialName": "LLB Law (for Brickfields Asia College only)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/llb-law-brickfields"
+    },
+    {
+      "officialName": "BSc Politics and Law (Cornwall)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-politics-and-law"
+    },
+    {
+      "officialName": "BA Liberal Arts",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-liberal-arts"
+    },
+    {
+      "officialName": "BSc Marine Biology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-marine-biology"
+    },
+    {
+      "officialName": "MSci Marine Biology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-marine-biology"
+    },
+    {
+      "officialName": "BSc Oceanography",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-oceanography"
+    },
+    {
+      "officialName": "BSc Mathematics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-mathematics"
+    },
+    {
+      "officialName": "MMath Mathematics",
+      "degreeType": "MMath",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/mmath-mathematics"
+    },
+    {
+      "officialName": "BSc Mathematics with Foundation Year",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-mathematics-with-foundation-year"
+    },
+    {
+      "officialName": "BSc Mathematics and Data Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-mathematics-and-data-science"
+    },
+    {
+      "officialName": "MSci Mathematics and Data Science",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-mathematics-and-data-science"
+    },
+    {
+      "officialName": "BSc Mathematics with Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-mathematics-with-economics"
+    },
+    {
+      "officialName": "MSci Mathematics with Economics",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-mathematics-with-economics"
+    },
+    {
+      "officialName": "BSc Mathematics with Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-mathematics-with-finance"
+    },
+    {
+      "officialName": "MSci Mathematics with Finance",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-mathematics-with-finance"
+    },
+    {
+      "officialName": "BA Media and Communications",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-media-and-communications"
+    },
+    {
+      "officialName": "BA Media & Communications and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-media-and-communications-and-modern-languages"
+    },
+    {
+      "officialName": "BMBS Medicine",
+      "degreeType": "Official undergraduate-entry degree",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bmbs-medicine"
+    },
+    {
+      "officialName": "BSc Medical Imaging (Diagnostic Radiography)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-medical-imaging-radiography"
+    },
+    {
+      "officialName": "BEng Mining Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-mining-engineering"
+    },
+    {
+      "officialName": "MEng Mining Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/meng-mining-engineering"
+    },
+    {
+      "officialName": "BEng Mining Engineering with Foundation Year",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-mining-engineering-with-foundation-year"
+    },
+    {
+      "officialName": "BEng Mining Engineering (Part-time)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/beng-mining-engineering-part-time"
+    },
+    {
+      "officialName": "BA Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-modern-languages"
+    },
+    {
+      "officialName": "BA International Relations and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-international-relations-and-modern-languages"
+    },
+    {
+      "officialName": "BA Philosophy and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-philosophy-and-modern-languages"
+    },
+    {
+      "officialName": "BA Politics and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-politics-and-modern-languages"
+    },
+    {
+      "officialName": "BA Sociology and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-sociology-and-modern-languages"
+    },
+    {
+      "officialName": "BSc Natural Sciences",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-natural-sciences"
+    },
+    {
+      "officialName": "MSci Natural Sciences",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-natural-sciences"
+    },
+    {
+      "officialName": "BSc Natural Sciences with Foundation Year",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-natural-sciences-with-foundation-year"
+    },
+    {
+      "officialName": "BSc Neuroscience",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-neuroscience"
+    },
+    {
+      "officialName": "BSc Adult Nursing",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-adult-nursing"
+    },
+    {
+      "officialName": "MSci Nursing",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-nursing"
+    },
+    {
+      "officialName": "BA Philosophy",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-philosophy"
+    },
+    {
+      "officialName": "BA Philosophy and Politics",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-philosophy-and-politics"
+    },
+    {
+      "officialName": "BA Philosophy and Sociology",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-philosophy-and-sociology"
+    },
+    {
+      "officialName": "BA Philosophy, Religion and Ethics",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-philosophy-religion-and-ethics"
+    },
+    {
+      "officialName": "BA Politics, Philosophy and Economics",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-politics-philosophy-and-economics"
+    },
+    {
+      "officialName": "BA Religion, Culture and Society",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-religion-culture-and-society"
+    },
+    {
+      "officialName": "BSc Physics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-physics"
+    },
+    {
+      "officialName": "MPhys Physics",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/mphys-physics"
+    },
+    {
+      "officialName": "BSc Physics with Foundation Year",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-physics-with-foundation-year"
+    },
+    {
+      "officialName": "BSc Physics with Astrophysics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-physics-with-astrophysics"
+    },
+    {
+      "officialName": "MPhys Physics with Astrophysics",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/mphys-physics-with-astrophysics"
+    },
+    {
+      "officialName": "BSc Physics with Biophysics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-physics-with-biophysics"
+    },
+    {
+      "officialName": "MPhys Physics with Biophysics",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/mphys-physics-with-biophysics"
+    },
+    {
+      "officialName": "BSc Physics with Quantum Technology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-physics-with-quantum-technology"
+    },
+    {
+      "officialName": "MPhys Physics with Quantum Technology",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/mphys-physics-with-quantum-technology"
+    },
+    {
+      "officialName": "BSc Theoretical Physics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-theoretical-physics"
+    },
+    {
+      "officialName": "MPhys Theoretical Physics",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/mphys-theoretical-physics"
+    },
+    {
+      "officialName": "BA Politics",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-politics"
+    },
+    {
+      "officialName": "BA Global Politics (Cornwall)",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-global-politics-cornwall"
+    },
+    {
+      "officialName": "BA International Relations",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-international-relations"
+    },
+    {
+      "officialName": "BSc Politics and International Relations",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-politics-and-international-relations"
+    },
+    {
+      "officialName": "BA Politics and International Relations (Cornwall)",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-politics-and-international-relations-cornwall"
+    },
+    {
+      "officialName": "BA Politics and Sociology",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-politics-and-sociology"
+    },
+    {
+      "officialName": "MSci Applied Psychology (Clinical)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/msci-applied-psychology"
+    },
+    {
+      "officialName": "BSc Psychology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-psychology"
+    },
+    {
+      "officialName": "BA Sociology",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-sociology"
+    },
+    {
+      "officialName": "BSc Sociology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-sociology"
+    },
+    {
+      "officialName": "BSc Exercise and Sport Sciences",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-exercise-and-sport-sciences"
+    },
+    {
+      "officialName": "BSc Sport Business Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-sport-business-management"
+    },
+    {
+      "officialName": "BA Theology and Religion",
+      "degreeType": "BA",
+      "programUrl": "https://www.exeter.ac.uk/undergraduate-degrees/ba-theology-and-religion"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Exeter International Foundation",
+      "url": "https://www.exeter.ac.uk/study/international-study-centre/foundation",
+      "reason": "The official A-Z links this named foundation/pathway route, but it is not an independent bachelor or integrated undergraduate degree"
+    },
+    {
+      "officialName": "International Year One",
+      "url": "https://www.exeter.ac.uk/study/international-study-centre/year-one",
+      "reason": "The official A-Z links this named foundation/pathway route, but it is not an independent bachelor or integrated undergraduate degree"
+    },
+    {
+      "officialName": "BSc Accounting and Business",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-accounting-and-business",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Archaeology and Anthropology",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-archaeology-and-anthropology",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Sociology and Anthropology",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-sociology-and-anthropology",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Arabic and Politics",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-arabic-and-politics",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Modern Languages and Arabic",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-modern-languages-and-arabic",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Ancient History and Archaeology",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-ancient-history-and-archaeology",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA History and Archaeology",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-archaeology",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and Classical Studies",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-classical-studies",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and Drama",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-drama",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and English",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-english",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and Film & Television Studies",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-film-and-television-studies",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and History",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-history",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Art History & Visual Culture and Modern Languages",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-art-history-and-visual-culture-and-modern-languages",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BBL Bachelor of Business and Laws (Cornwall)",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/bbl-bachelor-of-business-and-laws-cornwall",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA International Business and Modern Languages",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-international-business-and-modern-languages",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "LLB Law with Business (Cornwall)",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/llb-law-with-business-cornwall",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BSc Politics and Business (Cornwall)",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-politics-and-business-cornwall",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Classical Studies and English",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-classical-studies-and-english",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Classical Studies and Modern Languages",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-classical-studies-and-modern-languages",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Classical Studies and Philosophy",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-classical-studies-and-philosophy",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Classical Studies and Religion",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-classical-studies-and-religion",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA History and Ancient History",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-ancient-history",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Modern Languages and Latin",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-modern-languages-and-latin",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BSc Computer Science and Mathematics",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-computer-science-and-mathematics",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "MSci Computer Science and Mathematics",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/msci-computer-science-and-mathematics",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Sociology and Criminology",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-sociology-and-criminology",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Drama and Film & Television Studies",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-drama-and-film-and-television-studies",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA English and Drama",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-and-drama",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA/BSc Global Sustainability",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-bsc-global-sustainability",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BSc Economics and Politics",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-economics-and-politics",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BEng Renewable Energy Engineering",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/beng-renewable-energy-engineering",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "MEng Renewable Energy Engineering",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/meng-renewable-energy-engineering",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BEng Renewable Energy Engineering with Foundation Year",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/beng-renewable-energy-engineering-with-foundation-year",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA English and Film & Television Studies",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-and-film-and-television-studies",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA English and History",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-and-history",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA English and Media & Communications",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-and-media-and-communications",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA English and Modern Languages",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-english-and-modern-languages",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Film & Television Studies and Media & Communications",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-film-and-television-studies-and-media-and-communications",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Film & Television Studies and Modern Languages",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-film-and-television-studies-and-modern-languages",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Politics and Geography (Cornwall)",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-politics-and-geography-cornwall",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA History and International Relations (Cornwall)",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-international-relations-cornwall",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA History and Politics (Cornwall)",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-politics-cornwall",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA History and Modern Languages",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-history-and-modern-languages",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Philosophy and History",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-philosophy-and-history",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "LLB Law with Politics (Cornwall)",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/llb-law-with-politics",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BSc Politics and Law (Cornwall)",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-politics-and-law",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Media & Communications and Modern Languages",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-media-and-communications-and-modern-languages",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA International Relations and Modern Languages",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-international-relations-and-modern-languages",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Philosophy and Modern Languages",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-philosophy-and-modern-languages",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Politics and Modern Languages",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-politics-and-modern-languages",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Sociology and Modern Languages",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-sociology-and-modern-languages",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Philosophy, Religion and Ethics",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-philosophy-religion-and-ethics",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Politics, Philosophy and Economics",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-politics-philosophy-and-economics",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    },
+    {
+      "officialName": "BA Religion, Culture and Society",
+      "url": "https://www.exeter.ac.uk/undergraduate-degrees/ba-religion-culture-and-society",
+      "reason": "The same exact course URL is repeated under another official subject accordion; merged into one canonical course identity"
+    }
+  ],
+  "unresolved": []
+}

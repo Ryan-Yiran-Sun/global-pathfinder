@@ -1,0 +1,37 @@
+{
+  "schoolId": "catalog-france-13",
+  "schoolName": "Audencia Business School",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://www.audencia.com/en/our-programs/undergraduate",
+  "expectedDomains": [
+    "audencia.com"
+  ],
+  "catalogAcademicYear": "2026 live undergraduate directory",
+  "platform": "Audencia Drupal official Undergraduate program cards",
+  "discoveredCount": 2,
+  "verifiedCount": 2,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Scoped parsing to the official Undergraduate page and its named Our Bachelor Programs section, required every displayed program card to expose a unique official name and destination URL, and retained every card. Graduate, executive and short-course menus outside this section are not part of the undergraduate denominator.",
+  "note": "The official page currently exposes exactly 2 Bachelor Programs cards; both are verified, with 0 exclusions and 0 unresolved.",
+  "sourceUrls": [
+    "https://www.audencia.com/en/our-programs/undergraduate"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor In Management",
+      "degreeType": "Three-year undergraduate bachelor",
+      "programUrl": "https://www.audencia.com/en/our-programs/bachelor-in-management/overview"
+    },
+    {
+      "officialName": "Global BBA",
+      "degreeType": "Four-year undergraduate BBA",
+      "programUrl": "https://www.audencia.com/en/our-programs/global-bba/overview"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

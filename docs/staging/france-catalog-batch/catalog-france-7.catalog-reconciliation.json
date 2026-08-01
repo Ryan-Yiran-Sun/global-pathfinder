@@ -1,0 +1,72 @@
+{
+  "schoolId": "catalog-france-7",
+  "schoolName": "Emlyon Business School",
+  "catalogUrl": "https://em-lyon.com/en/bachelor-programs",
+  "expectedDomains": [
+    "em-lyon.com"
+  ],
+  "catalogAcademicYear": "2026 live official Bachelor directory",
+  "platform": "emlyon Drupal official Bachelor Programs directory",
+  "sourceUrls": [
+    "https://em-lyon.com/en/bachelor-programs"
+  ],
+  "checkedAt": "2026-07-30",
+  "discoveredCount": 2,
+  "records": [
+    {
+      "id": "program-catalog-france-7-global-bachelor-in-business-administration-001",
+      "schoolId": "catalog-france-7",
+      "officialName": "Global Bachelor in Business Administration",
+      "degreeType": "Global BBA",
+      "subjectAreas": [
+        "global",
+        "business",
+        "administration"
+      ],
+      "programUrl": "https://em-lyon.com/en/student/bachelor/global-bba",
+      "sourceUrl": "https://em-lyon.com/en/bachelor-programs",
+      "sourceName": "Emlyon Business School official Bachelor directory",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-course-catalog",
+      "confidence": 0.99,
+      "note": "The official Bachelor Programs directory presents exactly two current award cards: Global BBA and the BSc in Data Science for Responsible Business. News, guides, exchange pages, events and career examples are excluded before discovery because they are not programme cards.",
+      "canonicalProgramKey": "https://em-lyon.com/en/student/bachelor/global-bba",
+      "catalogAcademicYear": "2026 live official Bachelor directory",
+      "catalogSourceUrl": "https://em-lyon.com/en/bachelor-programs",
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-france-7-bachelor-of-science-in-data-science-for-responsible-business-002",
+      "schoolId": "catalog-france-7",
+      "officialName": "Bachelor of Science in Data Science for Responsible Business",
+      "degreeType": "Bachelor of Science (BSc)",
+      "subjectAreas": [
+        "data",
+        "for",
+        "responsible",
+        "business"
+      ],
+      "programUrl": "https://em-lyon.com/en/student/bachelor/bsc-data-science",
+      "sourceUrl": "https://em-lyon.com/en/bachelor-programs",
+      "sourceName": "Emlyon Business School official Bachelor directory",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-course-catalog",
+      "confidence": 0.99,
+      "note": "The official Bachelor Programs directory presents exactly two current award cards: Global BBA and the BSc in Data Science for Responsible Business. News, guides, exchange pages, events and career examples are excluded before discovery because they are not programme cards.",
+      "canonicalProgramKey": "https://em-lyon.com/en/student/bachelor/bsc-data-science",
+      "catalogAcademicYear": "2026 live official Bachelor directory",
+      "catalogSourceUrl": "https://em-lyon.com/en/bachelor-programs",
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    }
+  ],
+  "exclusions": [],
+  "unresolved": [],
+  "methodology": "Read the institution's official Bachelor-specific directory or programme hub and retained each distinct current Bachelor-level award exactly once. Graduate, executive, short-course, news, event, guide, exchange and non-award route pages do not enter the discovery denominator. Reconciliation invariant: discovered = verified + excluded + unresolved.",
+  "note": "The official Bachelor Programs directory presents exactly two current award cards: Global BBA and the BSc in Data Science for Responsible Business. News, guides, exchange pages, events and career examples are excluded before discovery because they are not programme cards."
+}

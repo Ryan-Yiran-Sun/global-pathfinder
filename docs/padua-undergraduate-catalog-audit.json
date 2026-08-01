@@ -1,0 +1,1135 @@
+{
+  "schoolId": "catalog-italy-4",
+  "schoolName": "University of Padua",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://apply.unipd.it/sitemap.xml",
+  "expectedDomains": [
+    "apply.unipd.it",
+    "unipd.it"
+  ],
+  "catalogAcademicYear": "2026-2027",
+  "platform": "University of Padua official DreamApply sitemap + documented JSON v1 API",
+  "discoveredCount": 184,
+  "verifiedCount": 75,
+  "excludedCount": 109,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle.": 109
+  },
+  "methodology": "Used the programme platform’s self-documented authoritative sitemap as the denominator, loaded every exact JSON v1 programme record, accepted Online BA Bachelor and SC Single-cycle routes, and explicitly excluded every other credential/lifecycle state.",
+  "note": "184 authoritative sitemap routes = 75 verified undergraduate-entry routes + 109 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://apply.unipd.it/sitemap.xml",
+    "https://apply.unipd.it/courses/course/26",
+    "https://apply.unipd.it/courses/course/99",
+    "https://apply.unipd.it/courses/course/135",
+    "https://apply.unipd.it/courses/course/117",
+    "https://apply.unipd.it/courses/course/118",
+    "https://apply.unipd.it/courses/course/207",
+    "https://apply.unipd.it/courses/course/120",
+    "https://apply.unipd.it/courses/course/141",
+    "https://apply.unipd.it/courses/course/142",
+    "https://apply.unipd.it/courses/course/100",
+    "https://apply.unipd.it/courses/course/97",
+    "https://apply.unipd.it/courses/course/112",
+    "https://apply.unipd.it/courses/course/98",
+    "https://apply.unipd.it/courses/course/101",
+    "https://apply.unipd.it/courses/course/220",
+    "https://apply.unipd.it/courses/course/145",
+    "https://apply.unipd.it/courses/course/258",
+    "https://apply.unipd.it/courses/course/106",
+    "https://apply.unipd.it/courses/course/139",
+    "https://apply.unipd.it/courses/course/191",
+    "https://apply.unipd.it/courses/course/138",
+    "https://apply.unipd.it/courses/course/182",
+    "https://apply.unipd.it/courses/course/122",
+    "https://apply.unipd.it/courses/course/121",
+    "https://apply.unipd.it/courses/course/126",
+    "https://apply.unipd.it/courses/course/132",
+    "https://apply.unipd.it/courses/course/226",
+    "https://apply.unipd.it/courses/course/131",
+    "https://apply.unipd.it/courses/course/128",
+    "https://apply.unipd.it/courses/course/227",
+    "https://apply.unipd.it/courses/course/124",
+    "https://apply.unipd.it/courses/course/129",
+    "https://apply.unipd.it/courses/course/125",
+    "https://apply.unipd.it/courses/course/127",
+    "https://apply.unipd.it/courses/course/130",
+    "https://apply.unipd.it/courses/course/133",
+    "https://apply.unipd.it/courses/course/174",
+    "https://apply.unipd.it/courses/course/108",
+    "https://apply.unipd.it/courses/course/107",
+    "https://apply.unipd.it/courses/course/137",
+    "https://apply.unipd.it/courses/course/140",
+    "https://apply.unipd.it/courses/course/228",
+    "https://apply.unipd.it/courses/course/102",
+    "https://apply.unipd.it/courses/course/27",
+    "https://apply.unipd.it/courses/course/143",
+    "https://apply.unipd.it/courses/course/148",
+    "https://apply.unipd.it/courses/course/197",
+    "https://apply.unipd.it/courses/course/149",
+    "https://apply.unipd.it/courses/course/150",
+    "https://apply.unipd.it/courses/course/151",
+    "https://apply.unipd.it/courses/course/159",
+    "https://apply.unipd.it/courses/course/144",
+    "https://apply.unipd.it/courses/course/155",
+    "https://apply.unipd.it/courses/course/136",
+    "https://apply.unipd.it/courses/course/119",
+    "https://apply.unipd.it/courses/course/111",
+    "https://apply.unipd.it/courses/course/110",
+    "https://apply.unipd.it/courses/course/195",
+    "https://apply.unipd.it/courses/course/196",
+    "https://apply.unipd.it/courses/course/198",
+    "https://apply.unipd.it/courses/course/104",
+    "https://apply.unipd.it/courses/course/208",
+    "https://apply.unipd.it/courses/course/109",
+    "https://apply.unipd.it/courses/course/239",
+    "https://apply.unipd.it/courses/course/146",
+    "https://apply.unipd.it/courses/course/147",
+    "https://apply.unipd.it/courses/course/194",
+    "https://apply.unipd.it/courses/course/103",
+    "https://apply.unipd.it/courses/course/87",
+    "https://apply.unipd.it/courses/course/193",
+    "https://apply.unipd.it/courses/course/154",
+    "https://apply.unipd.it/courses/course/223",
+    "https://apply.unipd.it/courses/course/232",
+    "https://apply.unipd.it/courses/course/241",
+    "https://apply.unipd.it/courses/course/222",
+    "https://apply.unipd.it/courses/course/183",
+    "https://apply.unipd.it/courses/course/12",
+    "https://apply.unipd.it/courses/course/44",
+    "https://apply.unipd.it/courses/course/163",
+    "https://apply.unipd.it/courses/course/13",
+    "https://apply.unipd.it/courses/course/57",
+    "https://apply.unipd.it/courses/course/37",
+    "https://apply.unipd.it/courses/course/204",
+    "https://apply.unipd.it/courses/course/64",
+    "https://apply.unipd.it/courses/course/65",
+    "https://apply.unipd.it/courses/course/176",
+    "https://apply.unipd.it/courses/course/28",
+    "https://apply.unipd.it/courses/course/261",
+    "https://apply.unipd.it/courses/course/181",
+    "https://apply.unipd.it/courses/course/235",
+    "https://apply.unipd.it/courses/course/219",
+    "https://apply.unipd.it/courses/course/90",
+    "https://apply.unipd.it/courses/course/63",
+    "https://apply.unipd.it/courses/course/230",
+    "https://apply.unipd.it/courses/course/89",
+    "https://apply.unipd.it/courses/course/93",
+    "https://apply.unipd.it/courses/course/33",
+    "https://apply.unipd.it/courses/course/187",
+    "https://apply.unipd.it/courses/course/237",
+    "https://apply.unipd.it/courses/course/202",
+    "https://apply.unipd.it/courses/course/50",
+    "https://apply.unipd.it/courses/course/178",
+    "https://apply.unipd.it/courses/course/22",
+    "https://apply.unipd.it/courses/course/257",
+    "https://apply.unipd.it/courses/course/206",
+    "https://apply.unipd.it/courses/course/25",
+    "https://apply.unipd.it/courses/course/236",
+    "https://apply.unipd.it/courses/course/76",
+    "https://apply.unipd.it/courses/course/179",
+    "https://apply.unipd.it/courses/course/233",
+    "https://apply.unipd.it/courses/course/260",
+    "https://apply.unipd.it/courses/course/18",
+    "https://apply.unipd.it/courses/course/92",
+    "https://apply.unipd.it/courses/course/61",
+    "https://apply.unipd.it/courses/course/11",
+    "https://apply.unipd.it/courses/course/21",
+    "https://apply.unipd.it/courses/course/60",
+    "https://apply.unipd.it/courses/course/49",
+    "https://apply.unipd.it/courses/course/53",
+    "https://apply.unipd.it/courses/course/51",
+    "https://apply.unipd.it/courses/course/84",
+    "https://apply.unipd.it/courses/course/259",
+    "https://apply.unipd.it/courses/course/20",
+    "https://apply.unipd.it/courses/course/74",
+    "https://apply.unipd.it/courses/course/78",
+    "https://apply.unipd.it/courses/course/79",
+    "https://apply.unipd.it/courses/course/80",
+    "https://apply.unipd.it/courses/course/24",
+    "https://apply.unipd.it/courses/course/72",
+    "https://apply.unipd.it/courses/course/185",
+    "https://apply.unipd.it/courses/course/221",
+    "https://apply.unipd.it/courses/course/56",
+    "https://apply.unipd.it/courses/course/205",
+    "https://apply.unipd.it/courses/course/66",
+    "https://apply.unipd.it/courses/course/23",
+    "https://apply.unipd.it/courses/course/86",
+    "https://apply.unipd.it/courses/course/203",
+    "https://apply.unipd.it/courses/course/244",
+    "https://apply.unipd.it/courses/course/243",
+    "https://apply.unipd.it/courses/course/35",
+    "https://apply.unipd.it/courses/course/88",
+    "https://apply.unipd.it/courses/course/32",
+    "https://apply.unipd.it/courses/course/164",
+    "https://apply.unipd.it/courses/course/189",
+    "https://apply.unipd.it/courses/course/34",
+    "https://apply.unipd.it/courses/course/15",
+    "https://apply.unipd.it/courses/course/30",
+    "https://apply.unipd.it/courses/course/256",
+    "https://apply.unipd.it/courses/course/186",
+    "https://apply.unipd.it/courses/course/165",
+    "https://apply.unipd.it/courses/course/167",
+    "https://apply.unipd.it/courses/course/170",
+    "https://apply.unipd.it/courses/course/166",
+    "https://apply.unipd.it/courses/course/199",
+    "https://apply.unipd.it/courses/course/169",
+    "https://apply.unipd.it/courses/course/229",
+    "https://apply.unipd.it/courses/course/171",
+    "https://apply.unipd.it/courses/course/234",
+    "https://apply.unipd.it/courses/course/255",
+    "https://apply.unipd.it/courses/course/83",
+    "https://apply.unipd.it/courses/course/68",
+    "https://apply.unipd.it/courses/course/82",
+    "https://apply.unipd.it/courses/course/94",
+    "https://apply.unipd.it/courses/course/69",
+    "https://apply.unipd.it/courses/course/43",
+    "https://apply.unipd.it/courses/course/38",
+    "https://apply.unipd.it/courses/course/39",
+    "https://apply.unipd.it/courses/course/40",
+    "https://apply.unipd.it/courses/course/73",
+    "https://apply.unipd.it/courses/course/42",
+    "https://apply.unipd.it/courses/course/91",
+    "https://apply.unipd.it/courses/course/67",
+    "https://apply.unipd.it/courses/course/75",
+    "https://apply.unipd.it/courses/course/242",
+    "https://apply.unipd.it/courses/course/70",
+    "https://apply.unipd.it/courses/course/81",
+    "https://apply.unipd.it/courses/course/19",
+    "https://apply.unipd.it/courses/course/175",
+    "https://apply.unipd.it/courses/course/188",
+    "https://apply.unipd.it/courses/course/180",
+    "https://apply.unipd.it/courses/course/157",
+    "https://apply.unipd.it/courses/course/158",
+    "https://apply.unipd.it/courses/course/95",
+    "https://apply.unipd.it/courses/course/96"
+  ],
+  "records": [
+    {
+      "officialName": "Animal Care",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/26"
+    },
+    {
+      "officialName": "Archeologia",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/99"
+    },
+    {
+      "officialName": "Astronomia",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/135"
+    },
+    {
+      "officialName": "Biologia",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/117"
+    },
+    {
+      "officialName": "Biologia Molecolare",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/118"
+    },
+    {
+      "officialName": "Biology of Human and Environmental Health",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/207"
+    },
+    {
+      "officialName": "Biotecnologie",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/120"
+    },
+    {
+      "officialName": "Chimica",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/141"
+    },
+    {
+      "officialName": "Chimica Industriale",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/142"
+    },
+    {
+      "officialName": "Comunicazione",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/100"
+    },
+    {
+      "officialName": "Consulente del Lavoro",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/97"
+    },
+    {
+      "officialName": "Diritto dell'Economia",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/112"
+    },
+    {
+      "officialName": "Diritto e Tecnologia",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/98"
+    },
+    {
+      "officialName": "Discipline delle Arti, della Musica e dello Spettacolo",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/101"
+    },
+    {
+      "officialName": "Earth and Climate Dynamics",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/220"
+    },
+    {
+      "officialName": "Economia",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/145"
+    },
+    {
+      "officialName": "Economics, Governance and Decision-Making",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/258"
+    },
+    {
+      "officialName": "Filosofia",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/106"
+    },
+    {
+      "officialName": "Fisica",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/139"
+    },
+    {
+      "officialName": "Giurista del Terzo Settore",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/191"
+    },
+    {
+      "officialName": "Informatica",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/138"
+    },
+    {
+      "officialName": "Information Engineering",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/182"
+    },
+    {
+      "officialName": "Ingegneria Aerospaziale",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/122"
+    },
+    {
+      "officialName": "Ingegneria Biomedica",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/121"
+    },
+    {
+      "officialName": "Ingegneria Chimica e dei Materiali",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/126"
+    },
+    {
+      "officialName": "Ingegneria Civile",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/132"
+    },
+    {
+      "officialName": "Ingegneria dell'Automazione e dei Sistemi",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/226"
+    },
+    {
+      "officialName": "Ingegneria dell'Energia",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/131"
+    },
+    {
+      "officialName": "Ingegneria dell'Innovazione del prodotto",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/128"
+    },
+    {
+      "officialName": "Ingegneria delle Telecomunicazioni, Internet e Multimedia",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/227"
+    },
+    {
+      "officialName": "Ingegneria Elettronica",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/124"
+    },
+    {
+      "officialName": "Ingegneria Gestionale",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/129"
+    },
+    {
+      "officialName": "Ingegneria Informatica",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/125"
+    },
+    {
+      "officialName": "Ingegneria Meccanica",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/127"
+    },
+    {
+      "officialName": "Ingegneria Meccatronica",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/130"
+    },
+    {
+      "officialName": "Ingegneria per l'Ambiente e il Territorio",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/133"
+    },
+    {
+      "officialName": "Italian Medieval and Renaissance Studies",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/174"
+    },
+    {
+      "officialName": "Lettere",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/108"
+    },
+    {
+      "officialName": "Lingue, letterature e mediazione culturale",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/107"
+    },
+    {
+      "officialName": "Matematica",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/137"
+    },
+    {
+      "officialName": "Ottica e Optometria",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/140"
+    },
+    {
+      "officialName": "Pianificazione e Gestione del Territorio e del Verde",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/228"
+    },
+    {
+      "officialName": "Progettazione e Gestione del Turismo culturale",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/102"
+    },
+    {
+      "officialName": "Psychological Science",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/27"
+    },
+    {
+      "officialName": "Scienza dei Materiali",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/143"
+    },
+    {
+      "officialName": "Scienze e Cultura della Gastronomia",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/148"
+    },
+    {
+      "officialName": "Scienze e Tecniche Psicologiche",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/197"
+    },
+    {
+      "officialName": "Scienze e Tecnologie Agrarie",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/149"
+    },
+    {
+      "officialName": "Scienze e Tecnologie Alimentari",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/150"
+    },
+    {
+      "officialName": "Scienze e Tecnologie Animali",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/151"
+    },
+    {
+      "officialName": "Scienze e Tecnologie Erboristiche",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/159"
+    },
+    {
+      "officialName": "Scienze e Tecnologie per l'Ambiente",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/144"
+    },
+    {
+      "officialName": "Scienze e Tecnologie Viticole ed Enologiche",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/155"
+    },
+    {
+      "officialName": "Scienze Geologiche",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/136"
+    },
+    {
+      "officialName": "Scienze Naturali e Ambientali",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/119"
+    },
+    {
+      "officialName": "Scienze Politiche",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/111"
+    },
+    {
+      "officialName": "Scienze politiche, relazioni internazionali e diritti umani",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/110"
+    },
+    {
+      "officialName": "Scienze Psicologiche Cognitive e Psicobiologiche",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/195"
+    },
+    {
+      "officialName": "Scienze Psicologiche dello Sviluppo, della Personalità e delle Relazioni Interpersonali",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/196"
+    },
+    {
+      "officialName": "Scienze Psicologiche, Sociali e del Lavoro",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/198"
+    },
+    {
+      "officialName": "Scienze Sociologiche",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/104"
+    },
+    {
+      "officialName": "Scienze Tecnico Assistenziali Veterinarie",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/208"
+    },
+    {
+      "officialName": "Servizio Sociale",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/109"
+    },
+    {
+      "officialName": "Sicurezza alimentare",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/239"
+    },
+    {
+      "officialName": "Statistica per l'Economia e l'impresa",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/146"
+    },
+    {
+      "officialName": "Statistica per le Tecnologie e le Scienze",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/147"
+    },
+    {
+      "officialName": "Storia",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/194"
+    },
+    {
+      "officialName": "Storia e tutela dei Beni artistici e musicali",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/103"
+    },
+    {
+      "officialName": "Techniques and Methods in Psychological Science",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/87"
+    },
+    {
+      "officialName": "Tecnologie Digitali per l'Edilizia e il Territorio",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/193"
+    },
+    {
+      "officialName": "Tecnologie Forestali e Ambientali",
+      "degreeType": "Bachelor's degree / Laurea",
+      "programUrl": "https://apply.unipd.it/courses/course/154"
+    },
+    {
+      "officialName": "Chimica e Tecnologia Farmaceutiche",
+      "degreeType": "Single-cycle degree (single-cycle)",
+      "programUrl": "https://apply.unipd.it/courses/course/157"
+    },
+    {
+      "officialName": "Farmacia",
+      "degreeType": "Single-cycle degree (single-cycle)",
+      "programUrl": "https://apply.unipd.it/courses/course/158"
+    },
+    {
+      "officialName": "Giurisprudenza (sede di Padova)",
+      "degreeType": "Single-cycle degree (single-cycle)",
+      "programUrl": "https://apply.unipd.it/courses/course/95"
+    },
+    {
+      "officialName": "Giurisprudenza (sede di Treviso)",
+      "degreeType": "Single-cycle degree (single-cycle)",
+      "programUrl": "https://apply.unipd.it/courses/course/96"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Accounting, Finance & Business Consulting",
+      "url": "https://apply.unipd.it/courses/course/223",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Aerospace Engineering",
+      "url": "https://apply.unipd.it/courses/course/232",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Applied Child and Adolescent Psychology",
+      "url": "https://apply.unipd.it/courses/course/241",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Applied Economics",
+      "url": "https://apply.unipd.it/courses/course/222",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Applied Sciences to Cultural Heritage, Materials and Sites",
+      "url": "https://apply.unipd.it/courses/course/183",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Astrophysics and Cosmology",
+      "url": "https://apply.unipd.it/courses/course/12",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Bioingegneria",
+      "url": "https://apply.unipd.it/courses/course/44",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Biologia Sanitaria",
+      "url": "https://apply.unipd.it/courses/course/163",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Biotechnologies for Food Science",
+      "url": "https://apply.unipd.it/courses/course/13",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Biotecnologie Industriali",
+      "url": "https://apply.unipd.it/courses/course/57",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Biotecnologie per l'Alimentazione",
+      "url": "https://apply.unipd.it/courses/course/37",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Chemical and Process Engineering",
+      "url": "https://apply.unipd.it/courses/course/204",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Chimica",
+      "url": "https://apply.unipd.it/courses/course/64",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Chimica Industriale",
+      "url": "https://apply.unipd.it/courses/course/65",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Clinical, Social and Intercultural Psychology",
+      "url": "https://apply.unipd.it/courses/course/176",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Cognitive Neuroscience and Clinical Neuropsychology",
+      "url": "https://apply.unipd.it/courses/course/28",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Cognitive Science for Human-Centric Technologies (CogTech)",
+      "url": "https://apply.unipd.it/courses/course/261",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Communication Strategies",
+      "url": "https://apply.unipd.it/courses/course/181",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Complex and Data Driven Chemistry",
+      "url": "https://apply.unipd.it/courses/course/235",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Computational Finance",
+      "url": "https://apply.unipd.it/courses/course/219",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Computer Engineering",
+      "url": "https://apply.unipd.it/courses/course/90",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://apply.unipd.it/courses/course/63",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Consulenza e Direzione Aziendale",
+      "url": "https://apply.unipd.it/courses/course/230",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Control Systems Engineering",
+      "url": "https://apply.unipd.it/courses/course/89",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Cybersecurity",
+      "url": "https://apply.unipd.it/courses/course/93",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Data Science",
+      "url": "https://apply.unipd.it/courses/course/33",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Earth Dynamics",
+      "url": "https://apply.unipd.it/courses/course/187",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "url": "https://apply.unipd.it/courses/course/237",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Electronic Engineering",
+      "url": "https://apply.unipd.it/courses/course/202",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Energy Engineering",
+      "url": "https://apply.unipd.it/courses/course/50",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "English Studies",
+      "url": "https://apply.unipd.it/courses/course/178",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "url": "https://apply.unipd.it/courses/course/22",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Environmental Sciences for the Ecological Transition",
+      "url": "https://apply.unipd.it/courses/course/257",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Environmental Sustainability and Education",
+      "url": "https://apply.unipd.it/courses/course/206",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "European and Global Studies",
+      "url": "https://apply.unipd.it/courses/course/25",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Evolutionary Biology",
+      "url": "https://apply.unipd.it/courses/course/236",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Filologia Moderna  ",
+      "url": "https://apply.unipd.it/courses/course/76",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Food and Health",
+      "url": "https://apply.unipd.it/courses/course/179",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Food Industry Engineering",
+      "url": "https://apply.unipd.it/courses/course/233",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Food, Nutrition and Health",
+      "url": "https://apply.unipd.it/courses/course/260",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Forest Sciences",
+      "url": "https://apply.unipd.it/courses/course/18",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Geophysics for Earth and Climate Processes, Risks and Resources",
+      "url": "https://apply.unipd.it/courses/course/92",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Geoscienze per l'Ambiente, la Terra e i Pianeti",
+      "url": "https://apply.unipd.it/courses/course/61",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Human Rights and Multi-level Governance",
+      "url": "https://apply.unipd.it/courses/course/11",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "ICT for Internet and Multimedia",
+      "url": "https://apply.unipd.it/courses/course/21",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Ingegneria Civile",
+      "url": "https://apply.unipd.it/courses/course/60",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Ingegneria della Sicurezza Civile e Industriale",
+      "url": "https://apply.unipd.it/courses/course/49",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Ingegneria Gestionale",
+      "url": "https://apply.unipd.it/courses/course/53",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Ingegneria Meccanica",
+      "url": "https://apply.unipd.it/courses/course/51",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Innovazione e Servizio Sociale",
+      "url": "https://apply.unipd.it/courses/course/84",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Intelligent Civil Infrastructures Engineering",
+      "url": "https://apply.unipd.it/courses/course/259",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Italian Food and Wine",
+      "url": "https://apply.unipd.it/courses/course/20",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Lettere Classiche e Storia Antica  ",
+      "url": "https://apply.unipd.it/courses/course/74",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Lingue e Letterature Europee e Americane  ",
+      "url": "https://apply.unipd.it/courses/course/78",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Lingue Moderne per la Comunicazione e la Cooperazione Internazionale  ",
+      "url": "https://apply.unipd.it/courses/course/79",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Linguistica",
+      "url": "https://apply.unipd.it/courses/course/80",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Local Development",
+      "url": "https://apply.unipd.it/courses/course/24",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Management dei Servizi Educativi e Formazione Continua  ",
+      "url": "https://apply.unipd.it/courses/course/72",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Management Engineering",
+      "url": "https://apply.unipd.it/courses/course/185",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Management for Sustainable Firms",
+      "url": "https://apply.unipd.it/courses/course/221",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Marine Biology",
+      "url": "https://apply.unipd.it/courses/course/56",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Materials Engineering",
+      "url": "https://apply.unipd.it/courses/course/205",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Materials Science",
+      "url": "https://apply.unipd.it/courses/course/66",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Mathematical Engineering - Study track 'Financial Engineering'",
+      "url": "https://apply.unipd.it/courses/course/23",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Mathematical Engineering - Study track 'Mathematical Modelling for Engineering and Science'",
+      "url": "https://apply.unipd.it/courses/course/86",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://apply.unipd.it/courses/course/203",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Mechanical Engineering for Product Innovation",
+      "url": "https://apply.unipd.it/courses/course/244",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Mechatronics Engineering",
+      "url": "https://apply.unipd.it/courses/course/243",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Medical Biotechnologies",
+      "url": "https://apply.unipd.it/courses/course/35",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Mobility Studies",
+      "url": "https://apply.unipd.it/courses/course/88",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Molecular Biology",
+      "url": "https://apply.unipd.it/courses/course/32",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Neuroscienze e Riabilitazione Neuropsicologica",
+      "url": "https://apply.unipd.it/courses/course/164",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Pedagogia",
+      "url": "https://apply.unipd.it/courses/course/189",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Pharmaceutical Biotechnologies",
+      "url": "https://apply.unipd.it/courses/course/34",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://apply.unipd.it/courses/course/15",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Physics of Data",
+      "url": "https://apply.unipd.it/courses/course/30",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Planetary Geosciences",
+      "url": "https://apply.unipd.it/courses/course/256",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Pluralismo Culturale, Mutamento Sociale e Migrazioni",
+      "url": "https://apply.unipd.it/courses/course/186",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Psicologia Clinica",
+      "url": "https://apply.unipd.it/courses/course/165",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Psicologia Clinica dello Sviluppo",
+      "url": "https://apply.unipd.it/courses/course/167",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Psicologia Clinico-Dinamica",
+      "url": "https://apply.unipd.it/courses/course/170",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Psicologia Cognitiva Applicata",
+      "url": "https://apply.unipd.it/courses/course/166",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Psicologia dello Sviluppo e dell'Educazione",
+      "url": "https://apply.unipd.it/courses/course/199",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Psicologia di Comunità, della Promozione del Benessere e del Cambiamento Sociale",
+      "url": "https://apply.unipd.it/courses/course/169",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Psicologia Forense e Criminologia Clinica",
+      "url": "https://apply.unipd.it/courses/course/229",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Psicologia Sociale, del Lavoro e della Comunicazione",
+      "url": "https://apply.unipd.it/courses/course/171",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Quantitative and Computational Biosciences",
+      "url": "https://apply.unipd.it/courses/course/234",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Quantum Science and Engineering",
+      "url": "https://apply.unipd.it/courses/course/255",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Relazioni Internazionali e Diplomazia",
+      "url": "https://apply.unipd.it/courses/course/83",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze Archeologiche  ",
+      "url": "https://apply.unipd.it/courses/course/68",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze del Governo e Politiche Pubbliche",
+      "url": "https://apply.unipd.it/courses/course/82",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze delle Religioni",
+      "url": "https://apply.unipd.it/courses/course/94",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze dello Spettacolo e Produzione Multimediale",
+      "url": "https://apply.unipd.it/courses/course/69",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze e Tecniche dell'Attività Motoria Preventiva e Adattata",
+      "url": "https://apply.unipd.it/courses/course/43",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze e Tecnologie Agrarie",
+      "url": "https://apply.unipd.it/courses/course/38",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze e Tecnologie Alimentari",
+      "url": "https://apply.unipd.it/courses/course/39",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze e Tecnologie Animali",
+      "url": "https://apply.unipd.it/courses/course/40",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze Filosofiche  ",
+      "url": "https://apply.unipd.it/courses/course/73",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze Forestali e Ambientali",
+      "url": "https://apply.unipd.it/courses/course/42",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze per il Paesaggio",
+      "url": "https://apply.unipd.it/courses/course/91",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze Statistiche",
+      "url": "https://apply.unipd.it/courses/course/67",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Scienze Storiche  ",
+      "url": "https://apply.unipd.it/courses/course/75",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Social Sciences and Digital Data",
+      "url": "https://apply.unipd.it/courses/course/242",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Storia dell'Arte  ",
+      "url": "https://apply.unipd.it/courses/course/70",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Strategie di Comunicazione  ",
+      "url": "https://apply.unipd.it/courses/course/81",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Sustainable Agriculture",
+      "url": "https://apply.unipd.it/courses/course/19",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Sustainable Chemistry and Technologies for Circular Economy",
+      "url": "https://apply.unipd.it/courses/course/175",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Turismo, Cultura, Sostenibilità",
+      "url": "https://apply.unipd.it/courses/course/188",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    },
+    {
+      "officialName": "Water and Geological Risk Engineering",
+      "url": "https://apply.unipd.it/courses/course/180",
+      "reason": "Official credential type Master's degree (Ma) is not Bachelor or Single-cycle."
+    }
+  ],
+  "unresolved": []
+}

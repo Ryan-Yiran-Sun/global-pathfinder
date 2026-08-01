@@ -1,0 +1,2581 @@
+{
+  "schoolId": "catalog-netherlands-13",
+  "schoolName": "HAN University of Applied Sciences",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.han.nl/opleidingen/coursefinder.xml",
+  "expectedDomains": [
+    "han.nl"
+  ],
+  "catalogAcademicYear": "Live official Finder checked 2026-07-30",
+  "platform": "HAN same-domain Finder JSON POST API",
+  "discoveredCount": 487,
+  "verifiedCount": 110,
+  "excludedCount": 377,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official structured level is Cursus, not Hbo bachelor.": 177,
+    "Official structured level is Hbo-programma, not Hbo bachelor.": 20,
+    "Official structured level is Associate degree, not Hbo bachelor.": 35,
+    "Official structured level is Post-hbo, not Hbo bachelor.": 83,
+    "Official structured level is Module, not Hbo bachelor.": 27,
+    "Official structured level is Master, not Hbo bachelor.": 35
+  },
+  "methodology": "Used the same official JSON POST endpoint and request body as HAN’s course Finder. Reconciled every returned route through the structured diploma-level metadata; retained all Hbo routes and explicitly excluded every Associate degree, Master, Post-hbo, Hbo-programma, Module and Cursus route. Distinct full-time, part-time and dual official URLs remain distinct applicant identities.",
+  "note": "487 official routes = 110 exact Hbo bachelor routes + 377 explicit non-bachelor exclusions + 0 unresolved. The structured level counts, rather than the endpoint’s inconsistent numResults display field, form the audited denominator.",
+  "sourceUrls": [
+    "https://www.han.nl/opleidingen/coursefinder.xml",
+    "https://www.han.nl/lib/v3/components/finder/data.xml?type=course&finder=course",
+    "https://www.han.nl/opleidingen/hbo/leraar-lichamelijke-opvoeding/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-lichamelijke-opvoeding/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/academische-pabo/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/accountancy/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/accountancy/duaal/",
+    "https://www.han.nl/opleidingen/hbo/automotive/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/automotive-engelstalig/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/automotive/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/management-in-de-zorg/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/bedrijfskunde/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/bedrijfskunde/duaal/",
+    "https://www.han.nl/opleidingen/hbo/vaktherapie-beeldende-therapie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/bio-informatica/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/bouwkunde/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/commerciele-economie-innovation/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/commerciele-economie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/commerciele-economie/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/commerciele-economie/duaal/",
+    "https://www.han.nl/opleidingen/hbo/communication-multimedia-design/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/communication-multimedia-design/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/communication/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-engels/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/technische-bedrijfskunde/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-biologie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-duits/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-frans/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-natuurkunde/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-economie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-scheikunde/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/vaktherapie-dramatherapie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-wiskunde/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/electrical-and-electronic-engineering/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/elektrotechniek/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/elektrotechniek/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/embedded-systems-engineering/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/embedded-systems-engineering-engelstalig/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/embedded-systems-engineering/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/facility-management/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/finance-control/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/finance-tax-advice/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/food-business/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/fysiotherapie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/bouwkunde/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/civiele-techniek/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/life-sciences/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/civiele-techniek/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/accountancy/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/bedrijfskunde/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/communicatie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/mondzorgkunde/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/pedagogiek/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/pedagogiek/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/technische-bedrijfskunde/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/vaktherapie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/verpleegkunde/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/verpleegkunde/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/finance-control/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-frans/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/hbo-rechten/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/hbo-rechten/duaal/",
+    "https://www.han.nl/opleidingen/hbo/leraar-geschiedenis/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/human-resource-management/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/international-social-work-engelstalig/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/chemie/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/chemistry/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/biologie-medisch-laboratorium/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/ict/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/ict/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/industrieel-product-ontwerpen/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/international-business-engelstalig/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/hbo-rechten/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/kopopleiding-verkorte-lerarenopleiding/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-basisonderwijs/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-duits/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-nederlands/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-scheikunde/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-wiskunde/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-aardrijkskunde/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/lerarenopleiding-gezondheidszorg-welzijn/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-economie/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-natuurkunde/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-nederlands/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/logistics-management/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/logistics-management/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/logistics-management/duaal/",
+    "https://www.han.nl/opleidingen/hbo/management-in-de-zorg/duaal/",
+    "https://www.han.nl/opleidingen/hbo/mechanical-engineering/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/medische-hulpverlening/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/vaktherapie-muziektherapie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/ondernemerschap-retail-management/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/learning-development-organisations/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/ergotherapie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/logopedie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/chemie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-basisonderwijs/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/anesthesiemedewerker/duaal/",
+    "https://www.han.nl/opleidingen/hbo/operatieassistent/duaal/",
+    "https://www.han.nl/opleidingen/hbo/learning-development-organisations/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/pabo-alo/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/leraar-engels/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/vaktherapie-psychomotorische-therapie/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/vaktherapie-psychomotorische-therapie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/social-work/duaal/",
+    "https://www.han.nl/opleidingen/hbo/social-work/deeltijd/",
+    "https://www.han.nl/opleidingen/hbo/social-work/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/sportkunde/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/toegepaste-psychologie/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/voeding-dietetiek/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/werktuigbouwkunde/voltijd/",
+    "https://www.han.nl/opleidingen/hbo/werktuigbouwkunde/deeltijd/"
+  ],
+  "records": [
+    {
+      "officialName": "Leraar Lichamelijke Opvoeding (ALO)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-lichamelijke-opvoeding/deeltijd/"
+    },
+    {
+      "officialName": "Leraar Lichamelijke Opvoeding (ALO)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-lichamelijke-opvoeding/voltijd/"
+    },
+    {
+      "officialName": "Academische Lerarenopleiding Primair Onderwijs (ALPO)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/academische-pabo/voltijd/"
+    },
+    {
+      "officialName": "Accountancy",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/accountancy/voltijd/"
+    },
+    {
+      "officialName": "Accountancy",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/accountancy/duaal/"
+    },
+    {
+      "officialName": "Automotive",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/automotive/voltijd/"
+    },
+    {
+      "officialName": "Automotive (studietaal Engels)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/automotive-engelstalig/voltijd/"
+    },
+    {
+      "officialName": "Automotive",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/automotive/deeltijd/"
+    },
+    {
+      "officialName": "Management in de Zorg",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/management-in-de-zorg/deeltijd/"
+    },
+    {
+      "officialName": "Bedrijfskunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/bedrijfskunde/deeltijd/"
+    },
+    {
+      "officialName": "Bedrijfskunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/bedrijfskunde/duaal/"
+    },
+    {
+      "officialName": "Vaktherapie - Beeldende therapie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/vaktherapie-beeldende-therapie/voltijd/"
+    },
+    {
+      "officialName": "Bio-informatica",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/bio-informatica/voltijd/"
+    },
+    {
+      "officialName": "Bouwkunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/bouwkunde/voltijd/"
+    },
+    {
+      "officialName": "Commerciële Economie - Innovation",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/commerciele-economie-innovation/voltijd/"
+    },
+    {
+      "officialName": "Commerciële Economie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/commerciele-economie/voltijd/"
+    },
+    {
+      "officialName": "Commerciële Economie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/commerciele-economie/deeltijd/"
+    },
+    {
+      "officialName": "Commerciële Economie duaal",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/commerciele-economie/duaal/"
+    },
+    {
+      "officialName": "Communication & Multimedia Design",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/communication-multimedia-design/deeltijd/"
+    },
+    {
+      "officialName": "Communication & Multimedia Design",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/communication-multimedia-design/voltijd/"
+    },
+    {
+      "officialName": "Communication (studietaal Engels)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/communication/voltijd/"
+    },
+    {
+      "officialName": "Leraar Engels",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-engels/deeltijd/"
+    },
+    {
+      "officialName": "Technische Bedrijfskunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/technische-bedrijfskunde/deeltijd/"
+    },
+    {
+      "officialName": "Leraar Biologie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-biologie/voltijd/"
+    },
+    {
+      "officialName": "Leraar Duits",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-duits/voltijd/"
+    },
+    {
+      "officialName": "Leraar Frans",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-frans/deeltijd/"
+    },
+    {
+      "officialName": "Leraar Natuurkunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-natuurkunde/voltijd/"
+    },
+    {
+      "officialName": "Leraar Economie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-economie/voltijd/"
+    },
+    {
+      "officialName": "Leraar Scheikunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-scheikunde/voltijd/"
+    },
+    {
+      "officialName": "Vaktherapie - Dramatherapie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/vaktherapie-dramatherapie/voltijd/"
+    },
+    {
+      "officialName": "Leraar Wiskunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-wiskunde/voltijd/"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering (studietaal Engels)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/electrical-and-electronic-engineering/voltijd/"
+    },
+    {
+      "officialName": "Elektrotechniek",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/elektrotechniek/voltijd/"
+    },
+    {
+      "officialName": "Elektrotechniek",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/elektrotechniek/deeltijd/"
+    },
+    {
+      "officialName": "Embedded Systems Engineering",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/embedded-systems-engineering/voltijd/"
+    },
+    {
+      "officialName": "Embedded Systems Engineering (studietaal Engels)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/embedded-systems-engineering-engelstalig/voltijd/"
+    },
+    {
+      "officialName": "Embedded Systems Engineering",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/embedded-systems-engineering/deeltijd/"
+    },
+    {
+      "officialName": "Facility Management",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/facility-management/voltijd/"
+    },
+    {
+      "officialName": "Finance & Control (Bedrijfseconomie)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/finance-control/voltijd/"
+    },
+    {
+      "officialName": "Finance, Tax and Advice",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/finance-tax-advice/voltijd/"
+    },
+    {
+      "officialName": "Food & Business",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/food-business/voltijd/"
+    },
+    {
+      "officialName": "Fysiotherapie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/fysiotherapie/voltijd/"
+    },
+    {
+      "officialName": "Bouwkunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/bouwkunde/deeltijd/"
+    },
+    {
+      "officialName": "Civiele Techniek",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/civiele-techniek/deeltijd/"
+    },
+    {
+      "officialName": "Life Sciences (studietaal Engels)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/life-sciences/voltijd/"
+    },
+    {
+      "officialName": "Civiele Techniek",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/civiele-techniek/voltijd/"
+    },
+    {
+      "officialName": "Accountancy",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/accountancy/deeltijd/"
+    },
+    {
+      "officialName": "Bedrijfskunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/bedrijfskunde/voltijd/"
+    },
+    {
+      "officialName": "Communicatie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/communicatie/voltijd/"
+    },
+    {
+      "officialName": "Mondzorgkunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/mondzorgkunde/voltijd/"
+    },
+    {
+      "officialName": "Pedagogiek",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/pedagogiek/deeltijd/"
+    },
+    {
+      "officialName": "Pedagogiek",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/pedagogiek/voltijd/"
+    },
+    {
+      "officialName": "Technische Bedrijfskunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/technische-bedrijfskunde/voltijd/"
+    },
+    {
+      "officialName": "Vaktherapie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/vaktherapie/voltijd/"
+    },
+    {
+      "officialName": "Verpleegkunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/verpleegkunde/deeltijd/"
+    },
+    {
+      "officialName": "Verpleegkunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/verpleegkunde/voltijd/"
+    },
+    {
+      "officialName": "Finance & Control (Bedrijfseconomie)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/finance-control/deeltijd/"
+    },
+    {
+      "officialName": "Leraar Frans",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-frans/voltijd/"
+    },
+    {
+      "officialName": "HBO-Rechten",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/hbo-rechten/deeltijd/"
+    },
+    {
+      "officialName": "HBO-Rechten",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/hbo-rechten/duaal/"
+    },
+    {
+      "officialName": "Leraar Geschiedenis",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-geschiedenis/voltijd/"
+    },
+    {
+      "officialName": "Human Resource Management",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/human-resource-management/voltijd/"
+    },
+    {
+      "officialName": "International Social Work (studietaal Engels)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/international-social-work-engelstalig/voltijd/"
+    },
+    {
+      "officialName": "Chemie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/chemie/deeltijd/"
+    },
+    {
+      "officialName": "Chemistry (studietaal Engels)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/chemistry/voltijd/"
+    },
+    {
+      "officialName": "Biologie en Medisch Laboratoriumonderzoek",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/biologie-medisch-laboratorium/voltijd/"
+    },
+    {
+      "officialName": "ICT",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/ict/deeltijd/"
+    },
+    {
+      "officialName": "ICT",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/ict/voltijd/"
+    },
+    {
+      "officialName": "Industrieel Product Ontwerpen",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/industrieel-product-ontwerpen/voltijd/"
+    },
+    {
+      "officialName": "International Business (studietaal Engels)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/international-business-engelstalig/voltijd/"
+    },
+    {
+      "officialName": "HBO-Rechten",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/hbo-rechten/voltijd/"
+    },
+    {
+      "officialName": "Kopopleiding (verkorte lerarenopleiding)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/kopopleiding-verkorte-lerarenopleiding/deeltijd/"
+    },
+    {
+      "officialName": "Leraar Basisonderwijs (Pabo)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-basisonderwijs/voltijd/"
+    },
+    {
+      "officialName": "Leraar Duits",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-duits/deeltijd/"
+    },
+    {
+      "officialName": "Leraar Nederlands",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-nederlands/voltijd/"
+    },
+    {
+      "officialName": "Leraar Scheikunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-scheikunde/deeltijd/"
+    },
+    {
+      "officialName": "Leraar Wiskunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-wiskunde/deeltijd/"
+    },
+    {
+      "officialName": "Leraar Aardrijkskunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-aardrijkskunde/voltijd/"
+    },
+    {
+      "officialName": "Leraar Gezondheidszorg en Welzijn",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/lerarenopleiding-gezondheidszorg-welzijn/deeltijd/"
+    },
+    {
+      "officialName": "Leraar Economie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-economie/deeltijd/"
+    },
+    {
+      "officialName": "Leraar Natuurkunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-natuurkunde/deeltijd/"
+    },
+    {
+      "officialName": "Leraar Nederlands",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-nederlands/deeltijd/"
+    },
+    {
+      "officialName": "Logistics Management",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/logistics-management/voltijd/"
+    },
+    {
+      "officialName": "Logistics Management",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/logistics-management/deeltijd/"
+    },
+    {
+      "officialName": "Logistics Management",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/logistics-management/duaal/"
+    },
+    {
+      "officialName": "Management in de Zorg",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/management-in-de-zorg/duaal/"
+    },
+    {
+      "officialName": "Mechanical Engineering (Studietaal Engels)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/mechanical-engineering/voltijd/"
+    },
+    {
+      "officialName": "Medische Hulpverlening",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/medische-hulpverlening/voltijd/"
+    },
+    {
+      "officialName": "Vaktherapie - Muziektherapie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/vaktherapie-muziektherapie/voltijd/"
+    },
+    {
+      "officialName": "Ondernemerschap & Retail Management",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/ondernemerschap-retail-management/voltijd/"
+    },
+    {
+      "officialName": "Learning & Development in Organisations (Opleidingskunde)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/learning-development-organisations/deeltijd/"
+    },
+    {
+      "officialName": "Ergotherapie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/ergotherapie/voltijd/"
+    },
+    {
+      "officialName": "Logopedie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/logopedie/voltijd/"
+    },
+    {
+      "officialName": "Chemie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/chemie/voltijd/"
+    },
+    {
+      "officialName": "Leraar Basisonderwijs (Pabo)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-basisonderwijs/deeltijd/"
+    },
+    {
+      "officialName": "Anesthesiemedewerker",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/anesthesiemedewerker/duaal/"
+    },
+    {
+      "officialName": "Operatieassistent",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/operatieassistent/duaal/"
+    },
+    {
+      "officialName": "Learning & Development in Organisations (Opleidingskunde)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/learning-development-organisations/voltijd/"
+    },
+    {
+      "officialName": "Pabo-ALO (dubbele bachelor)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/pabo-alo/voltijd/"
+    },
+    {
+      "officialName": "Leraar Engels",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/leraar-engels/voltijd/"
+    },
+    {
+      "officialName": "Vaktherapie - Psychomotorische Therapie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/vaktherapie-psychomotorische-therapie/deeltijd/"
+    },
+    {
+      "officialName": "Vaktherapie - Psychomotorische therapie (PMT)",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/vaktherapie-psychomotorische-therapie/voltijd/"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/social-work/duaal/"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/social-work/deeltijd/"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/social-work/voltijd/"
+    },
+    {
+      "officialName": "Sportkunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/sportkunde/voltijd/"
+    },
+    {
+      "officialName": "Toegepaste Psychologie",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/toegepaste-psychologie/voltijd/"
+    },
+    {
+      "officialName": "Voeding en Diëtetiek",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/voeding-dietetiek/voltijd/"
+    },
+    {
+      "officialName": "Werktuigbouwkunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/werktuigbouwkunde/voltijd/"
+    },
+    {
+      "officialName": "Werktuigbouwkunde",
+      "degreeType": "Hbo bachelor",
+      "programUrl": "https://www.han.nl/opleidingen/hbo/werktuigbouwkunde/deeltijd/"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "3D Solidworks",
+      "url": "https://www.han.nl/opleidingen/cursus/3d-solidworks/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "AI en Recht - Toepassingen in de Praktijk",
+      "url": "https://www.han.nl/opleidingen/cursus/ai-en-recht-toepassingen-in-de-praktijk/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "AI voor Docenten in het Onderwijs (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/ai-voor-docenten-in-het-onderwijs-basis/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "AI voor Docenten in het Onderwijs (verdieping)",
+      "url": "https://www.han.nl/opleidingen/cursus/ai-voor-docenten-in-het-onderwijs-verdieping/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Engels: Academic Writing",
+      "url": "https://www.han.nl/opleidingen/cursus/engels-academic-writing/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Accountmanagement & Sales",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/accountmanagement-en-sales/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bedrijfskunde",
+      "url": "https://www.han.nl/opleidingen/associate-degree/bedrijfskunde/duaal/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bedrijfskunde",
+      "url": "https://www.han.nl/opleidingen/associate-degree/bedrijfskunde/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Civiele Techniek Projectvoorbereiding en -realisatie",
+      "url": "https://www.han.nl/opleidingen/associate-degree/projectvoorbereiding-en-realisatie/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Commerciële Economie",
+      "url": "https://www.han.nl/opleidingen/associate-degree/commerciele-economie/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Commerciële Economie",
+      "url": "https://www.han.nl/opleidingen/associate-degree/commerciele-economie/duaal/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Juridisch medewerker",
+      "url": "https://www.han.nl/opleidingen/associate-degree/juridisch-medewerker/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Juridisch medewerker",
+      "url": "https://www.han.nl/opleidingen/associate-degree/juridisch-medewerker/duaal/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Logistiek",
+      "url": "https://www.han.nl/opleidingen/associate-degree/logistiek/duaal/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Management in de Zorg",
+      "url": "https://www.han.nl/opleidingen/associate-degree/management-in-de-zorg/duaal/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sociaal Financiële Dienstverlening",
+      "url": "https://www.han.nl/opleidingen/associate-degree/sociaal-financieel-dienstverlening/duaal/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Adviseur Duurzame Inzetbaarheid",
+      "url": "https://www.han.nl/opleidingen/post-hbo/adviseur-duurzame-inzetbaarheid/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Adviseur Jeugdopleiding Sport & Bewegen",
+      "url": "https://www.han.nl/opleidingen/cursus/adviseur-jeugdopleiding-sport-en-bewegen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Afrondende Opdrachten Kostendeskundige Infra",
+      "url": "https://www.han.nl/opleidingen/module/afrondende-opdrachten-kostendeskundige-infra/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Agile Scrum",
+      "url": "https://www.han.nl/opleidingen/module/agile-scrum/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Algemene Wet Bestuursrecht (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/algemene-wet-bestuursrecht-basis/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Applied Molecular Sciences: Molecular Life Sciences",
+      "url": "https://www.han.nl/opleidingen/master/applied-molecular-sciences-molecular-life-sciences/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Applied Molecular Sciences: Molecular Life Sciences",
+      "url": "https://www.han.nl/opleidingen/master/applied-molecular-sciences-molecular-life-sciences/voltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Asfaltwegenbouwlaborant 1 - Asfaltproductie",
+      "url": "https://www.han.nl/opleidingen/cursus/asfaltwegenbouwlaborant-1-asfaltproductie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Asfaltwegenbouwlaborant 2 - Asfaltverwerking",
+      "url": "https://www.han.nl/opleidingen/cursus/asfaltwegenbouwlaborant-2-asfaltverwerking/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Accountancy - Finance",
+      "url": "https://www.han.nl/opleidingen/associate-degree/accountancy-finance/voltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Gebouwgebonden Installatietechniek",
+      "url": "https://www.han.nl/opleidingen/associate-degree/gebouwgebonden-installatietechniek/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Accountancy",
+      "url": "https://www.han.nl/opleidingen/associate-degree/accountancy/duaal/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Accountancy",
+      "url": "https://www.han.nl/opleidingen/associate-degree/accountancy/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bedrijfskunde",
+      "url": "https://www.han.nl/opleidingen/associate-degree/bedrijfskunde/voltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Chemie",
+      "url": "https://www.han.nl/opleidingen/associate-degree/chemie/voltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Logistiek",
+      "url": "https://www.han.nl/opleidingen/associate-degree/logistiek/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Praktijkondersteuner Huisartsenzorg (POH)",
+      "url": "https://www.han.nl/opleidingen/associate-degree/praktijkondersteuner-huisartsenzorg/duaal/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sociaal Werk",
+      "url": "https://www.han.nl/opleidingen/associate-degree/sociaal-werk/duaal/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sociaal Werk",
+      "url": "https://www.han.nl/opleidingen/associate-degree/sociaal-werk/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Auto Elektronica",
+      "url": "https://www.han.nl/opleidingen/cursus/auto-elektronica/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Auto Elektronica (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/auto-elektronica-basis/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Automotive",
+      "url": "https://www.han.nl/opleidingen/associate-degree/automotive/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Basiskennis Chemie",
+      "url": "https://www.han.nl/opleidingen/cursus/basiskennis-chemie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Basiskennis Kostenramingen Infra",
+      "url": "https://www.han.nl/opleidingen/module/basiskennis-kostenramingen-infra/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Basiskennis Voeding voor Professionals in Zorg en Welzijn",
+      "url": "https://www.han.nl/opleidingen/cursus/basiskennis-voeding-voor-professionals-in-zorg-en-welzijn/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Basiskwalificatie Examinering (BKE)",
+      "url": "https://www.han.nl/opleidingen/cursus/basis-kwalificatie-examinering-bke/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Basisvaardigheden in het Mbo",
+      "url": "https://www.han.nl/opleidingen/post-hbo/basisvaardigheden-in-het-mbo/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bedrijfskunde - Sustainable International Business",
+      "url": "https://www.han.nl/opleidingen/associate-degree/bedrijfskunde-sustainable-international-business/voltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bedrijfskundig HRM",
+      "url": "https://www.han.nl/opleidingen/module/bedrijfskundig-hrm/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Beelden Genereren met AI",
+      "url": "https://www.han.nl/opleidingen/cursus/beelden-genereren-met-ai/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bevorderen van Zelfregulatie",
+      "url": "https://www.han.nl/opleidingen/cursus/bevorderen-van-zelfregulatie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bewegen Kun Je Leren: Houvast voor de Docent Bewegingsonderwijs",
+      "url": "https://www.han.nl/opleidingen/cursus/bewegen-kun-je-leren/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bewegen in de Openbare Ruimte",
+      "url": "https://www.han.nl/opleidingen/cursus/bewegen-in-de-openbare-ruimte/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bloedglucoseregulatie door middel van Insulinepomptherapie en Continue Glucosemetingen",
+      "url": "https://www.han.nl/opleidingen/post-hbo/voeding-en-diabetes-3/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bouwprocesmanagement",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/bouwprocesmanagement/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bouwtechnisch Medewerker",
+      "url": "https://www.han.nl/opleidingen/associate-degree/bouwtechnisch-medewerker/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Business Controlling",
+      "url": "https://www.han.nl/opleidingen/module/business-controlling/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Business Intelligence: Slim Sturen met Data",
+      "url": "https://www.han.nl/opleidingen/cursus/business-intelligence-slim-sturen-met-data/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "CSRD en ESG: Aan de Slag met Duurzaamheid",
+      "url": "https://www.han.nl/opleidingen/cursus/csrd-en-esg-aan-de-slag-met-duurzaamheid/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Casemanagement Dementie",
+      "url": "https://www.han.nl/opleidingen/post-hbo/casemanagement-dementie/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Casemanagement",
+      "url": "https://www.han.nl/opleidingen/post-hbo/casemanagement/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Circular Economy (studietaal Engels)",
+      "url": "https://www.han.nl/opleidingen/master/circular-economy/voltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Coach Motiverende Gespreksvoering",
+      "url": "https://www.han.nl/opleidingen/post-hbo/coach-motiverende-gespreksvoering/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Coachen op Kwaliteit in het Onderwijs",
+      "url": "https://www.han.nl/opleidingen/cursus/coachen-op-kwaliteit-in-het-onderwijs/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Cognitieve Communicatiestoornissen en Afasie",
+      "url": "https://www.han.nl/opleidingen/post-hbo/cognitieve-communicatiestoornissen-en-afasie/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Communiceren via E-mail",
+      "url": "https://www.han.nl/opleidingen/cursus/communicatie-email/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Contentcreatie en Copywriting",
+      "url": "https://www.han.nl/opleidingen/cursus/contentcreatie-en-copywriting/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Contentmarketing en Contentcreatie",
+      "url": "https://www.han.nl/opleidingen/cursus/contentmarketing/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Contentstrategie en Contentmarketing",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/contentstrategie-contentmarketing/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Controlling",
+      "url": "https://www.han.nl/opleidingen/post-hbo/controlling/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Maximale Ontwikkelkansen voor Sportief Talent",
+      "url": "https://www.han.nl/opleidingen/post-hbo/maximale-kansen-voor-sportieve-talenten/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "AI in de praktijk (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/ai-in-de-praktijk-basis/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Applied Data & AI in Drug Discovery",
+      "url": "https://www.han.nl/opleidingen/cursus/applied-data-ai-in-drug-discovery/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Arbeidsrecht",
+      "url": "https://www.han.nl/opleidingen/cursus/arbeidsrecht/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Basis in de Bio-Informatica",
+      "url": "https://www.han.nl/opleidingen/cursus/basis-in-de-bio-informatica/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Beeldcoaching",
+      "url": "https://www.han.nl/opleidingen/cursus/beeldcoaching/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bloedbankkunde",
+      "url": "https://www.han.nl/opleidingen/cursus/bloedbankkunde/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Cervixcytologie",
+      "url": "https://www.han.nl/opleidingen/cursus/cervixcytologie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Cliëntgerichte Communicatie voor Juristen",
+      "url": "https://www.han.nl/opleidingen/cursus/clientgerichte-communicatie-voor-juristen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Contentstrategie",
+      "url": "https://www.han.nl/opleidingen/cursus/contentstrategie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "DNA Sequencing - NGS & TGS",
+      "url": "https://www.han.nl/opleidingen/cursus/dna-sequencing-ngs-tgs/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Data-analyse (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/data-analyse-basis/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Datamanagement",
+      "url": "https://www.han.nl/opleidingen/cursus/datamanagement/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Design of Experiments (DoE) (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/design-of-experiments-basis/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Digitale Toegankelijkheid (introductie)",
+      "url": "https://www.han.nl/opleidingen/cursus/digitale-toegankelijkheid-introductie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Digitale Toegankelijkheid met CPACC-voorbereiding",
+      "url": "https://www.han.nl/opleidingen/cursus/digitale-toegankelijkheid-met-cpacc-voorbereiding/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Energietransitie",
+      "url": "https://www.han.nl/opleidingen/cursus/energietransitie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Energiezuinig Bouwen",
+      "url": "https://www.han.nl/opleidingen/cursus/energiezuinig-bouwen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Gedragsverandering",
+      "url": "https://www.han.nl/opleidingen/cursus/gedragsverandering-in-organisaties/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Google Ads (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/google-adwords/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Google Ads (gevorderd)",
+      "url": "https://www.han.nl/opleidingen/cursus/google-adwords-gevorderden/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Klimaatadaptatie en Natuurinclusief Bouwen",
+      "url": "https://www.han.nl/opleidingen/cursus/klimaatadaptatie-en-natuurinclusief-bouwen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leiderschap in Beweging",
+      "url": "https://www.han.nl/opleidingen/cursus/leiderschap-in-beweging/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leren en Werkgeluk in Organisaties",
+      "url": "https://www.han.nl/opleidingen/cursus/leren-en-werkgeluk-in-organisaties/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Motiverende Gespreksvoering voor Buurtsportcoaches",
+      "url": "https://www.han.nl/opleidingen/cursus/motiverende-gespreksvoering-voor-buurtsportcoaches/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "NMR (Nuclear Magnetic Resonance)",
+      "url": "https://www.han.nl/opleidingen/cursus/nuclear-magnetic-resonance/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Neurodiversiteit in de klas",
+      "url": "https://www.han.nl/opleidingen/cursus/neurodiversiteit-in-de-klas/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Omgevingsrecht (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/omgevingsrecht-basis/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Omgevingsrecht (verdieping)",
+      "url": "https://www.han.nl/opleidingen/cursus/omgevingsrecht-verdieping/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Overtuigend Juridisch Schrijven en Spreken",
+      "url": "https://www.han.nl/opleidingen/cursus/overtuigend-juridisch-schrijven-en-spreken/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Padel en Pickleball in het Voortgezet Onderwijs",
+      "url": "https://www.han.nl/opleidingen/cursus/padel-en-pickleball-in-het-vo/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Parametrisch Ontwerpen",
+      "url": "https://www.han.nl/opleidingen/cursus/parametrisch-ontwerpen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Persoonlijk Leiderschap in de Zorg",
+      "url": "https://www.han.nl/opleidingen/cursus/persoonlijk-leiderschap-in-de-zorg/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Process Mining",
+      "url": "https://www.han.nl/opleidingen/cursus/process-mining/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Programmeren in Python",
+      "url": "https://www.han.nl/opleidingen/cursus/programmeren-in-python/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Projectmanagementondersteuning",
+      "url": "https://www.han.nl/opleidingen/cursus/projectmanagementondersteuning/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Psychisch Verzuim Voorkomen",
+      "url": "https://www.han.nl/opleidingen/cursus/psychisch-verzuim-voorkomen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Recht in het Sociaal Domein (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/recht-in-het-sociaal-domein-basis/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Short Video Maken met Je Smartphone",
+      "url": "https://www.han.nl/opleidingen/cursus/short-video-maken-met-je-smartphone/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Social Media (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/social-media-basis/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sociale Duurzaamheid bij Toekomstbestendig Bouwen",
+      "url": "https://www.han.nl/opleidingen/cursus/sociale-duurzaamheid-bij-toekomstbestendig-bouwen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Strength & Conditioning",
+      "url": "https://www.han.nl/opleidingen/cursus/strength-conditioning/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Toxicologie voor Toekomstbestendig Bouwen",
+      "url": "https://www.han.nl/opleidingen/cursus/toxicologie-voor-toekomstbestendig-bouwen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vitaal Leiderschap",
+      "url": "https://www.han.nl/opleidingen/cursus/vitaal-leiderschap/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Water in Toekomstbestendige Gebouwen en Wijken",
+      "url": "https://www.han.nl/opleidingen/cursus/water-in-toekomstbestendige-gebouwen-en-wijken/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Werkwoordspelling",
+      "url": "https://www.han.nl/opleidingen/cursus/werkwoordspelling/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Zoekmachine Optimalisatie (SEO) (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/zoekmachine-optimalisatie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Zoekmachine Optimalisatie (gevorderden)",
+      "url": "https://www.han.nl/opleidingen/cursus/zoekmachine-optimalisatie-gevorderden/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Begeleiden en Beoordelen van Onderzoek in de School",
+      "url": "https://www.han.nl/opleidingen/cursus/begeleiden-en-beoordelen-van-onderzoek-in-de-school/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Medewerker Acute Pijn Service (APS)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/medewerker-acute-pijn-service/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Assistent Pijnbehandeling",
+      "url": "https://www.han.nl/opleidingen/post-hbo/assistent-pijnbehandeling/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "IBD-Verpleegkundige",
+      "url": "https://www.han.nl/opleidingen/post-hbo/ibd-verpleegkundige/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Logistiek Medewerker OKC",
+      "url": "https://www.han.nl/opleidingen/cursus/logistiek-medewerker-okc/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Onboarding voor Startende Wijkverpleegkundigen",
+      "url": "https://www.han.nl/opleidingen/post-hbo/onboarding-voor-startende-wijkverpleegkundigen/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Technische Zorg Rondom Parenterale en Enterale Katheters",
+      "url": "https://www.han.nl/opleidingen/cursus/technische-zorg-rondom-parenterale-en-enterale-katheters/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vakbekwaam Indiceren",
+      "url": "https://www.han.nl/opleidingen/post-hbo/vakbekwaam-indiceren/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Zorgconsulent Palliatieve Zorg",
+      "url": "https://www.han.nl/opleidingen/post-hbo/zorgconsulent-palliatieve-zorg/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Arboverpleegkundige",
+      "url": "https://www.han.nl/opleidingen/post-hbo/arboverpleegkundige/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Verpleegkundige Gerontologie en Geriatrie",
+      "url": "https://www.han.nl/opleidingen/post-hbo/gerontologie-en-geriatrie/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Pijnconsulent",
+      "url": "https://www.han.nl/opleidingen/post-hbo/pijnconsulent/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Praktijkondersteuner (POH)",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/praktijkondersteuner-poh/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Praktijkondersteuner Ouderen (POH-O)",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/praktijkondersteuner-ouderen-poh-o/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sociaal Psychiatrisch Verpleegkundige (SPV)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/spv/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Technische Thuiszorgverpleegkundige (TTV)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/technische-thuiszorgverpleegkundige/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Transferverpleegkundige",
+      "url": "https://www.han.nl/opleidingen/post-hbo/transferverpleegkundige/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Palliatieve Zorg voor Ervaren Verpleegkundigen",
+      "url": "https://www.han.nl/opleidingen/post-hbo/palliatieve-zorg-voor-ervaren-verpleegkundigen/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Design Thinking en AI",
+      "url": "https://www.han.nl/opleidingen/cursus/design-thinking-en-ai/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Design Thinking voor Veranderaars",
+      "url": "https://www.han.nl/opleidingen/post-hbo/design-thinking-voor-veranderaars/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Diabetesmedicatie en Voeding",
+      "url": "https://www.han.nl/opleidingen/post-hbo/diabetesmedicatie-en-voeding/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Didactisch Expert",
+      "url": "https://www.han.nl/opleidingen/cursus/didactisch-expert/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Dieetbegeleiding bij Migranten",
+      "url": "https://www.han.nl/opleidingen/post-hbo/dieetbegeleiding-bij-migranten/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Digitale Coaching",
+      "url": "https://www.han.nl/opleidingen/cursus/digitale-coaching/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Digitale Transformatie",
+      "url": "https://www.han.nl/opleidingen/post-hbo/digitale-transformatie/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leraar Nederlands",
+      "url": "https://www.han.nl/opleidingen/master/leraar-nederlands/duaal/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Dubbeltitel AA en MSc Integraal Adviseur MKB",
+      "url": "https://www.han.nl/opleidingen/master/dubbeltitel-aa-en-msc-integraal-adviseur-mkb/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Duurzame Energietechniek",
+      "url": "https://www.han.nl/opleidingen/cursus/duurzame-energietechniek/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Eet- en Drinkproblemen bij Kinderen 1",
+      "url": "https://www.han.nl/opleidingen/post-hbo/eet-en-drinkproblemen-bij-kinderen-1/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Eet- en Drinkproblemen bij Kinderen 2",
+      "url": "https://www.han.nl/opleidingen/post-hbo/eet-en-drinkproblemen-bij-kinderen-2/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Elektrische Energietechniek",
+      "url": "https://www.han.nl/opleidingen/cursus/elektrische-energietechniek/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Elektrische Energietechniek in Vogelvlucht",
+      "url": "https://www.han.nl/opleidingen/cursus/elektrische-energietechniek-in-vogelvlucht/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Elektrische Machines",
+      "url": "https://www.han.nl/opleidingen/cursus/elektrische-machines/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Elektronica in Elektrische en Hybride Voertuigen",
+      "url": "https://www.han.nl/opleidingen/cursus/elektronica-in-elektrische-en-hybride-voertuigen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Elektrotechniek",
+      "url": "https://www.han.nl/opleidingen/associate-degree/elektrotechniek/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Elektrotechniek voor Startende Studenten",
+      "url": "https://www.han.nl/opleidingen/cursus/elektrotechniek-voor-startende-studenten/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Embedded Systems Engineering",
+      "url": "https://www.han.nl/opleidingen/associate-degree/embedded-systems-engineering/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Energie, Mobiliteit en Transport bij Toekomstbestendige Bouw",
+      "url": "https://www.han.nl/opleidingen/cursus/energie-mobiliteit-en-transport-bij-toekomstbestendige-bouw/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Ervaringsdeskundigheid in zorg en welzijn",
+      "url": "https://www.han.nl/opleidingen/associate-degree/ervaringsdeskundigheid-in-zorg-en-welzijn/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Expert Thematisch en Kennisrijk Onderwijs",
+      "url": "https://www.han.nl/opleidingen/post-hbo/expert-thematisch-en-kennisrijk-onderwijs/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Fermentatietechnologie in de Biobased Economy (praktijk)",
+      "url": "https://www.han.nl/opleidingen/cursus/fermentatietechnologie-in-de-biobased-economy/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Financial Controlling",
+      "url": "https://www.han.nl/opleidingen/module/financial-controlling/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Financiering en Subsidies voor Toekomstbestendig Bouwen",
+      "url": "https://www.han.nl/opleidingen/cursus/financiering-en-subsidies-voor-toekomstbestendig-bouwen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Fysiotherapie bij Oncologische Patiënten",
+      "url": "https://www.han.nl/opleidingen/post-hbo/fysiotherapie-bij-oncologische-patienten/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Gezonde leefstijl in de ouderenzorg",
+      "url": "https://www.han.nl/opleidingen/cursus/gezonde-leefstijl-in-de-ouderenzorg/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Google Ads (professional)",
+      "url": "https://www.han.nl/opleidingen/cursus/google-adwords-professional/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Google Analytics (gevorderden)",
+      "url": "https://www.han.nl/opleidingen/cursus/google-analytics-gevorderden/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Google Analytics (professional)",
+      "url": "https://www.han.nl/opleidingen/cursus/google-analytics-professional/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Google Analytics (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/google-analytics/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Fysiotherapie",
+      "url": "https://www.han.nl/opleidingen/master/fysiotherapie/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Innovatie in Revalidatie",
+      "url": "https://www.han.nl/opleidingen/master/innovatie-in-revalidatie/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Begeleidingskunde",
+      "url": "https://www.han.nl/opleidingen/master/begeleidingskunde/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Engineering Systems (studietaal Engels)",
+      "url": "https://www.han.nl/opleidingen/master/engineering-systems/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Engineering Systems (studietaal Engels)",
+      "url": "https://www.han.nl/opleidingen/master/engineering-systems/voltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Pedagogiek",
+      "url": "https://www.han.nl/opleidingen/master/pedagogiek/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Social Work",
+      "url": "https://www.han.nl/opleidingen/master/social-work/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sport- en Beweeginnovatie",
+      "url": "https://www.han.nl/opleidingen/master/sport-en-beweeginnovatie/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Pedagogiek",
+      "url": "https://www.han.nl/opleidingen/master/pedagogiek/duaal/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Heedfulness: Van Stress naar Energie & Veerkracht",
+      "url": "https://www.han.nl/opleidingen/cursus/heedfulness-van-stress-naar-energie-en-veerkracht/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Herbestemmen en Verduurzamen van Gebouwen",
+      "url": "https://www.han.nl/opleidingen/cursus/herbestemmen-en-verduurzamen-van-gebouwen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Hodson & Paden (vervolg)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/hodson-en-paden-vervolg/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Human Resource Management voor Werkenden",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/human-resource-management-voor-werkenden/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "ISAK Level 1 – Meten van Lichaamssamenstelling",
+      "url": "https://www.han.nl/opleidingen/cursus/ISAK-level-1/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "ISAK Level 2 – Meten van Lichaamssamenstelling",
+      "url": "https://www.han.nl/opleidingen/cursus/isak-level2-accreditatie-meten-van-lichaamssamenstelling/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Immunohematologie",
+      "url": "https://www.han.nl/opleidingen/cursus/immunohematologie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Immunologie",
+      "url": "https://www.han.nl/opleidingen/cursus/immunologie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Individuele Schrijfcoaching",
+      "url": "https://www.han.nl/opleidingen/cursus/individuele-schrijfcoaching/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Innovatief en Energiebesparend Restaureren",
+      "url": "https://www.han.nl/opleidingen/cursus/innovatief-energiebesparend-restaureren/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Installatietechniek in Gebouwen (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/installatietechniek-in-gebouwen-basis/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Integraal Vitaliteitsmanagement (IVM)",
+      "url": "https://www.han.nl/opleidingen/cursus/integraal-vitaliteitsmanagement/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Intensieve Ambulante Gezinsbehandeling (IAG)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/iag-intensieve-ambulante-gezinsbehandeling/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Intervisie binnen Organisaties",
+      "url": "https://www.han.nl/opleidingen/cursus/intervisie-binnen-organisaties/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Inzicht in de Bloedbankketen",
+      "url": "https://www.han.nl/opleidingen/cursus/inzicht-in-de-bloedbankketen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Jezelf Succesvol Profileren als (Vak)therapeut",
+      "url": "https://www.han.nl/opleidingen/module/jezelf-succesvol-profileren-als-vaktherapeut/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Kauw Observatie en Evaluatie-instrument (KOE)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/kauw-observatie-evaluatie-instrument/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Kennismaken met Didactisch Coachen",
+      "url": "https://www.han.nl/opleidingen/cursus/kennismaken-met-didactisch-coachen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Kinderdiëtetiek: Eetproblemen bij Jonge Kinderen",
+      "url": "https://www.han.nl/opleidingen/post-hbo/kinderdietetiek-eetproblemen-kinderen/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Kindervoeding en Kinderdiëtetiek (basis)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/kindervoeding-en-kinderdietetiek-1/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Klinisch Handelen bij Pijn voor Fysio- en Oefentherapeuten",
+      "url": "https://www.han.nl/opleidingen/post-hbo/klinisch-handelen-bij-pijn-voor-fysio-en-oefentherapeuten/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Klinische Cytologie",
+      "url": "https://www.han.nl/opleidingen/cursus/klinische-cytologie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Konversationskurs Deutsch (Duitstalig)",
+      "url": "https://www.han.nl/opleidingen/cursus/konversationskurs-deutsch/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Kosten Civiele Constructies",
+      "url": "https://www.han.nl/opleidingen/module/kosten-civiele-constructies/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Kosten Waterbouw",
+      "url": "https://www.han.nl/opleidingen/module/kosten-waterbouw/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Kosten Wegenbouw",
+      "url": "https://www.han.nl/opleidingen/module/kosten-wegenbouw/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Kostendeskundige Infra",
+      "url": "https://www.han.nl/opleidingen/post-hbo/kostendeskundige-infra/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Kwalificatie en Validatie Engineer",
+      "url": "https://www.han.nl/opleidingen/post-hbo/kwalificatie-en-validatie-engineer/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Kwaliteitszorg in het Laboratorium",
+      "url": "https://www.han.nl/opleidingen/cursus/kwaliteitszorg-in-het-laboratorium/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "L&D Businesspartner",
+      "url": "https://www.han.nl/opleidingen/cursus/ld-businesspartner/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Laboratoriummanagement",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/laboratoriummanagement/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Lean Management",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/lean-management/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leefstijlcoach voor Diëtisten",
+      "url": "https://www.han.nl/opleidingen/post-hbo/leefstijlcoach-voor-dietisten/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leefstijlcoach voor Fysiotherapeuten",
+      "url": "https://www.han.nl/opleidingen/cursus/leefstijlcoach-voor-fysiotherapeuten/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leefstijlcoaching voor GGZ-behandelaars",
+      "url": "https://www.han.nl/opleidingen/cursus/leefstijlcoaching-voor-ggz-behandelaars/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leefstijlcoaching voor GGZ-verpleegkundigen en -agogen",
+      "url": "https://www.han.nl/opleidingen/cursus/leefstijlcoaching-voor-ggz-verpleegkundigen-en-ggz-agogen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leertraject voor Schoolopleiders",
+      "url": "https://www.han.nl/opleidingen/cursus/leertraject-voor-schoolopleiders/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Legal Design",
+      "url": "https://www.han.nl/opleidingen/cursus/legal-design/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Lezen met de Leescyclus: Boekgesprek in Onderbouw Vo en Mbo",
+      "url": "https://www.han.nl/opleidingen/cursus/lezen-met-de-leescyclus-boekgesprek-in-onderbouw-vo-en-mbo/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Lezen met de Leescyclus: Lesactiviteiten in Onderbouw Vo en Mbo",
+      "url": "https://www.han.nl/opleidingen/cursus/lezen-met-de-leescyclus-lesactiviteiten-in-onderbouw-vo-en-mbo/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Lezen met de Leescyclus: Lesactiviteiten in Primair Onderwijs",
+      "url": "https://www.han.nl/opleidingen/cursus/lezen-met-de-leescyclus-lesactiviteiten-in-primair-onderwijs/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Lezen met de Leescyclus: Boekgesprek in Primair Onderwijs",
+      "url": "https://www.han.nl/opleidingen/cursus/lezen-met-de-leescyclus-boekgesprek-in-primair-onderwijs/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Literatuuronderzoek in Zorg en Welzijn",
+      "url": "https://www.han.nl/opleidingen/module/literatuuronderzoek-in-zorg-en-welzijn/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Logistiek",
+      "url": "https://www.han.nl/opleidingen/associate-degree/logistiek/voltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Logopedie: Communicatie en Dementie (basis)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/logopedie-communicatie-en-dementie-basis/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Management in de Zorg",
+      "url": "https://www.han.nl/opleidingen/associate-degree/management-in-de-zorg/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Advanced Nursing Practice",
+      "url": "https://www.han.nl/opleidingen/master/advanced-nursing-practice/duaal/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Applied Data Science (studietaal Engels)",
+      "url": "https://www.han.nl/opleidingen/master/applied-data-science/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Applied Molecular Sciences: Chemistry",
+      "url": "https://www.han.nl/opleidingen/master/applied-molecular-sciences-chemistry/voltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Applied Molecular Sciences: Chemistry",
+      "url": "https://www.han.nl/opleidingen/master/applied-molecular-sciences-chemistry/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Business Sales",
+      "url": "https://www.han.nl/opleidingen/master/business-sales/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Circulaire Economie",
+      "url": "https://www.han.nl/opleidingen/master/circulaire-economie/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Circulaire Economie",
+      "url": "https://www.han.nl/opleidingen/master/circulaire-economie/voltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Duurzaamheidstransities",
+      "url": "https://www.han.nl/opleidingen/master/duurzaamheidstransities/voltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Human Capital Innovatie",
+      "url": "https://www.han.nl/opleidingen/master/human-capital-innovatie/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Integraal Adviseur MKB",
+      "url": "https://www.han.nl/opleidingen/master/integraal-adviseur-mkb/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "International Social Work (studietaal Engels)",
+      "url": "https://www.han.nl/opleidingen/master/international-social-work/voltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leraar Algemene Economie",
+      "url": "https://www.han.nl/opleidingen/master/leraar-economie/duaal/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leraar Engels",
+      "url": "https://www.han.nl/opleidingen/master/leraar-engels/duaal/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leraar Wiskunde",
+      "url": "https://www.han.nl/opleidingen/master/leraar-wiskunde/duaal/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Management & Innovatie in Maatschappelijke Organisaties",
+      "url": "https://www.han.nl/opleidingen/master/management-innovation/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Ontwerpen van Eigentijds Leren",
+      "url": "https://www.han.nl/opleidingen/master/ontwerpen-van-eigentijds-leren/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Physician Assistant",
+      "url": "https://www.han.nl/opleidingen/master/physician-assistant/duaal/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Social Work",
+      "url": "https://www.han.nl/opleidingen/master/social-work/duaal/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Specialisatie Sportfysiotherapie",
+      "url": "https://www.han.nl/opleidingen/module/specialisatie-sportfysiotherapie/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Transitie naar Gezondheid en Welzijn",
+      "url": "https://www.han.nl/opleidingen/master/transitie-naar-gezondheid-en-welzijn/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vaktherapie",
+      "url": "https://www.han.nl/opleidingen/master/vaktherapie/deeltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Masterclass Lezen met de Leescyclus",
+      "url": "https://www.han.nl/opleidingen/cursus/masterclass-lezen-met-de-leescyclus/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Mediation en Omgaan met Conflicten",
+      "url": "https://www.han.nl/opleidingen/cursus/mediation-en-omgaan-met-conflicten/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Carbon-based Design",
+      "url": "https://www.han.nl/opleidingen/cursus/carbon-based-design/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Methoden en Technieken Kostenramingen Infra",
+      "url": "https://www.han.nl/opleidingen/module/methoden-technieken-kostenramingen-infra/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Beveiliging van Hoog- en Middenspanningsnetten",
+      "url": "https://www.han.nl/opleidingen/cursus/beveiliging-van-hoog-en-middenspanningsnetten/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Financieel Management",
+      "url": "https://www.han.nl/opleidingen/module/financieel-management/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "MDL-verpleegkundige - Vakinhoudelijk Handelen",
+      "url": "https://www.han.nl/opleidingen/module/mdl-verpleegkundige-vakinhoudelijk-handelen/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Orofaciale Pijn en Disfunctie",
+      "url": "https://www.han.nl/opleidingen/module/orofaciale-pijn-en-disfunctie/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Mondelinge Adviesvaardigheden",
+      "url": "https://www.han.nl/opleidingen/cursus/mondelinge-adviesvaardigheden/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Morfologie van het Urinesediment",
+      "url": "https://www.han.nl/opleidingen/cursus/morfologie-van-het-urinesediment/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Motiveren naar een Gezonde(re) Leefstijl in de RIBW",
+      "url": "https://www.han.nl/opleidingen/cursus/motiveren-naar-een-gezondere-leefstijl-in-de-ribw/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Motiverende Gespreksvoering (basis)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/motiverende-gespreksvoering/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Motiverende Gespreksvoering (vervolg)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/motiverende-gespreksvoering-2/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "NEN9140",
+      "url": "https://www.han.nl/opleidingen/cursus/nen9140/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "NL-Actief Branchediploma’s Fitness",
+      "url": "https://www.han.nl/opleidingen/cursus/nl-actief-branchediplomas-fitness/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Voorbereidende Cursus Natuurkunde",
+      "url": "https://www.han.nl/opleidingen/cursus/voorbereidende-cursus-natuurkunde/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Nederlands A1 & A2 (avond)",
+      "url": "https://www.han.nl/opleidingen/cursus/nederlands-a1-en-a2-avond/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Nederlands A2 (avond)",
+      "url": "https://www.han.nl/opleidingen/cursus/nederlands-a2-avond/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Nederlands B1 (avond)",
+      "url": "https://www.han.nl/opleidingen/cursus/nederlands-b1-avond/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Nederlands B2 (avond)",
+      "url": "https://www.han.nl/opleidingen/cursus/nederlands-b2-avond/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Neurorevalidatie en Samenwerking in de Keten (basis)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/neurorevalidatie-samenwerking-keten-basis/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Observeren en Begeleiden met ICALT",
+      "url": "https://www.han.nl/opleidingen/cursus/observeren-en-begeleiden-met-ICALT/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Ondernemerschap in Zorg en Welzijn",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/ondernemerschap-in-zorg-en-welzijn/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Onderwijsondersteuner Gezondheidszorg en Welzijn",
+      "url": "https://www.han.nl/opleidingen/associate-degree/onderwijsondersteuner-zorg-welzijn/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Ontwerpen Impactstrategie Sport & Bewegen",
+      "url": "https://www.han.nl/opleidingen/cursus/ontwerpen-impactstrategie-sport-en-bewegen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Op Weg naar Autonoom Rijden",
+      "url": "https://www.han.nl/opleidingen/cursus/op-weg-naar-autonoom-rijden/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Middle Management",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/middle-management/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Moderne Bedrijfsadministratie (MBA)",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/moderne-bedrijfsadministratie-mba/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Taalcoördinator",
+      "url": "https://www.han.nl/opleidingen/post-hbo/taalcoordinator/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Opscholingstraject Bevoegdheid Groepsleerkracht Vmbo-onderbouw",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/opscholingstraject-bevoegdheid-groepsleerkracht-vmbo-onderbouw/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "PRINCE2® Foundation",
+      "url": "https://www.han.nl/opleidingen/module/prince-2-foundation/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Pedagogisch Didactisch Getuigschrift",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/pedagogisch-didactisch-getuigschrift/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Pedagogisch Educatief professional",
+      "url": "https://www.han.nl/opleidingen/associate-degree/pedagogisch-educatief-professional/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Persoonsgerichte Voedingstherapie bij Diabetescomplicaties",
+      "url": "https://www.han.nl/opleidingen/post-hbo/persoonsgerichte-voedingstherapie-bij-diabetescomplicaties/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Podcast Maken en Lanceren",
+      "url": "https://www.han.nl/opleidingen/cursus/podcast-maken-en-lanceren/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "AA MKB Theorie en Praktijk",
+      "url": "https://www.han.nl/opleidingen/post-hbo/aa-mkb-theorie-praktijk/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "AA Oriëntatie Accountancy MKB",
+      "url": "https://www.han.nl/opleidingen/post-hbo/aa-orientatie-accountancy-mkb/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Adviseur Diversiteit en Inclusie",
+      "url": "https://www.han.nl/opleidingen/post-hbo/adviseur-diversiteit-en-inclusie/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Bedrijfskunde",
+      "url": "https://www.han.nl/opleidingen/post-hbo/bedrijfskunde/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Computer Articulatie Instrument (CAI)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/computer-articulatie-instrument-cai/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Netwerkleiderschap",
+      "url": "https://www.han.nl/opleidingen/post-hbo/netwerkleiderschap/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Professional Sport en Voeding",
+      "url": "https://www.han.nl/opleidingen/post-hbo/sport-en-voeding/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Projectmanagement",
+      "url": "https://www.han.nl/opleidingen/post-hbo/projectmanagement/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Rekencoördinator",
+      "url": "https://www.han.nl/opleidingen/post-hbo/rekenexpert/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Strategisch HRM",
+      "url": "https://www.han.nl/opleidingen/post-hbo/strategisch-hrm/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Toegepaste Psychologie",
+      "url": "https://www.han.nl/opleidingen/post-hbo/toegepaste-psychologie/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vakleraar Bewegingsonderwijs",
+      "url": "https://www.han.nl/opleidingen/post-hbo/vakleraar-bewegingsonderwijs/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vakspecialist Muziek",
+      "url": "https://www.han.nl/opleidingen/post-hbo/vakspecialist-muziek/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Verandermanagement",
+      "url": "https://www.han.nl/opleidingen/post-hbo/verandermanagement/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Zelfmanagement: coaching en begeleiding",
+      "url": "https://www.han.nl/opleidingen/post-hbo/zelfmanagement-coaching-begeleiding/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Zorglogistiek & Capaciteitsmanagement in de VVT",
+      "url": "https://www.han.nl/opleidingen/post-hbo/zorglogistiek-en-capaciteitsmanagement-in-de-vvt/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Afasie",
+      "url": "https://www.han.nl/opleidingen/post-hbo/afasie/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Dysartrie",
+      "url": "https://www.han.nl/opleidingen/post-hbo/dysartrie/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Coördinator Digitale Geletterdheid",
+      "url": "https://www.han.nl/opleidingen/post-hbo/coordinator-digitale-geletterdheid/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vastgoedadviseur",
+      "url": "https://www.han.nl/opleidingen/post-hbo/vastgoedadviseur/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Leraar Nederlands voor Anderstaligen",
+      "url": "https://www.han.nl/opleidingen/post-hbo/leraar-nederlands-nt2/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Plannen in de Zorg",
+      "url": "https://www.han.nl/opleidingen/post-hbo/plannen-in-de-zorg/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Power Quality",
+      "url": "https://www.han.nl/opleidingen/cursus/power-quality/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Power Systems Engineering",
+      "url": "https://www.han.nl/opleidingen/cursus/power-systems-engineering/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Power Course",
+      "url": "https://www.han.nl/opleidingen/cursus/power-course/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Praktijkexamen BOEI & NEN2767",
+      "url": "https://www.han.nl/opleidingen/cursus/praktijkexamen-boei-nen2767/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Praktijkgericht Onderzoek in Zorg en Welzijn",
+      "url": "https://www.han.nl/opleidingen/post-hbo/praktijkgericht-onderzoek-in-zorg-en-welzijn/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Praktisch Leidinggeven in het Laboratorium (basis)",
+      "url": "https://www.han.nl/opleidingen/cursus/praktisch-leidinggeven-in-het-laboratorium-basis/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Praktisch Leidinggeven in het Laboratorium (gevorderden)",
+      "url": "https://www.han.nl/opleidingen/cursus/praktisch-leidinggeven-in-het-laboratorium-gevorderden/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Precisiefermentatie voor Alternatieve Eiwitproductie",
+      "url": "https://www.han.nl/opleidingen/cursus/precisiefermentatie-voor-alternatieve-eiwitproductie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Verpleegkundige Vervolgopleidingen (premodule)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/premodule-verpleegkundige-vervolgopleidingen/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Preventie en Taakverschuiving: Kansen voor Paramedici",
+      "url": "https://www.han.nl/opleidingen/post-hbo/preventie-en-taakverschuiving-kansen-voor-paramedici/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Procesmanagement (basis)",
+      "url": "https://www.han.nl/opleidingen/module/procesmanagement-basis/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sport- en Beweeginnovatie",
+      "url": "https://www.han.nl/opleidingen/master/sport-en-beweeginnovatie/voltijd/",
+      "reason": "Official structured level is Master, not Hbo bachelor."
+    },
+    {
+      "officialName": "Projectmanagement IPMA D",
+      "url": "https://www.han.nl/opleidingen/module/projectmanagement-ipma-d/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "RPA: Snel en Slim Automatiseren met Low Code",
+      "url": "https://www.han.nl/opleidingen/cursus/rpa-snel-en-slim-automatiseren-met-low-code/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sales Management: Strategie & Leiderschap",
+      "url": "https://www.han.nl/opleidingen/post-hbo/sales-management-strategie-en-leiderschap/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sales voor Laboratoriumanalisten",
+      "url": "https://www.han.nl/opleidingen/cursus/sales-voor-laboratoriumanalisten/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Samen Sterker in de Wijk",
+      "url": "https://www.han.nl/opleidingen/cursus/samen-sterker-in-de-wijk/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Samenlevingsopbouw: Samenwerken aan Sociale Kwaliteit",
+      "url": "https://www.han.nl/opleidingen/post-hbo/samenlevingsopbouw-samenwerken-aan-sociale-kwaliteit/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Samenlevingsopbouw: Theorie van Sociale Kwaliteit",
+      "url": "https://www.han.nl/opleidingen/post-hbo/samenlevingsopbouw-theorie-van-sociale-kwaliteit/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Schakelprogramma AA",
+      "url": "https://www.han.nl/opleidingen/post-hbo/schakelprogramma-aa/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Accountancy en Controlling (schakeltraject)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/accountancy-en-controlling-schakeltraject/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Semiconductor Packaging",
+      "url": "https://www.han.nl/opleidingen/cursus/semiconductor-packaging/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Slikproblemen, Ondervoeding en Mondgezondheid bij Ouderen",
+      "url": "https://www.han.nl/opleidingen/post-hbo/slikproblemen-ondervoeding-en-mondgezondheid-bij-ouderen/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sociaal Financiële Dienstverlening",
+      "url": "https://www.han.nl/opleidingen/associate-degree/sociaal-financieel-dienstverlening/voltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Specialisatie Manuele Therapie",
+      "url": "https://www.han.nl/opleidingen/module/specialisatie-manuele-therapie/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Specialisatie Orofaciale Fysiotherapie",
+      "url": "https://www.han.nl/opleidingen/module/specialisatie-orofaciale-fysiotherapie/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sport - Ondernemende Leefstijlcoach",
+      "url": "https://www.han.nl/opleidingen/associate-degree/sport-ondernemende-leefstijlcoach/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sportkliminstructeur (SKI3-IT)",
+      "url": "https://www.han.nl/opleidingen/cursus/sportkliminstructeur/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sportpsychologie en Mentale Training A",
+      "url": "https://www.han.nl/opleidingen/cursus/sportpsychologie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Sportpsychologie en Mentale training B",
+      "url": "https://www.han.nl/opleidingen/cursus/sportpsychologie-en-mentale-training-b/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Strategisch Management",
+      "url": "https://www.han.nl/opleidingen/module/strategisch-management/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Systeemgericht Werken in de Praktijk",
+      "url": "https://www.han.nl/opleidingen/post-hbo/systeemgericht-werken-in-de-praktijk/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Systeemintegratie Laadinfrastructuur",
+      "url": "https://www.han.nl/opleidingen/cursus/systeemintegratie-laadinfrastructuur/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Taalcoach Duits",
+      "url": "https://www.han.nl/opleidingen/cursus/taalcoach-duits/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Taalcoach Engels",
+      "url": "https://www.han.nl/opleidingen/cursus/taalcoach-engels/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Duits B1 & B2",
+      "url": "https://www.han.nl/opleidingen/cursus/duits-b1-b2/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Engels B2",
+      "url": "https://www.han.nl/opleidingen/cursus/engels-b2/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Engels: Cambridge Advanced C1",
+      "url": "https://www.han.nl/opleidingen/cursus/engels-cambridge-advanced-c1/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Taalschakeltraject",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/taalschakeltraject/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Talentherkenning in Sport",
+      "url": "https://www.han.nl/opleidingen/cursus/talentherkenning-in-sport/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Talentontwikkeling in Sport",
+      "url": "https://www.han.nl/opleidingen/cursus/talentontwikkeling-in-sport/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Teamcoaching",
+      "url": "https://www.han.nl/opleidingen/post-hbo/teamcoaching/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Technische Bedrijfskunde - Future (y)our Energy",
+      "url": "https://www.han.nl/opleidingen/associate-degree/technische-bedrijfskunde-future-your-energy/voltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Technische Bedrijfskunde",
+      "url": "https://www.han.nl/opleidingen/associate-degree/technische-bedrijfskunde/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Thuisbegeleiding",
+      "url": "https://www.han.nl/opleidingen/post-hbo/thuisbegeleiding/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Toekomstbestendig Bouwen",
+      "url": "https://www.han.nl/opleidingen/cursus/toekomstbestendig-bouwen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Toekomstbestendig Retailmanagement & Leiderschap",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/retailmanagement-en-leiderschap/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Transformatoren",
+      "url": "https://www.han.nl/opleidingen/cursus/transformatoren/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Veilige Microbiologische Technieken (VMT)",
+      "url": "https://www.han.nl/opleidingen/cursus/veilige-microbiologische-technieken-vmt/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vakverdieping Beeldende Therapie",
+      "url": "https://www.han.nl/opleidingen/module/vakverdieping-beeldende-therapie/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vakverdieping Dramatherapie",
+      "url": "https://www.han.nl/opleidingen/module/vakverdieping-dramatherapie/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vakverdieping Muziektherapie",
+      "url": "https://www.han.nl/opleidingen/module/vakverdieping-muziektherapie/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vakverdieping Psychomotorische Therapie",
+      "url": "https://www.han.nl/opleidingen/module/vakverdieping-psychomotorische-therapie/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Van Data naar Actie: Interventies in Sport en Onderwijs",
+      "url": "https://www.han.nl/opleidingen/cursus/van-data-naar-actie-interventies-in-sport-en-onderwijs/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vastgoedinspecteur",
+      "url": "https://www.han.nl/opleidingen/post-hbo/vastgoedinspecteur/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vastgoedmanagement in Organisaties",
+      "url": "https://www.han.nl/opleidingen/cursus/vastgoedmanagement-in-organisaties/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Verandermanagement (basis)",
+      "url": "https://www.han.nl/opleidingen/module/verandermanagement/",
+      "reason": "Official structured level is Module, not Hbo bachelor."
+    },
+    {
+      "officialName": "Verantwoord onderzoek doen",
+      "url": "https://www.han.nl/opleidingen/cursus/verantwoord-onderzoek-doen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Virologie",
+      "url": "https://www.han.nl/opleidingen/cursus/virologie/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Vitaal en Veerkrachtig aan het Werk",
+      "url": "https://www.han.nl/opleidingen/cursus/vitaal-en-veerkrachtig-aan-het-werk/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Voeding en Diabetes (basis)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/voeding-en-diabetes-1/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Voeding en Nierziekten",
+      "url": "https://www.han.nl/opleidingen/post-hbo/voeding-en-nierziekten/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Voedings- en Beweegcoach",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/voedings-en-beweegcoach/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Voetbalcoach 1 Pupillen",
+      "url": "https://www.han.nl/opleidingen/cursus/voetbalcoach-1-pupillen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Voetbalcoach 2 Jeugd",
+      "url": "https://www.han.nl/opleidingen/cursus/voetbalcoach-2-jeugd/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Voetbalcoach 3 Jeugd",
+      "url": "https://www.han.nl/opleidingen/cursus/voetbalcoach-3-jeugd/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Molecular Biology",
+      "url": "https://www.han.nl/opleidingen/cursus/molecular-biology/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Maag Darm Lever Verpleegkundige (MDL)",
+      "url": "https://www.han.nl/opleidingen/post-hbo/mdl/",
+      "reason": "Official structured level is Post-hbo, not Hbo bachelor."
+    },
+    {
+      "officialName": "Voorbereidende Cursus Wiskunde",
+      "url": "https://www.han.nl/opleidingen/cursus/voorbereidende-cursus-wiskunde/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "WATTS",
+      "url": "https://www.han.nl/opleidingen/cursus/watts/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Waterstof",
+      "url": "https://www.han.nl/opleidingen/cursus/waterstof/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Weefselkweek bij Planten",
+      "url": "https://www.han.nl/opleidingen/cursus/weefselkweek-bij-planten/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Werktuigbouwkunde",
+      "url": "https://www.han.nl/opleidingen/associate-degree/werktuigbouwkunde/deeltijd/",
+      "reason": "Official structured level is Associate degree, not Hbo bachelor."
+    },
+    {
+      "officialName": "Zij-instroom Eerstegraads Lesbevoegdheid",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/zij-instroom-eerstegraads-lesbevoegdheid/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Zij-instroom Onderwijsbevoegdheid Primair Onderwijs",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/zij-instroom-onderwijsbevoegdheid-po/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Zij-instroom Onderwijsbevoegdheid Voortgezet Onderwijs",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/zij-instroom-onderwijsbevoegdheid-vo/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Zoekmachine Optimalisatie (SEO) (professional)",
+      "url": "https://www.han.nl/opleidingen/cursus/seo-professional/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Wiskunde (zomeropfriscursus)",
+      "url": "https://www.han.nl/opleidingen/cursus/zomeropfriscursus-wiskunde/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "Digital marketing met AI",
+      "url": "https://www.han.nl/opleidingen/hbo-programma/digital-marketing-met-ai/",
+      "reason": "Official structured level is Hbo-programma, not Hbo bachelor."
+    },
+    {
+      "officialName": "Social Media (gevorderden)",
+      "url": "https://www.han.nl/opleidingen/cursus/social-media-gevorderden/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    },
+    {
+      "officialName": "iXfit: Technologie in Sport en Bewegen",
+      "url": "https://www.han.nl/opleidingen/cursus/ixfit-technologie-in-sport-en-bewegen/",
+      "reason": "Official structured level is Cursus, not Hbo bachelor."
+    }
+  ],
+  "unresolved": []
+}

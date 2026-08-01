@@ -1,0 +1,1080 @@
+{
+  "schoolId": "catalog-united-states-12",
+  "schoolName": "University of Texas at Austin",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://catalog.utexas.edu/undergraduate/the-university/degree-programs/",
+  "expectedDomains": [
+    "catalog.utexas.edu"
+  ],
+  "catalogAcademicYear": "2025-26",
+  "platform": "CourseLeaf official degree table plus college program navigation",
+  "discoveredCount": 207,
+  "verifiedCount": 140,
+  "excludedCount": 67,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official degree table organizational heading has no associated degree.": 67
+  },
+  "methodology": "Parsed all 15 college/school sections in the official Degree Programs table. Every row with one or more degree codes was expanded into a distinct major-by-degree identity, then matched conservatively within its own college CourseLeaf degree subtree using exact major wording and degree-code evidence. Organizational rows without degrees are explicit exclusions.",
+  "note": "187 official table rows comprise 120 degree-bearing rows and 67 organizational headings. Multi-degree rows expand to 140 exact degree identities; all identities resolve to official program pages and all headings carry explicit exclusions.",
+  "sourceUrls": [
+    "https://catalog.utexas.edu/undergraduate/the-university/degree-programs/",
+    "https://catalog.utexas.edu/undergraduate/architecture/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/civic-leadership/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/education/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/geosciences/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/information/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/nursing/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/pharmacy/degrees-and-programs",
+    "https://catalog.utexas.edu/undergraduate/public-affairs",
+    "https://catalog.utexas.edu/undergraduate/social-work/degrees-and-programs"
+  ],
+  "records": [
+    {
+      "officialName": "Architectural studies (BSAS)",
+      "degreeType": "BSAS",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/architecture/degrees-and-programs/bs-architectural-studies"
+    },
+    {
+      "officialName": "Architecture (BArch)",
+      "degreeType": "BArch",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/architecture/degrees-and-programs/bachelor-of-architecture"
+    },
+    {
+      "officialName": "Interior design (BSID)",
+      "degreeType": "BSID",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/architecture/degrees-and-programs/bs-interior-design"
+    },
+    {
+      "officialName": "Business administration (BBA)",
+      "degreeType": "BBA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs/bachelor-of-business-administration"
+    },
+    {
+      "officialName": "Accounting (BBA)",
+      "degreeType": "BBA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs/bachelor-of-business-administration/accounting"
+    },
+    {
+      "officialName": "International business (BBA)",
+      "degreeType": "BBA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs/bachelor-of-business-administration/international-business"
+    },
+    {
+      "officialName": "Finance (BBA)",
+      "degreeType": "BBA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs/bachelor-of-business-administration/finance"
+    },
+    {
+      "officialName": "Business analytics (BBA)",
+      "degreeType": "BBA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs/bachelor-of-business-administration/business-analytics"
+    },
+    {
+      "officialName": "Management information systems (BBA)",
+      "degreeType": "BBA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs/bachelor-of-business-administration/management-information-systems"
+    },
+    {
+      "officialName": "Supply chain management (BBA)",
+      "degreeType": "BBA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs/bachelor-of-business-administration/supply-chain-management"
+    },
+    {
+      "officialName": "Management (BBA)",
+      "degreeType": "BBA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs/bachelor-of-business-administration/management"
+    },
+    {
+      "officialName": "Marketing (BBA)",
+      "degreeType": "BBA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs/bachelor-of-business-administration/marketing"
+    },
+    {
+      "officialName": "Civics Honors (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/civic-leadership/degrees-and-programs/bachelor-of-arts/civics"
+    },
+    {
+      "officialName": "Advertising (BSAdv)",
+      "degreeType": "BSAdv",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs/bs-advertising"
+    },
+    {
+      "officialName": "Public relations (BSPR)",
+      "degreeType": "BSPR",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs/bs-public-relations"
+    },
+    {
+      "officialName": "Communication and leadership (BSComm&Lead)",
+      "degreeType": "BSComm&Lead",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs/bs-communication-and-leadership"
+    },
+    {
+      "officialName": "Communication studies (BSCommStds)",
+      "degreeType": "BSCommStds",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs/bs-communication-studies"
+    },
+    {
+      "officialName": "Journalism (BJ)",
+      "degreeType": "BJ",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs/bachelor-of-journalism"
+    },
+    {
+      "officialName": "Radio-television-film (BSRTF)",
+      "degreeType": "BSRTF",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs/bs-radio-television-film"
+    },
+    {
+      "officialName": "Speech, language, and hearing sciences (BSSLH)",
+      "degreeType": "BSSLH",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs/bs-speech-language-and-hearing-sciences"
+    },
+    {
+      "officialName": "Education (BSEd)",
+      "degreeType": "BSEd",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/education/degrees-and-programs/bs-education/education"
+    },
+    {
+      "officialName": "Youth and community studies (BSEd)",
+      "degreeType": "BSEd",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/education/degrees-and-programs/bs-education/youth-and-community-studies"
+    },
+    {
+      "officialName": "Applied movement science (BSKin&Health)",
+      "degreeType": "BSKin&Health",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/education/degrees-and-programs/bs-kinesiology-and-health/applied-movement-science"
+    },
+    {
+      "officialName": "Athletic training (BSAthTrng)",
+      "degreeType": "BSAthTrng",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/education/degrees-and-programs/bs-athletic-training"
+    },
+    {
+      "officialName": "Exercise science (BSKin&Health)",
+      "degreeType": "BSKin&Health",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/education/degrees-and-programs/bs-kinesiology-and-health/exercise-science"
+    },
+    {
+      "officialName": "Health promotion and behavioral science (BSKin&Health)",
+      "degreeType": "BSKin&Health",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/education/degrees-and-programs/bs-kinesiology-and-health/health-promotion-and-behavioral-science"
+    },
+    {
+      "officialName": "Physical culture and sports studies (BSKin&Health)",
+      "degreeType": "BSKin&Health",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/education/degrees-and-programs/bs-kinesiology-and-health/physical-culture-and-sports"
+    },
+    {
+      "officialName": "Sport management (BSKin&Health)",
+      "degreeType": "BSKin&Health",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/education/degrees-and-programs/bs-kinesiology-and-health/sport-management"
+    },
+    {
+      "officialName": "Aerospace engineering (BSAsE)",
+      "degreeType": "BSAsE",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs/bs-aerospace-engineering"
+    },
+    {
+      "officialName": "Computational engineering (BSCompE)",
+      "degreeType": "BSCompE",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs/bs-computational-engineering"
+    },
+    {
+      "officialName": "Biomedical engineering (BSBiomedE)",
+      "degreeType": "BSBiomedE",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs/bs-biomedical-engineering"
+    },
+    {
+      "officialName": "Chemical engineering (BSChE)",
+      "degreeType": "BSChE",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs/bs-chemical-engineering"
+    },
+    {
+      "officialName": "Architectural engineering (BSArchE)",
+      "degreeType": "BSArchE",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs/bs-architectural-engineering"
+    },
+    {
+      "officialName": "Environmental engineering (BSEnvE)",
+      "degreeType": "BSEnvE",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs/bs-environmental-engineering"
+    },
+    {
+      "officialName": "Civil engineering (BSCE)",
+      "degreeType": "BSCE",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs/bs-civil-engineering"
+    },
+    {
+      "officialName": "Electrical and computer engineering (BSECE)",
+      "degreeType": "BSECE",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs/bs-electrical-engineering"
+    },
+    {
+      "officialName": "Mechanical engineering (BSME)",
+      "degreeType": "BSME",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs/bs-mechanical-engineering"
+    },
+    {
+      "officialName": "Petroleum engineering (BSPE)",
+      "degreeType": "BSPE",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs/bs-petroleum-engineering"
+    },
+    {
+      "officialName": "Geosystems engineering (BSGE)",
+      "degreeType": "BSGE",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs/bs-geosystems-engineering"
+    },
+    {
+      "officialName": "Art history (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/ba-art"
+    },
+    {
+      "officialName": "Studio art (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/ba-art"
+    },
+    {
+      "officialName": "Studio art (BFA)",
+      "degreeType": "BFA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/bachelor-of-fine-arts"
+    },
+    {
+      "officialName": "Art education (BFA)",
+      "degreeType": "BFA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/bachelor-of-fine-arts"
+    },
+    {
+      "officialName": "Arts and entertainment technologies (BSAET)",
+      "degreeType": "BSAET",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/bs-arts-and-entertainment-technologies"
+    },
+    {
+      "officialName": "Design (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/ba-art"
+    },
+    {
+      "officialName": "Design (BFA)",
+      "degreeType": "BFA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/bachelor-of-fine-arts"
+    },
+    {
+      "officialName": "Composition (BMusic)",
+      "degreeType": "BMusic",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/bachelor-of-music"
+    },
+    {
+      "officialName": "Jazz (BMusic)",
+      "degreeType": "BMusic",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/bachelor-of-music"
+    },
+    {
+      "officialName": "Music (BAMusic)",
+      "degreeType": "BAMusic",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/ba-music"
+    },
+    {
+      "officialName": "Music performance (BMusic)",
+      "degreeType": "BMusic",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/bachelor-of-music"
+    },
+    {
+      "officialName": "Music studies (BMusic)",
+      "degreeType": "BMusic",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/bachelor-of-music"
+    },
+    {
+      "officialName": "Acting (BFA)",
+      "degreeType": "BFA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/bachelor-of-fine-arts"
+    },
+    {
+      "officialName": "Dance (BFA)",
+      "degreeType": "BFA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/bachelor-of-fine-arts"
+    },
+    {
+      "officialName": "Theatre and dance (BATD)",
+      "degreeType": "BATD",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/ba-theatre-and-dance"
+    },
+    {
+      "officialName": "Theatre education (BFA)",
+      "degreeType": "BFA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs/bachelor-of-fine-arts"
+    },
+    {
+      "officialName": "Climate system science (BSGS)",
+      "degreeType": "BSGS",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/geosciences/degrees-and-programs/bs-geological-sciences"
+    },
+    {
+      "officialName": "General geology (BSGS)",
+      "degreeType": "BSGS",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/geosciences/degrees-and-programs/bs-geological-sciences"
+    },
+    {
+      "officialName": "Geophysics (BSGS)",
+      "degreeType": "BSGS",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/geosciences/degrees-and-programs/bs-geological-sciences"
+    },
+    {
+      "officialName": "Geosciences (BAGS)",
+      "degreeType": "BAGS",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/geosciences/degrees-and-programs/ba-geological-sciences"
+    },
+    {
+      "officialName": "Geosciences (BSGS)",
+      "degreeType": "BSGS",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/geosciences/degrees-and-programs/bs-geological-sciences"
+    },
+    {
+      "officialName": "Geosciences (BSEnvirSci)",
+      "degreeType": "BSEnvirSci",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/geosciences/degrees-and-programs/bs-environmental-science"
+    },
+    {
+      "officialName": "Geosystems engineering (BSGE)",
+      "degreeType": "BSGE",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/geosciences/degrees-and-programs/bs-geosystems-engineering"
+    },
+    {
+      "officialName": "Hydrology and water resources (BSGS)",
+      "degreeType": "BSGS",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/geosciences/degrees-and-programs/bs-geological-sciences"
+    },
+    {
+      "officialName": "Informatics (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/information/degrees-and-programs/bachelor-of-arts"
+    },
+    {
+      "officialName": "Informatics (BSI)",
+      "degreeType": "BSI",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/information/degrees-and-programs/bachelor-of-science"
+    },
+    {
+      "officialName": "Behavioral and social data science (BSBSDS)",
+      "degreeType": "BSBSDS",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bs-behavioral-and-social-data-science"
+    },
+    {
+      "officialName": "Health and society (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/health-and-society"
+    },
+    {
+      "officialName": "Human dimensions of organizations (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/human-dimensions-of-organizations"
+    },
+    {
+      "officialName": "Humanities (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/humanities"
+    },
+    {
+      "officialName": "International relations and global studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/international-relations-and-global-studies"
+    },
+    {
+      "officialName": "Plan II honors program (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-ii"
+    },
+    {
+      "officialName": "African and African diaspora studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/african-and-african-diaspora-studies"
+    },
+    {
+      "officialName": "Race, indigeneity, and migration (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/race-indigeneity-and-migration"
+    },
+    {
+      "officialName": "American studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/american-studies"
+    },
+    {
+      "officialName": "Urban studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/urban-studies"
+    },
+    {
+      "officialName": "Anthropology (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/anthropology"
+    },
+    {
+      "officialName": "Ethnic studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/ethnic-studies"
+    },
+    {
+      "officialName": "Asian cultures and languages (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/asian-cultures-and-languages"
+    },
+    {
+      "officialName": "Asian studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/asian-studies"
+    },
+    {
+      "officialName": "Classical languages (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/classical-languages"
+    },
+    {
+      "officialName": "Classical studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/classical-studies"
+    },
+    {
+      "officialName": "Economics (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/economics"
+    },
+    {
+      "officialName": "Economics (BSEco)",
+      "degreeType": "BSEco",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bs-economics"
+    },
+    {
+      "officialName": "English (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/english"
+    },
+    {
+      "officialName": "European studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/european-studies"
+    },
+    {
+      "officialName": "French studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/french"
+    },
+    {
+      "officialName": "Italian studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/italian"
+    },
+    {
+      "officialName": "Geographical sciences (BSEnvirSci)",
+      "degreeType": "BSEnvirSci",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bs-environmental-science"
+    },
+    {
+      "officialName": "Geography (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/geography"
+    },
+    {
+      "officialName": "Sustainability studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/sustainability-studies"
+    },
+    {
+      "officialName": "German (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/german"
+    },
+    {
+      "officialName": "Government (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/government"
+    },
+    {
+      "officialName": "History (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/history"
+    },
+    {
+      "officialName": "Jewish studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/jewish-studies"
+    },
+    {
+      "officialName": "Latin American studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/latin-american-studies"
+    },
+    {
+      "officialName": "Linguistics (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/linguistics"
+    },
+    {
+      "officialName": "Mexican American and Latina/o studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/mexican-american-studies"
+    },
+    {
+      "officialName": "Middle Eastern studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/middle-eastern-studies"
+    },
+    {
+      "officialName": "Philosophy (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/philosophy"
+    },
+    {
+      "officialName": "Psychology (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/psychology"
+    },
+    {
+      "officialName": "Psychology (BSPsy)",
+      "degreeType": "BSPsy",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bs-psychology"
+    },
+    {
+      "officialName": "Religious studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/religious-studies"
+    },
+    {
+      "officialName": "Rhetoric and writing (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/rhetoric-and-writing"
+    },
+    {
+      "officialName": "Russian, East European, and Eurasian studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/russian-east-european-and-eurasian-studies"
+    },
+    {
+      "officialName": "Sociology (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/sociology"
+    },
+    {
+      "officialName": "Spanish (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/spanish"
+    },
+    {
+      "officialName": "Women's and gender studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/womens-and-gender-studies"
+    },
+    {
+      "officialName": "Astronomy (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-arts-plan-i/astronomy"
+    },
+    {
+      "officialName": "Astronomy (BSA)",
+      "degreeType": "BSA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/astronomy"
+    },
+    {
+      "officialName": "Astronomy (BSAst)",
+      "degreeType": "BSAst",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-astronomy"
+    },
+    {
+      "officialName": "Biology (BSA)",
+      "degreeType": "BSA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/biology"
+    },
+    {
+      "officialName": "Biology (BSBio)",
+      "degreeType": "BSBio",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-biology"
+    },
+    {
+      "officialName": "Chemistry (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-arts-plan-i/chemistry"
+    },
+    {
+      "officialName": "Chemistry (BSA)",
+      "degreeType": "BSA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/chemistry"
+    },
+    {
+      "officialName": "Chemistry (BSCh)",
+      "degreeType": "BSCh",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-chemistry"
+    },
+    {
+      "officialName": "Computer science (BSA)",
+      "degreeType": "BSA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/computer-science"
+    },
+    {
+      "officialName": "Computer science (BSCompSci)",
+      "degreeType": "BSCompSci",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-computer-science"
+    },
+    {
+      "officialName": "Human ecology (BSA)",
+      "degreeType": "BSA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/human-ecology"
+    },
+    {
+      "officialName": "Public health (BSPublichealth)",
+      "degreeType": "BSPublichealth",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-public-health"
+    },
+    {
+      "officialName": "Human development and family sciences (BSA)",
+      "degreeType": "BSA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/human-development-and-family-studies"
+    },
+    {
+      "officialName": "Human development and family sciences (BSHDFS)",
+      "degreeType": "BSHDFS",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-human-development-and-family-sciences"
+    },
+    {
+      "officialName": "Nutrition (BSA)",
+      "degreeType": "BSA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/nutrition"
+    },
+    {
+      "officialName": "Nutrition (BSNtr)",
+      "degreeType": "BSNtr",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-nutrition"
+    },
+    {
+      "officialName": "Textiles and apparel (BSTA)",
+      "degreeType": "BSTA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-textiles-and-apparel"
+    },
+    {
+      "officialName": "Biological sciences (BSEnvirSci)",
+      "degreeType": "BSEnvirSci",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-environmental-science"
+    },
+    {
+      "officialName": "Mathematics (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-arts-plan-i/mathematics"
+    },
+    {
+      "officialName": "Mathematics (BSA)",
+      "degreeType": "BSA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/mathematics"
+    },
+    {
+      "officialName": "Mathematics (BSMath)",
+      "degreeType": "BSMath",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-mathematics"
+    },
+    {
+      "officialName": "Biochemistry (BSBioch)",
+      "degreeType": "BSBioch",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-biochemistry"
+    },
+    {
+      "officialName": "Medical laboratory science (BSMedLabSci)",
+      "degreeType": "BSMedLabSci",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-medical-laboratory-science"
+    },
+    {
+      "officialName": "Neuroscience (BSA)",
+      "degreeType": "BSA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/neuroscience"
+    },
+    {
+      "officialName": "Neuroscience (BSNeurosci)",
+      "degreeType": "BSNeurosci",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-neuroscience"
+    },
+    {
+      "officialName": "Physics (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-arts-plan-i/physics"
+    },
+    {
+      "officialName": "Physics (BSA)",
+      "degreeType": "BSA",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/physics"
+    },
+    {
+      "officialName": "Physics (BSPhy)",
+      "degreeType": "BSPhy",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-physics"
+    },
+    {
+      "officialName": "Statistics and data science (BSSDS)",
+      "degreeType": "BSSDS",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs/bs-statistics-and-data-sciences"
+    },
+    {
+      "officialName": "Nursing (BSN)",
+      "degreeType": "BSN",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/nursing/degrees-and-programs/bs-nursing"
+    },
+    {
+      "officialName": "Pharmacy (PharmD)",
+      "degreeType": "PharmD",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/pharmacy/degrees-and-programs/preprofessional-professional-coursework"
+    },
+    {
+      "officialName": "Public Affairs (BAPubAff)",
+      "degreeType": "BAPubAff",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/public-affairs/degrees-and-programs/ba-public-affairs/public-affairs"
+    },
+    {
+      "officialName": "Social work (BSW)",
+      "degreeType": "BSW",
+      "programUrl": "https://catalog.utexas.edu/undergraduate/social-work/degrees-and-programs/bachelor-of-social-work"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Department of Accounting",
+      "url": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Business, Government, and Society",
+      "url": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Finance",
+      "url": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Information, Risk, and Operations Management",
+      "url": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Rozanne and Billy Rosenthal Department of Management",
+      "url": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Marketing",
+      "url": "https://catalog.utexas.edu/undergraduate/business/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Stan Richards School of Advertising and Public Relations",
+      "url": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Communication Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "School of Journalism and Media",
+      "url": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Radio-Television-Film",
+      "url": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Speech, Language, and Hearing Sciences",
+      "url": "https://catalog.utexas.edu/undergraduate/communication/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Kinesiology and Health Education",
+      "url": "https://catalog.utexas.edu/undergraduate/education/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Aerospace Engineering and Engineering Mechanics",
+      "url": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Biomedical Engineering",
+      "url": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "John J. McKetta Jr. Department of Chemical Engineering",
+      "url": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Fariborz Maseeh Department of Civil, Architectural, and Environmental Engineering",
+      "url": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Chandra Family Department of Electrical and Computer Engineering",
+      "url": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "J. Mike Walker Department of Mechanical Engineering",
+      "url": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Hildebrand Department of Petroleum and Geosystems Engineering",
+      "url": "https://catalog.utexas.edu/undergraduate/engineering/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Art and Art History",
+      "url": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "School of Design and Creative Technologies",
+      "url": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Arts and Entertainment Technologies",
+      "url": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Design",
+      "url": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Sarah and Ernest Butler School of Music",
+      "url": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Theatre and Dance",
+      "url": "https://catalog.utexas.edu/undergraduate/fine-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Earth and Planetary Sciences",
+      "url": "https://catalog.utexas.edu/undergraduate/geosciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of African and African Diaspora Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of American Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Anthropology",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Center for Asian American Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Asian Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Classics",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Economics",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of English",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Center for European Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of French and Italian",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Geography and the Environment",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Germanic Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Government",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of History",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Schusterman Center for Jewish Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Teresa Lozano Long Institute of Latin American Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Linguistics",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department for Mexican American and Latina/o Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Center for Middle Eastern Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Philosophy",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Psychology",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Religious Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Rhetoric and Writing",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Center for Russian, East European, and Eurasian Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Sociology",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Spanish and Portuguese",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Women's, Gender, and Sexuality Studies",
+      "url": "https://catalog.utexas.edu/undergraduate/liberal-arts/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Astronomy",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Biology Instruction Office",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Chemistry",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Computer Science",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "School of Human Ecology",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Human Development and Family Sciences",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Nutritional Sciences",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Division of Textiles and Apparel",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Integrative Biology",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Mathematics",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Molecular Biosciences",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Neuroscience",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Physics",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    },
+    {
+      "officialName": "Department of Statistics and Data Sciences",
+      "url": "https://catalog.utexas.edu/undergraduate/natural-sciences/degrees-and-programs",
+      "reason": "Official degree table organizational heading has no associated degree."
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,87 @@
+{
+  "schoolId": "catalog-japan-13",
+  "schoolName": "Keio University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.keio.ac.jp/en/academics/",
+  "expectedDomains": [
+    "keio.ac.jp"
+  ],
+  "catalogAcademicYear": "Current official undergraduate structure checked 2026",
+  "platform": "Official Japanese undergraduate academic directory",
+  "discoveredCount": 10,
+  "verifiedCount": 10,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Parsed the complete undergraduate-only academic directory section, removed navigation and graduate/legacy rows through structural scope, deduplicated exact named identities and retained every current item.",
+  "note": "10 exact undergraduate identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.keio.ac.jp/en/academics/",
+    "https://www.keio.ac.jp/en/flet/",
+    "https://www.keio.ac.jp/en/econ/",
+    "https://www.keio.ac.jp/en/law/",
+    "https://www.keio.ac.jp/en/fbc/",
+    "https://www.keio.ac.jp/en/med/",
+    "https://www.keio.ac.jp/en/st/",
+    "https://www.keio.ac.jp/en/sfc-pem/",
+    "https://www.keio.ac.jp/en/sfc-pem/",
+    "https://www.keio.ac.jp/en/nmc/",
+    "https://www.keio.ac.jp/en/pha/"
+  ],
+  "records": [
+    {
+      "officialName": "https://www.keio.ac.jp/Faculty%20of%20Letters",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.keio.ac.jp/en/flet/"
+    },
+    {
+      "officialName": "https://www.keio.ac.jp/Faculty%20of%20Economics",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.keio.ac.jp/en/econ/"
+    },
+    {
+      "officialName": "https://www.keio.ac.jp/Faculty%20of%20Law",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.keio.ac.jp/en/law/"
+    },
+    {
+      "officialName": "https://www.keio.ac.jp/Faculty%20of%20Business%20and%20Commerce",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.keio.ac.jp/en/fbc/"
+    },
+    {
+      "officialName": "https://www.keio.ac.jp/School%20of%20Medicine",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.keio.ac.jp/en/med/"
+    },
+    {
+      "officialName": "https://www.keio.ac.jp/Faculty%20of%20Science%20and%20Technology",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.keio.ac.jp/en/st/"
+    },
+    {
+      "officialName": "https://www.keio.ac.jp/Faculty%20of%20Policy%20Management",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.keio.ac.jp/en/sfc-pem/"
+    },
+    {
+      "officialName": "https://www.keio.ac.jp/Faculty%20of%20Environment%20and%20Information%20Studies",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.keio.ac.jp/en/sfc-pem/"
+    },
+    {
+      "officialName": "https://www.keio.ac.jp/Faculty%20of%20Nursing%20and%20Medical%20Care",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.keio.ac.jp/en/nmc/"
+    },
+    {
+      "officialName": "https://www.keio.ac.jp/Faculty%20of%20Pharmacy",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.keio.ac.jp/en/pha/"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

@@ -1,0 +1,2040 @@
+{
+  "schoolId": "catalog-united-kingdom-32",
+  "schoolName": "Brunel University London",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.brunel.ac.uk/study/courses",
+  "expectedDomains": [
+    "brunel.ac.uk"
+  ],
+  "catalogAcademicYear": "Live directory checked 2026-07-31",
+  "platform": "Brunel client-rendered paginated complete course directory",
+  "discoveredCount": 335,
+  "verifiedCount": 117,
+  "excludedCount": 218,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official course card is explicitly labelled at a non-undergraduate level.": 218
+  },
+  "methodology": "Traversed all 34 client-rendered course-directory pages, retained every unique official course URL, and classified solely from the university-published Level label on each card. Only cards labelled Undergraduate are retained; every other directory result is explicitly excluded.",
+  "note": "335 official course cards = 117 Undergraduate identities + 218 explicit non-undergraduate exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.brunel.ac.uk/study/courses",
+    "https://www.brunel.ac.uk/study/courses/accountancy-bsc",
+    "https://www.brunel.ac.uk/study/courses/accounting-and-business-management-bsc",
+    "https://www.brunel.ac.uk/study/courses/accounting-and-business-management-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-chemical-engineering-hydrogen-and-low-carbon-technologies-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-cardiovascular-health-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-critical-care-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-musculoskeletal-rehabilitation-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-neurological-rehabilitation-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-occupational-therapy-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-pelvic-health-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-cpd",
+    "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-electronic-and-electrical-engineering-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-engineering-design-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-manufacturing-systems-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-mechanical-engineering-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-musculoskeletal-ultrasound-skills",
+    "https://www.brunel.ac.uk/study/courses/advanced-powertrain-and-fuels-phd",
+    "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-app-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-cardiovascular-health-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-critical-care-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-musculoskeletal-rehabilitation-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-neurological-rehabilitation-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-pelvic-health-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/advertising-and-communications-msc",
+    "https://www.brunel.ac.uk/study/courses/aerospace-engineering-beng",
+    "https://www.brunel.ac.uk/study/courses/aerospace-engineering-meng",
+    "https://www.brunel.ac.uk/study/courses/aerospace-engineering-msc",
+    "https://www.brunel.ac.uk/study/courses/ageing-studies-phd",
+    "https://www.brunel.ac.uk/study/courses/anthropology-and-sociology-bsc",
+    "https://www.brunel.ac.uk/study/courses/anthropology-bsc",
+    "https://www.brunel.ac.uk/study/courses/phd-anthropology",
+    "https://www.brunel.ac.uk/study/courses/master-of-research-in-antimicrobial-resistance-mres",
+    "https://www.brunel.ac.uk/study/courses/art-psychotherapy-ma",
+    "https://www.brunel.ac.uk/study/courses/artificial-intelligence-msc",
+    "https://www.brunel.ac.uk/study/courses/artificial-intelligence-strategy-msc",
+    "https://www.brunel.ac.uk/study/courses/artificial-intelligence-law-and-technology-llm",
+    "https://www.brunel.ac.uk/study/courses/arts-and-health-phd",
+    "https://www.brunel.ac.uk/study/courses/automotive-and-motorsport-engineering-msc",
+    "https://www.brunel.ac.uk/study/courses/automotive-engineering-beng",
+    "https://www.brunel.ac.uk/study/courses/automotive-engineering-meng",
+    "https://www.brunel.ac.uk/study/courses/banking-and-finance-bsc",
+    "https://www.brunel.ac.uk/study/courses/banking-and-finance-msc",
+    "https://www.brunel.ac.uk/study/courses/biomedical-engineering-phd",
+    "https://www.brunel.ac.uk/study/courses/biomedical-science-biochemistry-bsc",
+    "https://www.brunel.ac.uk/study/courses/biomedical-science-bsc",
+    "https://www.brunel.ac.uk/study/courses/phd-biosciences",
+    "https://www.brunel.ac.uk/study/courses/building-services-engineering-management-msc",
+    "https://www.brunel.ac.uk/study/courses/building-services-engineering-msc",
+    "https://www.brunel.ac.uk/study/courses/building-services-engineering-with-sustainable-energy-msc",
+    "https://www.brunel.ac.uk/study/courses/business-administration-mba",
+    "https://www.brunel.ac.uk/study/courses/business-analytics-and-marketing-research-phd",
+    "https://www.brunel.ac.uk/study/courses/business-and-management-bsc",
+    "https://www.brunel.ac.uk/study/courses/business-computing-ebusiness-bsc",
+    "https://www.brunel.ac.uk/study/courses/business-computing-human-computer-interaction-bsc",
+    "https://www.brunel.ac.uk/study/courses/business-computing-social-media-bsc",
+    "https://www.brunel.ac.uk/study/courses/business-computing-bsc",
+    "https://www.brunel.ac.uk/study/courses/business-finance-msc",
+    "https://www.brunel.ac.uk/study/courses/business-intelligence-and-digital-marketing-msc",
+    "https://www.brunel.ac.uk/study/courses/business-management-with-entrepreneurship-bsc",
+    "https://www.brunel.ac.uk/study/courses/master-of-research-in-cancer-research-mres",
+    "https://www.brunel.ac.uk/study/courses/cancer-research-msc",
+    "https://www.brunel.ac.uk/study/courses/chemical-engineering-beng",
+    "https://www.brunel.ac.uk/study/courses/chemical-engineering-meng",
+    "https://www.brunel.ac.uk/study/courses/chemical-engineering-phd",
+    "https://www.brunel.ac.uk/study/courses/childhood-youth-and-education-msc",
+    "https://www.brunel.ac.uk/study/courses/children-youth-and-international-development-ma",
+    "https://www.brunel.ac.uk/study/courses/civil-engineering-beng",
+    "https://www.brunel.ac.uk/study/courses/civil-engineering-meng",
+    "https://www.brunel.ac.uk/study/courses/civil-engineering-msc",
+    "https://www.brunel.ac.uk/study/courses/phd-civil-engineering",
+    "https://www.brunel.ac.uk/study/courses/clinical-psychology-msc",
+    "https://www.brunel.ac.uk/study/courses/cognitive-and-clinical-neuroscience-msc",
+    "https://www.brunel.ac.uk/study/courses/cognitive-neuroscience-phd",
+    "https://www.brunel.ac.uk/study/courses/comedy-studies-phd",
+    "https://www.brunel.ac.uk/study/courses/computer-science-artificial-intelligence-bsc",
+    "https://www.brunel.ac.uk/study/courses/computer-science-cybersecurity-bsc",
+    "https://www.brunel.ac.uk/study/courses/computer-science-digital-media-and-games-bsc",
+    "https://www.brunel.ac.uk/study/courses/computer-science-network-computing-bsc",
+    "https://www.brunel.ac.uk/study/courses/computer-science-software-engineering-bsc",
+    "https://www.brunel.ac.uk/study/courses/computer-science-bsc",
+    "https://www.brunel.ac.uk/study/courses/phd-computer-science",
+    "https://www.brunel.ac.uk/study/courses/computer-systems-engineering-beng",
+    "https://www.brunel.ac.uk/study/courses/computer-systems-engineering-phd",
+    "https://www.brunel.ac.uk/study/courses/contemporary-writing-phd",
+    "https://www.brunel.ac.uk/study/courses/creative-writing-ba",
+    "https://www.brunel.ac.uk/study/courses/creative-writing-ma",
+    "https://www.brunel.ac.uk/study/courses/phd-creative-writing",
+    "https://www.brunel.ac.uk/study/courses/crime-science-investigation-and-intelligence-msc",
+    "https://www.brunel.ac.uk/study/courses/criminology-bsc",
+    "https://www.brunel.ac.uk/study/courses/criminology-msc",
+    "https://www.brunel.ac.uk/study/courses/criminology-phd",
+    "https://www.brunel.ac.uk/study/courses/culture-and-evolution-phd",
+    "https://www.brunel.ac.uk/study/courses/data-science-and-analytics-msc",
+    "https://www.brunel.ac.uk/study/courses/msc-by-research-in-data-science-and-analytics",
+    "https://www.brunel.ac.uk/study/courses/design-and-branding-strategy-ma",
+    "https://www.brunel.ac.uk/study/courses/design-bsc",
+    "https://www.brunel.ac.uk/study/courses/design-for-sustainability-and-circular-economy-msc",
+    "https://www.brunel.ac.uk/study/courses/design-mdes",
+    "https://www.brunel.ac.uk/study/courses/phd-design",
+    "https://www.brunel.ac.uk/study/courses/design-strategy-and-innovation-ma",
+    "https://www.brunel.ac.uk/study/courses/digital-business-analytics-bsc",
+    "https://www.brunel.ac.uk/study/courses/digital-design-msc-3d-animation",
+    "https://www.brunel.ac.uk/study/courses/digital-design-creative-artificial-intelligence-msc",
+    "https://www.brunel.ac.uk/study/courses/digital-design-msc-immersive-mixed-reality",
+    "https://www.brunel.ac.uk/study/courses/digital-design-msc-motion-graphics",
+    "https://www.brunel.ac.uk/study/courses/digital-design-and-branding-msc",
+    "https://www.brunel.ac.uk/study/courses/digital-design-bsc",
+    "https://www.brunel.ac.uk/study/courses/digital-games-theory-and-design-ma",
+    "https://www.brunel.ac.uk/study/courses/phd-digital-media",
+    "https://www.brunel.ac.uk/study/courses/dramatherapy-ma",
+    "https://www.brunel.ac.uk/study/courses/economics-and-accounting-bsc",
+    "https://www.brunel.ac.uk/study/courses/economics-and-business-finance-bsc",
+    "https://www.brunel.ac.uk/study/courses/phd-economics-and-finance",
+    "https://www.brunel.ac.uk/study/courses/economics-and-management-bsc",
+    "https://www.brunel.ac.uk/study/courses/economics-and-mathematics-with-an-integrated-foundation-year",
+    "https://www.brunel.ac.uk/study/courses/economics-bsc",
+    "https://www.brunel.ac.uk/study/courses/education-ba",
+    "https://www.brunel.ac.uk/study/courses/education-edd",
+    "https://www.brunel.ac.uk/study/courses/education-ma",
+    "https://www.brunel.ac.uk/study/courses/phd-education",
+    "https://www.brunel.ac.uk/study/courses/electric-vehicle-systems-msc",
+    "https://www.brunel.ac.uk/study/courses/electronic-and-communications-engineering-beng-china",
+    "https://www.brunel.ac.uk/study/courses/electronic-and-computer-engineering-phd",
+    "https://www.brunel.ac.uk/study/courses/electronic-and-electrical-engineering-beng",
+    "https://www.brunel.ac.uk/study/courses/electronic-and-electrical-engineering-meng",
+    "https://www.brunel.ac.uk/study/courses/phd-electrical-engineering-electronics",
+    "https://www.brunel.ac.uk/study/courses/electronic-engineering-beng-top-up",
+    "https://www.brunel.ac.uk/study/courses/energy-efficient-and-sustainable-technologies",
+    "https://www.brunel.ac.uk/study/courses/engineering-design-phd",
+    "https://www.brunel.ac.uk/study/courses/engineering-management-msc",
+    "https://www.brunel.ac.uk/study/courses/engineering-management-pg-cert",
+    "https://www.brunel.ac.uk/study/courses/engineering-with-an-integrated-foundation-year",
+    "https://www.brunel.ac.uk/study/courses/engineering-with-business-beng",
+    "https://www.brunel.ac.uk/study/courses/engineering-with-business-meng",
+    "https://www.brunel.ac.uk/study/courses/english-and-history-ba",
+    "https://www.brunel.ac.uk/study/courses/english-ba",
+    "https://www.brunel.ac.uk/study/courses/english-literature-ma",
+    "https://www.brunel.ac.uk/study/courses/phd-english",
+    "https://www.brunel.ac.uk/study/courses/english-with-creative-writing-ba",
+    "https://www.brunel.ac.uk/study/courses/englishatbrunel",
+    "https://www.brunel.ac.uk/study/courses/enhanced-clinical-practice-pelvic-health-pgcert",
+    "https://www.brunel.ac.uk/study/courses/phd-environment-and-health",
+    "https://www.brunel.ac.uk/study/courses/environmental-management-pollution-msc",
+    "https://www.brunel.ac.uk/study/courses/environmental-management-resources-and-waste-management-msc",
+    "https://www.brunel.ac.uk/study/courses/environmental-management-sustainable-water-resources-msc",
+    "https://www.brunel.ac.uk/study/courses/environmental-management-mres",
+    "https://www.brunel.ac.uk/study/courses/environmental-sciences-mres",
+    "https://www.brunel.ac.uk/study/courses/phd-environmental-science",
+    "https://www.brunel.ac.uk/study/courses/film-and-media-production-ba",
+    "https://www.brunel.ac.uk/study/courses/film-and-television-studies-and-english-ba",
+    "https://www.brunel.ac.uk/study/courses/film-and-television-studies-ba",
+    "https://www.brunel.ac.uk/study/courses/film-production-and-theatre-ba",
+    "https://www.brunel.ac.uk/study/courses/film-production-ba",
+    "https://www.brunel.ac.uk/study/courses/finance-and-accounting-bsc",
+    "https://www.brunel.ac.uk/study/courses/finance-and-accounting-msc",
+    "https://www.brunel.ac.uk/study/courses/finance-and-investment-msc",
+    "https://www.brunel.ac.uk/study/courses/financial-markets-cpd",
+    "https://www.brunel.ac.uk/study/courses/financial-mathematics-bsc",
+    "https://www.brunel.ac.uk/study/courses/financial-mathematics-mmath",
+    "https://www.brunel.ac.uk/study/courses/financial-mathematics-msc",
+    "https://www.brunel.ac.uk/study/courses/flood-and-coastal-engineering-with-infrastructure-design-msc",
+    "https://www.brunel.ac.uk/study/courses/games-design-and-creative-writing-ba",
+    "https://www.brunel.ac.uk/study/courses/games-design-ba",
+    "https://www.brunel.ac.uk/study/courses/games-design-phd",
+    "https://www.brunel.ac.uk/study/courses/geography-bsc",
+    "https://www.brunel.ac.uk/study/courses/geography-phd",
+    "https://www.brunel.ac.uk/study/courses/global-challenges-basc",
+    "https://www.brunel.ac.uk/study/courses/phd-global-challenges",
+    "https://www.brunel.ac.uk/study/courses/global-healthcare-management-msc",
+    "https://www.brunel.ac.uk/study/courses/global-supply-chain-management-msc",
+    "https://www.brunel.ac.uk/study/courses/phd-health-economics",
+    "https://www.brunel.ac.uk/study/courses/history-and-human-geography-ba",
+    "https://www.brunel.ac.uk/study/courses/history-and-international-relations-ba",
+    "https://www.brunel.ac.uk/study/courses/history-ba",
+    "https://www.brunel.ac.uk/study/courses/human-geography-and-anthropology-bsc",
+    "https://www.brunel.ac.uk/study/courses/human-performance-exercise-and-rehabilitation-phd",
+    "https://www.brunel.ac.uk/study/courses/human-resource-management-bsc",
+    "https://www.brunel.ac.uk/study/courses/human-resource-management-msc",
+    "https://www.brunel.ac.uk/study/courses/human-ai-interaction-msc",
+    "https://www.brunel.ac.uk/study/courses/imeche-approved-distance-learning-modules",
+    "https://www.brunel.ac.uk/study/courses/industrial-design-ba",
+    "https://www.brunel.ac.uk/study/courses/industrial-design-mdes",
+    "https://www.brunel.ac.uk/study/courses/infection-and-antimicrobial-discovery-msc",
+    "https://www.brunel.ac.uk/study/courses/infection-and-immunity-mres",
+    "https://www.brunel.ac.uk/study/courses/integrated-product-design-msc",
+    "https://www.brunel.ac.uk/study/courses/intellectual-property-law-llm",
+    "https://www.brunel.ac.uk/study/courses/intellectual-property-law-postgraduate-certificate",
+    "https://www.brunel.ac.uk/study/courses/intelligence-analysis-pg-cert-distance-learning",
+    "https://www.brunel.ac.uk/study/courses/intelligence-and-security-studies-ma",
+    "https://www.brunel.ac.uk/study/courses/intelligence-and-security-studies-phd",
+    "https://www.brunel.ac.uk/study/courses/international-business-and-entrepreneurship-msc",
+    "https://www.brunel.ac.uk/study/courses/international-business-and-sustainability-msc",
+    "https://www.brunel.ac.uk/study/courses/international-business-bsc",
+    "https://www.brunel.ac.uk/study/courses/international-business-msc",
+    "https://www.brunel.ac.uk/study/courses/international-commercial-law-llm",
+    "https://www.brunel.ac.uk/study/courses/international-development-and-humanitarianism-msc",
+    "https://www.brunel.ac.uk/study/courses/international-financial-regulation-and-corporate-law-llm",
+    "https://www.brunel.ac.uk/study/courses/international-human-rights-law-llm",
+    "https://www.brunel.ac.uk/study/courses/international-journalism-ma",
+    "https://www.brunel.ac.uk/study/courses/international-politics-bsc",
+    "https://www.brunel.ac.uk/study/courses/international-relations-and-history-bsc",
+    "https://www.brunel.ac.uk/study/courses/international-relations-ma",
+    "https://www.brunel.ac.uk/study/courses/journalism-communication-ba",
+    "https://www.brunel.ac.uk/study/courses/journalism-politics-ba",
+    "https://www.brunel.ac.uk/study/courses/phd-journalism",
+    "https://www.brunel.ac.uk/study/courses/law-graduate-entry-llb",
+    "https://www.brunel.ac.uk/study/courses/law-llb",
+    "https://www.brunel.ac.uk/study/courses/phd-law",
+    "https://www.brunel.ac.uk/study/courses/law-with-criminal-justice-llb",
+    "https://www.brunel.ac.uk/study/courses/law-with-international-arbitration-and-commercial-law-llb",
+    "https://www.brunel.ac.uk/study/courses/life-sciences-bsc",
+    "https://www.brunel.ac.uk/study/courses/luxury-marketing-msc",
+    "https://www.brunel.ac.uk/study/courses/magna-carta-institute-phd",
+    "https://www.brunel.ac.uk/study/courses/management-msc",
+    "https://www.brunel.ac.uk/study/courses/phd-management",
+    "https://www.brunel.ac.uk/study/courses/phd-manufacturing-enterprise-engineering",
+    "https://www.brunel.ac.uk/study/courses/marketing-bsc",
+    "https://www.brunel.ac.uk/study/courses/marketing-and-consumer-analytics-msc",
+    "https://www.brunel.ac.uk/study/courses/marketing-msc",
+    "https://www.brunel.ac.uk/study/courses/master-of-laws-llm-law",
+    "https://www.brunel.ac.uk/study/courses/master-of-laws-llm-with-sqe-1-preparation",
+    "https://www.brunel.ac.uk/study/courses/materials-characterisation-and-processing-phd",
+    "https://www.brunel.ac.uk/study/courses/phd-materials-engineering",
+    "https://www.brunel.ac.uk/study/courses/mathematics-and-computing-with-integrated-foundation-year",
+    "https://www.brunel.ac.uk/study/courses/mathematics-bsc",
+    "https://www.brunel.ac.uk/study/courses/mathematics-for-data-science-bsc",
+    "https://www.brunel.ac.uk/study/courses/mathematics-mmath",
+    "https://www.brunel.ac.uk/study/courses/phd-mathematics",
+    "https://www.brunel.ac.uk/study/courses/mathematics-with-computer-science-bsc",
+    "https://www.brunel.ac.uk/study/courses/mechanical-engineering-beng",
+    "https://www.brunel.ac.uk/study/courses/mechanical-engineering-meng",
+    "https://www.brunel.ac.uk/study/courses/phd-mechanical-engineering",
+    "https://www.brunel.ac.uk/study/courses/media-and-communications-media-practice-msc",
+    "https://www.brunel.ac.uk/study/courses/media-and-communications-bsc",
+    "https://www.brunel.ac.uk/study/courses/media-and-communications-msc",
+    "https://www.brunel.ac.uk/study/courses/media-and-communications-phd",
+    "https://www.brunel.ac.uk/study/courses/medical-anthropology-msc",
+    "https://www.brunel.ac.uk/study/courses/medical-biosciences-bsc",
+    "https://www.brunel.ac.uk/study/courses/medicine-mbbs",
+    "https://www.brunel.ac.uk/study/courses/phd-metallurgy",
+    "https://www.brunel.ac.uk/study/courses/micro-nano-manufacturing-phd",
+    "https://www.brunel.ac.uk/study/courses/military-and-international-history-ba",
+    "https://www.brunel.ac.uk/study/courses/molecular-genetics-msc",
+    "https://www.brunel.ac.uk/study/courses/musculoskeletal-ultrasound-foot-and-ankle-pg-cert-pgdip-msc",
+    "https://www.brunel.ac.uk/study/courses/musculoskeletal-ultrasound-pgcert-pgdip-msc",
+    "https://www.brunel.ac.uk/study/courses/music-production-ba",
+    "https://www.brunel.ac.uk/study/courses/music-ba",
+    "https://www.brunel.ac.uk/study/courses/phd-music",
+    "https://www.brunel.ac.uk/study/courses/nursing-adult-bsc",
+    "https://www.brunel.ac.uk/study/courses/nursing-child-health-bsc",
+    "https://www.brunel.ac.uk/study/courses/nursing-mental-health-bsc",
+    "https://www.brunel.ac.uk/study/courses/nursing-cpd",
+    "https://www.brunel.ac.uk/study/courses/occupational-therapy-pre-registration-msc",
+    "https://www.brunel.ac.uk/study/courses/occupational-therapy-pre-registration-msci",
+    "https://www.brunel.ac.uk/study/courses/occupational-therapy-bsc",
+    "https://www.brunel.ac.uk/study/courses/phd-occupational-therapy",
+    "https://www.brunel.ac.uk/study/courses/pgce-in-primary-education-5-11-years-with-recommendation-for-qts",
+    "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-english-with-recommendation-for-qts",
+    "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-mathematics-with-recommendation-for-qts",
+    "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-physical-education-with-recommendation-for-qts",
+    "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-physics-with-mathematics-with-recommendation-for-qts",
+    "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-science-with-biology-with-recommendation-for-qts",
+    "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-science-with-chemistry-with-recommendation-for-qts",
+    "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-science-with-physics-with-recommendation-for-qts",
+    "https://www.brunel.ac.uk/study/courses/phd-without-residence-ahlia",
+    "https://www.brunel.ac.uk/study/courses/physical-activity-and-exercise-for-health-msc",
+    "https://www.brunel.ac.uk/study/courses/physiotherapy-pre-registration-msc",
+    "https://www.brunel.ac.uk/study/courses/physiotherapy-bsc",
+    "https://www.brunel.ac.uk/study/courses/physiotherapy-msci",
+    "https://www.brunel.ac.uk/study/courses/phd-physiotherapy",
+    "https://www.brunel.ac.uk/study/courses/political-communication-msc",
+    "https://www.brunel.ac.uk/study/courses/politics-and-history-bsc",
+    "https://www.brunel.ac.uk/study/courses/phd-politics-and-history",
+    "https://www.brunel.ac.uk/study/courses/politics-and-sociology-bsc",
+    "https://www.brunel.ac.uk/study/courses/politics-bsc",
+    "https://www.brunel.ac.uk/study/courses/pre-sessional-english",
+    "https://www.brunel.ac.uk/study/courses/pre-sessional-for-brunel-pathway-college",
+    "https://www.brunel.ac.uk/study/courses/product-design-engineering-bsc",
+    "https://www.brunel.ac.uk/study/courses/product-design-engineering-mdes",
+    "https://www.brunel.ac.uk/study/courses/project-and-infrastructure-management-msc",
+    "https://www.brunel.ac.uk/study/courses/project-management-msc",
+    "https://www.brunel.ac.uk/study/courses/psychological-sciences-conversion-msc",
+    "https://www.brunel.ac.uk/study/courses/psychology-sport-health-and-exercise-bsc",
+    "https://www.brunel.ac.uk/study/courses/psychology-bsc",
+    "https://www.brunel.ac.uk/study/courses/phd-psychology",
+    "https://www.brunel.ac.uk/study/courses/public-health-and-health-promotion-msc",
+    "https://www.brunel.ac.uk/study/courses/public-health-and-health-promotion-phd",
+    "https://www.brunel.ac.uk/study/courses/public-relations-and-media-strategies-ma",
+    "https://www.brunel.ac.uk/study/courses/nursing-adult-msc",
+    "https://www.brunel.ac.uk/study/courses/registered-nurse-child-msc",
+    "https://www.brunel.ac.uk/study/courses/registered-nurse-mental-health-msc",
+    "https://www.brunel.ac.uk/study/courses/renewable-energy-engineering-msc",
+    "https://www.brunel.ac.uk/study/courses/resource-efficient-future-cities-phd",
+    "https://www.brunel.ac.uk/study/courses/phd-screen-media",
+    "https://www.brunel.ac.uk/study/courses/smart-power-networks-phd",
+    "https://www.brunel.ac.uk/study/courses/social-anthropology-mres",
+    "https://www.brunel.ac.uk/study/courses/social-work-msc",
+    "https://www.brunel.ac.uk/study/courses/phd-social-work",
+    "https://www.brunel.ac.uk/study/courses/sociology-digital-media-bsc",
+    "https://www.brunel.ac.uk/study/courses/phd-sociology-and-communication",
+    "https://www.brunel.ac.uk/study/courses/sociology-and-criminology-bsc",
+    "https://www.brunel.ac.uk/study/courses/sociology-bsc",
+    "https://www.brunel.ac.uk/study/courses/specialist-community-public-health-nursing-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/sport-and-exercise-psychology-msc",
+    "https://www.brunel.ac.uk/study/courses/sport-performance-science-msc",
+    "https://www.brunel.ac.uk/study/courses/sport-health-and-exercise-sciences-physical-education-coaching-and-social-issues-bsc",
+    "https://www.brunel.ac.uk/study/courses/sport-health-and-exercise-sciences-bsc",
+    "https://www.brunel.ac.uk/study/courses/phd-sport-sciences",
+    "https://www.brunel.ac.uk/study/courses/sport-health-and-exercise-sciences-with-business-studies-bsc",
+    "https://www.brunel.ac.uk/study/courses/statistics-with-data-analytics-msc",
+    "https://www.brunel.ac.uk/study/courses/structural-engineering-msc",
+    "https://www.brunel.ac.uk/study/courses/structural-integrity-phd",
+    "https://www.brunel.ac.uk/study/courses/sustainability-entrepreneurship-and-design-msc",
+    "https://www.brunel.ac.uk/study/courses/sustainable-electrical-power-msc",
+    "https://www.brunel.ac.uk/study/courses/synthetic-biology-phd",
+    "https://www.brunel.ac.uk/study/courses/theatre-and-creative-writing-ba",
+    "https://www.brunel.ac.uk/study/courses/theatre-and-english-ba",
+    "https://www.brunel.ac.uk/study/courses/theatre-ba",
+    "https://www.brunel.ac.uk/study/courses/phd-theatre",
+    "https://www.brunel.ac.uk/study/courses/ultrasound-for-musculoskeletal-practice-pgcert-pgdip-and-msc",
+    "https://www.brunel.ac.uk/study/courses/ultrasound-guided-injection-therapy",
+    "https://www.brunel.ac.uk/study/courses/ultrasound-guided-injection-therapy-in-the-foot-ankle",
+    "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-business-and-management-brunel-pathway-college",
+    "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-computer-science-brunel-pathway-college",
+    "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-economics-and-finance-brunel-pathway-college",
+    "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-engineering-brunel-pathway-college",
+    "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-humanities-social-sciences-education-psychology-brunel-pathway-college",
+    "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-law-brunel-pathway-college",
+    "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-life-sciences-brunel-pathway-college",
+    "https://www.brunel.ac.uk/study/courses/visual-effects-and-motion-graphics-bsc",
+    "https://www.brunel.ac.uk/study/courses/wargaming-and-resilience-planning-ma",
+    "https://www.brunel.ac.uk/study/courses/water-and-environmental-engineering-msc",
+    "https://www.brunel.ac.uk/study/courses/welfare-health-and-wellbeing-phd",
+    "https://www.brunel.ac.uk/study/courses/wireless-and-computer-communication-networks-systems-msc"
+  ],
+  "records": [
+    {
+      "officialName": "Accountancy BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/accountancy-bsc"
+    },
+    {
+      "officialName": "Accounting and Business Management BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/accounting-and-business-management-bsc"
+    },
+    {
+      "officialName": "Aerospace Engineering BEng (Hons)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/aerospace-engineering-beng"
+    },
+    {
+      "officialName": "Aerospace Engineering MEng (Hons)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/aerospace-engineering-meng"
+    },
+    {
+      "officialName": "Anthropology and Sociology BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/anthropology-and-sociology-bsc"
+    },
+    {
+      "officialName": "Anthropology BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/anthropology-bsc"
+    },
+    {
+      "officialName": "Automotive Engineering BEng (Hons)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/automotive-engineering-beng"
+    },
+    {
+      "officialName": "Automotive Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/automotive-engineering-meng"
+    },
+    {
+      "officialName": "Banking and Finance BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/banking-and-finance-bsc"
+    },
+    {
+      "officialName": "Biomedical Science (Biochemistry) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/biomedical-science-biochemistry-bsc"
+    },
+    {
+      "officialName": "Biomedical Science BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/biomedical-science-bsc"
+    },
+    {
+      "officialName": "Business and Management BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/business-and-management-bsc"
+    },
+    {
+      "officialName": "Business Computing (eBusiness) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/business-computing-ebusiness-bsc"
+    },
+    {
+      "officialName": "Business Computing (Human Computer Interaction) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/business-computing-human-computer-interaction-bsc"
+    },
+    {
+      "officialName": "Business Computing (Social Media) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/business-computing-social-media-bsc"
+    },
+    {
+      "officialName": "Business Computing BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/business-computing-bsc"
+    },
+    {
+      "officialName": "Business Management with Entrepreneurship BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/business-management-with-entrepreneurship-bsc"
+    },
+    {
+      "officialName": "Chemical Engineering BEng (Hons)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/chemical-engineering-beng"
+    },
+    {
+      "officialName": "Chemical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/chemical-engineering-meng"
+    },
+    {
+      "officialName": "Civil Engineering BEng (Hons)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/civil-engineering-beng"
+    },
+    {
+      "officialName": "Civil Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/civil-engineering-meng"
+    },
+    {
+      "officialName": "Computer Science (Artificial Intelligence) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/computer-science-artificial-intelligence-bsc"
+    },
+    {
+      "officialName": "Computer Science (Cybersecurity) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/computer-science-cybersecurity-bsc"
+    },
+    {
+      "officialName": "Computer Science (Digital Media and Games) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/computer-science-digital-media-and-games-bsc"
+    },
+    {
+      "officialName": "Computer Science (Network Computing) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/computer-science-network-computing-bsc"
+    },
+    {
+      "officialName": "Computer Science (Software Engineering) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/computer-science-software-engineering-bsc"
+    },
+    {
+      "officialName": "Computer Science BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/computer-science-bsc"
+    },
+    {
+      "officialName": "Computer Systems Engineering BEng (Hons)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/computer-systems-engineering-beng"
+    },
+    {
+      "officialName": "Creative Writing BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/creative-writing-ba"
+    },
+    {
+      "officialName": "Criminology BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/criminology-bsc"
+    },
+    {
+      "officialName": "Design BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/design-bsc"
+    },
+    {
+      "officialName": "Design MDes",
+      "degreeType": "Undergraduate pathway",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/design-mdes"
+    },
+    {
+      "officialName": "Digital Business Analytics BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/digital-business-analytics-bsc"
+    },
+    {
+      "officialName": "Digital Design BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/digital-design-bsc"
+    },
+    {
+      "officialName": "Economics and Accounting BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/economics-and-accounting-bsc"
+    },
+    {
+      "officialName": "Economics and Business Finance BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/economics-and-business-finance-bsc"
+    },
+    {
+      "officialName": "Economics and Management BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/economics-and-management-bsc"
+    },
+    {
+      "officialName": "Economics and Mathematics with an Integrated Foundation Year",
+      "degreeType": "Undergraduate pathway",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/economics-and-mathematics-with-an-integrated-foundation-year"
+    },
+    {
+      "officialName": "Economics BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/economics-bsc"
+    },
+    {
+      "officialName": "Education BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/education-ba"
+    },
+    {
+      "officialName": "Electronic and Communications Engineering BEng (China) (Hons)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/electronic-and-communications-engineering-beng-china"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering BEng (Hons)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/electronic-and-electrical-engineering-beng"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/electronic-and-electrical-engineering-meng"
+    },
+    {
+      "officialName": "Electronic Engineering BEng (Top Up) (Hons)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/electronic-engineering-beng-top-up"
+    },
+    {
+      "officialName": "Engineering with an Integrated Foundation Year",
+      "degreeType": "Undergraduate pathway",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/engineering-with-an-integrated-foundation-year"
+    },
+    {
+      "officialName": "Engineering with Business BEng (Hons)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/engineering-with-business-beng"
+    },
+    {
+      "officialName": "Engineering with Business MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/engineering-with-business-meng"
+    },
+    {
+      "officialName": "English and History BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/english-and-history-ba"
+    },
+    {
+      "officialName": "English BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/english-ba"
+    },
+    {
+      "officialName": "English with Creative Writing BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/english-with-creative-writing-ba"
+    },
+    {
+      "officialName": "Film and Media Production BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/film-and-media-production-ba"
+    },
+    {
+      "officialName": "Film and Television Studies and English BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/film-and-television-studies-and-english-ba"
+    },
+    {
+      "officialName": "Film and Television Studies BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/film-and-television-studies-ba"
+    },
+    {
+      "officialName": "Film Production and Theatre BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/film-production-and-theatre-ba"
+    },
+    {
+      "officialName": "Film Production BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/film-production-ba"
+    },
+    {
+      "officialName": "Finance and Accounting BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/finance-and-accounting-bsc"
+    },
+    {
+      "officialName": "Financial Mathematics BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/financial-mathematics-bsc"
+    },
+    {
+      "officialName": "Financial Mathematics MMath",
+      "degreeType": "Undergraduate pathway",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/financial-mathematics-mmath"
+    },
+    {
+      "officialName": "Games Design and Creative Writing BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/games-design-and-creative-writing-ba"
+    },
+    {
+      "officialName": "Games Design BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/games-design-ba"
+    },
+    {
+      "officialName": "Geography BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/geography-bsc"
+    },
+    {
+      "officialName": "Global Challenges BASc (Hons)",
+      "degreeType": "Undergraduate pathway",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/global-challenges-basc"
+    },
+    {
+      "officialName": "History and Human Geography BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/history-and-human-geography-ba"
+    },
+    {
+      "officialName": "History and International Relations BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/history-and-international-relations-ba"
+    },
+    {
+      "officialName": "History BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/history-ba"
+    },
+    {
+      "officialName": "Human Geography and Anthropology BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/human-geography-and-anthropology-bsc"
+    },
+    {
+      "officialName": "Human Resource Management BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/human-resource-management-bsc"
+    },
+    {
+      "officialName": "Industrial Design BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/industrial-design-ba"
+    },
+    {
+      "officialName": "Industrial Design MDes",
+      "degreeType": "Undergraduate pathway",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/industrial-design-mdes"
+    },
+    {
+      "officialName": "International Business BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/international-business-bsc"
+    },
+    {
+      "officialName": "International Politics BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/international-politics-bsc"
+    },
+    {
+      "officialName": "International Relations and History BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/international-relations-and-history-bsc"
+    },
+    {
+      "officialName": "Journalism (Communication) BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/journalism-communication-ba"
+    },
+    {
+      "officialName": "Journalism (Politics) BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/journalism-politics-ba"
+    },
+    {
+      "officialName": "Law (Graduate Entry) LLB (Hons)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/law-graduate-entry-llb"
+    },
+    {
+      "officialName": "Law LLB (Hons)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/law-llb"
+    },
+    {
+      "officialName": "Law with Criminal Justice LLB (Hons)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/law-with-criminal-justice-llb"
+    },
+    {
+      "officialName": "Law with International Arbitration and Commercial Law LLB (Hons)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/law-with-international-arbitration-and-commercial-law-llb"
+    },
+    {
+      "officialName": "Life Sciences BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/life-sciences-bsc"
+    },
+    {
+      "officialName": "Marketing BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/marketing-bsc"
+    },
+    {
+      "officialName": "Mathematics and Computing with Integrated Foundation Year",
+      "degreeType": "Undergraduate pathway",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/mathematics-and-computing-with-integrated-foundation-year"
+    },
+    {
+      "officialName": "Mathematics BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/mathematics-bsc"
+    },
+    {
+      "officialName": "Mathematics for Data Science BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/mathematics-for-data-science-bsc"
+    },
+    {
+      "officialName": "Mathematics MMath",
+      "degreeType": "Undergraduate pathway",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/mathematics-mmath"
+    },
+    {
+      "officialName": "Mathematics with Computer Science BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/mathematics-with-computer-science-bsc"
+    },
+    {
+      "officialName": "Mechanical Engineering BEng (Hons)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/mechanical-engineering-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/mechanical-engineering-meng"
+    },
+    {
+      "officialName": "Media and Communications BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/media-and-communications-bsc"
+    },
+    {
+      "officialName": "Medical Biosciences BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/medical-biosciences-bsc"
+    },
+    {
+      "officialName": "Medicine MBBS",
+      "degreeType": "Undergraduate pathway",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/medicine-mbbs"
+    },
+    {
+      "officialName": "Military and International History BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/military-and-international-history-ba"
+    },
+    {
+      "officialName": "Music (Production) BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/music-production-ba"
+    },
+    {
+      "officialName": "Music BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/music-ba"
+    },
+    {
+      "officialName": "Nursing (Adult) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/nursing-adult-bsc"
+    },
+    {
+      "officialName": "Nursing (Child Health) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/nursing-child-health-bsc"
+    },
+    {
+      "officialName": "Nursing (Mental Health) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/nursing-mental-health-bsc"
+    },
+    {
+      "officialName": "Occupational Therapy (Pre-registration) MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/occupational-therapy-pre-registration-msci"
+    },
+    {
+      "officialName": "Occupational Therapy BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/occupational-therapy-bsc"
+    },
+    {
+      "officialName": "Physiotherapy BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/physiotherapy-bsc"
+    },
+    {
+      "officialName": "Physiotherapy MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/physiotherapy-msci"
+    },
+    {
+      "officialName": "Politics and History BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/politics-and-history-bsc"
+    },
+    {
+      "officialName": "Politics and Sociology BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/politics-and-sociology-bsc"
+    },
+    {
+      "officialName": "Politics BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/politics-bsc"
+    },
+    {
+      "officialName": "Product Design Engineering BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/product-design-engineering-bsc"
+    },
+    {
+      "officialName": "Product Design Engineering MDes",
+      "degreeType": "Undergraduate pathway",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/product-design-engineering-mdes"
+    },
+    {
+      "officialName": "Psychology (Sport, Health and Exercise) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/psychology-sport-health-and-exercise-bsc"
+    },
+    {
+      "officialName": "Psychology BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/psychology-bsc"
+    },
+    {
+      "officialName": "Sociology (Digital Media) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/sociology-digital-media-bsc"
+    },
+    {
+      "officialName": "Sociology and Criminology BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/sociology-and-criminology-bsc"
+    },
+    {
+      "officialName": "Sociology BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/sociology-bsc"
+    },
+    {
+      "officialName": "Sport, Health and Exercise Sciences (Physical Education, Coaching and Social Issues) BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/sport-health-and-exercise-sciences-physical-education-coaching-and-social-issues-bsc"
+    },
+    {
+      "officialName": "Sport, Health and Exercise Sciences BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/sport-health-and-exercise-sciences-bsc"
+    },
+    {
+      "officialName": "Sport, Health and Exercise Sciences with Business Studies BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/sport-health-and-exercise-sciences-with-business-studies-bsc"
+    },
+    {
+      "officialName": "Theatre and Creative Writing BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/theatre-and-creative-writing-ba"
+    },
+    {
+      "officialName": "Theatre and English BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/theatre-and-english-ba"
+    },
+    {
+      "officialName": "Theatre BA (Hons)",
+      "degreeType": "BA",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/theatre-ba"
+    },
+    {
+      "officialName": "Visual Effects and Motion Graphics BSc (Hons)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.brunel.ac.uk/study/courses/visual-effects-and-motion-graphics-bsc"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Accounting and Business Management MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/accounting-and-business-management-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Chemical Engineering (Hydrogen and Low Carbon Technologies) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-chemical-engineering-hydrogen-and-low-carbon-technologies-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Clinical Practice (Cardiovascular Health) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-cardiovascular-health-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Clinical Practice (Critical Care) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-critical-care-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Clinical Practice (Musculoskeletal Rehabilitation) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-musculoskeletal-rehabilitation-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Clinical Practice (Neurological Rehabilitation) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-neurological-rehabilitation-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Clinical Practice (Occupational Therapy) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-occupational-therapy-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Clinical Practice (Pelvic Health) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-pelvic-health-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Clinical Practice CPD",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-cpd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Clinical Practice MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-clinical-practice-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Electronic and Electrical Engineering MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-electronic-and-electrical-engineering-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Engineering Design MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-engineering-design-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Manufacturing Systems MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-manufacturing-systems-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Mechanical Engineering MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-mechanical-engineering-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Musculoskeletal Ultrasound Skills",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-musculoskeletal-ultrasound-skills",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Powertrain and Fuels PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-powertrain-and-fuels-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Professional Practice (APP) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-app-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Professional Practice (Cardiovascular Health) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-cardiovascular-health-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Professional Practice (Critical Care) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-critical-care-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Professional Practice (Musculoskeletal Rehabilitation) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-musculoskeletal-rehabilitation-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Professional Practice (Neurological Rehabilitation) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-neurological-rehabilitation-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advanced Professional Practice (Pelvic Health) PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advanced-professional-practice-pelvic-health-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Advertising and Communications MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/advertising-and-communications-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Aerospace Engineering MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/aerospace-engineering-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Ageing Studies PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/ageing-studies-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Anthropology PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-anthropology",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Antimicrobial Resistance MRes",
+      "url": "https://www.brunel.ac.uk/study/courses/master-of-research-in-antimicrobial-resistance-mres",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Art Psychotherapy MA",
+      "url": "https://www.brunel.ac.uk/study/courses/art-psychotherapy-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Artificial Intelligence MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/artificial-intelligence-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Artificial Intelligence Strategy MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/artificial-intelligence-strategy-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Artificial Intelligence, Law and Technology LLM",
+      "url": "https://www.brunel.ac.uk/study/courses/artificial-intelligence-law-and-technology-llm",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Arts and Health PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/arts-and-health-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Automotive and Motorsport Engineering MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/automotive-and-motorsport-engineering-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Banking and Finance MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/banking-and-finance-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Biomedical Engineering PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/biomedical-engineering-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Biosciences PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-biosciences",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Building Services Engineering Management MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/building-services-engineering-management-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Building Services Engineering MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/building-services-engineering-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Building Services Engineering with Sustainable Energy MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/building-services-engineering-with-sustainable-energy-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Business Administration MBA",
+      "url": "https://www.brunel.ac.uk/study/courses/business-administration-mba",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Business Analytics and Marketing Research PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/business-analytics-and-marketing-research-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Business Finance MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/business-finance-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Business Intelligence and Digital Marketing MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/business-intelligence-and-digital-marketing-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Cancer Research MRes",
+      "url": "https://www.brunel.ac.uk/study/courses/master-of-research-in-cancer-research-mres",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Cancer Research MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/cancer-research-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Chemical Engineering PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/chemical-engineering-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Childhood, Youth and Education MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/childhood-youth-and-education-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Children, Youth and International Development MA",
+      "url": "https://www.brunel.ac.uk/study/courses/children-youth-and-international-development-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Civil Engineering MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/civil-engineering-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Civil Engineering PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-civil-engineering",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Clinical Psychology MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/clinical-psychology-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Cognitive and Clinical Neuroscience MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/cognitive-and-clinical-neuroscience-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Cognitive and Clinical Neuroscience PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/cognitive-neuroscience-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Comedy Studies PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/comedy-studies-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Computer Science PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-computer-science",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Computer Systems Engineering PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/computer-systems-engineering-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Contemporary Writing PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/contemporary-writing-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Creative Writing MA",
+      "url": "https://www.brunel.ac.uk/study/courses/creative-writing-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Creative Writing PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-creative-writing",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Crime Science, Investigation and Intelligence MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/crime-science-investigation-and-intelligence-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Criminology MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/criminology-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Criminology PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/criminology-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Culture and Evolution PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/culture-and-evolution-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Data Science and Analytics MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/data-science-and-analytics-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Data Science and Analytics MSc by Research",
+      "url": "https://www.brunel.ac.uk/study/courses/msc-by-research-in-data-science-and-analytics",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Design and Branding Strategy MA",
+      "url": "https://www.brunel.ac.uk/study/courses/design-and-branding-strategy-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Design for Sustainability and Circular Economy MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/design-for-sustainability-and-circular-economy-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Design PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-design",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Design Strategy and Innovation MA",
+      "url": "https://www.brunel.ac.uk/study/courses/design-strategy-and-innovation-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Digital Design (3D Animation) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/digital-design-msc-3d-animation",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Digital Design (Creative Artificial Intelligence) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/digital-design-creative-artificial-intelligence-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Digital Design (Immersive Mixed Reality) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/digital-design-msc-immersive-mixed-reality",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Digital Design (Motion Graphics) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/digital-design-msc-motion-graphics",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Digital Design and Branding MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/digital-design-and-branding-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Digital Games Theory and Design MA",
+      "url": "https://www.brunel.ac.uk/study/courses/digital-games-theory-and-design-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Digital Media PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-digital-media",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Dramatherapy MA",
+      "url": "https://www.brunel.ac.uk/study/courses/dramatherapy-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Economics and Finance PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-economics-and-finance",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Education EdD",
+      "url": "https://www.brunel.ac.uk/study/courses/education-edd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Education MA",
+      "url": "https://www.brunel.ac.uk/study/courses/education-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Education PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-education",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Electric Vehicle Systems MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/electric-vehicle-systems-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Electronic and Computer Engineering PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/electronic-and-computer-engineering-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-electrical-engineering-electronics",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Energy Efficient and Sustainable Technologies PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/energy-efficient-and-sustainable-technologies",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Engineering Design PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/engineering-design-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Engineering Management MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/engineering-management-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Engineering Management PGCert",
+      "url": "https://www.brunel.ac.uk/study/courses/engineering-management-pg-cert",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "English Literature MA",
+      "url": "https://www.brunel.ac.uk/study/courses/english-literature-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "English PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-english",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "English@Brunel",
+      "url": "https://www.brunel.ac.uk/study/courses/englishatbrunel",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Enhanced Clinical Practice (Pelvic Health) PgCert",
+      "url": "https://www.brunel.ac.uk/study/courses/enhanced-clinical-practice-pelvic-health-pgcert",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Environment and Health PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-environment-and-health",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Environmental Management (Pollution) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/environmental-management-pollution-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Environmental Management (Resources and Waste Management) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/environmental-management-resources-and-waste-management-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Environmental Management (Sustainable Water Resources) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/environmental-management-sustainable-water-resources-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Environmental Management MRes",
+      "url": "https://www.brunel.ac.uk/study/courses/environmental-management-mres",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Environmental Sciences MRes",
+      "url": "https://www.brunel.ac.uk/study/courses/environmental-sciences-mres",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Environmental Sciences PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-environmental-science",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Finance and Accounting MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/finance-and-accounting-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Finance and Investment MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/finance-and-investment-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Financial Markets CPD",
+      "url": "https://www.brunel.ac.uk/study/courses/financial-markets-cpd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Financial Mathematics MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/financial-mathematics-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Flood and Coastal Engineering (with Infrastructure Design) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/flood-and-coastal-engineering-with-infrastructure-design-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Games Design PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/games-design-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Geography PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/geography-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Global Challenges PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-global-challenges",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Global Healthcare Management MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/global-healthcare-management-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Global Supply Chain Management MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/global-supply-chain-management-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Health Economics PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-health-economics",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Human Performance, Exercise and Rehabilitation PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/human-performance-exercise-and-rehabilitation-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Human Resource Management MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/human-resource-management-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Human-AI Interaction MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/human-ai-interaction-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "IMechE approved distance learning modules",
+      "url": "https://www.brunel.ac.uk/study/courses/imeche-approved-distance-learning-modules",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Infection and Antimicrobial Discovery MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/infection-and-antimicrobial-discovery-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Infection and Immunity MRes",
+      "url": "https://www.brunel.ac.uk/study/courses/infection-and-immunity-mres",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Integrated Product Design MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/integrated-product-design-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Intellectual Property Law LLM",
+      "url": "https://www.brunel.ac.uk/study/courses/intellectual-property-law-llm",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Intellectual Property Law Postgraduate Certificate",
+      "url": "https://www.brunel.ac.uk/study/courses/intellectual-property-law-postgraduate-certificate",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Intelligence Analysis PgCert (Distance Learning)",
+      "url": "https://www.brunel.ac.uk/study/courses/intelligence-analysis-pg-cert-distance-learning",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Intelligence and Security Studies MA",
+      "url": "https://www.brunel.ac.uk/study/courses/intelligence-and-security-studies-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Intelligence and Security Studies PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/intelligence-and-security-studies-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "International Business and Entrepreneurship MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/international-business-and-entrepreneurship-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "International Business and Sustainability MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/international-business-and-sustainability-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "International Business MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/international-business-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "International Commercial Law LLM",
+      "url": "https://www.brunel.ac.uk/study/courses/international-commercial-law-llm",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "International Development and Humanitarianism MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/international-development-and-humanitarianism-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "International Financial Regulation and Corporate Law LLM",
+      "url": "https://www.brunel.ac.uk/study/courses/international-financial-regulation-and-corporate-law-llm",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "International Human Rights Law LLM",
+      "url": "https://www.brunel.ac.uk/study/courses/international-human-rights-law-llm",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "International Journalism MA",
+      "url": "https://www.brunel.ac.uk/study/courses/international-journalism-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "International Relations MA",
+      "url": "https://www.brunel.ac.uk/study/courses/international-relations-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Journalism PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-journalism",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Law PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-law",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Luxury Marketing MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/luxury-marketing-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Magna Carta Institute PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/magna-carta-institute-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Management MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/management-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Management PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-management",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Manufacturing and Enterprise Engineering PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-manufacturing-enterprise-engineering",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Marketing and Consumer Analytics MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/marketing-and-consumer-analytics-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Marketing MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/marketing-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Master of Laws (LLM Law)",
+      "url": "https://www.brunel.ac.uk/study/courses/master-of-laws-llm-law",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Master of Laws (LLM) with SQE 1 Preparation",
+      "url": "https://www.brunel.ac.uk/study/courses/master-of-laws-llm-with-sqe-1-preparation",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Materials Characterisation and Processing PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/materials-characterisation-and-processing-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Materials Engineering PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-materials-engineering",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Mathematics PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-mathematics",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Mechanical Engineering PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-mechanical-engineering",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Media and Communications (Media Practice) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/media-and-communications-media-practice-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Media and Communications MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/media-and-communications-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Media and Communications PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/media-and-communications-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Medical Anthropology MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/medical-anthropology-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Metallurgy PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-metallurgy",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Micro-Nano Manufacturing PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/micro-nano-manufacturing-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Molecular Genetics MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/molecular-genetics-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Musculoskeletal Ultrasound Foot and Ankle PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/musculoskeletal-ultrasound-foot-and-ankle-pg-cert-pgdip-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Musculoskeletal Ultrasound PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/musculoskeletal-ultrasound-pgcert-pgdip-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Music PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-music",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Nursing CPD",
+      "url": "https://www.brunel.ac.uk/study/courses/nursing-cpd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Occupational Therapy (Pre-registration) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/occupational-therapy-pre-registration-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Occupational Therapy PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-occupational-therapy",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "PGCE in Primary Education (5-11 years) with recommendation for QTS",
+      "url": "https://www.brunel.ac.uk/study/courses/pgce-in-primary-education-5-11-years-with-recommendation-for-qts",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "PGCE in Secondary Education (English) with Recommendation for QTS",
+      "url": "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-english-with-recommendation-for-qts",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "PGCE in Secondary Education (Mathematics) with recommendation for QTS",
+      "url": "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-mathematics-with-recommendation-for-qts",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "PGCE in Secondary Education (Physical Education) with Recommendation for QTS",
+      "url": "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-physical-education-with-recommendation-for-qts",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "PGCE in Secondary Education (Physics with Mathematics) with recommendation for QTS",
+      "url": "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-physics-with-mathematics-with-recommendation-for-qts",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "PGCE in Secondary Education (Science with Biology) with recommendation for QTS",
+      "url": "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-science-with-biology-with-recommendation-for-qts",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "PGCE in Secondary Education (Science with Chemistry) with recommendation for QTS",
+      "url": "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-science-with-chemistry-with-recommendation-for-qts",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "PGCE in Secondary Education (Science with Physics) with recommendation for QTS",
+      "url": "https://www.brunel.ac.uk/study/courses/pgce-in-secondary-education-science-with-physics-with-recommendation-for-qts",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "PhD without residence - Ahlia",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-without-residence-ahlia",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Physical Activity and Exercise for Health MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/physical-activity-and-exercise-for-health-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Physiotherapy (Pre-registration) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/physiotherapy-pre-registration-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Physiotherapy PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-physiotherapy",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Political Communication MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/political-communication-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Politics and History PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-politics-and-history",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Pre-sessional English",
+      "url": "https://www.brunel.ac.uk/study/courses/pre-sessional-english",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Pre-sessional for Brunel Pathway College",
+      "url": "https://www.brunel.ac.uk/study/courses/pre-sessional-for-brunel-pathway-college",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Project and Infrastructure Management MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/project-and-infrastructure-management-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Project Management MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/project-management-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Psychological Sciences (Conversion) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/psychological-sciences-conversion-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Psychology PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-psychology",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Public Health and Health Promotion MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/public-health-and-health-promotion-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Public Health and Health Promotion PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/public-health-and-health-promotion-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Public Relations and Media Strategies MA",
+      "url": "https://www.brunel.ac.uk/study/courses/public-relations-and-media-strategies-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Registered Nurse (Adult) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/nursing-adult-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Registered Nurse (Child) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/registered-nurse-child-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Registered Nurse (Mental Health) MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/registered-nurse-mental-health-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Renewable Energy Engineering MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/renewable-energy-engineering-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Resource Efficient Future Cities PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/resource-efficient-future-cities-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Screen Media (Film and TV) PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-screen-media",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Smart Power Networks PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/smart-power-networks-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Social Anthropology MRes",
+      "url": "https://www.brunel.ac.uk/study/courses/social-anthropology-mres",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Social Work MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/social-work-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Social Work PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-social-work",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Sociology and Communication PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-sociology-and-communication",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Specialist Community Public Health Nursing - Health Visiting, Occupational Health Nursing and School Nursing PgDip",
+      "url": "https://www.brunel.ac.uk/study/courses/specialist-community-public-health-nursing-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Sport and Exercise Psychology MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/sport-and-exercise-psychology-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Sport Performance Science MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/sport-performance-science-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Sport, Health and Exercise Sciences PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-sport-sciences",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Statistics with Data Analytics MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/statistics-with-data-analytics-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Structural Engineering MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/structural-engineering-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Structural Integrity PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/structural-integrity-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Sustainability, Entrepreneurship and Design MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/sustainability-entrepreneurship-and-design-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Sustainable Electrical Power MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/sustainable-electrical-power-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Synthetic Biology PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/synthetic-biology-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Theatre PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/phd-theatre",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Ultrasound for Musculoskeletal Practice PgCert, PgDip and MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/ultrasound-for-musculoskeletal-practice-pgcert-pgdip-and-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Ultrasound Guided Injection Therapy",
+      "url": "https://www.brunel.ac.uk/study/courses/ultrasound-guided-injection-therapy",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Ultrasound Guided Injection Therapy in the Foot and Ankle",
+      "url": "https://www.brunel.ac.uk/study/courses/ultrasound-guided-injection-therapy-in-the-foot-ankle",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Undergraduate Pathway in Business and Management",
+      "url": "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-business-and-management-brunel-pathway-college",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Undergraduate Pathway in Computer Science",
+      "url": "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-computer-science-brunel-pathway-college",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Undergraduate Pathway in Economics and Finance",
+      "url": "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-economics-and-finance-brunel-pathway-college",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Undergraduate Pathway in Engineering",
+      "url": "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-engineering-brunel-pathway-college",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Undergraduate Pathway in Humanities, Social Sciences Education and Psychology",
+      "url": "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-humanities-social-sciences-education-psychology-brunel-pathway-college",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Undergraduate Pathway in Law",
+      "url": "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-law-brunel-pathway-college",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Undergraduate Pathway in Life Sciences",
+      "url": "https://www.brunel.ac.uk/study/courses/undergraduate-pathway-in-life-sciences-brunel-pathway-college",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Wargaming and Resilience Planning MA",
+      "url": "https://www.brunel.ac.uk/study/courses/wargaming-and-resilience-planning-ma",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Water and Environmental Engineering MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/water-and-environmental-engineering-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Welfare, Health and Wellbeing PhD",
+      "url": "https://www.brunel.ac.uk/study/courses/welfare-health-and-wellbeing-phd",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    },
+    {
+      "officialName": "Wireless and Computer Communication Networks MSc",
+      "url": "https://www.brunel.ac.uk/study/courses/wireless-and-computer-communication-networks-systems-msc",
+      "reason": "Official course card is explicitly labelled at a non-undergraduate level."
+    }
+  ],
+  "unresolved": []
+}

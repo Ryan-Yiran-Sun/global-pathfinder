@@ -1,0 +1,602 @@
+{
+  "schoolId": "catalog-canada-13",
+  "schoolName": "University of Guelph",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.uoguelph.ca/programs/undergraduate",
+  "expectedDomains": [
+    "uoguelph.ca",
+    "calendar.uoguelph.ca"
+  ],
+  "catalogAcademicYear": "Live official directory checked 2026-07-31",
+  "platform": "University of Guelph Next.js structured undergraduate directory payload",
+  "discoveredCount": 114,
+  "verifiedCount": 92,
+  "excludedCount": 22,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "No standalone bachelor award; official type: Minor": 21,
+    "Non-bachelor award: Associate Diploma in Turfgrass Management": 1
+  },
+  "methodology": "Decoded the first-party React Server Components payload embedded in the official Undergraduate Programs page. Asserted 114 unique active NodeUndergraduateProgram IDs and node paths, resolved all internal degree and program-type references, retained every Bachelor-linked record and explicitly excluded minor-only and associate-diploma nodes.",
+  "note": "114 official structured program nodes = 92 bachelor identities + 22 explicit minor/diploma exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.uoguelph.ca/programs/undergraduate"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.uoguelph.ca/programs/accounting"
+    },
+    {
+      "officialName": "Agriculture",
+      "degreeType": "Bachelor of Science in Agriculture",
+      "programUrl": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/agriculture-agr"
+    },
+    {
+      "officialName": "Animal Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/animal-biology"
+    },
+    {
+      "officialName": "Animal Science",
+      "degreeType": "Bachelor of Science in Agriculture",
+      "programUrl": "https://www.uoguelph.ca/programs/animal-science"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/anthropology"
+    },
+    {
+      "officialName": "Applied Human Nutrition",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.uoguelph.ca/programs/applied-human-nutrition"
+    },
+    {
+      "officialName": "Art History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/art-history"
+    },
+    {
+      "officialName": "Arts and Sciences",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://www.uoguelph.ca/programs/bachelor-of-arts-and-sciences"
+    },
+    {
+      "officialName": "Bio-Medical Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/biomedical-science"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/biochemistry"
+    },
+    {
+      "officialName": "Biological and Medical Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/biological-and-medical-physics"
+    },
+    {
+      "officialName": "Biological and Pharmaceutical Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/biological-and-pharmaceutical-chemistry"
+    },
+    {
+      "officialName": "Biological Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.uoguelph.ca/programs/biological-engineering"
+    },
+    {
+      "officialName": "Biological Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/biological-science"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.uoguelph.ca/programs/biomedical-engineering"
+    },
+    {
+      "officialName": "Biomedical Toxicology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/biomedical-toxicology"
+    },
+    {
+      "officialName": "Chemical Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/chemical-physics"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/chemistry"
+    },
+    {
+      "officialName": "Child Studies",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.uoguelph.ca/programs/child-studies"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.uoguelph.ca/programs/civil-engineering"
+    },
+    {
+      "officialName": "Classical and Modern Cultures",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/classical-and-modern-cultures"
+    },
+    {
+      "officialName": "Computer Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.uoguelph.ca/programs/computer-engineering"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Computing",
+      "programUrl": "https://www.uoguelph.ca/programs/computer-science"
+    },
+    {
+      "officialName": "Creative Writing",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/creative-writing"
+    },
+    {
+      "officialName": "Criminal Justice and Public Policy",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/criminal-justice-and-public-policy"
+    },
+    {
+      "officialName": "Crop Science",
+      "degreeType": "Bachelor of Science in Agriculture",
+      "programUrl": "https://www.uoguelph.ca/programs/crop-science"
+    },
+    {
+      "officialName": "Culture and Technology Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/culture-and-technology-studies"
+    },
+    {
+      "officialName": "Earth Observation and Geographic Information Science",
+      "degreeType": "Bachelor of Science in Environmental Sciences",
+      "programUrl": "https://www.uoguelph.ca/programs/earth-geographic-info-science"
+    },
+    {
+      "officialName": "Ecology",
+      "degreeType": "Bachelor of Science in Environmental Sciences",
+      "programUrl": "https://www.uoguelph.ca/programs/ecology"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/economics"
+    },
+    {
+      "officialName": "Engineering Systems and Computing",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.uoguelph.ca/programs/engineering-systems-and-computing"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/english"
+    },
+    {
+      "officialName": "Environment and Resource Management",
+      "degreeType": "Bachelor of Science in Environmental Sciences",
+      "programUrl": "https://www.uoguelph.ca/programs/environment-and-resource-management"
+    },
+    {
+      "officialName": "Environmental Economics and Policy",
+      "degreeType": "Bachelor of Science in Environmental Sciences",
+      "programUrl": "https://www.uoguelph.ca/programs/environmental-economics-and-policy"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.uoguelph.ca/programs/environmental-engineering"
+    },
+    {
+      "officialName": "Environmental Governance",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/environmental-governance"
+    },
+    {
+      "officialName": "Environmental Management",
+      "degreeType": "Bachelor of Bio-Resource Management",
+      "programUrl": "https://www.uoguelph.ca/programs/environmental-management"
+    },
+    {
+      "officialName": "Environmental Sciences",
+      "degreeType": "Bachelor of Science in Environmental Sciences",
+      "programUrl": "https://www.uoguelph.ca/programs/environmental-sciences"
+    },
+    {
+      "officialName": "Equine Management",
+      "degreeType": "Bachelor of Bio-Resource Management",
+      "programUrl": "https://www.uoguelph.ca/programs/equine-management"
+    },
+    {
+      "officialName": "Family Studies and Human Development",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.uoguelph.ca/programs/family-studies-and-human-development"
+    },
+    {
+      "officialName": "Food and Agricultural Business",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.uoguelph.ca/programs/food-and-agricultural-business"
+    },
+    {
+      "officialName": "Food Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/food-science"
+    },
+    {
+      "officialName": "Food, Agricultural and Resource Economics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/food-agricultural-resource-economics"
+    },
+    {
+      "officialName": "French Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/french-studies"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/geography"
+    },
+    {
+      "officialName": "Government, Economics and Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.uoguelph.ca/programs/government-economics-and-management"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/history"
+    },
+    {
+      "officialName": "Honours Agriculture",
+      "degreeType": "Bachelor of Science in Agriculture",
+      "programUrl": "https://www.uoguelph.ca/programs/honours-agriculture"
+    },
+    {
+      "officialName": "Horticulture",
+      "degreeType": "Bachelor of Science in Agriculture",
+      "programUrl": "https://www.uoguelph.ca/programs/horticulture"
+    },
+    {
+      "officialName": "Hospitality and Tourism Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.uoguelph.ca/programs/hospitality-and-tourism-management"
+    },
+    {
+      "officialName": "Human Health and Nutritional Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/human-health-nutritional-sciences"
+    },
+    {
+      "officialName": "Human Kinetics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/human-kinetics"
+    },
+    {
+      "officialName": "Indigenous Environmental Science and Practice",
+      "degreeType": "Bachelor of Indigenous Environmental Science and Practice",
+      "programUrl": "https://www.uoguelph.ca/programs/bachelor-of-indigenous-environmental-science-and-practice"
+    },
+    {
+      "officialName": "International Development Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/international-development-studies"
+    },
+    {
+      "officialName": "Justice and Legal Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/justice-and-legal-studies"
+    },
+    {
+      "officialName": "Landscape Architecture",
+      "degreeType": "Bachelor of Landscape Architecture",
+      "programUrl": "https://www.uoguelph.ca/programs/bachelor-of-landscape-architecture"
+    },
+    {
+      "officialName": "Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.uoguelph.ca/programs/management"
+    },
+    {
+      "officialName": "Management Economics and Finance",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.uoguelph.ca/programs/management-economics-and-finance"
+    },
+    {
+      "officialName": "Marine and Freshwater Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/marine-and-freshwater-biology"
+    },
+    {
+      "officialName": "Marketing Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.uoguelph.ca/programs/marketing-management"
+    },
+    {
+      "officialName": "Mathematical Science",
+      "degreeType": "Bachelor of Mathematics",
+      "programUrl": "https://www.uoguelph.ca/programs/mathematical-science"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/mathematics-math"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.uoguelph.ca/programs/mechanical-engineering"
+    },
+    {
+      "officialName": "Mechatronics Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.uoguelph.ca/programs/mechatronics-engineering"
+    },
+    {
+      "officialName": "Microbiology and Immunology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/microbiology-immunology"
+    },
+    {
+      "officialName": "Molecular Biology and Genetics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/molecular-biology-and-genetics"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/music"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Creative Arts, Health and Wellness",
+      "programUrl": "https://www.uoguelph.ca/programs/music"
+    },
+    {
+      "officialName": "Neuroscience",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/neuroscience"
+    },
+    {
+      "officialName": "One Health",
+      "degreeType": "Bachelor of One Health",
+      "programUrl": "https://www.uoguelph.ca/programs/bachelor-of-one-health"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/philosophy"
+    },
+    {
+      "officialName": "Physical Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/physical-science"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/physics"
+    },
+    {
+      "officialName": "Plant Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/plant-science"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/political-science"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/psychology"
+    },
+    {
+      "officialName": "Quantitative Economics and Finance",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/quantitative-economics-and-finance"
+    },
+    {
+      "officialName": "Real Estate",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.uoguelph.ca/programs/real-estate"
+    },
+    {
+      "officialName": "Sexualities, Genders and Social Change",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/sexualities-genders-and-social-change"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/sociology"
+    },
+    {
+      "officialName": "Software Engineering",
+      "degreeType": "Bachelor of Computing",
+      "programUrl": "https://www.uoguelph.ca/programs/software-engineering"
+    },
+    {
+      "officialName": "Spanish and Hispanic Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/spanish-hispanic-studies-spah"
+    },
+    {
+      "officialName": "Sport and Event Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.uoguelph.ca/programs/sport-and-event-management"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/statistics-stat"
+    },
+    {
+      "officialName": "Studio Art",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/studio-art"
+    },
+    {
+      "officialName": "Studio Art",
+      "degreeType": "Bachelor of Creative Arts, Health and Wellness",
+      "programUrl": "https://www.uoguelph.ca/programs/studio-art"
+    },
+    {
+      "officialName": "Theatre Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uoguelph.ca/programs/theatre-studies"
+    },
+    {
+      "officialName": "Theatre Studies",
+      "degreeType": "Bachelor of Creative Arts, Health and Wellness",
+      "programUrl": "https://www.uoguelph.ca/programs/theatre-studies"
+    },
+    {
+      "officialName": "Theoretical Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/theoretical-physics"
+    },
+    {
+      "officialName": "Water Resources Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.uoguelph.ca/programs/water-resources-engineering"
+    },
+    {
+      "officialName": "Wildlife Biology and Conservation",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/wildlife-biology-and-conservation"
+    },
+    {
+      "officialName": "Zoology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.uoguelph.ca/programs/zoology"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Applied Geomatics",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/applied-geomatics-ag",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Biology",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/biology-biol",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Biotechnology",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/biotechnology-biot",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Black Canadian Studies",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/black-canadian-studies-blck",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Business",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/business-bus",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Business Economics",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/business-economics-becn",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Entrepreneurship",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/entrepreneurship-ent",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "European Culture and Civilization",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/european-culture-civilization-ecc",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Family and Child Studies",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/family-child-studies-fcs",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Food Engineering",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/food-engineering-feng",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "German",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/german-germ",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Health and Well-Being",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/health-wellbeing-hwb",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Human Resources",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/human-resources-hr",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "International Business",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/international-business-ib",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Italian",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/italian-ital",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Linguistics",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/linguistics-ling",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Marketing",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/marketing-mktg",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Media and Cinema Studies",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/media-cinema-studies-mcst",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Museum Studies",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/museum-studies-ms",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Project Management",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/project-management-pm",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Sustainable Business",
+      "url": "https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/sustainable-business-sb",
+      "reason": "No standalone bachelor award; official type: Minor"
+    },
+    {
+      "officialName": "Turfgrass Management",
+      "url": "https://www.uoguelph.ca/programs/turfgrass-management",
+      "reason": "Non-bachelor award: Associate Diploma in Turfgrass Management"
+    }
+  ],
+  "unresolved": []
+}

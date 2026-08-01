@@ -1,0 +1,345 @@
+{
+  "schoolId": "tum",
+  "schoolName": "Technical University of Munich",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.tum.de/en/studies/degree-programs",
+  "expectedDomains": [
+    "tum.de"
+  ],
+  "catalogAcademicYear": "2026 live Bachelor degree finder",
+  "platform": "Official TYPO3 Solr degree finder with Bachelor filter and exact Course JSON-LD",
+  "discoveredCount": 53,
+  "verifiedCount": 53,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Read all six pages of the official degree finder with Academic Title = Bachelor, matched the published count of 53, deduplicated official course ids, and required each exact page to publish a Bachelor educationalCredentialAwarded value in schema.org Course JSON-LD.",
+  "note": "53 official Bachelor-filtered results = 53 verified exact identities + 0 excluded + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.tum.de/en/studies/degree-programs?tx_solr%5Bq%5D=&graduation=Bachelor",
+    "https://www.tum.de/en/studies/degree-programs/detail/aerospace-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/agricultural-and-horticultural-sciences-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/architecture-bachelor-of-arts-ba",
+    "https://www.tum.de/en/studies/degree-programs/detail/biochemistry-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/bioeconomics-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/bioeconomy-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/biogenic-materials-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/bioinformatics-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/brewing-and-beverage-technology-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/chemical-biotechnology-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/chemical-engineering-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/chemical-engineering-bachelor-of-engineering-beng",
+    "https://www.tum.de/en/studies/degree-programs/detail/chemistry-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/civil-engineering-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/electrical-engineering-and-information-technology-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/electronics-and-data-engineering-bachelor-of-engineering-beng",
+    "https://www.tum.de/en/studies/degree-programs/detail/engineering-science-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/engineering-and-materials-science-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/environmental-engineering-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/food-chemistry-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/food-technology-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/forest-science-and-resource-management-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/geodesy-and-earth-observation-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/geodesy-and-geoinformation-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/geosciences-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/health-sciences-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/informatics-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/informatics-games-engineering-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/information-engineering-at-tum-campus-heilbronn-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/information-systems-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/landscape-architecture-and-landscape-planning-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/life-sciences-biology-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/life-sciences-nutrition-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/management-and-data-science",
+    "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-tum-bwl-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/mathematics-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/mechanical-engineering-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/molecular-biotechnology-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/pharmaceutical-bioprocess-engineering-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/physics-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/political-science-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/sport-science-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/sustainable-engineering-for-materials-and-processes-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/sustainable-management-and-technology-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/teaching-at-academic-secondary-schools-scientific-education-bachelor-of-education-bed",
+    "https://www.tum.de/en/studies/degree-programs/detail/technology-of-biogenic-resources-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-agriculture-teaching-at-vocational-schools-bachelor-of-education-bed",
+    "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-electrical-engineering-and-information-technology-teaching-at-vocational-schools-bachelor-of-education-bed",
+    "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-health-and-health-care-science-teaching-at-vocational-schools-bachelor-of-education-bed",
+    "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-metal-engineering-teaching-at-vocational-schools-bachelor-of-education-bed",
+    "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-nutrition-and-home-economics-teaching-at-vocational-schools-bachelor-of-education-bed",
+    "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-structural-engineering-teaching-at-vocational-schools-bachelor-of-education-bed"
+  ],
+  "records": [
+    {
+      "officialName": "Aerospace",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/aerospace-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Agricultural Sciences and Horticultural Sciences",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/agricultural-and-horticultural-sciences-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Architecture",
+      "degreeType": "Bachelor of Arts (B.A.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/architecture-bachelor-of-arts-ba"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/biochemistry-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Bioeconomics",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/bioeconomics-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Bioeconomy",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/bioeconomy-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Biogenic Materials",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/biogenic-materials-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Bioinformatics",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/bioinformatics-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Brewing and Beverage Technology",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/brewing-and-beverage-technology-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Chemical Biotechnology",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/chemical-biotechnology-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/chemical-engineering-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor of Engineering (B.Eng.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/chemical-engineering-bachelor-of-engineering-beng"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/chemistry-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/civil-engineering-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Electrical Engineering and Information Technology",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/electrical-engineering-and-information-technology-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Electronics and Data Engineering",
+      "degreeType": "Bachelor of Engineering (B.Eng.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/electronics-and-data-engineering-bachelor-of-engineering-beng"
+    },
+    {
+      "officialName": "Engineering Science",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/engineering-science-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Engineering and Materials Science",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/engineering-and-materials-science-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/environmental-engineering-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Food Chemistry",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/food-chemistry-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Food Technology",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/food-technology-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Forest Science and Resource Management",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/forest-science-and-resource-management-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Geodesy and Earth Observation",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/geodesy-and-earth-observation-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Geodesy and Geoinformation",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/geodesy-and-geoinformation-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Geosciences",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/geosciences-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Health Science",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/health-sciences-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Informatics",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/informatics-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Informatics: Games Engineering",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/informatics-games-engineering-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Information Engineering (at TUM Campus Heilbronn)",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/information-engineering-at-tum-campus-heilbronn-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Information Systems",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/information-systems-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Landscape Architecture and Landscape Planning",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/landscape-architecture-and-landscape-planning-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Life Sciences Biology",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/life-sciences-biology-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Life Sciences Nutrition",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/life-sciences-nutrition-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Management and Data Science",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/management-and-data-science"
+    },
+    {
+      "officialName": "Management and Technology (am Campus Heilbronn)",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-tum-bwl-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Management and Technology (am Campus München)",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/mathematics-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/mechanical-engineering-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Molecular Biotechnology",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/molecular-biotechnology-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Pharmaceutical Bioprocess Engineering",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/pharmaceutical-bioprocess-engineering-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/physics-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/political-science-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Sport Science",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/sport-science-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Sustainable Engineering for Materials and Processes",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/sustainable-engineering-for-materials-and-processes-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Sustainable Management and Technology",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/sustainable-management-and-technology-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Teaching at Academic Secondary Schools – Scientific Education",
+      "degreeType": "Bachelor of Education (B.Ed.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/teaching-at-academic-secondary-schools-scientific-education-bachelor-of-education-bed"
+    },
+    {
+      "officialName": "Technology of Biogenic Resources",
+      "degreeType": "Bachelor of Science (B.Sc.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/technology-of-biogenic-resources-bachelor-of-science-bsc"
+    },
+    {
+      "officialName": "Vocational Education Agriculture (Teaching at Vocational Schools)",
+      "degreeType": "Bachelor of Education (B.Ed.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-agriculture-teaching-at-vocational-schools-bachelor-of-education-bed"
+    },
+    {
+      "officialName": "Vocational Education Electrical Engineering and Information Technology (Teaching at Vocational Schools)",
+      "degreeType": "Bachelor of Education (B.Ed.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-electrical-engineering-and-information-technology-teaching-at-vocational-schools-bachelor-of-education-bed"
+    },
+    {
+      "officialName": "Vocational Education Health and Health Care Science (Teaching at Vocational Schools)",
+      "degreeType": "Bachelor of Education (B.Ed.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-health-and-health-care-science-teaching-at-vocational-schools-bachelor-of-education-bed"
+    },
+    {
+      "officialName": "Vocational Education Metal Engineering (Teaching at Vocational Schools)",
+      "degreeType": "Bachelor of Education (B.Ed.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-metal-engineering-teaching-at-vocational-schools-bachelor-of-education-bed"
+    },
+    {
+      "officialName": "Vocational Education Nutrition and Home Economics (Teaching at Vocational Schools)",
+      "degreeType": "Bachelor of Education (B.Ed.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-nutrition-and-home-economics-teaching-at-vocational-schools-bachelor-of-education-bed"
+    },
+    {
+      "officialName": "Vocational Education Structural Engineering (Teaching at Vocational Schools)",
+      "degreeType": "Bachelor of Education (B.Ed.)",
+      "programUrl": "https://www.tum.de/en/studies/degree-programs/detail/vocational-education-structural-engineering-teaching-at-vocational-schools-bachelor-of-education-bed"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

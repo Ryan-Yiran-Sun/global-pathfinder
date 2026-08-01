@@ -1,0 +1,813 @@
+{
+  "schoolId": "catalog-canada-15",
+  "schoolName": "University of New Brunswick",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.unb.ca/academics/programs/",
+  "expectedDomains": [
+    "unb.ca"
+  ],
+  "catalogAcademicYear": "Live official directory checked 2026-07-31",
+  "platform": "UNB server-rendered complete undergraduate program table",
+  "discoveredCount": 131,
+  "verifiedCount": 131,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Parsed every program row in the institution-wide official undergraduate directory, retained degree and campus as part of the canonical identity, proved the responsive page contains two identical renderings of every row, deduplicated those exact copies, and asserted 131 unique rows.",
+  "note": "131 unique official undergraduate program/campus rows = 131 verified exact identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.unb.ca/academics/programs/",
+    "https://www.unb.ca/academics/programs/applied-arts/applied-arts.html",
+    "https://www.unb.ca/academics/programs/applied-management/accounting.html",
+    "https://www.unb.ca/academics/programs/applied-management/general-business.html",
+    "https://www.unb.ca/academics/programs/arts/anthropology.html",
+    "https://www.unb.ca/academics/programs/arts/biology.html",
+    "https://www.unb.ca/academics/programs/arts/classical-studies.html",
+    "https://www.unb.ca/academics/programs/arts/classics.html",
+    "https://www.unb.ca/academics/programs/arts/comparative-cultural-studies.html",
+    "https://www.unb.ca/academics/programs/arts/comparative-literature.html",
+    "https://www.unb.ca/academics/programs/arts/creative-writing.html",
+    "https://www.unb.ca/academics/programs/arts/criminal-justice-studies.html",
+    "https://www.unb.ca/academics/programs/arts/criminology.html",
+    "https://www.unb.ca/academics/programs/arts/drama.html",
+    "https://www.unb.ca/academics/programs/arts/economic-studies.html",
+    "https://www.unb.ca/academics/programs/arts/economics-fr.html",
+    "https://www.unb.ca/academics/programs/arts/economics-sj.html",
+    "https://www.unb.ca/academics/programs/arts/english-fr.html",
+    "https://www.unb.ca/academics/programs/arts/english-sj.html",
+    "https://www.unb.ca/academics/programs/arts/french.html",
+    "https://www.unb.ca/academics/programs/arts/french-sj.html",
+    "https://www.unb.ca/academics/programs/arts/gender-and-womens-studies.html",
+    "https://www.unb.ca/academics/programs/arts/gender-studies.html",
+    "https://www.unb.ca/academics/programs/arts/history.html",
+    "https://www.unb.ca/academics/programs/arts/history-sj.html",
+    "https://www.unb.ca/academics/programs/arts/information-and-communication-studies.html",
+    "https://www.unb.ca/academics/programs/arts/international-development-studies.html",
+    "https://www.unb.ca/academics/programs/arts/law-in-society.html",
+    "https://www.unb.ca/academics/programs/arts/linguistics.html",
+    "https://www.unb.ca/academics/programs/arts/mathematics.html",
+    "https://www.unb.ca/academics/programs/arts/media-arts--cultures.html",
+    "https://www.unb.ca/academics/programs/arts/music.html",
+    "https://www.unb.ca/academics/programs/arts/neuroscience.html",
+    "https://www.unb.ca/academics/programs/arts/philosophy.html",
+    "https://www.unb.ca/academics/programs/arts/philosophy-sj.html",
+    "https://www.unb.ca/academics/programs/arts/political-science.html",
+    "https://www.unb.ca/academics/programs/arts/politics.html",
+    "https://www.unb.ca/academics/programs/arts/psychology.html",
+    "https://www.unb.ca/academics/programs/arts/psychology-sj.html",
+    "https://www.unb.ca/academics/programs/arts/sociology.html",
+    "https://www.unb.ca/academics/programs/arts/sociology-sj.html",
+    "https://www.unb.ca/academics/programs/arts/statistics.html",
+    "https://www.unb.ca/academics/programs/business/accounting-fr.html",
+    "https://www.unb.ca/academics/programs/business/accounting-sj.html",
+    "https://www.unb.ca/academics/programs/business/digital-business-sj.html",
+    "https://www.unb.ca/academics/programs/business/economics.html",
+    "https://www.unb.ca/academics/programs/business/economics-and-finance-combined.html",
+    "https://www.unb.ca/academics/programs/business/economics-sj.html",
+    "https://www.unb.ca/academics/programs/business/entrepreneurship.html",
+    "https://www.unb.ca/academics/programs/business/finance.html",
+    "https://www.unb.ca/academics/programs/business/finance-sj.html",
+    "https://www.unb.ca/academics/programs/business/french-communication-and-culture-sj.html",
+    "https://www.unb.ca/academics/programs/business/hrm.html",
+    "https://www.unb.ca/academics/programs/business/hrm_sj.html",
+    "https://www.unb.ca/academics/programs/business/international-business.html",
+    "https://www.unb.ca/academics/programs/business/logistics.html",
+    "https://www.unb.ca/academics/programs/business/marketing.html",
+    "https://www.unb.ca/academics/programs/business/marketing-sj.html",
+    "https://www.unb.ca/academics/programs/computer-science/computer-science_f.html",
+    "https://www.unb.ca/academics/programs/computer-science/computer-science_sj.html",
+    "https://www.unb.ca/academics/programs/education/adult-education.html",
+    "https://www.unb.ca/academics/programs/education/earlychildhood.html",
+    "https://www.unb.ca/academics/programs/education/education-fr.html",
+    "https://www.unb.ca/academics/programs/education/education_sj.html",
+    "https://www.unb.ca/academics/programs/education/wabanakigovernance.html",
+    "https://www.unb.ca/academics/programs/engineering/chemical-engineering_f.html",
+    "https://www.unb.ca/academics/programs/engineering/chemical-engineering_sj.html",
+    "https://www.unb.ca/academics/programs/engineering/civil-f.html",
+    "https://www.unb.ca/academics/programs/engineering/civil_sj.html",
+    "https://www.unb.ca/academics/programs/engineering/electrical.html",
+    "https://www.unb.ca/academics/programs/engineering/electrical_sj.html",
+    "https://www.unb.ca/academics/programs/engineering/enveng_sj.html",
+    "https://www.unb.ca/academics/programs/engineering/geological.html",
+    "https://www.unb.ca/academics/programs/engineering/geological_sj.html",
+    "https://www.unb.ca/academics/programs/engineering/gge.html",
+    "https://www.unb.ca/academics/programs/engineering/gge_sj.html",
+    "https://www.unb.ca/academics/programs/engineering/mechanical-f.html",
+    "https://www.unb.ca/academics/programs/engineering/mechanical_sj.html",
+    "https://www.unb.ca/academics/programs/engineering-tech/environmental-engineering-technology.html",
+    "https://www.unb.ca/academics/programs/engineering-tech/industrial-engineering-technology.html",
+    "https://www.unb.ca/academics/programs/environment-and-natural-resources/envm.html",
+    "https://www.unb.ca/academics/programs/forestry/forestry.html",
+    "https://www.unb.ca/academics/programs/health/biomedical.html",
+    "https://www.unb.ca/academics/programs/health/management.html",
+    "https://www.unb.ca/academics/programs/health/society-health.html",
+    "https://www.unb.ca/academics/programs/health-sciences/radiography.html",
+    "https://www.unb.ca/academics/programs/health-sciences/respiratory-therapy.html",
+    "https://www.unb.ca/academics/programs/kin/kinesiology.html",
+    "https://www.unb.ca/academics/programs/law/law.html",
+    "https://www.unb.ca/academics/programs/leadership-studies/integrated-studies.html",
+    "https://www.unb.ca/academics/programs/leadership-studies/leadership-studies.html",
+    "https://www.unb.ca/academics/programs/medical-laboratory-science/medical-laboratory-science.html",
+    "https://www.unb.ca/academics/programs/nursing/nursing.html",
+    "https://www.unb.ca/academics/programs/nursing/nursing_sj.html",
+    "https://www.unb.ca/academics/programs/nursing/nursingasp.html",
+    "https://www.unb.ca/academics/programs/recreation-and-sport-studies/brss.html",
+    "https://www.unb.ca/academics/programs/science/applied-coastal-ecology.html",
+    "https://www.unb.ca/academics/programs/science/applied-physics.html",
+    "https://www.unb.ca/academics/programs/science/biology.html",
+    "https://www.unb.ca/academics/programs/science/biology-chemistry.html",
+    "https://www.unb.ca/academics/programs/science/biology-psychology.html",
+    "https://www.unb.ca/academics/programs/science/biology-psychology-fr.html",
+    "https://www.unb.ca/academics/programs/science/biology-sj.html",
+    "https://www.unb.ca/academics/programs/science/biomath.html",
+    "https://www.unb.ca/academics/programs/science/biophysics.html",
+    "https://www.unb.ca/academics/programs/science/chemistry.html",
+    "https://www.unb.ca/academics/programs/science/chemistry-sj.html",
+    "https://www.unb.ca/academics/programs/science/chemphys.html",
+    "https://www.unb.ca/academics/programs/science/earth-phys.html",
+    "https://www.unb.ca/academics/programs/science/earth-sciences.html",
+    "https://www.unb.ca/academics/programs/science/economics-fr.html",
+    "https://www.unb.ca/academics/programs/science/engineering-physics.html",
+    "https://www.unb.ca/academics/programs/science/environmental-biology.html",
+    "https://www.unb.ca/academics/programs/science/environmental-geochemistry.html",
+    "https://www.unb.ca/academics/programs/science/environmental-sciences.html",
+    "https://www.unb.ca/academics/programs/science/gensci.html",
+    "https://www.unb.ca/academics/programs/science/geology.html",
+    "https://www.unb.ca/academics/programs/science/geostudies.html",
+    "https://www.unb.ca/academics/programs/science/marine-biology.html",
+    "https://www.unb.ca/academics/programs/science/math-phys.html",
+    "https://www.unb.ca/academics/programs/science/mathecon.html",
+    "https://www.unb.ca/academics/programs/science/mathematics.html",
+    "https://www.unb.ca/academics/programs/science/mathematics-and-statistics.html",
+    "https://www.unb.ca/academics/programs/science/medchem.html",
+    "https://www.unb.ca/academics/programs/science/physics.html",
+    "https://www.unb.ca/academics/programs/science/physics-sj.html",
+    "https://www.unb.ca/academics/programs/science/psychology.html",
+    "https://www.unb.ca/academics/programs/science/psychology-sj.html",
+    "https://www.unb.ca/academics/programs/science/statistics.html",
+    "https://www.unb.ca/academics/programs/socialwork/socialwork.html",
+    "https://www.unb.ca/academics/programs/software-engineering/software_eng.html",
+    "https://www.unb.ca/academics/programs/software-engineering/software_engsj.html"
+  ],
+  "records": [
+    {
+      "officialName": "Applied Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/applied-arts/applied-arts.html"
+    },
+    {
+      "officialName": "Accounting",
+      "degreeType": "Bachelor of Applied Management in Accounting",
+      "programUrl": "https://www.unb.ca/academics/programs/applied-management/accounting.html"
+    },
+    {
+      "officialName": "General Business",
+      "degreeType": "Bachelor of Applied Management",
+      "programUrl": "https://www.unb.ca/academics/programs/applied-management/general-business.html"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/anthropology.html"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/biology.html"
+    },
+    {
+      "officialName": "Classical Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/classical-studies.html"
+    },
+    {
+      "officialName": "Classics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/classics.html"
+    },
+    {
+      "officialName": "Comparative Cultural Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/comparative-cultural-studies.html"
+    },
+    {
+      "officialName": "Comparative Literature",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/comparative-literature.html"
+    },
+    {
+      "officialName": "Creative Writing",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/creative-writing.html"
+    },
+    {
+      "officialName": "Criminal Justice Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/criminal-justice-studies.html"
+    },
+    {
+      "officialName": "Criminology and Criminal Justice",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/criminology.html"
+    },
+    {
+      "officialName": "Drama",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/drama.html"
+    },
+    {
+      "officialName": "Economic Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/economic-studies.html"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/economics-fr.html"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/economics-sj.html"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/english-fr.html"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/english-sj.html"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/french.html"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/french-sj.html"
+    },
+    {
+      "officialName": "Gender and Women's Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/gender-and-womens-studies.html"
+    },
+    {
+      "officialName": "Gender Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/gender-studies.html"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/history.html"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/history-sj.html"
+    },
+    {
+      "officialName": "Communication Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/information-and-communication-studies.html"
+    },
+    {
+      "officialName": "International Development Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/international-development-studies.html"
+    },
+    {
+      "officialName": "Law in Society",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/law-in-society.html"
+    },
+    {
+      "officialName": "Linguistics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/linguistics.html"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/mathematics.html"
+    },
+    {
+      "officialName": "Media Arts and Cultures",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/media-arts--cultures.html"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/music.html"
+    },
+    {
+      "officialName": "Neuroscience",
+      "degreeType": "Bachelor of Arts or Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/neuroscience.html"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/philosophy.html"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/philosophy-sj.html"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/political-science.html"
+    },
+    {
+      "officialName": "Politics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/politics.html"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/psychology.html"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Science or Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/psychology-sj.html"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/sociology.html"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/sociology-sj.html"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.unb.ca/academics/programs/arts/statistics.html"
+    },
+    {
+      "officialName": "Accounting",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/accounting-fr.html"
+    },
+    {
+      "officialName": "Accounting",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/accounting-sj.html"
+    },
+    {
+      "officialName": "Digital Business Design",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/digital-business-sj.html"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/economics.html"
+    },
+    {
+      "officialName": "Economics and Finance (combined)",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/economics-and-finance-combined.html"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/economics-sj.html"
+    },
+    {
+      "officialName": "Entrepreneurship",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/entrepreneurship.html"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/finance.html"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/finance-sj.html"
+    },
+    {
+      "officialName": "French Communication and Culture",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/french-communication-and-culture-sj.html"
+    },
+    {
+      "officialName": "Human Resources Management",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/hrm.html"
+    },
+    {
+      "officialName": "Human Resources Management",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/hrm_sj.html"
+    },
+    {
+      "officialName": "International Business",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/international-business.html"
+    },
+    {
+      "officialName": "Logistics",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/logistics.html"
+    },
+    {
+      "officialName": "Marketing",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/marketing.html"
+    },
+    {
+      "officialName": "Marketing",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://www.unb.ca/academics/programs/business/marketing-sj.html"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Computer Science",
+      "programUrl": "https://www.unb.ca/academics/programs/computer-science/computer-science_f.html"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Science in Computer Science",
+      "programUrl": "https://www.unb.ca/academics/programs/computer-science/computer-science_sj.html"
+    },
+    {
+      "officialName": "Adult Education",
+      "degreeType": "Bachelor of Education in Adult Education",
+      "programUrl": "https://www.unb.ca/academics/programs/education/adult-education.html"
+    },
+    {
+      "officialName": "Early Childhood Education",
+      "degreeType": "Bachelor of Education in Early Childhood Education",
+      "programUrl": "https://www.unb.ca/academics/programs/education/earlychildhood.html"
+    },
+    {
+      "officialName": "Education",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://www.unb.ca/academics/programs/education/education-fr.html"
+    },
+    {
+      "officialName": "Education",
+      "degreeType": "Bachelor of Arts, Bachelor of Education",
+      "programUrl": "https://www.unb.ca/academics/programs/education/education_sj.html"
+    },
+    {
+      "officialName": "Wabanaki Governance",
+      "degreeType": "Certificate or Diploma",
+      "programUrl": "https://www.unb.ca/academics/programs/education/wabanakigovernance.html"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor of Science in Engineering",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/chemical-engineering_f.html"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor of Science in Engineering (Years 1 and 2)",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/chemical-engineering_sj.html"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Science in Engineering",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/civil-f.html"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Science in Engineering (Years 1 and 2)",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/civil_sj.html"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "Bachelor of Science in Engineering",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/electrical.html"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "Bachelor of Science in Engineering (Years 1 and 2)",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/electrical_sj.html"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Bachelor of Science in Engineering – Environmental Engineering",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/enveng_sj.html"
+    },
+    {
+      "officialName": "Geological Engineering",
+      "degreeType": "Bachelor of Science in Engineering",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/geological.html"
+    },
+    {
+      "officialName": "Geological Engineering",
+      "degreeType": "Bachelor of Science in Engineering (Year 1)",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/geological_sj.html"
+    },
+    {
+      "officialName": "Geomatics Engineering",
+      "degreeType": "Bachelor of Science in Engineering",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/gge.html"
+    },
+    {
+      "officialName": "Geomatics Engineering",
+      "degreeType": "Bachelor of Science in Engineering (Year 1)",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/gge_sj.html"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Science in Engineering",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/mechanical-f.html"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Science in Engineering (Years 1 and 2)",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering/mechanical_sj.html"
+    },
+    {
+      "officialName": "Environmental Engineering Technology",
+      "degreeType": "Bachelor of Environmental Engineering Technology",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering-tech/environmental-engineering-technology.html"
+    },
+    {
+      "officialName": "Industrial Engineering Technology",
+      "degreeType": "Bachelor of Industrial Engineering Technology",
+      "programUrl": "https://www.unb.ca/academics/programs/engineering-tech/industrial-engineering-technology.html"
+    },
+    {
+      "officialName": "Environmental Management",
+      "degreeType": "Bachelor of Science in Environmental Management",
+      "programUrl": "https://www.unb.ca/academics/programs/environment-and-natural-resources/envm.html"
+    },
+    {
+      "officialName": "Forestry",
+      "degreeType": "Bachelor of Science in Forestry",
+      "programUrl": "https://www.unb.ca/academics/programs/forestry/forestry.html"
+    },
+    {
+      "officialName": "Biomedical Sciences and Health",
+      "degreeType": "Bachelor of Health",
+      "programUrl": "https://www.unb.ca/academics/programs/health/biomedical.html"
+    },
+    {
+      "officialName": "Management in Health",
+      "degreeType": "Bachelor of Health",
+      "programUrl": "https://www.unb.ca/academics/programs/health/management.html"
+    },
+    {
+      "officialName": "Society and Health",
+      "degreeType": "Bachelor of Health",
+      "programUrl": "https://www.unb.ca/academics/programs/health/society-health.html"
+    },
+    {
+      "officialName": "Radiography",
+      "degreeType": "Bachelor of Health Sciences",
+      "programUrl": "https://www.unb.ca/academics/programs/health-sciences/radiography.html"
+    },
+    {
+      "officialName": "Respiratory Therapy",
+      "degreeType": "Bachelor of Health Sciences",
+      "programUrl": "https://www.unb.ca/academics/programs/health-sciences/respiratory-therapy.html"
+    },
+    {
+      "officialName": "Kinesiology",
+      "degreeType": "Bachelor of Science in Kinesiology",
+      "programUrl": "https://www.unb.ca/academics/programs/kin/kinesiology.html"
+    },
+    {
+      "officialName": "Law",
+      "degreeType": "Juris Doctor of Law",
+      "programUrl": "https://www.unb.ca/academics/programs/law/law.html"
+    },
+    {
+      "officialName": "Integrated Studies",
+      "degreeType": "Bachelor of Integrated Studies",
+      "programUrl": "https://www.unb.ca/academics/programs/leadership-studies/integrated-studies.html"
+    },
+    {
+      "officialName": "Leadership Studies",
+      "degreeType": "Bachelor of Philosophy in Interdisciplinary Leadership",
+      "programUrl": "https://www.unb.ca/academics/programs/leadership-studies/leadership-studies.html"
+    },
+    {
+      "officialName": "Medical Laboratory Science",
+      "degreeType": "Bachelor of Medical Laboratory Science",
+      "programUrl": "https://www.unb.ca/academics/programs/medical-laboratory-science/medical-laboratory-science.html"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Bachelor of Nursing",
+      "programUrl": "https://www.unb.ca/academics/programs/nursing/nursing.html"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Bachelor of Nursing",
+      "programUrl": "https://www.unb.ca/academics/programs/nursing/nursing_sj.html"
+    },
+    {
+      "officialName": "Nursing - Accelerated Program",
+      "degreeType": "Bachelor of Nursing",
+      "programUrl": "https://www.unb.ca/academics/programs/nursing/nursingasp.html"
+    },
+    {
+      "officialName": "Recreation and Sport Studies",
+      "degreeType": "Bachelor of Recreation and Sport Studies",
+      "programUrl": "https://www.unb.ca/academics/programs/recreation-and-sport-studies/brss.html"
+    },
+    {
+      "officialName": "Applied Coastal Ecology",
+      "degreeType": "Major in Applied Coastal Ecology",
+      "programUrl": "https://www.unb.ca/academics/programs/science/applied-coastal-ecology.html"
+    },
+    {
+      "officialName": "Applied Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/applied-physics.html"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/biology.html"
+    },
+    {
+      "officialName": "Biology-Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/biology-chemistry.html"
+    },
+    {
+      "officialName": "Biology-Psychology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/biology-psychology.html"
+    },
+    {
+      "officialName": "Biology-Psychology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/biology-psychology-fr.html"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/biology-sj.html"
+    },
+    {
+      "officialName": "Biology-Mathematics and Statistics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/biomath.html"
+    },
+    {
+      "officialName": "Biology-Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/biophysics.html"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/chemistry.html"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/chemistry-sj.html"
+    },
+    {
+      "officialName": "Chemistry-Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/chemphys.html"
+    },
+    {
+      "officialName": "Earth Sciences-Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/earth-phys.html"
+    },
+    {
+      "officialName": "Earth Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/earth-sciences.html"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/economics-fr.html"
+    },
+    {
+      "officialName": "Engineering Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/engineering-physics.html"
+    },
+    {
+      "officialName": "Environmental Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/environmental-biology.html"
+    },
+    {
+      "officialName": "Environmental Geosciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/environmental-geochemistry.html"
+    },
+    {
+      "officialName": "Environmental Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/environmental-sciences.html"
+    },
+    {
+      "officialName": "General Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/gensci.html"
+    },
+    {
+      "officialName": "Geology",
+      "degreeType": "A Minor in Geology is available within the Bachelor of Science in Saint John. Full degrees in Geology (Earth Science) need to be completed in Fredericton.",
+      "programUrl": "https://www.unb.ca/academics/programs/science/geology.html"
+    },
+    {
+      "officialName": "Geological Studies",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/geostudies.html"
+    },
+    {
+      "officialName": "Marine Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/marine-biology.html"
+    },
+    {
+      "officialName": "Mathematics-Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/math-phys.html"
+    },
+    {
+      "officialName": "Mathematics/Statistics-Economics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/mathecon.html"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/mathematics.html"
+    },
+    {
+      "officialName": "Mathematics and Statistics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/mathematics-and-statistics.html"
+    },
+    {
+      "officialName": "Medicinal Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/medchem.html"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/physics.html"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/physics-sj.html"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/psychology.html"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/psychology-sj.html"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unb.ca/academics/programs/science/statistics.html"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "Bachelor of Social Work",
+      "programUrl": "https://www.unb.ca/academics/programs/socialwork/socialwork.html"
+    },
+    {
+      "officialName": "Software Engineering",
+      "degreeType": "Bachelor of Science in Software Engineering",
+      "programUrl": "https://www.unb.ca/academics/programs/software-engineering/software_eng.html"
+    },
+    {
+      "officialName": "Software Engineering",
+      "degreeType": "Bachelor of Science in Software Engineering (Years 1 and 2)",
+      "programUrl": "https://www.unb.ca/academics/programs/software-engineering/software_engsj.html"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

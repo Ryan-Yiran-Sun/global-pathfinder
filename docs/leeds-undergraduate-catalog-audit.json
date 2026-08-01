@@ -1,0 +1,1905 @@
+{
+  "schoolId": "leeds",
+  "schoolName": "University of Leeds",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://courses.leeds.ac.uk/course-search?type=UG&term=202728",
+  "expectedDomains": [
+    "courses.leeds.ac.uk"
+  ],
+  "catalogAcademicYear": "2027 entry",
+  "platform": "Leeds Funnelback paginated official undergraduate search",
+  "discoveredCount": 309,
+  "verifiedCount": 308,
+  "excludedCount": 1,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official undergraduate search result is a Foundation Degree apprenticeship, not a bachelor or integrated undergraduate degree.": 1
+  },
+  "methodology": "Read all 21 pages of the official 2027-entry undergraduate course search in parallel; asserted 15 rows on pages 1–20, 9 rows on page 21, the published 309-result denominator, and 309 unique exact official course URLs. Retained bachelor, integrated-master and undergraduate professional first-degree identities; explicitly excluded the sole Foundation Degree apprenticeship.",
+  "note": "309 official results = 308 verified undergraduate degree identities + 1 explicit Foundation Degree exclusion + 0 unresolved.",
+  "sourceUrls": [
+    "https://courses.leeds.ac.uk/course-search?type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=1&start_rank=1&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=2&start_rank=16&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=3&start_rank=31&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=4&start_rank=46&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=5&start_rank=61&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=6&start_rank=76&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=7&start_rank=91&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=8&start_rank=106&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=9&start_rank=121&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=10&start_rank=136&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=11&start_rank=151&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=12&start_rank=166&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=13&start_rank=181&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=14&start_rank=196&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=15&start_rank=211&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=16&start_rank=226&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=17&start_rank=241&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=18&start_rank=256&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=19&start_rank=271&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=20&start_rank=286&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/course-search?page=21&start_rank=301&type=UG&term=202728",
+    "https://courses.leeds.ac.uk/f834/accounting-and-finance-bsc",
+    "https://courses.leeds.ac.uk/f702/actuarial-mathematics-bsc",
+    "https://courses.leeds.ac.uk/g492/advanced-psychology-mpsyc-bsc",
+    "https://courses.leeds.ac.uk/a225/aeronautical-and-aerospace-engineering-beng",
+    "https://courses.leeds.ac.uk/f414/aeronautical-and-aerospace-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/g662/aeronautical-and-aerospace-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/g285/aeronautical-and-aerospace-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/i988/ancient-history-ba",
+    "https://courses.leeds.ac.uk/g676/ancient-history-and-history-ba",
+    "https://courses.leeds.ac.uk/g678/ancient-history-and-philosophy-ba",
+    "https://courses.leeds.ac.uk/j555/arabic-islamic-middle-eastern-and-north-african-studies-ba",
+    "https://courses.leeds.ac.uk/a248/architectural-engineering-beng",
+    "https://courses.leeds.ac.uk/f416/architectural-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/i143/architectural-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/g652/architectural-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/g800/architecture-meng-beng",
+    "https://courses.leeds.ac.uk/j930/architecture-march-meng",
+    "https://courses.leeds.ac.uk/i870/architecture-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/k126/architecture-industrial-march-meng",
+    "https://courses.leeds.ac.uk/f254/art-and-design-ba",
+    "https://courses.leeds.ac.uk/g294/arts-and-humanities-with-foundation-year-ba",
+    "https://courses.leeds.ac.uk/j568/audiology-bsc",
+    "https://courses.leeds.ac.uk/4794/automotive-engineering-beng",
+    "https://courses.leeds.ac.uk/f413/automotive-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/i038/automotive-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/g287/automotive-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/j054/bachelor-degree-with-integrated-international-foundation-year-arts-and-social-science-ba",
+    "https://courses.leeds.ac.uk/j055/bachelor-degree-with-integrated-international-foundation-year-business-ba",
+    "https://courses.leeds.ac.uk/j057/bachelor-degree-with-integrated-international-foundation-year-design-ba",
+    "https://courses.leeds.ac.uk/j058/bachelor-degree-with-integrated-international-foundation-year-engineering-beng",
+    "https://courses.leeds.ac.uk/j059/bachelor-degree-with-integrated-international-foundation-year-healthcare-bsc",
+    "https://courses.leeds.ac.uk/j061/bachelor-degree-with-integrated-international-foundation-year-science-bsc",
+    "https://courses.leeds.ac.uk/g986/banking-and-finance-bsc",
+    "https://courses.leeds.ac.uk/3130/biochemistry-bsc",
+    "https://courses.leeds.ac.uk/g257/biochemistry-mbiol-bsc",
+    "https://courses.leeds.ac.uk/e997/biological-sciences-bsc",
+    "https://courses.leeds.ac.uk/g258/biological-sciences-mbiol-bsc",
+    "https://courses.leeds.ac.uk/g377/biological-sciences-biotechnology-with-enterprise-bsc",
+    "https://courses.leeds.ac.uk/g378/biological-sciences-biotechnology-with-enterprise-mbiol-bsc",
+    "https://courses.leeds.ac.uk/3165/biology-bsc",
+    "https://courses.leeds.ac.uk/g259/biology-mbiol-bsc",
+    "https://courses.leeds.ac.uk/4028/biology-and-history-and-philosophy-of-science-bsc",
+    "https://courses.leeds.ac.uk/j415/biomedical-sciences-bsc",
+    "https://courses.leeds.ac.uk/j416/biomedical-sciences-mbiol-bsc",
+    "https://courses.leeds.ac.uk/k239/business-and-intelligent-technologies-bsc",
+    "https://courses.leeds.ac.uk/f835/business-economics-bsc",
+    "https://courses.leeds.ac.uk/i475/business-management-ba",
+    "https://courses.leeds.ac.uk/k251/business-management-and-human-resources-ba",
+    "https://courses.leeds.ac.uk/i079/business-management-and-leadership-bsc",
+    "https://courses.leeds.ac.uk/i476/business-management-with-marketing-ba",
+    "https://courses.leeds.ac.uk/g150/business-studies-with-foundation-year-bsc",
+    "https://courses.leeds.ac.uk/ap07/chartered-manager-degree-apprenticeship-bsc",
+    "https://courses.leeds.ac.uk/4810/chemical-engineering-beng",
+    "https://courses.leeds.ac.uk/f463/chemical-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/g832/chemical-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/g702/chemical-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/3220/chemistry-bsc",
+    "https://courses.leeds.ac.uk/f422/chemistry-mchem-bsc",
+    "https://courses.leeds.ac.uk/4187/chemistry-and-mathematics-bsc",
+    "https://courses.leeds.ac.uk/i040/chemistry-and-mathematics-mchem-bsc",
+    "https://courses.leeds.ac.uk/f423/chemistry-with-a-year-in-industry-mchem-bsc",
+    "https://courses.leeds.ac.uk/k048/chemistry-with-artificial-intelligence-bsc",
+    "https://courses.leeds.ac.uk/k049/chemistry-with-artificial-intelligence-mchem-bsc",
+    "https://courses.leeds.ac.uk/k055/chemistry-with-artificial-intelligence-international-bsc",
+    "https://courses.leeds.ac.uk/k054/chemistry-with-artificial-intelligence-with-industrial-experience-bsc",
+    "https://courses.leeds.ac.uk/k057/chemistry-with-artificial-intelligence-with-industrial-experience-mchem-bsc",
+    "https://courses.leeds.ac.uk/i114/chemistry-with-study-abroad-mchem-bsc",
+    "https://courses.leeds.ac.uk/j554/child-and-family-studies-ba",
+    "https://courses.leeds.ac.uk/115/childhood-studies-ba",
+    "https://courses.leeds.ac.uk/e315/chinese-modern-ba",
+    "https://courses.leeds.ac.uk/4836/civil-and-environmental-engineering-beng",
+    "https://courses.leeds.ac.uk/f443/civil-and-environmental-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/i064/civil-and-environmental-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/g839/civil-and-environmental-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/a252/civil-and-structural-engineering-beng",
+    "https://courses.leeds.ac.uk/f412/civil-and-structural-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/i323/civil-and-structural-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/g653/civil-and-structural-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/i444/civil-engineering-beng",
+    "https://courses.leeds.ac.uk/i445/civil-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/j155/civil-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/j621/civil-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/0090/classical-civilisation-ba",
+    "https://courses.leeds.ac.uk/856/classical-literature-and-english-ba",
+    "https://courses.leeds.ac.uk/g199/communication-and-media-ba",
+    "https://courses.leeds.ac.uk/3260/computer-science-bsc",
+    "https://courses.leeds.ac.uk/f919/computer-science-meng-bsc",
+    "https://courses.leeds.ac.uk/k108/computer-science-artificial-intelligence-bsc",
+    "https://courses.leeds.ac.uk/j750/computer-science-artificial-intelligence-meng-bsc",
+    "https://courses.leeds.ac.uk/i607/computer-science-artificial-intelligence-industrial-meng-bsc",
+    "https://courses.leeds.ac.uk/k124/computer-science-artificial-intelligence-industrial-bsc",
+    "https://courses.leeds.ac.uk/j751/computer-science-high-performance-graphics-and-games-engineering-meng-bsc",
+    "https://courses.leeds.ac.uk/i698/computer-science-high-performance-graphics-and-games-engineering-industrial-meng-bsc",
+    "https://courses.leeds.ac.uk/3262/computer-science-industrial-bsc",
+    "https://courses.leeds.ac.uk/g098/computer-science-industrial-meng-bsc",
+    "https://courses.leeds.ac.uk/e989/criminal-justice-and-criminology-ba",
+    "https://courses.leeds.ac.uk/g641/cultural-and-media-studies-ba",
+    "https://courses.leeds.ac.uk/j747/data-science-bsc",
+    "https://courses.leeds.ac.uk/i125/dental-hygiene-and-dental-therapy-bsc",
+    "https://courses.leeds.ac.uk/j926/dental-surgery-bchd",
+    "https://courses.leeds.ac.uk/i102/diagnostic-radiography-bsc",
+    "https://courses.leeds.ac.uk/g856/digital-media-ba",
+    "https://courses.leeds.ac.uk/j762/east-asian-studies-ba",
+    "https://courses.leeds.ac.uk/j766/east-asian-studies-and-international-relations-ba",
+    "https://courses.leeds.ac.uk/i077/ecology-and-conservation-biology-bsc",
+    "https://courses.leeds.ac.uk/i078/ecology-and-conservation-biology-mbiol-bsc",
+    "https://courses.leeds.ac.uk/f836/economics-bsc",
+    "https://courses.leeds.ac.uk/g048/economics-and-finance-bsc",
+    "https://courses.leeds.ac.uk/0930/economics-and-geography-ba",
+    "https://courses.leeds.ac.uk/950/economics-and-history-ba",
+    "https://courses.leeds.ac.uk/4393/economics-and-mathematics-bsc",
+    "https://courses.leeds.ac.uk/1000/economics-and-politics-ba",
+    "https://courses.leeds.ac.uk/g971/education-ba",
+    "https://courses.leeds.ac.uk/5000/electronic-and-electrical-engineering-beng",
+    "https://courses.leeds.ac.uk/f456/electronic-and-electrical-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/e917/electronic-and-electrical-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/g539/electronic-and-electrical-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/j749/electronics-and-computer-engineering-beng",
+    "https://courses.leeds.ac.uk/j748/electronics-and-computer-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/k000/electronics-and-computer-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/k001/electronics-and-computer-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/g674/english-and-comparative-literature-ba",
+    "https://courses.leeds.ac.uk/g558/english-and-film-studies-ba",
+    "https://courses.leeds.ac.uk/1100/english-and-history-ba",
+    "https://courses.leeds.ac.uk/1110/english-and-history-of-art-ba",
+    "https://courses.leeds.ac.uk/1150/english-and-music-ba",
+    "https://courses.leeds.ac.uk/1160/english-and-philosophy-ba",
+    "https://courses.leeds.ac.uk/1220/english-and-sociology-ba",
+    "https://courses.leeds.ac.uk/g326/english-language-and-linguistics-ba",
+    "https://courses.leeds.ac.uk/290/english-language-and-literature-ba",
+    "https://courses.leeds.ac.uk/g153/english-literature-ba",
+    "https://courses.leeds.ac.uk/i438/english-literature-with-creative-writing-ba",
+    "https://courses.leeds.ac.uk/j854/english-theatre-and-performance-ba",
+    "https://courses.leeds.ac.uk/a467/environment-and-business-ba",
+    "https://courses.leeds.ac.uk/j931/environmental-geoscience-bsc",
+    "https://courses.leeds.ac.uk/3314/environmental-science-bsc",
+    "https://courses.leeds.ac.uk/j389/fashion-design-innovation-ba",
+    "https://courses.leeds.ac.uk/g186/fashion-marketing-ba",
+    "https://courses.leeds.ac.uk/j392/film-studies-ba",
+    "https://courses.leeds.ac.uk/g619/film-photography-and-media-ba",
+    "https://courses.leeds.ac.uk/g139/financial-mathematics-bsc",
+    "https://courses.leeds.ac.uk/e134/fine-art-ba",
+    "https://courses.leeds.ac.uk/g644/fine-art-with-contemporary-cultural-theory-ba",
+    "https://courses.leeds.ac.uk/g642/fine-art-with-history-of-art-ba",
+    "https://courses.leeds.ac.uk/i254/food-science-msci-bsc",
+    "https://courses.leeds.ac.uk/3335/food-science-bsc",
+    "https://courses.leeds.ac.uk/g414/food-science-and-nutrition-bsc",
+    "https://courses.leeds.ac.uk/i256/food-science-and-nutrition-msci-bsc",
+    "https://courses.leeds.ac.uk/315/french-ba",
+    "https://courses.leeds.ac.uk/i900/gateway-year-to-medicine-mbchb",
+    "https://courses.leeds.ac.uk/3360/genetics-bsc",
+    "https://courses.leeds.ac.uk/g261/genetics-mbiol-bsc",
+    "https://courses.leeds.ac.uk/3380/geography-bsc",
+    "https://courses.leeds.ac.uk/0330/geography-ba",
+    "https://courses.leeds.ac.uk/i073/geography-with-environmental-mathematics-bsc",
+    "https://courses.leeds.ac.uk/g864/geography-with-transport-studies-ba",
+    "https://courses.leeds.ac.uk/i683/geology-bsc",
+    "https://courses.leeds.ac.uk/j932/geophysical-and-atmospheric-sciences-bsc",
+    "https://courses.leeds.ac.uk/340/german-ba",
+    "https://courses.leeds.ac.uk/i991/global-creative-industries-ba",
+    "https://courses.leeds.ac.uk/k039/global-development-ba",
+    "https://courses.leeds.ac.uk/j760/graphic-and-communication-design-ba",
+    "https://courses.leeds.ac.uk/i104/healthcare-science-cardiac-physiology-bsc",
+    "https://courses.leeds.ac.uk/370/history-ba",
+    "https://courses.leeds.ac.uk/1630/history-and-philosophy-ba",
+    "https://courses.leeds.ac.uk/1690/history-and-sociology-ba",
+    "https://courses.leeds.ac.uk/380/history-of-art-ba",
+    "https://courses.leeds.ac.uk/g645/history-of-art-with-cultural-studies-ba",
+    "https://courses.leeds.ac.uk/3430/interdisciplinary-science-with-foundation-year-bsc",
+    "https://courses.leeds.ac.uk/g193/interdisciplinary-studies-with-preparation-for-higher-education-ba",
+    "https://courses.leeds.ac.uk/f831/international-business-bsc",
+    "https://courses.leeds.ac.uk/f833/international-business-and-finance-bsc",
+    "https://courses.leeds.ac.uk/g295/international-business-and-marketing-bsc",
+    "https://courses.leeds.ac.uk/410/international-history-and-politics-ba",
+    "https://courses.leeds.ac.uk/a753/international-relations-ba",
+    "https://courses.leeds.ac.uk/j556/islamic-middle-eastern-and-north-african-studies-ba",
+    "https://courses.leeds.ac.uk/i990/italian-ba",
+    "https://courses.leeds.ac.uk/417/japanese-ba",
+    "https://courses.leeds.ac.uk/j925/journalism-ba",
+    "https://courses.leeds.ac.uk/3010/law-llb",
+    "https://courses.leeds.ac.uk/j771/law-graduate-programme-llb",
+    "https://courses.leeds.ac.uk/g602/law-with-french-law-llb",
+    "https://courses.leeds.ac.uk/g946/law-with-german-law-llb",
+    "https://courses.leeds.ac.uk/g947/law-with-hispanic-law-llb",
+    "https://courses.leeds.ac.uk/j553/learning-and-teaching-with-send-ba",
+    "https://courses.leeds.ac.uk/g809/liberal-arts-ba",
+    "https://courses.leeds.ac.uk/j769/linguistics-ba",
+    "https://courses.leeds.ac.uk/e119/linguistics-and-philosophy-ba",
+    "https://courses.leeds.ac.uk/k047/marketing-bsc",
+    "https://courses.leeds.ac.uk/i984/materials-science-and-engineering-beng",
+    "https://courses.leeds.ac.uk/i981/materials-science-and-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/j999/materials-science-and-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/j955/materials-science-and-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/3440/mathematics-bsc",
+    "https://courses.leeds.ac.uk/f417/mathematics-mmath-bsc",
+    "https://courses.leeds.ac.uk/j645/mathematics-and-music-bsc",
+    "https://courses.leeds.ac.uk/4586/mathematics-and-philosophy-bsc",
+    "https://courses.leeds.ac.uk/k279/mathematics-and-physics-bsc",
+    "https://courses.leeds.ac.uk/4627/mathematics-and-statistics-bsc",
+    "https://courses.leeds.ac.uk/f411/mechanical-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/5200/mechanical-engineering-beng",
+    "https://courses.leeds.ac.uk/g894/mechanical-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/g289/mechanical-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/j914/mechatronics-and-robotics-engineering-beng",
+    "https://courses.leeds.ac.uk/j915/mechatronics-and-robotics-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/k003/mechatronics-and-robotics-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/k002/mechatronics-and-robotics-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/a239/medical-engineering-beng",
+    "https://courses.leeds.ac.uk/f447/medical-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/g931/medical-engineering-industrial-beng",
+    "https://courses.leeds.ac.uk/g342/medical-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/j755/medical-ultrasound-sonography-bsc",
+    "https://courses.leeds.ac.uk/3497/medicinal-chemistry-bsc",
+    "https://courses.leeds.ac.uk/f428/medicinal-chemistry-mchem-bsc",
+    "https://courses.leeds.ac.uk/f429/medicinal-chemistry-with-a-year-in-industry-mchem-bsc",
+    "https://courses.leeds.ac.uk/i208/medicinal-chemistry-with-study-abroad-mchem-bsc",
+    "https://courses.leeds.ac.uk/5580/medicine-and-surgery-mbchb",
+    "https://courses.leeds.ac.uk/3500/microbiology-bsc",
+    "https://courses.leeds.ac.uk/g266/microbiology-mbiol-bsc",
+    "https://courses.leeds.ac.uk/a571/middle-eastern-studies-and-politics-ba",
+    "https://courses.leeds.ac.uk/h824/midwifery-blended-learning-bsc",
+    "https://courses.leeds.ac.uk/j036/modern-languages-ba",
+    "https://courses.leeds.ac.uk/j037/modern-languages-and-business-ba",
+    "https://courses.leeds.ac.uk/j038/modern-languages-and-economics-ba",
+    "https://courses.leeds.ac.uk/j039/modern-languages-and-english-ba",
+    "https://courses.leeds.ac.uk/j040/modern-languages-and-film-studies-ba",
+    "https://courses.leeds.ac.uk/j041/modern-languages-and-history-ba",
+    "https://courses.leeds.ac.uk/j042/modern-languages-and-international-relations-ba",
+    "https://courses.leeds.ac.uk/j043/modern-languages-and-linguistics-ba",
+    "https://courses.leeds.ac.uk/j044/modern-languages-and-philosophy-ba",
+    "https://courses.leeds.ac.uk/j045/modern-languages-and-politics-ba",
+    "https://courses.leeds.ac.uk/a004/music-ba",
+    "https://courses.leeds.ac.uk/j772/music-performance-bmus",
+    "https://courses.leeds.ac.uk/i566/music-and-music-psychology-ba",
+    "https://courses.leeds.ac.uk/j543/music-and-music-technology-ba",
+    "https://courses.leeds.ac.uk/g549/music-with-enterprise-ba",
+    "https://courses.leeds.ac.uk/a617/music-multimedia-and-electronics-bsc",
+    "https://courses.leeds.ac.uk/f068/natural-sciences-bsc",
+    "https://courses.leeds.ac.uk/f440/natural-sciences-bsc-mnatsc",
+    "https://courses.leeds.ac.uk/g218/natural-sciences-international-bsc",
+    "https://courses.leeds.ac.uk/j071/natural-sciences-international-mnatsc-bsc",
+    "https://courses.leeds.ac.uk/i676/natural-sciences-with-industrial-experience-bsc",
+    "https://courses.leeds.ac.uk/i039/natural-sciences-with-industrial-experience-mnatsc-bsc",
+    "https://courses.leeds.ac.uk/3539/neuroscience-bsc",
+    "https://courses.leeds.ac.uk/g269/neuroscience-mbiol-bsc",
+    "https://courses.leeds.ac.uk/h820/nursing-adult-bsc",
+    "https://courses.leeds.ac.uk/h819/nursing-child-bsc",
+    "https://courses.leeds.ac.uk/h818/nursing-mental-health-bsc",
+    "https://courses.leeds.ac.uk/ap06/nursing-associate-apprenticeship-fd",
+    "https://courses.leeds.ac.uk/f666/nutrition-bsc",
+    "https://courses.leeds.ac.uk/i258/nutrition-msci-bsc",
+    "https://courses.leeds.ac.uk/3560/pharmacology-bsc",
+    "https://courses.leeds.ac.uk/g270/pharmacology-mbiol-bsc",
+    "https://courses.leeds.ac.uk/510/philosophy-ba",
+    "https://courses.leeds.ac.uk/2120/philosophy-and-politics-ba",
+    "https://courses.leeds.ac.uk/g184/philosophy-ethics-and-religion-ba",
+    "https://courses.leeds.ac.uk/g460/philosophy-politics-and-economics-ba",
+    "https://courses.leeds.ac.uk/g075/philosophy-psychology-and-scientific-thought-ba",
+    "https://courses.leeds.ac.uk/3580/physics-bsc",
+    "https://courses.leeds.ac.uk/f332/physics-mphys-bsc",
+    "https://courses.leeds.ac.uk/3631/physics-industrial-bsc",
+    "https://courses.leeds.ac.uk/g512/physics-industrial-mphys-bsc",
+    "https://courses.leeds.ac.uk/g976/physics-international-bsc",
+    "https://courses.leeds.ac.uk/g380/physics-international-mphys-bsc",
+    "https://courses.leeds.ac.uk/k050/physics-with-artificial-intelligence-bsc",
+    "https://courses.leeds.ac.uk/k051/physics-with-artificial-intelligence-mphys-bsc",
+    "https://courses.leeds.ac.uk/k060/physics-with-artificial-intelligence-industrial-mphys-bsc",
+    "https://courses.leeds.ac.uk/k058/physics-with-artificial-intelligence-industrial-bsc",
+    "https://courses.leeds.ac.uk/k059/physics-with-artificial-intelligence-international-bsc",
+    "https://courses.leeds.ac.uk/k061/physics-with-artificial-intelligence-international-mphys-bsc",
+    "https://courses.leeds.ac.uk/3600/physics-with-astrophysics-bsc",
+    "https://courses.leeds.ac.uk/f334/physics-with-astrophysics-mphys-bsc",
+    "https://courses.leeds.ac.uk/3632/physics-with-astrophysics-industrial-bsc",
+    "https://courses.leeds.ac.uk/i587/physics-with-astrophysics-industrial-mphys-bsc",
+    "https://courses.leeds.ac.uk/g977/physics-with-astrophysics-international-bsc",
+    "https://courses.leeds.ac.uk/g381/physics-with-astrophysics-international-mphys-bsc",
+    "https://courses.leeds.ac.uk/f552/politics-ba",
+    "https://courses.leeds.ac.uk/k052/primary-education-with-qualified-teacher-status-5-11-ba",
+    "https://courses.leeds.ac.uk/a602/product-design-bsc",
+    "https://courses.leeds.ac.uk/g893/product-design-industrial-bsc",
+    "https://courses.leeds.ac.uk/g835/professional-studies-ba",
+    "https://courses.leeds.ac.uk/3670/psychology-bsc",
+    "https://courses.leeds.ac.uk/i427/psychology-with-education-bsc",
+    "https://courses.leeds.ac.uk/j939/religion-theology-and-society-ba",
+    "https://courses.leeds.ac.uk/j441/social-and-political-sciences-bsc",
+    "https://courses.leeds.ac.uk/j476/social-policy-sociology-crime-bsc",
+    "https://courses.leeds.ac.uk/a926/social-science-foundation-year-ba",
+    "https://courses.leeds.ac.uk/h810/social-work-ba",
+    "https://courses.leeds.ac.uk/580/sociology-ba",
+    "https://courses.leeds.ac.uk/f044/spanish-ba",
+    "https://courses.leeds.ac.uk/f881/spanish-portuguese-and-latin-american-studies-ba",
+    "https://courses.leeds.ac.uk/f003/sport-and-exercise-sciences-bsc",
+    "https://courses.leeds.ac.uk/a962/sports-science-in-relation-to-medicine-bsc",
+    "https://courses.leeds.ac.uk/g521/studies-in-science-with-foundation-year-bsc",
+    "https://courses.leeds.ac.uk/g004/sustainability-and-environmental-management-bsc",
+    "https://courses.leeds.ac.uk/j391/sustainable-fashion-ba",
+    "https://courses.leeds.ac.uk/j761/textile-innovation-and-sustainability-bsc",
+    "https://courses.leeds.ac.uk/g727/thai-studies-ba",
+    "https://courses.leeds.ac.uk/f007/theatre-and-performance-ba",
+    "https://courses.leeds.ac.uk/i264/theatre-and-performance-with-enterprise-ba",
+    "https://courses.leeds.ac.uk/3686/theoretical-physics-bsc",
+    "https://courses.leeds.ac.uk/f400/theoretical-physics-mphys-bsc",
+    "https://courses.leeds.ac.uk/g959/theoretical-physics-industrial-bsc",
+    "https://courses.leeds.ac.uk/g898/theoretical-physics-industrial-mphys-bsc",
+    "https://courses.leeds.ac.uk/g978/theoretical-physics-international-bsc",
+    "https://courses.leeds.ac.uk/g383/theoretical-physics-international-mphys-bsc",
+    "https://courses.leeds.ac.uk/3690/zoology-bsc",
+    "https://courses.leeds.ac.uk/g273/zoology-mbiol-bsc",
+    "https://courses.leeds.ac.uk/e057/zoology-in-relation-to-medicine-and-veterinary-science-bsc"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting and Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f834/accounting-and-finance-bsc"
+    },
+    {
+      "officialName": "Actuarial Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f702/actuarial-mathematics-bsc"
+    },
+    {
+      "officialName": "Advanced Psychology MPsyc, BSc",
+      "degreeType": "MPsyc, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g492/advanced-psychology-mpsyc-bsc"
+    },
+    {
+      "officialName": "Aeronautical and Aerospace Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/a225/aeronautical-and-aerospace-engineering-beng"
+    },
+    {
+      "officialName": "Aeronautical and Aerospace Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/f414/aeronautical-and-aerospace-engineering-meng-beng"
+    },
+    {
+      "officialName": "Aeronautical and Aerospace Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g662/aeronautical-and-aerospace-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Aeronautical and Aerospace Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g285/aeronautical-and-aerospace-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Ancient History BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/i988/ancient-history-ba"
+    },
+    {
+      "officialName": "Ancient History and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g676/ancient-history-and-history-ba"
+    },
+    {
+      "officialName": "Ancient History and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g678/ancient-history-and-philosophy-ba"
+    },
+    {
+      "officialName": "Arabic, Islamic, Middle Eastern and North African Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j555/arabic-islamic-middle-eastern-and-north-african-studies-ba"
+    },
+    {
+      "officialName": "Architectural Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/a248/architectural-engineering-beng"
+    },
+    {
+      "officialName": "Architectural Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/f416/architectural-engineering-meng-beng"
+    },
+    {
+      "officialName": "Architectural Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/i143/architectural-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Architectural Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g652/architectural-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Architecture MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g800/architecture-meng-beng"
+    },
+    {
+      "officialName": "Architecture MArch, MEng",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://courses.leeds.ac.uk/j930/architecture-march-meng"
+    },
+    {
+      "officialName": "Architecture (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/i870/architecture-industrial-meng-beng"
+    },
+    {
+      "officialName": "Architecture (Industrial) MArch, MEng",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://courses.leeds.ac.uk/k126/architecture-industrial-march-meng"
+    },
+    {
+      "officialName": "Art and Design BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/f254/art-and-design-ba"
+    },
+    {
+      "officialName": "Arts and Humanities with Foundation Year BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g294/arts-and-humanities-with-foundation-year-ba"
+    },
+    {
+      "officialName": "Audiology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j568/audiology-bsc"
+    },
+    {
+      "officialName": "Automotive Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/4794/automotive-engineering-beng"
+    },
+    {
+      "officialName": "Automotive Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/f413/automotive-engineering-meng-beng"
+    },
+    {
+      "officialName": "Automotive Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/i038/automotive-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Automotive Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g287/automotive-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Bachelor Degree with Integrated International Foundation Year (Arts and Social Science) BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j054/bachelor-degree-with-integrated-international-foundation-year-arts-and-social-science-ba"
+    },
+    {
+      "officialName": "Bachelor Degree with Integrated International Foundation Year (Business) BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j055/bachelor-degree-with-integrated-international-foundation-year-business-ba"
+    },
+    {
+      "officialName": "Bachelor Degree with Integrated International Foundation Year (Design) BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j057/bachelor-degree-with-integrated-international-foundation-year-design-ba"
+    },
+    {
+      "officialName": "Bachelor Degree with Integrated International Foundation Year (Engineering) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/j058/bachelor-degree-with-integrated-international-foundation-year-engineering-beng"
+    },
+    {
+      "officialName": "Bachelor Degree with Integrated International Foundation Year (Healthcare) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j059/bachelor-degree-with-integrated-international-foundation-year-healthcare-bsc"
+    },
+    {
+      "officialName": "Bachelor Degree with Integrated International Foundation Year (Science) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j061/bachelor-degree-with-integrated-international-foundation-year-science-bsc"
+    },
+    {
+      "officialName": "Banking and Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g986/banking-and-finance-bsc"
+    },
+    {
+      "officialName": "Biochemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3130/biochemistry-bsc"
+    },
+    {
+      "officialName": "Biochemistry MBiol, BSc",
+      "degreeType": "MBiol, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g257/biochemistry-mbiol-bsc"
+    },
+    {
+      "officialName": "Biological Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/e997/biological-sciences-bsc"
+    },
+    {
+      "officialName": "Biological Sciences MBiol, BSc",
+      "degreeType": "MBiol, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g258/biological-sciences-mbiol-bsc"
+    },
+    {
+      "officialName": "Biological Sciences (Biotechnology with Enterprise) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g377/biological-sciences-biotechnology-with-enterprise-bsc"
+    },
+    {
+      "officialName": "Biological Sciences (Biotechnology with Enterprise) MBiol, BSc",
+      "degreeType": "MBiol, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g378/biological-sciences-biotechnology-with-enterprise-mbiol-bsc"
+    },
+    {
+      "officialName": "Biology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3165/biology-bsc"
+    },
+    {
+      "officialName": "Biology MBiol, BSc",
+      "degreeType": "MBiol, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g259/biology-mbiol-bsc"
+    },
+    {
+      "officialName": "Biology and History and Philosophy of Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/4028/biology-and-history-and-philosophy-of-science-bsc"
+    },
+    {
+      "officialName": "Biomedical Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j415/biomedical-sciences-bsc"
+    },
+    {
+      "officialName": "Biomedical Sciences MBiol, BSc",
+      "degreeType": "MBiol, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j416/biomedical-sciences-mbiol-bsc"
+    },
+    {
+      "officialName": "Business and Intelligent Technologies BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k239/business-and-intelligent-technologies-bsc"
+    },
+    {
+      "officialName": "Business Economics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f835/business-economics-bsc"
+    },
+    {
+      "officialName": "Business Management BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/i475/business-management-ba"
+    },
+    {
+      "officialName": "Business Management and Human Resources BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/k251/business-management-and-human-resources-ba"
+    },
+    {
+      "officialName": "Business Management and Leadership BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i079/business-management-and-leadership-bsc"
+    },
+    {
+      "officialName": "Business Management with Marketing BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/i476/business-management-with-marketing-ba"
+    },
+    {
+      "officialName": "Business Studies with Foundation Year BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g150/business-studies-with-foundation-year-bsc"
+    },
+    {
+      "officialName": "Chartered Manager (Degree) Apprenticeship BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/ap07/chartered-manager-degree-apprenticeship-bsc"
+    },
+    {
+      "officialName": "Chemical Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/4810/chemical-engineering-beng"
+    },
+    {
+      "officialName": "Chemical Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/f463/chemical-engineering-meng-beng"
+    },
+    {
+      "officialName": "Chemical Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g832/chemical-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Chemical Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g702/chemical-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Chemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3220/chemistry-bsc"
+    },
+    {
+      "officialName": "Chemistry MChem, BSc",
+      "degreeType": "MChem, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f422/chemistry-mchem-bsc"
+    },
+    {
+      "officialName": "Chemistry and Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/4187/chemistry-and-mathematics-bsc"
+    },
+    {
+      "officialName": "Chemistry and Mathematics MChem, BSc",
+      "degreeType": "MChem, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i040/chemistry-and-mathematics-mchem-bsc"
+    },
+    {
+      "officialName": "Chemistry with a Year in Industry MChem, BSc",
+      "degreeType": "MChem, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f423/chemistry-with-a-year-in-industry-mchem-bsc"
+    },
+    {
+      "officialName": "Chemistry with Artificial Intelligence BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k048/chemistry-with-artificial-intelligence-bsc"
+    },
+    {
+      "officialName": "Chemistry with Artificial Intelligence MChem, BSc",
+      "degreeType": "MChem, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k049/chemistry-with-artificial-intelligence-mchem-bsc"
+    },
+    {
+      "officialName": "Chemistry with Artificial Intelligence (International) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k055/chemistry-with-artificial-intelligence-international-bsc"
+    },
+    {
+      "officialName": "Chemistry with Artificial Intelligence (with Industrial Experience) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k054/chemistry-with-artificial-intelligence-with-industrial-experience-bsc"
+    },
+    {
+      "officialName": "Chemistry with Artificial Intelligence (with Industrial Experience) MChem, BSc",
+      "degreeType": "MChem, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k057/chemistry-with-artificial-intelligence-with-industrial-experience-mchem-bsc"
+    },
+    {
+      "officialName": "Chemistry with Study Abroad MChem, BSc",
+      "degreeType": "MChem, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i114/chemistry-with-study-abroad-mchem-bsc"
+    },
+    {
+      "officialName": "Child and Family Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j554/child-and-family-studies-ba"
+    },
+    {
+      "officialName": "Childhood Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/115/childhood-studies-ba"
+    },
+    {
+      "officialName": "Chinese (Modern) BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/e315/chinese-modern-ba"
+    },
+    {
+      "officialName": "Civil and Environmental Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/4836/civil-and-environmental-engineering-beng"
+    },
+    {
+      "officialName": "Civil and Environmental Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/f443/civil-and-environmental-engineering-meng-beng"
+    },
+    {
+      "officialName": "Civil and Environmental Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/i064/civil-and-environmental-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Civil and Environmental Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g839/civil-and-environmental-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Civil and Structural Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/a252/civil-and-structural-engineering-beng"
+    },
+    {
+      "officialName": "Civil and Structural Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/f412/civil-and-structural-engineering-meng-beng"
+    },
+    {
+      "officialName": "Civil and Structural Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/i323/civil-and-structural-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Civil and Structural Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g653/civil-and-structural-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Civil Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/i444/civil-engineering-beng"
+    },
+    {
+      "officialName": "Civil Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/i445/civil-engineering-meng-beng"
+    },
+    {
+      "officialName": "Civil Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/j155/civil-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Civil Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/j621/civil-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Classical Civilisation BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/0090/classical-civilisation-ba"
+    },
+    {
+      "officialName": "Classical Literature and English BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/856/classical-literature-and-english-ba"
+    },
+    {
+      "officialName": "Communication and Media BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g199/communication-and-media-ba"
+    },
+    {
+      "officialName": "Computer Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3260/computer-science-bsc"
+    },
+    {
+      "officialName": "Computer Science MEng, BSc",
+      "degreeType": "MEng, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f919/computer-science-meng-bsc"
+    },
+    {
+      "officialName": "Computer Science (Artificial Intelligence) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k108/computer-science-artificial-intelligence-bsc"
+    },
+    {
+      "officialName": "Computer Science (Artificial Intelligence) MEng, BSc",
+      "degreeType": "MEng, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j750/computer-science-artificial-intelligence-meng-bsc"
+    },
+    {
+      "officialName": "Computer Science (Artificial Intelligence) (Industrial) MEng, BSc",
+      "degreeType": "MEng, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i607/computer-science-artificial-intelligence-industrial-meng-bsc"
+    },
+    {
+      "officialName": "Computer Science (Artificial Intelligence) (Industrial) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k124/computer-science-artificial-intelligence-industrial-bsc"
+    },
+    {
+      "officialName": "Computer Science (High-Performance Graphics and Games Engineering) MEng, BSc",
+      "degreeType": "MEng, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j751/computer-science-high-performance-graphics-and-games-engineering-meng-bsc"
+    },
+    {
+      "officialName": "Computer Science (High-Performance Graphics and Games Engineering) (Industrial) MEng, BSc",
+      "degreeType": "MEng, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i698/computer-science-high-performance-graphics-and-games-engineering-industrial-meng-bsc"
+    },
+    {
+      "officialName": "Computer Science (Industrial) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3262/computer-science-industrial-bsc"
+    },
+    {
+      "officialName": "Computer Science (Industrial) MEng, BSc",
+      "degreeType": "MEng, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g098/computer-science-industrial-meng-bsc"
+    },
+    {
+      "officialName": "Criminal Justice and Criminology BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/e989/criminal-justice-and-criminology-ba"
+    },
+    {
+      "officialName": "Cultural and Media Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g641/cultural-and-media-studies-ba"
+    },
+    {
+      "officialName": "Data Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j747/data-science-bsc"
+    },
+    {
+      "officialName": "Dental Hygiene and Dental Therapy BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i125/dental-hygiene-and-dental-therapy-bsc"
+    },
+    {
+      "officialName": "Dental Surgery BChD",
+      "degreeType": "BChD",
+      "programUrl": "https://courses.leeds.ac.uk/j926/dental-surgery-bchd"
+    },
+    {
+      "officialName": "Diagnostic Radiography BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i102/diagnostic-radiography-bsc"
+    },
+    {
+      "officialName": "Digital Media BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g856/digital-media-ba"
+    },
+    {
+      "officialName": "East Asian Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j762/east-asian-studies-ba"
+    },
+    {
+      "officialName": "East Asian Studies and International Relations BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j766/east-asian-studies-and-international-relations-ba"
+    },
+    {
+      "officialName": "Ecology and Conservation Biology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i077/ecology-and-conservation-biology-bsc"
+    },
+    {
+      "officialName": "Ecology and Conservation Biology MBiol, BSc",
+      "degreeType": "MBiol, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i078/ecology-and-conservation-biology-mbiol-bsc"
+    },
+    {
+      "officialName": "Economics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f836/economics-bsc"
+    },
+    {
+      "officialName": "Economics and Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g048/economics-and-finance-bsc"
+    },
+    {
+      "officialName": "Economics and Geography BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/0930/economics-and-geography-ba"
+    },
+    {
+      "officialName": "Economics and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/950/economics-and-history-ba"
+    },
+    {
+      "officialName": "Economics and Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/4393/economics-and-mathematics-bsc"
+    },
+    {
+      "officialName": "Economics and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/1000/economics-and-politics-ba"
+    },
+    {
+      "officialName": "Education BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g971/education-ba"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/5000/electronic-and-electrical-engineering-beng"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/f456/electronic-and-electrical-engineering-meng-beng"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/e917/electronic-and-electrical-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g539/electronic-and-electrical-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Electronics and Computer Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/j749/electronics-and-computer-engineering-beng"
+    },
+    {
+      "officialName": "Electronics and Computer Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/j748/electronics-and-computer-engineering-meng-beng"
+    },
+    {
+      "officialName": "Electronics and Computer Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/k000/electronics-and-computer-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Electronics and Computer Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/k001/electronics-and-computer-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "English and Comparative Literature BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g674/english-and-comparative-literature-ba"
+    },
+    {
+      "officialName": "English and Film Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g558/english-and-film-studies-ba"
+    },
+    {
+      "officialName": "English and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/1100/english-and-history-ba"
+    },
+    {
+      "officialName": "English and History of Art BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/1110/english-and-history-of-art-ba"
+    },
+    {
+      "officialName": "English and Music BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/1150/english-and-music-ba"
+    },
+    {
+      "officialName": "English and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/1160/english-and-philosophy-ba"
+    },
+    {
+      "officialName": "English and Sociology BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/1220/english-and-sociology-ba"
+    },
+    {
+      "officialName": "English Language and Linguistics BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g326/english-language-and-linguistics-ba"
+    },
+    {
+      "officialName": "English Language and Literature BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/290/english-language-and-literature-ba"
+    },
+    {
+      "officialName": "English Literature BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g153/english-literature-ba"
+    },
+    {
+      "officialName": "English Literature with Creative Writing BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/i438/english-literature-with-creative-writing-ba"
+    },
+    {
+      "officialName": "English, Theatre and Performance BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j854/english-theatre-and-performance-ba"
+    },
+    {
+      "officialName": "Environment and Business BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/a467/environment-and-business-ba"
+    },
+    {
+      "officialName": "Environmental Geoscience BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j931/environmental-geoscience-bsc"
+    },
+    {
+      "officialName": "Environmental Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3314/environmental-science-bsc"
+    },
+    {
+      "officialName": "Fashion Design Innovation BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j389/fashion-design-innovation-ba"
+    },
+    {
+      "officialName": "Fashion Marketing BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g186/fashion-marketing-ba"
+    },
+    {
+      "officialName": "Film Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j392/film-studies-ba"
+    },
+    {
+      "officialName": "Film, Photography and Media BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g619/film-photography-and-media-ba"
+    },
+    {
+      "officialName": "Financial Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g139/financial-mathematics-bsc"
+    },
+    {
+      "officialName": "Fine Art BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/e134/fine-art-ba"
+    },
+    {
+      "officialName": "Fine Art with Contemporary Cultural Theory BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g644/fine-art-with-contemporary-cultural-theory-ba"
+    },
+    {
+      "officialName": "Fine Art with History of Art BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g642/fine-art-with-history-of-art-ba"
+    },
+    {
+      "officialName": "Food Science MSci, BSc",
+      "degreeType": "MSci, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i254/food-science-msci-bsc"
+    },
+    {
+      "officialName": "Food Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3335/food-science-bsc"
+    },
+    {
+      "officialName": "Food Science and Nutrition BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g414/food-science-and-nutrition-bsc"
+    },
+    {
+      "officialName": "Food Science and Nutrition MSci, BSc",
+      "degreeType": "MSci, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i256/food-science-and-nutrition-msci-bsc"
+    },
+    {
+      "officialName": "French BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/315/french-ba"
+    },
+    {
+      "officialName": "Gateway Year to Medicine MBChB",
+      "degreeType": "MBChB",
+      "programUrl": "https://courses.leeds.ac.uk/i900/gateway-year-to-medicine-mbchb"
+    },
+    {
+      "officialName": "Genetics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3360/genetics-bsc"
+    },
+    {
+      "officialName": "Genetics MBiol, BSc",
+      "degreeType": "MBiol, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g261/genetics-mbiol-bsc"
+    },
+    {
+      "officialName": "Geography BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3380/geography-bsc"
+    },
+    {
+      "officialName": "Geography BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/0330/geography-ba"
+    },
+    {
+      "officialName": "Geography with Environmental Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i073/geography-with-environmental-mathematics-bsc"
+    },
+    {
+      "officialName": "Geography with Transport Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g864/geography-with-transport-studies-ba"
+    },
+    {
+      "officialName": "Geology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i683/geology-bsc"
+    },
+    {
+      "officialName": "Geophysical and Atmospheric Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j932/geophysical-and-atmospheric-sciences-bsc"
+    },
+    {
+      "officialName": "German BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/340/german-ba"
+    },
+    {
+      "officialName": "Global Creative Industries BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/i991/global-creative-industries-ba"
+    },
+    {
+      "officialName": "Global Development BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/k039/global-development-ba"
+    },
+    {
+      "officialName": "Graphic and Communication Design BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j760/graphic-and-communication-design-ba"
+    },
+    {
+      "officialName": "Healthcare Science (Cardiac Physiology) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i104/healthcare-science-cardiac-physiology-bsc"
+    },
+    {
+      "officialName": "History BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/370/history-ba"
+    },
+    {
+      "officialName": "History and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/1630/history-and-philosophy-ba"
+    },
+    {
+      "officialName": "History and Sociology BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/1690/history-and-sociology-ba"
+    },
+    {
+      "officialName": "History of Art BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/380/history-of-art-ba"
+    },
+    {
+      "officialName": "History of Art with Cultural Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g645/history-of-art-with-cultural-studies-ba"
+    },
+    {
+      "officialName": "Interdisciplinary Science with Foundation Year BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3430/interdisciplinary-science-with-foundation-year-bsc"
+    },
+    {
+      "officialName": "Interdisciplinary Studies with Preparation for Higher Education BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g193/interdisciplinary-studies-with-preparation-for-higher-education-ba"
+    },
+    {
+      "officialName": "International Business BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f831/international-business-bsc"
+    },
+    {
+      "officialName": "International Business and Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f833/international-business-and-finance-bsc"
+    },
+    {
+      "officialName": "International Business and Marketing BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g295/international-business-and-marketing-bsc"
+    },
+    {
+      "officialName": "International History and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/410/international-history-and-politics-ba"
+    },
+    {
+      "officialName": "International Relations BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/a753/international-relations-ba"
+    },
+    {
+      "officialName": "Islamic, Middle Eastern and North African Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j556/islamic-middle-eastern-and-north-african-studies-ba"
+    },
+    {
+      "officialName": "Italian BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/i990/italian-ba"
+    },
+    {
+      "officialName": "Japanese BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/417/japanese-ba"
+    },
+    {
+      "officialName": "Journalism BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j925/journalism-ba"
+    },
+    {
+      "officialName": "Law LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://courses.leeds.ac.uk/3010/law-llb"
+    },
+    {
+      "officialName": "Law (Graduate Programme) LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://courses.leeds.ac.uk/j771/law-graduate-programme-llb"
+    },
+    {
+      "officialName": "Law with French Law LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://courses.leeds.ac.uk/g602/law-with-french-law-llb"
+    },
+    {
+      "officialName": "Law with German Law LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://courses.leeds.ac.uk/g946/law-with-german-law-llb"
+    },
+    {
+      "officialName": "Law with Hispanic Law LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://courses.leeds.ac.uk/g947/law-with-hispanic-law-llb"
+    },
+    {
+      "officialName": "Learning and Teaching with SEND BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j553/learning-and-teaching-with-send-ba"
+    },
+    {
+      "officialName": "Liberal Arts BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g809/liberal-arts-ba"
+    },
+    {
+      "officialName": "Linguistics BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j769/linguistics-ba"
+    },
+    {
+      "officialName": "Linguistics and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/e119/linguistics-and-philosophy-ba"
+    },
+    {
+      "officialName": "Marketing BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k047/marketing-bsc"
+    },
+    {
+      "officialName": "Materials Science and Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/i984/materials-science-and-engineering-beng"
+    },
+    {
+      "officialName": "Materials Science and Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/i981/materials-science-and-engineering-meng-beng"
+    },
+    {
+      "officialName": "Materials Science and Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/j999/materials-science-and-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Materials Science and Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/j955/materials-science-and-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3440/mathematics-bsc"
+    },
+    {
+      "officialName": "Mathematics MMath, BSc",
+      "degreeType": "MMath, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f417/mathematics-mmath-bsc"
+    },
+    {
+      "officialName": "Mathematics and Music BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j645/mathematics-and-music-bsc"
+    },
+    {
+      "officialName": "Mathematics and Philosophy BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/4586/mathematics-and-philosophy-bsc"
+    },
+    {
+      "officialName": "Mathematics and Physics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k279/mathematics-and-physics-bsc"
+    },
+    {
+      "officialName": "Mathematics and Statistics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/4627/mathematics-and-statistics-bsc"
+    },
+    {
+      "officialName": "Mechanical Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/f411/mechanical-engineering-meng-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/5200/mechanical-engineering-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g894/mechanical-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g289/mechanical-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Mechatronics and Robotics Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/j914/mechatronics-and-robotics-engineering-beng"
+    },
+    {
+      "officialName": "Mechatronics and Robotics Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/j915/mechatronics-and-robotics-engineering-meng-beng"
+    },
+    {
+      "officialName": "Mechatronics and Robotics Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/k003/mechatronics-and-robotics-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Mechatronics and Robotics Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/k002/mechatronics-and-robotics-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Medical Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/a239/medical-engineering-beng"
+    },
+    {
+      "officialName": "Medical Engineering MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/f447/medical-engineering-meng-beng"
+    },
+    {
+      "officialName": "Medical Engineering (Industrial) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g931/medical-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Medical Engineering (Industrial) MEng, BEng",
+      "degreeType": "MEng, BEng",
+      "programUrl": "https://courses.leeds.ac.uk/g342/medical-engineering-industrial-meng-beng"
+    },
+    {
+      "officialName": "Medical Ultrasound (Sonography) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j755/medical-ultrasound-sonography-bsc"
+    },
+    {
+      "officialName": "Medicinal Chemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3497/medicinal-chemistry-bsc"
+    },
+    {
+      "officialName": "Medicinal Chemistry MChem, BSc",
+      "degreeType": "MChem, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f428/medicinal-chemistry-mchem-bsc"
+    },
+    {
+      "officialName": "Medicinal Chemistry with a Year in Industry MChem, BSc",
+      "degreeType": "MChem, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f429/medicinal-chemistry-with-a-year-in-industry-mchem-bsc"
+    },
+    {
+      "officialName": "Medicinal Chemistry with Study Abroad MChem, BSc",
+      "degreeType": "MChem, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i208/medicinal-chemistry-with-study-abroad-mchem-bsc"
+    },
+    {
+      "officialName": "Medicine and Surgery MBChB",
+      "degreeType": "MBChB",
+      "programUrl": "https://courses.leeds.ac.uk/5580/medicine-and-surgery-mbchb"
+    },
+    {
+      "officialName": "Microbiology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3500/microbiology-bsc"
+    },
+    {
+      "officialName": "Microbiology MBiol, BSc",
+      "degreeType": "MBiol, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g266/microbiology-mbiol-bsc"
+    },
+    {
+      "officialName": "Middle Eastern Studies and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/a571/middle-eastern-studies-and-politics-ba"
+    },
+    {
+      "officialName": "Midwifery (Blended Learning) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/h824/midwifery-blended-learning-bsc"
+    },
+    {
+      "officialName": "Modern Languages BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j036/modern-languages-ba"
+    },
+    {
+      "officialName": "Modern Languages and Business BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j037/modern-languages-and-business-ba"
+    },
+    {
+      "officialName": "Modern Languages and Economics BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j038/modern-languages-and-economics-ba"
+    },
+    {
+      "officialName": "Modern Languages and English BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j039/modern-languages-and-english-ba"
+    },
+    {
+      "officialName": "Modern Languages and Film Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j040/modern-languages-and-film-studies-ba"
+    },
+    {
+      "officialName": "Modern Languages and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j041/modern-languages-and-history-ba"
+    },
+    {
+      "officialName": "Modern Languages and International Relations BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j042/modern-languages-and-international-relations-ba"
+    },
+    {
+      "officialName": "Modern Languages and Linguistics BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j043/modern-languages-and-linguistics-ba"
+    },
+    {
+      "officialName": "Modern Languages and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j044/modern-languages-and-philosophy-ba"
+    },
+    {
+      "officialName": "Modern Languages and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j045/modern-languages-and-politics-ba"
+    },
+    {
+      "officialName": "Music BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/a004/music-ba"
+    },
+    {
+      "officialName": "Music (Performance) BMus",
+      "degreeType": "BMus",
+      "programUrl": "https://courses.leeds.ac.uk/j772/music-performance-bmus"
+    },
+    {
+      "officialName": "Music and Music Psychology BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/i566/music-and-music-psychology-ba"
+    },
+    {
+      "officialName": "Music and Music Technology BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j543/music-and-music-technology-ba"
+    },
+    {
+      "officialName": "Music with Enterprise BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g549/music-with-enterprise-ba"
+    },
+    {
+      "officialName": "Music, Multimedia and Electronics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/a617/music-multimedia-and-electronics-bsc"
+    },
+    {
+      "officialName": "Natural Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f068/natural-sciences-bsc"
+    },
+    {
+      "officialName": "Natural Sciences BSc, MNatSc",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://courses.leeds.ac.uk/f440/natural-sciences-bsc-mnatsc"
+    },
+    {
+      "officialName": "Natural Sciences (International) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g218/natural-sciences-international-bsc"
+    },
+    {
+      "officialName": "Natural Sciences (International) MNatSc, BSc",
+      "degreeType": "MNatSc, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j071/natural-sciences-international-mnatsc-bsc"
+    },
+    {
+      "officialName": "Natural Sciences (with Industrial Experience) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i676/natural-sciences-with-industrial-experience-bsc"
+    },
+    {
+      "officialName": "Natural Sciences (with Industrial Experience) MNatSc, BSc",
+      "degreeType": "MNatSc, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i039/natural-sciences-with-industrial-experience-mnatsc-bsc"
+    },
+    {
+      "officialName": "Neuroscience BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3539/neuroscience-bsc"
+    },
+    {
+      "officialName": "Neuroscience MBiol, BSc",
+      "degreeType": "MBiol, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g269/neuroscience-mbiol-bsc"
+    },
+    {
+      "officialName": "Nursing (Adult) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/h820/nursing-adult-bsc"
+    },
+    {
+      "officialName": "Nursing (Child) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/h819/nursing-child-bsc"
+    },
+    {
+      "officialName": "Nursing (Mental Health) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/h818/nursing-mental-health-bsc"
+    },
+    {
+      "officialName": "Nutrition BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f666/nutrition-bsc"
+    },
+    {
+      "officialName": "Nutrition MSci, BSc",
+      "degreeType": "MSci, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i258/nutrition-msci-bsc"
+    },
+    {
+      "officialName": "Pharmacology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3560/pharmacology-bsc"
+    },
+    {
+      "officialName": "Pharmacology MBiol, BSc",
+      "degreeType": "MBiol, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g270/pharmacology-mbiol-bsc"
+    },
+    {
+      "officialName": "Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/510/philosophy-ba"
+    },
+    {
+      "officialName": "Philosophy and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/2120/philosophy-and-politics-ba"
+    },
+    {
+      "officialName": "Philosophy, Ethics and Religion BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g184/philosophy-ethics-and-religion-ba"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g460/philosophy-politics-and-economics-ba"
+    },
+    {
+      "officialName": "Philosophy, Psychology and Scientific Thought BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g075/philosophy-psychology-and-scientific-thought-ba"
+    },
+    {
+      "officialName": "Physics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3580/physics-bsc"
+    },
+    {
+      "officialName": "Physics MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f332/physics-mphys-bsc"
+    },
+    {
+      "officialName": "Physics (Industrial) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3631/physics-industrial-bsc"
+    },
+    {
+      "officialName": "Physics (Industrial) MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g512/physics-industrial-mphys-bsc"
+    },
+    {
+      "officialName": "Physics (International) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g976/physics-international-bsc"
+    },
+    {
+      "officialName": "Physics (International) MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g380/physics-international-mphys-bsc"
+    },
+    {
+      "officialName": "Physics with Artificial Intelligence BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k050/physics-with-artificial-intelligence-bsc"
+    },
+    {
+      "officialName": "Physics with Artificial Intelligence MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k051/physics-with-artificial-intelligence-mphys-bsc"
+    },
+    {
+      "officialName": "Physics with Artificial Intelligence (Industrial) MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k060/physics-with-artificial-intelligence-industrial-mphys-bsc"
+    },
+    {
+      "officialName": "Physics with Artificial Intelligence (Industrial) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k058/physics-with-artificial-intelligence-industrial-bsc"
+    },
+    {
+      "officialName": "Physics with Artificial Intelligence (International) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k059/physics-with-artificial-intelligence-international-bsc"
+    },
+    {
+      "officialName": "Physics with Artificial Intelligence (International) MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/k061/physics-with-artificial-intelligence-international-mphys-bsc"
+    },
+    {
+      "officialName": "Physics with Astrophysics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3600/physics-with-astrophysics-bsc"
+    },
+    {
+      "officialName": "Physics with Astrophysics MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f334/physics-with-astrophysics-mphys-bsc"
+    },
+    {
+      "officialName": "Physics with Astrophysics (Industrial) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3632/physics-with-astrophysics-industrial-bsc"
+    },
+    {
+      "officialName": "Physics with Astrophysics (Industrial) MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i587/physics-with-astrophysics-industrial-mphys-bsc"
+    },
+    {
+      "officialName": "Physics with Astrophysics (International) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g977/physics-with-astrophysics-international-bsc"
+    },
+    {
+      "officialName": "Physics with Astrophysics (International) MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g381/physics-with-astrophysics-international-mphys-bsc"
+    },
+    {
+      "officialName": "Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/f552/politics-ba"
+    },
+    {
+      "officialName": "Primary Education with Qualified Teacher Status (5-11) BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/k052/primary-education-with-qualified-teacher-status-5-11-ba"
+    },
+    {
+      "officialName": "Product Design BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/a602/product-design-bsc"
+    },
+    {
+      "officialName": "Product Design (Industrial) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g893/product-design-industrial-bsc"
+    },
+    {
+      "officialName": "Professional Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g835/professional-studies-ba"
+    },
+    {
+      "officialName": "Psychology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3670/psychology-bsc"
+    },
+    {
+      "officialName": "Psychology with Education BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/i427/psychology-with-education-bsc"
+    },
+    {
+      "officialName": "Religion, Theology and Society BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j939/religion-theology-and-society-ba"
+    },
+    {
+      "officialName": "Social and Political Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j441/social-and-political-sciences-bsc"
+    },
+    {
+      "officialName": "Social Policy, Sociology & Crime BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j476/social-policy-sociology-crime-bsc"
+    },
+    {
+      "officialName": "Social Science (foundation year) BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/a926/social-science-foundation-year-ba"
+    },
+    {
+      "officialName": "Social Work BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/h810/social-work-ba"
+    },
+    {
+      "officialName": "Sociology BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/580/sociology-ba"
+    },
+    {
+      "officialName": "Spanish BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/f044/spanish-ba"
+    },
+    {
+      "officialName": "Spanish, Portuguese and Latin American Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/f881/spanish-portuguese-and-latin-american-studies-ba"
+    },
+    {
+      "officialName": "Sport and Exercise Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f003/sport-and-exercise-sciences-bsc"
+    },
+    {
+      "officialName": "Sports Science in Relation to Medicine BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/a962/sports-science-in-relation-to-medicine-bsc"
+    },
+    {
+      "officialName": "Studies in Science with Foundation Year BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g521/studies-in-science-with-foundation-year-bsc"
+    },
+    {
+      "officialName": "Sustainability and Environmental Management BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g004/sustainability-and-environmental-management-bsc"
+    },
+    {
+      "officialName": "Sustainable Fashion BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/j391/sustainable-fashion-ba"
+    },
+    {
+      "officialName": "Textile Innovation and Sustainability BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/j761/textile-innovation-and-sustainability-bsc"
+    },
+    {
+      "officialName": "Thai Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/g727/thai-studies-ba"
+    },
+    {
+      "officialName": "Theatre and Performance BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/f007/theatre-and-performance-ba"
+    },
+    {
+      "officialName": "Theatre and Performance with Enterprise BA",
+      "degreeType": "BA",
+      "programUrl": "https://courses.leeds.ac.uk/i264/theatre-and-performance-with-enterprise-ba"
+    },
+    {
+      "officialName": "Theoretical Physics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3686/theoretical-physics-bsc"
+    },
+    {
+      "officialName": "Theoretical Physics MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/f400/theoretical-physics-mphys-bsc"
+    },
+    {
+      "officialName": "Theoretical Physics (Industrial) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g959/theoretical-physics-industrial-bsc"
+    },
+    {
+      "officialName": "Theoretical Physics (Industrial) MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g898/theoretical-physics-industrial-mphys-bsc"
+    },
+    {
+      "officialName": "Theoretical Physics (International) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g978/theoretical-physics-international-bsc"
+    },
+    {
+      "officialName": "Theoretical Physics (International) MPhys, BSc",
+      "degreeType": "MPhys, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g383/theoretical-physics-international-mphys-bsc"
+    },
+    {
+      "officialName": "Zoology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/3690/zoology-bsc"
+    },
+    {
+      "officialName": "Zoology MBiol, BSc",
+      "degreeType": "MBiol, BSc",
+      "programUrl": "https://courses.leeds.ac.uk/g273/zoology-mbiol-bsc"
+    },
+    {
+      "officialName": "Zoology in Relation to Medicine and Veterinary Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://courses.leeds.ac.uk/e057/zoology-in-relation-to-medicine-and-veterinary-science-bsc"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Nursing Associate (Apprenticeship) FD",
+      "url": "https://courses.leeds.ac.uk/ap06/nursing-associate-apprenticeship-fd",
+      "reason": "Official undergraduate search result is a Foundation Degree apprenticeship, not a bachelor or integrated undergraduate degree."
+    }
+  ],
+  "unresolved": []
+}

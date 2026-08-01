@@ -1,0 +1,45 @@
+{
+  "schoolId": "catalog-japan-18",
+  "schoolName": "Tokyo University of Foreign Studies",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.tufs.ac.jp/english/education/",
+  "expectedDomains": [
+    "tufs.ac.jp"
+  ],
+  "catalogAcademicYear": "Current official undergraduate structure checked 2026",
+  "platform": "Official Japanese undergraduate academic directory",
+  "discoveredCount": 3,
+  "verifiedCount": 3,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Parsed the complete undergraduate-only academic directory section, removed navigation and graduate/legacy rows through structural scope, deduplicated exact named identities and retained every current item.",
+  "note": "3 exact undergraduate identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.tufs.ac.jp/english/education/",
+    "https://www.tufs.ac.jp/english/education/lc",
+    "https://www.tufs.ac.jp/english/education/ia",
+    "https://www.tufs.ac.jp/english/education/js"
+  ],
+  "records": [
+    {
+      "officialName": "School of Language and Culture Studies",
+      "degreeType": "Undergraduate school",
+      "programUrl": "https://www.tufs.ac.jp/english/education/lc"
+    },
+    {
+      "officialName": "School of International and Area Studies",
+      "degreeType": "Undergraduate school",
+      "programUrl": "https://www.tufs.ac.jp/english/education/ia"
+    },
+    {
+      "officialName": "School of Japan Studies",
+      "degreeType": "Undergraduate school",
+      "programUrl": "https://www.tufs.ac.jp/english/education/js"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

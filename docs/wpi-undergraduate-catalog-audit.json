@@ -1,0 +1,1188 @@
+{
+  "schoolId": "catalog-united-states-39",
+  "schoolName": "Worcester Polytechnic Institute",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.wpi.edu/academics/study",
+  "expectedDomains": [
+    "wpi.edu"
+  ],
+  "catalogAcademicYear": "Live official Degree Finder checked 2026-07-31",
+  "platform": "WPI complete server-rendered Degree Finder",
+  "discoveredCount": 192,
+  "verifiedCount": 38,
+  "excludedCount": 154,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official WPI Degree Finder level is minor, not bachelor.": 50,
+    "Official WPI Degree Finder level is master, not bachelor.": 46,
+    "Official WPI Degree Finder level is phd, not bachelor.": 25,
+    "Official WPI Degree Finder level is certificate, not bachelor.": 17,
+    "Official WPI Degree Finder level is online certificate, not bachelor.": 7,
+    "Official WPI Degree Finder level is online master, not bachelor.": 8,
+    "Official WPI Degree Finder level is online phd, not bachelor.": 1
+  },
+  "methodology": "Parsed every official credential action inside the complete server-rendered Degree Finder table, removed only exact duplicate title/URL/level renderings, retained buttons explicitly labelled bachelor, and explicitly excluded every remaining minor, certificate, master and doctoral identity.",
+  "note": "192 unique official Degree Finder credential entries = 38 verified bachelor identities + 154 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.wpi.edu/academics/study",
+    "https://www.wpi.edu/academics/study/actuarial-mathematics-bs",
+    "https://www.wpi.edu/academics/study/aerospace-engineering-bs",
+    "https://www.wpi.edu/academics/study/aerospace-engineering-minor",
+    "https://www.wpi.edu/academics/study/aerospace-engineering-ms",
+    "https://www.wpi.edu/academics/study/aerospace-engineering-phd",
+    "https://www.wpi.edu/academics/study/minor-africana-studies",
+    "https://www.wpi.edu/academics/study/minor-american-studies",
+    "https://www.wpi.edu/academics/study/applied-mathematics-ms",
+    "https://www.wpi.edu/academics/study/applied-physics-bs",
+    "https://www.wpi.edu/academics/study/applied-physics-ms",
+    "https://www.wpi.edu/academics/study/applied-physics-phd",
+    "https://www.wpi.edu/academics/study/applied-statistics-ms",
+    "https://www.wpi.edu/academics/study/architectural-engineering-bs",
+    "https://www.wpi.edu/academics/study/architectural-engineering-minor",
+    "https://www.wpi.edu/academics/study/master-architecture",
+    "https://www.wpi.edu/academics/study/artificial-intelligence-bs",
+    "https://www.wpi.edu/academics/study/artificial-intelligence-certificate",
+    "https://www.wpi.edu/academics/study/artificial-intelligence-ai-ms",
+    "https://www.wpi.edu/academics/study/artificial-intelligence-business-certificate",
+    "https://www.wpi.edu/academics/study/artificial-intelligence-manufacturing-engineering",
+    "https://www.wpi.edu/academics/study/astrophysics-minor",
+    "https://www.wpi.edu/academics/study/biochemistry-bs",
+    "https://www.wpi.edu/academics/study/biochemistry-minor",
+    "https://www.wpi.edu/academics/study/biochemistry-ms",
+    "https://www.wpi.edu/academics/study/biochemistry-phd",
+    "https://www.wpi.edu/academics/study/bioinformatics-computational-biology-bs",
+    "https://www.wpi.edu/academics/study/bioinformatics-computational-biology-minor",
+    "https://www.wpi.edu/academics/study/bioinformatics-computational-biology-ms",
+    "https://www.wpi.edu/academics/study/bioinformatics-computational-biology-phd",
+    "https://www.wpi.edu/academics/study/biology-minor",
+    "https://www.wpi.edu/academics/study/biology-biotechnology-bs",
+    "https://www.wpi.edu/academics/online/study/life-sciences-certificate",
+    "https://www.wpi.edu/academics/study/biomedical-engineering-bs",
+    "https://www.wpi.edu/academics/study/biomedical-engineering-ms",
+    "https://www.wpi.edu/academics/study/biomedical-engineering-phd",
+    "https://www.wpi.edu/academics/study/biomedical-engineering-me",
+    "https://www.wpi.edu/academics/online/study/bioscience-management-ms",
+    "https://www.wpi.edu/academics/study/biotechnology-ms",
+    "https://www.wpi.edu/academics/study/business-bs",
+    "https://www.wpi.edu/academics/study/business-minor",
+    "https://www.wpi.edu/academics/study/business-administration-mba",
+    "https://www.wpi.edu/academics/study/business-administration-phd",
+    "https://www.wpi.edu/academics/study/stem-mba-analytics",
+    "https://www.wpi.edu/academics/study/business-analytics-ms",
+    "https://www.wpi.edu/academics/study/business-analytics-applied-ai-bs",
+    "https://www.wpi.edu/academics/study/chemical-engineering-bs",
+    "https://www.wpi.edu/academics/study/chemical-engineering-ms",
+    "https://www.wpi.edu/academics/study/chemical-engineering-phd",
+    "https://www.wpi.edu/academics/study/chemical-engineering-professional-ms",
+    "https://www.wpi.edu/academics/study/chemistry-bs",
+    "https://www.wpi.edu/academics/study/chemistry-minor",
+    "https://www.wpi.edu/academics/study/chemistry-ms",
+    "https://www.wpi.edu/academics/study/chemistry-phd",
+    "https://www.wpi.edu/academics/online/study/medicinal-chemistry-ms",
+    "https://www.wpi.edu/academics/study/chinese-studies-minor",
+    "https://www.wpi.edu/academics/study/civil-engineering-bs",
+    "https://www.wpi.edu/academics/study/civil-engineering-ms",
+    "https://www.wpi.edu/academics/study/civil-engineering-phd",
+    "https://www.wpi.edu/academics/study/community-climate-adaptation-ms",
+    "https://www.wpi.edu/academics/study/computational-media-PhD",
+    "https://www.wpi.edu/academics/study/computer-science-bs",
+    "https://www.wpi.edu/academics/study/computer-science-minor",
+    "https://www.wpi.edu/academics/study/computer-science-certificate",
+    "https://www.wpi.edu/academics/study/computer-science-ms",
+    "https://www.wpi.edu/academics/study/computer-science-phd",
+    "https://www.wpi.edu/academics/study/computer-science-mcs",
+    "https://www.wpi.edu/academics/study/construction-project-management-certificate",
+    "https://www.wpi.edu/academics/study/construction-project-management-ms",
+    "https://www.wpi.edu/academics/study/creative-writing-minor",
+    "https://www.wpi.edu/academics/study/cybersecurity-bs",
+    "https://www.wpi.edu/academics/study/cyber-security-ms",
+    "https://www.wpi.edu/academics/study/cybersecurity-management-certificate",
+    "https://www.wpi.edu/academics/study/data-science-bs",
+    "https://www.wpi.edu/academics/study/data-science-minor",
+    "https://www.wpi.edu/academics/study/data-science-certificate",
+    "https://www.wpi.edu/academics/study/data-science-ms",
+    "https://www.wpi.edu/academics/study/data-science-phd",
+    "https://www.wpi.edu/academics/study/economic-science-bs",
+    "https://www.wpi.edu/academics/study/economics-minor",
+    "https://www.wpi.edu/academics/study/electrical-computer-engineering-bs",
+    "https://www.wpi.edu/academics/study/electrical-computer-engineering-minor",
+    "https://www.wpi.edu/academics/study/electrical-computer-engineering-certificates",
+    "https://www.wpi.edu/academics/study/electrical-computer-engineering-ms",
+    "https://www.wpi.edu/academics/study/electrical-computer-engineering-phd",
+    "https://www.wpi.edu/academics/study/english-minor",
+    "https://www.wpi.edu/academics/study/entrepreneurship-minor",
+    "https://www.wpi.edu/academics/study/environmental-sustainability-studies-ba",
+    "https://www.wpi.edu/academics/study/environmental-sustainability-studies-minor",
+    "https://www.wpi.edu/academics/study/environmental-engineering-bs",
+    "https://www.wpi.edu/academics/study/environmental-engineering-ms",
+    "https://www.wpi.edu/academics/study/executive-phd",
+    "https://www.wpi.edu/academics/study/graduate-certificate-explosion-protection-engineering",
+    "https://www.wpi.edu/academics/study/master-science-explosion-protection-engineering",
+    "https://www.wpi.edu/academics/study/bachelors-degree-financial-technology-fintech",
+    "https://www.wpi.edu/academics/study/financial-technology-minor",
+    "https://www.wpi.edu/academics/study/financial-technology-certificate",
+    "https://www.wpi.edu/academics/study/financial-technology-ms",
+    "https://www.wpi.edu/academics/study/financial-technology-phd",
+    "https://www.wpi.edu/academics/study/fire-protection-engineering-minor",
+    "https://www.wpi.edu/academics/study/fire-protection-engineering-certificates",
+    "https://www.wpi.edu/academics/study/fire-protection-engineering-ms",
+    "https://www.wpi.edu/academics/study/fire-protection-engineering-phd",
+    "https://www.wpi.edu/academics/study/foreign-language-minor",
+    "https://www.wpi.edu/academics/study/gender-sexuality-womens-studies-minor",
+    "https://www.wpi.edu/academics/study/global-health-ms",
+    "https://www.wpi.edu/academics/study/global-public-health",
+    "https://www.wpi.edu/academics/study/history-minor",
+    "https://www.wpi.edu/academics/study/humanities-arts-bs",
+    "https://www.wpi.edu/academics/study/minor-africana-studies",
+    "https://www.wpi.edu/academics/study/industrial-engineering-bs",
+    "https://www.wpi.edu/academics/study/industrial-engineering-minor",
+    "https://www.wpi.edu/academics/study/industrial-mathematics-ms",
+    "https://www.wpi.edu/academics/study/information-systems-and-technologies-bs",
+    "https://www.wpi.edu/academics/study/management-information-systems-minor",
+    "https://www.wpi.edu/academics/study/information-technology-certificate",
+    "https://www.wpi.edu/academics/study/masters-information-technology",
+    "https://www.wpi.edu/academics/study/innovation-with-user-experience-certificate",
+    "https://www.wpi.edu/academics/study/interactive-media-and-game-design-MFA",
+    "https://www.wpi.edu/academics/study/interactive-media-game-development-bs",
+    "https://www.wpi.edu/academics/study/interactive-media-game-development-minor",
+    "https://www.wpi.edu/academics/study/interactive-media-game-development-ms",
+    "https://www.wpi.edu/academics/study/degree-interactive-media-game-development-ba",
+    "https://www.wpi.edu/academics/study/international-global-studies-bs",
+    "https://www.wpi.edu/academics/study/international-global-studies-minor",
+    "https://www.wpi.edu/academics/study/latin-american-caribbean-studies-minor",
+    "https://www.wpi.edu/academics/study/law-technology-minor",
+    "https://www.wpi.edu/academics/study/learning-sciences-technologies-ms",
+    "https://www.wpi.edu/academics/study/learning-sciences-technologies-phd",
+    "https://www.wpi.edu/academics/study/liberal-arts-engineering-ba",
+    "https://www.wpi.edu/academics/study/management-ms",
+    "https://www.wpi.edu/academics/study/management-engineering-bs",
+    "https://www.wpi.edu/academics/study/manufacturing-engineering-minor",
+    "https://www.wpi.edu/academics/online/study/manufacturing-engineering-certificate",
+    "https://www.wpi.edu/academics/study/manufacturing-engineering-ms",
+    "https://www.wpi.edu/academics/study/manufacturing-engineering-phd",
+    "https://www.wpi.edu/academics/study/marketing-analytics-bs",
+    "https://www.wpi.edu/academics/study/materials-engineering-minor",
+    "https://www.wpi.edu/academics/study/materials-science-engineering-ms",
+    "https://www.wpi.edu/academics/study/materials-science-engineering-phd",
+    "https://www.wpi.edu/academics/study/mathematical-sciences-bs",
+    "https://www.wpi.edu/academics/study/mathematical-sciences-phd",
+    "https://www.wpi.edu/academics/study/mathematics-minor",
+    "https://www.wpi.edu/academics/study/mathematics-educators-certificate",
+    "https://www.wpi.edu/academics/study/mathematics-for-educators-mme",
+    "https://www.wpi.edu/academics/study/mechanical-engineering-bs",
+    "https://www.wpi.edu/academics/study/mechanical-engineering-minor",
+    "https://www.wpi.edu/academics/study/mechanical-engineering-ms",
+    "https://www.wpi.edu/academics/study/mechanical-engineering-phd",
+    "https://www.wpi.edu/academics/online/study/mechanical-engineering-for-technical-leaders",
+    "https://www.wpi.edu/academics/study/media-arts",
+    "https://www.wpi.edu/academics/study/molecular-cellular-biology-ms",
+    "https://www.wpi.edu/academics/study/molecular-cellular-biology-phd",
+    "https://www.wpi.edu/academics/study/music-minor",
+    "https://www.wpi.edu/academics/study/nanoscience-minor",
+    "https://www.wpi.edu/academics/study/neuroscience-ms",
+    "https://www.wpi.edu/academics/study/nuclear-science-engineering-certificate",
+    "https://www.wpi.edu/academics/study/operations-supply-chain-analytics-ms",
+    "https://www.wpi.edu/academics/study/philosophy-religion-minor",
+    "https://www.wpi.edu/academics/study/physics-bs",
+    "https://www.wpi.edu/academics/study/physics-minor",
+    "https://www.wpi.edu/academics/study/physics-ms",
+    "https://www.wpi.edu/academics/study/physics-phd",
+    "https://www.wpi.edu/academics/study/physics-for-educators-mped",
+    "https://www.wpi.edu/academics/study/policy-studies-bs",
+    "https://www.wpi.edu/academics/online/study/power-systems-online-certificates",
+    "https://www.wpi.edu/academics/online/study/power-systems-engineering-meng",
+    "https://www.wpi.edu/academics/online/study/power-systems-management-ms",
+    "https://www.wpi.edu/academics/study/psychological-science-bs",
+    "https://www.wpi.edu/academics/study/psychology-minor",
+    "https://www.wpi.edu/academics/study/robotics-engineering-bs",
+    "https://www.wpi.edu/academics/study/robotics-engineering-minor",
+    "https://www.wpi.edu/academics/study/robotics-engineering-certificate",
+    "https://www.wpi.edu/academics/study/robotics-engineering-ms",
+    "https://www.wpi.edu/academics/study/robotics-engineering-phd",
+    "https://www.wpi.edu/academics/study/minor-science-and-engineering-development",
+    "https://www.wpi.edu/academics/study/science-technology-innovation-global-development-ms",
+    "https://www.wpi.edu/academics/study/graduate-certificate-secure-programming-training-software-developers",
+    "https://www.wpi.edu/academics/study/statistics-minor",
+    "https://www.wpi.edu/academics/study/phd-statistics",
+    "https://www.wpi.edu/academics/study/stem-education-teachers-minor",
+    "https://www.wpi.edu/academics/study/integrated-stem-education-ms",
+    "https://www.wpi.edu/academics/online/study/supply-chain-management-certificate",
+    "https://www.wpi.edu/academics/study/minor-sustainability-engineering",
+    "https://www.wpi.edu/academics/study/system-dynamics-minor",
+    "https://www.wpi.edu/academics/online/study/systems-engineering-certificate",
+    "https://www.wpi.edu/academics/online/study/systems-engineering-ms",
+    "https://www.wpi.edu/academics/online/study/systems-engineering-phd",
+    "https://www.wpi.edu/academics/online/study/systems-engineering-ms",
+    "https://www.wpi.edu/academics/study/teaching-cybersecurity-high-school-teachers-certificate",
+    "https://www.wpi.edu/academics/study/drama/theatre-minor",
+    "https://www.wpi.edu/academics/study/writing-rhetoric-minor",
+    "https://www.wpi.edu/academics/study/professional-writing-bs"
+  ],
+  "records": [
+    {
+      "officialName": "Actuarial Mathematics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/actuarial-mathematics-bs"
+    },
+    {
+      "officialName": "Aerospace Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/aerospace-engineering-bs"
+    },
+    {
+      "officialName": "Applied Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/applied-physics-bs"
+    },
+    {
+      "officialName": "Architectural Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/architectural-engineering-bs"
+    },
+    {
+      "officialName": "Artificial Intelligence",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/artificial-intelligence-bs"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/biochemistry-bs"
+    },
+    {
+      "officialName": "Bioinformatics & Computational Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/bioinformatics-computational-biology-bs"
+    },
+    {
+      "officialName": "Biology & Biotechnology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/biology-biotechnology-bs"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/biomedical-engineering-bs"
+    },
+    {
+      "officialName": "Business",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/business-bs"
+    },
+    {
+      "officialName": "Business Analytics & Applied AI",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/business-analytics-applied-ai-bs"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/chemical-engineering-bs"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/chemistry-bs"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/civil-engineering-bs"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/computer-science-bs"
+    },
+    {
+      "officialName": "Cybersecurity",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/cybersecurity-bs"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/data-science-bs"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/economic-science-bs"
+    },
+    {
+      "officialName": "Electrical & Computer Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/electrical-computer-engineering-bs"
+    },
+    {
+      "officialName": "Environmental & Sustainability Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.wpi.edu/academics/study/environmental-sustainability-studies-ba"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/environmental-engineering-bs"
+    },
+    {
+      "officialName": "Financial Technology (FinTech)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/bachelors-degree-financial-technology-fintech"
+    },
+    {
+      "officialName": "Humanities & Arts",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/humanities-arts-bs"
+    },
+    {
+      "officialName": "Industrial Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/industrial-engineering-bs"
+    },
+    {
+      "officialName": "Information Systems and Technologies",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/information-systems-and-technologies-bs"
+    },
+    {
+      "officialName": "Interactive Media & Game Development",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/interactive-media-game-development-bs"
+    },
+    {
+      "officialName": "Interactive Media & Game Development (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.wpi.edu/academics/study/degree-interactive-media-game-development-ba"
+    },
+    {
+      "officialName": "International & Global Studies",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/international-global-studies-bs"
+    },
+    {
+      "officialName": "Liberal Arts & Engineering",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.wpi.edu/academics/study/liberal-arts-engineering-ba"
+    },
+    {
+      "officialName": "Management Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/management-engineering-bs"
+    },
+    {
+      "officialName": "Marketing Analytics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/marketing-analytics-bs"
+    },
+    {
+      "officialName": "Mathematical Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/mathematical-sciences-bs"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/mechanical-engineering-bs"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/physics-bs"
+    },
+    {
+      "officialName": "Policy Studies",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/policy-studies-bs"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/psychological-science-bs"
+    },
+    {
+      "officialName": "Robotics Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/robotics-engineering-bs"
+    },
+    {
+      "officialName": "Writing (Professional)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.wpi.edu/academics/study/professional-writing-bs"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Aerospace Engineering",
+      "url": "https://www.wpi.edu/academics/study/aerospace-engineering-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Aerospace Engineering",
+      "url": "https://www.wpi.edu/academics/study/aerospace-engineering-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Aerospace Engineering",
+      "url": "https://www.wpi.edu/academics/study/aerospace-engineering-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Africana Studies",
+      "url": "https://www.wpi.edu/academics/study/minor-africana-studies",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "American Studies",
+      "url": "https://www.wpi.edu/academics/study/minor-american-studies",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Applied Mathematics",
+      "url": "https://www.wpi.edu/academics/study/applied-mathematics-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Master's in Applied Physics",
+      "url": "https://www.wpi.edu/academics/study/applied-physics-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Applied Physics",
+      "url": "https://www.wpi.edu/academics/study/applied-physics-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Master's in Applied Statistics",
+      "url": "https://www.wpi.edu/academics/study/applied-statistics-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Architectural Engineering",
+      "url": "https://www.wpi.edu/academics/study/architectural-engineering-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Architecture",
+      "url": "https://www.wpi.edu/academics/study/master-architecture",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Artificial Intelligence Certificate",
+      "url": "https://www.wpi.edu/academics/study/artificial-intelligence-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Artificial Intelligence",
+      "url": "https://www.wpi.edu/academics/study/artificial-intelligence-ai-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Artificial Intelligence in Business Certificate",
+      "url": "https://www.wpi.edu/academics/study/artificial-intelligence-business-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Artificial Intelligence in Manufacturing Engineering",
+      "url": "https://www.wpi.edu/academics/study/artificial-intelligence-manufacturing-engineering",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Astrophysics",
+      "url": "https://www.wpi.edu/academics/study/astrophysics-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Biochemistry",
+      "url": "https://www.wpi.edu/academics/study/biochemistry-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Biochemistry",
+      "url": "https://www.wpi.edu/academics/study/biochemistry-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Biochemistry",
+      "url": "https://www.wpi.edu/academics/study/biochemistry-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Bioinformatics & Computational Biology",
+      "url": "https://www.wpi.edu/academics/study/bioinformatics-computational-biology-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Bioinformatics & Computational Biology",
+      "url": "https://www.wpi.edu/academics/study/bioinformatics-computational-biology-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Bioinformatics & Computational Biology",
+      "url": "https://www.wpi.edu/academics/study/bioinformatics-computational-biology-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Biology",
+      "url": "https://www.wpi.edu/academics/study/biology-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Life Sciences Management / Biomanufacturing Graduate Certificates Online",
+      "url": "https://www.wpi.edu/academics/online/study/life-sciences-certificate",
+      "reason": "Official WPI Degree Finder level is online certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Biomedical Engineering",
+      "url": "https://www.wpi.edu/academics/study/biomedical-engineering-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Biomedical Engineering",
+      "url": "https://www.wpi.edu/academics/study/biomedical-engineering-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Master's in Biomedical Engineering (MEng)",
+      "url": "https://www.wpi.edu/academics/study/biomedical-engineering-me",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Master's in Bioscience Management",
+      "url": "https://www.wpi.edu/academics/online/study/bioscience-management-ms",
+      "reason": "Official WPI Degree Finder level is online master, not bachelor."
+    },
+    {
+      "officialName": "Master's in Biotechnology",
+      "url": "https://www.wpi.edu/academics/study/biotechnology-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Business",
+      "url": "https://www.wpi.edu/academics/study/business-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Business Administration",
+      "url": "https://www.wpi.edu/academics/study/business-administration-mba",
+      "reason": "Official WPI Degree Finder level is online master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Business Administration",
+      "url": "https://www.wpi.edu/academics/study/business-administration-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Master's in Business Administration in Analytics",
+      "url": "https://www.wpi.edu/academics/study/stem-mba-analytics",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Master's in Business Analytics",
+      "url": "https://www.wpi.edu/academics/study/business-analytics-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Master's in Chemical Engineering",
+      "url": "https://www.wpi.edu/academics/study/chemical-engineering-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Chemical Engineering",
+      "url": "https://www.wpi.edu/academics/study/chemical-engineering-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Master's in Chemical Engineering (Professional MS)",
+      "url": "https://www.wpi.edu/academics/study/chemical-engineering-professional-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://www.wpi.edu/academics/study/chemistry-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Chemistry",
+      "url": "https://www.wpi.edu/academics/study/chemistry-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Chemistry",
+      "url": "https://www.wpi.edu/academics/study/chemistry-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Master's in Chemistry: Medicinal Plant Focus",
+      "url": "https://www.wpi.edu/academics/online/study/medicinal-chemistry-ms",
+      "reason": "Official WPI Degree Finder level is online master, not bachelor."
+    },
+    {
+      "officialName": "Chinese Studies",
+      "url": "https://www.wpi.edu/academics/study/chinese-studies-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Civil Engineering",
+      "url": "https://www.wpi.edu/academics/study/civil-engineering-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Civil Engineering",
+      "url": "https://www.wpi.edu/academics/study/civil-engineering-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Master's in Community Climate Adaptation",
+      "url": "https://www.wpi.edu/academics/study/community-climate-adaptation-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Computational Media",
+      "url": "https://www.wpi.edu/academics/study/computational-media-PhD",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://www.wpi.edu/academics/study/computer-science-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Computer Science Certificates",
+      "url": "https://www.wpi.edu/academics/study/computer-science-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Computer Science",
+      "url": "https://www.wpi.edu/academics/study/computer-science-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Computer Science",
+      "url": "https://www.wpi.edu/academics/study/computer-science-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Master's in Computer Science (MCS)",
+      "url": "https://www.wpi.edu/academics/study/computer-science-mcs",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Construction Project Management Certificate",
+      "url": "https://www.wpi.edu/academics/study/construction-project-management-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Construction Project Management",
+      "url": "https://www.wpi.edu/academics/study/construction-project-management-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Creative Writing",
+      "url": "https://www.wpi.edu/academics/study/creative-writing-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Cybersecurity",
+      "url": "https://www.wpi.edu/academics/study/cyber-security-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Cybersecurity Management Certificate Online",
+      "url": "https://www.wpi.edu/academics/study/cybersecurity-management-certificate",
+      "reason": "Official WPI Degree Finder level is online certificate, not bachelor."
+    },
+    {
+      "officialName": "Data Science",
+      "url": "https://www.wpi.edu/academics/study/data-science-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Data Science Certificate",
+      "url": "https://www.wpi.edu/academics/study/data-science-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Data Science",
+      "url": "https://www.wpi.edu/academics/study/data-science-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Data Science",
+      "url": "https://www.wpi.edu/academics/study/data-science-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Economics",
+      "url": "https://www.wpi.edu/academics/study/economics-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Electrical & Computer Engineering",
+      "url": "https://www.wpi.edu/academics/study/electrical-computer-engineering-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Electrical & Computer Engineering Certificates",
+      "url": "https://www.wpi.edu/academics/study/electrical-computer-engineering-certificates",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Electrical & Computer Engineering",
+      "url": "https://www.wpi.edu/academics/study/electrical-computer-engineering-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Electrical & Computer Engineering",
+      "url": "https://www.wpi.edu/academics/study/electrical-computer-engineering-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "English",
+      "url": "https://www.wpi.edu/academics/study/english-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Entrepreneurship",
+      "url": "https://www.wpi.edu/academics/study/entrepreneurship-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Environmental & Sustainability Studies",
+      "url": "https://www.wpi.edu/academics/study/environmental-sustainability-studies-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Environmental Engineering",
+      "url": "https://www.wpi.edu/academics/study/environmental-engineering-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Executive PhD",
+      "url": "https://www.wpi.edu/academics/study/executive-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Graduate Certificate in Explosion Protection Engineering",
+      "url": "https://www.wpi.edu/academics/study/graduate-certificate-explosion-protection-engineering",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Explosion Protection Engineering",
+      "url": "https://www.wpi.edu/academics/study/master-science-explosion-protection-engineering",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Financial Technology (FinTech)",
+      "url": "https://www.wpi.edu/academics/study/financial-technology-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Financial Technology Certificate",
+      "url": "https://www.wpi.edu/academics/study/financial-technology-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Financial Technology (FinTech)",
+      "url": "https://www.wpi.edu/academics/study/financial-technology-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Financial Technology (FinTech)",
+      "url": "https://www.wpi.edu/academics/study/financial-technology-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Fire Protection Engineering",
+      "url": "https://www.wpi.edu/academics/study/fire-protection-engineering-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Fire Protection Engineering Certificates",
+      "url": "https://www.wpi.edu/academics/study/fire-protection-engineering-certificates",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Fire Protection Engineering",
+      "url": "https://www.wpi.edu/academics/study/fire-protection-engineering-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Fire Protection Engineering",
+      "url": "https://www.wpi.edu/academics/study/fire-protection-engineering-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Foreign Language",
+      "url": "https://www.wpi.edu/academics/study/foreign-language-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Gender, Sexuality & Women’s Studies",
+      "url": "https://www.wpi.edu/academics/study/gender-sexuality-womens-studies-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Global Health",
+      "url": "https://www.wpi.edu/academics/study/global-health-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Global Public Health",
+      "url": "https://www.wpi.edu/academics/study/global-public-health",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "History",
+      "url": "https://www.wpi.edu/academics/study/history-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Humanities & Arts",
+      "url": "https://www.wpi.edu/academics/study/minor-africana-studies",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Industrial Engineering",
+      "url": "https://www.wpi.edu/academics/study/industrial-engineering-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Industrial Mathematics",
+      "url": "https://www.wpi.edu/academics/study/industrial-mathematics-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Information Systems and Technologies",
+      "url": "https://www.wpi.edu/academics/study/management-information-systems-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Information Technology Certificate",
+      "url": "https://www.wpi.edu/academics/study/information-technology-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Information Technology",
+      "url": "https://www.wpi.edu/academics/study/masters-information-technology",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Innovation with User Experience Certificate",
+      "url": "https://www.wpi.edu/academics/study/innovation-with-user-experience-certificate",
+      "reason": "Official WPI Degree Finder level is online certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Interactive Media & Game Design (MFA)",
+      "url": "https://www.wpi.edu/academics/study/interactive-media-and-game-design-MFA",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Interactive Media & Game Development",
+      "url": "https://www.wpi.edu/academics/study/interactive-media-game-development-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Interactive Media & Game Development",
+      "url": "https://www.wpi.edu/academics/study/interactive-media-game-development-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "International & Global Studies",
+      "url": "https://www.wpi.edu/academics/study/international-global-studies-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Latin American & Caribbean Studies",
+      "url": "https://www.wpi.edu/academics/study/latin-american-caribbean-studies-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Law & Technology",
+      "url": "https://www.wpi.edu/academics/study/law-technology-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Learning Sciences & Technologies",
+      "url": "https://www.wpi.edu/academics/study/learning-sciences-technologies-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Learning Sciences & Technologies",
+      "url": "https://www.wpi.edu/academics/study/learning-sciences-technologies-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Master's in Management",
+      "url": "https://www.wpi.edu/academics/study/management-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Manufacturing Engineering",
+      "url": "https://www.wpi.edu/academics/study/manufacturing-engineering-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Manufacturing Engineering Graduate Certificate",
+      "url": "https://www.wpi.edu/academics/online/study/manufacturing-engineering-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Manufacturing Engineering",
+      "url": "https://www.wpi.edu/academics/study/manufacturing-engineering-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Manufacturing Engineering",
+      "url": "https://www.wpi.edu/academics/study/manufacturing-engineering-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Materials Engineering",
+      "url": "https://www.wpi.edu/academics/study/materials-engineering-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Materials Science & Engineering",
+      "url": "https://www.wpi.edu/academics/study/materials-science-engineering-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Materials Science & Engineering",
+      "url": "https://www.wpi.edu/academics/study/materials-science-engineering-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "PhD in Mathematical Sciences",
+      "url": "https://www.wpi.edu/academics/study/mathematical-sciences-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://www.wpi.edu/academics/study/mathematics-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Mathematics for Educators Certificate",
+      "url": "https://www.wpi.edu/academics/study/mathematics-educators-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Mathematics for Educators (MME)",
+      "url": "https://www.wpi.edu/academics/study/mathematics-for-educators-mme",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "url": "https://www.wpi.edu/academics/study/mechanical-engineering-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Mechanical Engineering",
+      "url": "https://www.wpi.edu/academics/study/mechanical-engineering-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Mechanical Engineering",
+      "url": "https://www.wpi.edu/academics/study/mechanical-engineering-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Mechanical Engineering for Technical Leaders (METL) Graduate Certificate Online",
+      "url": "https://www.wpi.edu/academics/online/study/mechanical-engineering-for-technical-leaders",
+      "reason": "Official WPI Degree Finder level is online certificate, not bachelor."
+    },
+    {
+      "officialName": "Media Arts",
+      "url": "https://www.wpi.edu/academics/study/media-arts",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Molecular and Cellular Biology",
+      "url": "https://www.wpi.edu/academics/study/molecular-cellular-biology-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Molecular and Cellular Biology",
+      "url": "https://www.wpi.edu/academics/study/molecular-cellular-biology-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Music",
+      "url": "https://www.wpi.edu/academics/study/music-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Nanoscience",
+      "url": "https://www.wpi.edu/academics/study/nanoscience-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Neuroscience",
+      "url": "https://www.wpi.edu/academics/study/neuroscience-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Nuclear Science & Engineering Certificate",
+      "url": "https://www.wpi.edu/academics/study/nuclear-science-engineering-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Operations and Supply Chain Analytics (MS)",
+      "url": "https://www.wpi.edu/academics/study/operations-supply-chain-analytics-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Philosophy and Religion",
+      "url": "https://www.wpi.edu/academics/study/philosophy-religion-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://www.wpi.edu/academics/study/physics-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Physics",
+      "url": "https://www.wpi.edu/academics/study/physics-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Physics",
+      "url": "https://www.wpi.edu/academics/study/physics-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Master's in Physics for Educators",
+      "url": "https://www.wpi.edu/academics/study/physics-for-educators-mped",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Graduate Certificates in Power Systems Online",
+      "url": "https://www.wpi.edu/academics/online/study/power-systems-online-certificates",
+      "reason": "Official WPI Degree Finder level is online certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Power Systems Engineering (MEng)",
+      "url": "https://www.wpi.edu/academics/online/study/power-systems-engineering-meng",
+      "reason": "Official WPI Degree Finder level is online master, not bachelor."
+    },
+    {
+      "officialName": "Master's in Power Systems Management",
+      "url": "https://www.wpi.edu/academics/online/study/power-systems-management-ms",
+      "reason": "Official WPI Degree Finder level is online master, not bachelor."
+    },
+    {
+      "officialName": "Psychology",
+      "url": "https://www.wpi.edu/academics/study/psychology-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Robotics Engineering",
+      "url": "https://www.wpi.edu/academics/study/robotics-engineering-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Robotics Engineering Graduate Certificate",
+      "url": "https://www.wpi.edu/academics/study/robotics-engineering-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Robotics Engineering",
+      "url": "https://www.wpi.edu/academics/study/robotics-engineering-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Robotics Engineering",
+      "url": "https://www.wpi.edu/academics/study/robotics-engineering-phd",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "Science and Engineering for Development",
+      "url": "https://www.wpi.edu/academics/study/minor-science-and-engineering-development",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in Science and Technology for Innovation in Global Development",
+      "url": "https://www.wpi.edu/academics/study/science-technology-innovation-global-development-ms",
+      "reason": "Official WPI Degree Finder level is master, not bachelor."
+    },
+    {
+      "officialName": "Graduate Certificate in Secure Programming Training for Software Developers",
+      "url": "https://www.wpi.edu/academics/study/graduate-certificate-secure-programming-training-software-developers",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Statistics",
+      "url": "https://www.wpi.edu/academics/study/statistics-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "PhD in Statistics",
+      "url": "https://www.wpi.edu/academics/study/phd-statistics",
+      "reason": "Official WPI Degree Finder level is phd, not bachelor."
+    },
+    {
+      "officialName": "STEM Education for Teachers",
+      "url": "https://www.wpi.edu/academics/study/stem-education-teachers-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Master's in STEM Education for Teachers",
+      "url": "https://www.wpi.edu/academics/study/integrated-stem-education-ms",
+      "reason": "Official WPI Degree Finder level is online master, not bachelor."
+    },
+    {
+      "officialName": "Supply Chain Management Certificate Online",
+      "url": "https://www.wpi.edu/academics/online/study/supply-chain-management-certificate",
+      "reason": "Official WPI Degree Finder level is online certificate, not bachelor."
+    },
+    {
+      "officialName": "Sustainability Engineering",
+      "url": "https://www.wpi.edu/academics/study/minor-sustainability-engineering",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "System Dynamics",
+      "url": "https://www.wpi.edu/academics/study/system-dynamics-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Systems Engineering Graduate Certificate Online",
+      "url": "https://www.wpi.edu/academics/online/study/systems-engineering-certificate",
+      "reason": "Official WPI Degree Finder level is online certificate, not bachelor."
+    },
+    {
+      "officialName": "Master's in Systems Engineering",
+      "url": "https://www.wpi.edu/academics/online/study/systems-engineering-ms",
+      "reason": "Official WPI Degree Finder level is online master, not bachelor."
+    },
+    {
+      "officialName": "PhD in Systems Engineering",
+      "url": "https://www.wpi.edu/academics/online/study/systems-engineering-phd",
+      "reason": "Official WPI Degree Finder level is online phd, not bachelor."
+    },
+    {
+      "officialName": "Master's in Systems Engineering Leadership",
+      "url": "https://www.wpi.edu/academics/online/study/systems-engineering-ms",
+      "reason": "Official WPI Degree Finder level is online master, not bachelor."
+    },
+    {
+      "officialName": "Teaching Cybersecurity for High School Teachers Certificate",
+      "url": "https://www.wpi.edu/academics/study/teaching-cybersecurity-high-school-teachers-certificate",
+      "reason": "Official WPI Degree Finder level is certificate, not bachelor."
+    },
+    {
+      "officialName": "Theatre",
+      "url": "https://www.wpi.edu/academics/study/drama/theatre-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    },
+    {
+      "officialName": "Writing & Rhetoric",
+      "url": "https://www.wpi.edu/academics/study/writing-rhetoric-minor",
+      "reason": "Official WPI Degree Finder level is minor, not bachelor."
+    }
+  ],
+  "unresolved": []
+}

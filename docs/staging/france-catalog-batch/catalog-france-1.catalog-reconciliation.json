@@ -1,0 +1,48 @@
+{
+  "schoolId": "catalog-france-1",
+  "schoolName": "HEC Paris",
+  "catalogUrl": "https://www.hec.edu/en/basc-data-society-organisations",
+  "expectedDomains": [
+    "hec.edu"
+  ],
+  "catalogAcademicYear": "2026 live official Bachelor directory",
+  "platform": "HEC Drupal official Bachelor programme hub and programme navigation",
+  "sourceUrls": [
+    "https://www.hec.edu/en/basc-data-society-organisations"
+  ],
+  "checkedAt": "2026-07-30",
+  "discoveredCount": 1,
+  "records": [
+    {
+      "id": "program-catalog-france-1-bachelor-of-arts-and-sciences-in-data-society-and-organisations-001",
+      "schoolId": "catalog-france-1",
+      "officialName": "Bachelor of Arts and Sciences in Data, Society & Organisations",
+      "degreeType": "Bachelor of Arts and Sciences (BaSc)",
+      "subjectAreas": [
+        "arts",
+        "sciences",
+        "data",
+        "society",
+        "organisations"
+      ],
+      "programUrl": "https://www.hec.edu/en/basc-data-society-organisations",
+      "sourceUrl": "https://www.hec.edu/en/basc-data-society-organisations",
+      "sourceName": "HEC Paris official Bachelor directory",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-course-catalog",
+      "confidence": 0.99,
+      "note": "HEC Paris currently exposes one post-secondary Bachelor award in its dedicated Bachelor programme navigation. Master, MBA, PhD, executive education, summer and news pages are outside the undergraduate award denominator.",
+      "canonicalProgramKey": "https://www.hec.edu/en/basc-data-society-organisations",
+      "catalogAcademicYear": "2026 live official Bachelor directory",
+      "catalogSourceUrl": "https://www.hec.edu/en/basc-data-society-organisations",
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    }
+  ],
+  "exclusions": [],
+  "unresolved": [],
+  "methodology": "Read the institution's official Bachelor-specific directory or programme hub and retained each distinct current Bachelor-level award exactly once. Graduate, executive, short-course, news, event, guide, exchange and non-award route pages do not enter the discovery denominator. Reconciliation invariant: discovered = verified + excluded + unresolved.",
+  "note": "HEC Paris currently exposes one post-secondary Bachelor award in its dedicated Bachelor programme navigation. Master, MBA, PhD, executive education, summer and news pages are outside the undergraduate award denominator."
+}

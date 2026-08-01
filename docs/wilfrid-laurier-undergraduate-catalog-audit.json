@@ -1,0 +1,900 @@
+{
+  "schoolId": "catalog-canada-17",
+  "schoolName": "Wilfrid Laurier University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.wlu.ca/programs/index.html",
+  "expectedDomains": [
+    "wlu.ca"
+  ],
+  "catalogAcademicYear": "Live official index checked 2026-07-31",
+  "platform": "WLU unpaginated official all-program index",
+  "discoveredCount": 145,
+  "verifiedCount": 75,
+  "excludedCount": 70,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official all-program index row is not in an undergraduate programme path.": 70
+  },
+  "methodology": "Parsed every unique View Full Program Details entry from the official unpaginated all-program index, asserted absence of pagination, retained every /undergraduate/ path and explicitly excluded every remaining graduate/diploma/other path.",
+  "note": "145 official program entries = 75 verified undergraduate identities + 70 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.wlu.ca/programs/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/diplomas/graduate-accounting-diploma/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/ancient-studies-ba/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/anthropology-ba/index.html",
+    "https://www.wlu.ca/programs/science/graduate/applied-computing-mac/index.html",
+    "https://luther.wlu.ca/future-students/programs/graduate-diploma-applied-expressive-arts-and-psychotherapy.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/applied-health-sciences-basc/index.html",
+    "https://www.wlu.ca/programs/arts/graduate/applied-politics-map/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/archaeology-and-heritage-studies-ba/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/ba-mba/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/ba-mba/index.html",
+    "https://www.wlu.ca/programs/interdisciplinary/arts-ba-and-law-degree-sussex/index.html",
+    "https://www.wlu.ca/programs/interdisciplinary/arts-ba-and-masters-cardiff/index.html",
+    "https://www.wlu.ca/programs/interdisciplinary/arts-ba-and-masters-sussex/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/ba-masters/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/biochemistry-biotechnology-bsc/index.html",
+    "https://www.wlu.ca/programs/science/graduate/biological-and-chemical-sciences-phd/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/biology-ba-or-bsc/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-administration-bba/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-bba-and-computer-science-bcs-uwaterloo/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-bba-and-computer-science-bsc/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-bba-and-financial-math-and-analytics-ba/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-bba-and-mathematics-bmath-uwaterloo/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/diplomas/business-administration-diploma/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/diplomas/business-administration-graduate-diploma/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/graduate/business-administration-mba/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/graduate/business-economics-mabe/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-technology-management-btm/index.html",
+    "https://www.wlu.ca/programs/music/diplomas/chamber-music-diploma/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/chemistry-bsc/index.html",
+    "https://www.wlu.ca/programs/science/graduate/chemistry-msc/index.html",
+    "https://luther.wlu.ca/future-students/programs/christianity-interfaith-dialogue-community-engagement.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/communication-studies-ba/index.html",
+    "https://www.wlu.ca/programs/arts/graduate/communication-studies-ma/index.html",
+    "https://www.wlu.ca/programs/music/graduate/community-music-ma/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/computer-science-ba-or-bsc-milton/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/computer-science-ba-or-bsc-waterloo/index.html",
+    "https://www.wlu.ca/programs/science/certificates/computer-science/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/criminology-ba/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/graduate/criminology-ma/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/criminology-and-policing-ba/index.html",
+    "https://www.wlu.ca/programs/arts/graduate/cultural-analysis-and-social-theory-ma/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/cultural-studies-ba/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/data-science-bsc/index.html",
+    "https://luther.wlu.ca/future-students/programs/master-of-divinity-mdiv.html",
+    "https://www.wlu.ca/programs/business-and-economics/undergraduate/economics-ba/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/undergraduate/economics-and-accounting-ba/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/undergraduate/economics-and-data-analytics-ba/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/undergraduate/economics-and-financial-management-ba/index.html",
+    "https://www.wlu.ca/programs/education/undergraduate/education-bed/index.html",
+    "https://www.wlu.ca/programs/education/graduate/education-med/index.html",
+    "https://www.wlu.ca/programs/education/graduate/educational-studies-phd/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/english-ba/index.html",
+    "https://www.wlu.ca/programs/arts/graduate/english-and-film-studies-ma/index.html",
+    "https://www.wlu.ca/programs/arts/graduate/english-phd/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/environmental-science-bsc/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/environmental-studies-ba/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/film-studies-ba/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/film-studies-ba-and-vfs-diploma/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/graduate/finance-mfin/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/graduate/finance-mfin-and-management-analytics-msc/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/financial-mathematics-and-analytics-ba-or-bsc/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/french-ba/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/game-design-and-development-ba/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/geography-ba-or-bsc/index.html",
+    "https://www.wlu.ca/programs/science/graduate/geography-ma/index.html",
+    "https://www.wlu.ca/programs/science/graduate/environmental-studies-mes/index.html",
+    "https://www.wlu.ca/programs/science/graduate/geography-msc/index.html",
+    "https://www.wlu.ca/programs/science/graduate/geography-phd/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/certificates/global-crime-and-justice/index.html",
+    "https://www.wlu.ca/programs/international-policy-and-governance/graduate/global-governance-phd/index.html",
+    "https://www.wlu.ca/programs/arts/graduate/religion-and-culture-ma/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/global-studies-ba/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/health-sciences-bsc/index.html",
+    "https://www.wlu.ca/programs/science/graduate/health-sciences-msc/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/health-studies-ba/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/health-studies-ba-and-masters-bsms/index.html",
+    "https://www.wlu.ca/programs/liberal-arts/undergraduate/history-ba/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/history-ba/index.html",
+    "https://www.wlu.ca/programs/arts/graduate/history-ma/index.html",
+    "https://www.wlu.ca/programs/arts/graduate/history-phd/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/science-bsc/index.html",
+    "https://luther.wlu.ca/future-students/programs/human-relationships-phd.html",
+    "https://www.wlu.ca/programs/liberal-arts/undergraduate/human-rights-ba/index.html",
+    "https://www.wlu.ca/programs/interdisciplinary/human-rights-ba-and-masters-sussex/index.html",
+    "https://www.wlu.ca/programs/liberal-arts/undergraduate/indigenous-studies-ba/index.html",
+    "https://www.wlu.ca/programs/science/graduate/integrative-biology-msc/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/certificates/intermediate-economics/index.html",
+    "https://www.wlu.ca/programs/education/undergraduate/international-education-studies-ba/index.html",
+    "https://www.wlu.ca/programs/international-policy-and-governance/graduate/international-public-policy-mipp/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/kinesiology-bkin/index.html",
+    "https://www.wlu.ca/programs/science/graduate/kinesiology-msc/index.html",
+    "https://www.wlu.ca/programs/science/graduate/kinesiology-phd/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/languages-ba/index.html",
+    "https://www.wlu.ca/programs/liberal-arts/undergraduate/law-and-society-ba/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/leadership-ba/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/graduate/management-msc/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/graduate/management-phd/index.html",
+    "https://www.wlu.ca/programs/business-and-economics/graduate/management-analytics-msc/index.html",
+    "https://www.wlu.ca/programs/science/graduate/mathematical-and-statistical-modelling-phd/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/mathematics-ba-or-bsc/index.html",
+    "https://www.wlu.ca/programs/science/graduate/mathematics-msc/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/medieval-studies-ba/index.html",
+    "https://www.wlu.ca/programs/interdisciplinary/multidisciplinary-studies-ba/index.html",
+    "https://www.wlu.ca/programs/interdisciplinary/multidisciplinary-studies-ba-and-juris-doctor-griffith/index.html",
+    "https://www.wlu.ca/programs/music/graduate/music-mmus/index.html",
+    "https://www.wlu.ca/programs/music/undergraduate/music-bmus/index.html",
+    "https://www.wlu.ca/programs/music/graduate/music-phd/index.html",
+    "https://www.wlu.ca/programs/music/undergraduate/music-bmt/index.html",
+    "https://www.wlu.ca/programs/music/graduate/music-therapy-mmt/index.html",
+    "https://www.wlu.ca/programs/music/certificates/navigating-the-music-industry-ecosystem/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/north-american-studies-ba/index.html",
+    "https://www.wlu.ca/programs/music/diplomas/opera-diploma/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/paramedicine-bsc/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/philosophy-ba/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/policing-ba/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/policing-ba-combination/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/political-science-ba/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/psychology-ba-milton/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/psychology-ba-or-bsc/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/psychology-ba-or-bsc-waterloo/index.html",
+    "https://www.wlu.ca/programs/science/graduate/psychology-ma/index.html",
+    "https://www.wlu.ca/programs/science/graduate/psychology-msc/index.html",
+    "https://www.wlu.ca/programs/science/graduate/psychology-phd/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/psychology-and-neuroscience-bsc/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/public-safety-ba/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/public-safety-ba-combination/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/diplomas/public-safety-diploma/index.html",
+    "https://www.wlu.ca/programs/human-and-social-sciences/graduate/public-safety-mps/index.html",
+    "https://www.wlu.ca/programs/arts/graduate/religion-culture-and-society-phd/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/religion-and-culture-ba/index.html",
+    "https://www.wlu.ca/programs/science/undergraduate/science-ba-or-bsc-and-mba/index.html",
+    "https://www.wlu.ca/programs/interdisciplinary/science-bsc-and-law-degree-sussex/index.html",
+    "https://www.wlu.ca/programs/liberal-arts/graduate/social-justice-and-community-engagement-ma/index.html",
+    "https://www.wlu.ca/programs/social-work/undergraduate/social-work-bsw/index.html",
+    "https://www.wlu.ca/programs/social-work/graduate/social-work-msw/index.html",
+    "https://www.wlu.ca/programs/social-work/graduate/social-work-phd/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/sociology-ba/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/spanish-ba/index.html",
+    "https://luther.wlu.ca/future-students/programs/graduate-diploma-spiritual-care-and-psychotherapy.html",
+    "https://luther.wlu.ca/future-students/programs/master-of-arts-in-theology.html",
+    "https://luther.wlu.ca/future-students/programs/master-of-arts-and-master-of-divinity.html",
+    "https://www.wlu.ca/programs/liberal-arts/undergraduate/user-experience-design-bdes/index.html",
+    "https://www.wlu.ca/programs/liberal-arts/graduate/user-experience-design-msc/index.html",
+    "https://www.wlu.ca/programs/arts/undergraduate/women-and-gender-studies-ba/index.html",
+    "https://www.wlu.ca/programs/liberal-arts/undergraduate/youth-and-childrens-studies-ba/index.html"
+  ],
+  "records": [
+    {
+      "officialName": "Ancient Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/ancient-studies-ba/index.html"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/anthropology-ba/index.html"
+    },
+    {
+      "officialName": "Applied Health Sciences",
+      "degreeType": "BASC",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/applied-health-sciences-basc/index.html"
+    },
+    {
+      "officialName": "Archaeology and Heritage Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/archaeology-and-heritage-studies-ba/index.html"
+    },
+    {
+      "officialName": "Arts Degree + Master of Business Administration",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/ba-mba/index.html"
+    },
+    {
+      "officialName": "Arts Degree + Master of Business Administration",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/ba-mba/index.html"
+    },
+    {
+      "officialName": "Arts Degree + Master’s Degree",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/ba-masters/index.html"
+    },
+    {
+      "officialName": "Biochemistry and Biotechnology",
+      "degreeType": "BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/biochemistry-biotechnology-bsc/index.html"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "BA / OR / BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/biology-ba-or-bsc/index.html"
+    },
+    {
+      "officialName": "Business Administration",
+      "degreeType": "BBA",
+      "programUrl": "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-administration-bba/index.html"
+    },
+    {
+      "officialName": "Business Administration + Computer Science, University of Waterloo",
+      "degreeType": "BBA / AND / COMPUTER / SCIENCE / BCS / UWATERLOO",
+      "programUrl": "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-bba-and-computer-science-bcs-uwaterloo/index.html"
+    },
+    {
+      "officialName": "Business Administration + Computer Science",
+      "degreeType": "BBA / AND / COMPUTER / SCIENCE / BSC",
+      "programUrl": "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-bba-and-computer-science-bsc/index.html"
+    },
+    {
+      "officialName": "Business Administration + Financial Mathematics and Analytics",
+      "degreeType": "BBA / AND / FINANCIAL / MATH / AND / ANALYTICS / BA",
+      "programUrl": "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-bba-and-financial-math-and-analytics-ba/index.html"
+    },
+    {
+      "officialName": "Business Administration + Mathematics, University of Waterloo",
+      "degreeType": "BBA / AND / MATHEMATICS / BMATH / UWATERLOO",
+      "programUrl": "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-bba-and-mathematics-bmath-uwaterloo/index.html"
+    },
+    {
+      "officialName": "Business Technology Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.wlu.ca/programs/business-and-economics/undergraduate/business-technology-management-btm/index.html"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/chemistry-bsc/index.html"
+    },
+    {
+      "officialName": "Communication Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/communication-studies-ba/index.html"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "BA / OR / BSC / MILTON",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/computer-science-ba-or-bsc-milton/index.html"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "BA / OR / BSC / WATERLOO",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/computer-science-ba-or-bsc-waterloo/index.html"
+    },
+    {
+      "officialName": "Criminology",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/criminology-ba/index.html"
+    },
+    {
+      "officialName": "Criminology and Policing",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/criminology-and-policing-ba/index.html"
+    },
+    {
+      "officialName": "Cultural Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/cultural-studies-ba/index.html"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/data-science-bsc/index.html"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/business-and-economics/undergraduate/economics-ba/index.html"
+    },
+    {
+      "officialName": "Economics and Accounting",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/business-and-economics/undergraduate/economics-and-accounting-ba/index.html"
+    },
+    {
+      "officialName": "Economics and Data Analytics",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/business-and-economics/undergraduate/economics-and-data-analytics-ba/index.html"
+    },
+    {
+      "officialName": "Economics and Financial Management",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/business-and-economics/undergraduate/economics-and-financial-management-ba/index.html"
+    },
+    {
+      "officialName": "Education",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.wlu.ca/programs/education/undergraduate/education-bed/index.html"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/english-ba/index.html"
+    },
+    {
+      "officialName": "Environmental Science",
+      "degreeType": "BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/environmental-science-bsc/index.html"
+    },
+    {
+      "officialName": "Environmental Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/environmental-studies-ba/index.html"
+    },
+    {
+      "officialName": "Film Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/film-studies-ba/index.html"
+    },
+    {
+      "officialName": "Film Studies + Vancouver Film School Diploma",
+      "degreeType": "BA / AND / VFS / DIPLOMA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/film-studies-ba-and-vfs-diploma/index.html"
+    },
+    {
+      "officialName": "Financial Mathematics and Analytics",
+      "degreeType": "BA / OR / BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/financial-mathematics-and-analytics-ba-or-bsc/index.html"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/french-ba/index.html"
+    },
+    {
+      "officialName": "Game Design and Development",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/game-design-and-development-ba/index.html"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "BA / OR / BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/geography-ba-or-bsc/index.html"
+    },
+    {
+      "officialName": "Global Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/global-studies-ba/index.html"
+    },
+    {
+      "officialName": "Health Sciences",
+      "degreeType": "BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/health-sciences-bsc/index.html"
+    },
+    {
+      "officialName": "Health Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/health-studies-ba/index.html"
+    },
+    {
+      "officialName": "Health Studies + Master of Science, Brighton and Sussex Medical School",
+      "degreeType": "BA / AND / MASTERS / BSMS",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/health-studies-ba-and-masters-bsms/index.html"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/liberal-arts/undergraduate/history-ba/index.html"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/history-ba/index.html"
+    },
+    {
+      "officialName": "Honours Science",
+      "degreeType": "BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/science-bsc/index.html"
+    },
+    {
+      "officialName": "Human Rights",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/liberal-arts/undergraduate/human-rights-ba/index.html"
+    },
+    {
+      "officialName": "Indigenous Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/liberal-arts/undergraduate/indigenous-studies-ba/index.html"
+    },
+    {
+      "officialName": "International Education Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/education/undergraduate/international-education-studies-ba/index.html"
+    },
+    {
+      "officialName": "Kinesiology",
+      "degreeType": "BKIN",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/kinesiology-bkin/index.html"
+    },
+    {
+      "officialName": "Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/languages-ba/index.html"
+    },
+    {
+      "officialName": "Law and Society",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/liberal-arts/undergraduate/law-and-society-ba/index.html"
+    },
+    {
+      "officialName": "Leadership",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/leadership-ba/index.html"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "BA / OR / BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/mathematics-ba-or-bsc/index.html"
+    },
+    {
+      "officialName": "Medieval and Medievalism Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/medieval-studies-ba/index.html"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "BMUS",
+      "programUrl": "https://www.wlu.ca/programs/music/undergraduate/music-bmus/index.html"
+    },
+    {
+      "officialName": "Music Therapy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.wlu.ca/programs/music/undergraduate/music-bmt/index.html"
+    },
+    {
+      "officialName": "North American Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/north-american-studies-ba/index.html"
+    },
+    {
+      "officialName": "Paramedicine",
+      "degreeType": "BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/paramedicine-bsc/index.html"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/philosophy-ba/index.html"
+    },
+    {
+      "officialName": "Policing for Working or Retired Police Officers",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/policing-ba/index.html"
+    },
+    {
+      "officialName": "Policing",
+      "degreeType": "BA / COMBINATION",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/policing-ba-combination/index.html"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/political-science-ba/index.html"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "BA / MILTON",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/psychology-ba-milton/index.html"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "BA / OR / BSC",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/psychology-ba-or-bsc/index.html"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "BA / OR / BSC / WATERLOO",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/psychology-ba-or-bsc-waterloo/index.html"
+    },
+    {
+      "officialName": "Psychology and Neuroscience",
+      "degreeType": "BSC",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/psychology-and-neuroscience-bsc/index.html"
+    },
+    {
+      "officialName": "Public Safety",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/public-safety-ba/index.html"
+    },
+    {
+      "officialName": "Public Safety",
+      "degreeType": "BA / COMBINATION",
+      "programUrl": "https://www.wlu.ca/programs/human-and-social-sciences/undergraduate/public-safety-ba-combination/index.html"
+    },
+    {
+      "officialName": "Religion and Culture",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/religion-and-culture-ba/index.html"
+    },
+    {
+      "officialName": "Science Degree + Master of Business Administration",
+      "degreeType": "BA / OR / BSC / AND / MBA",
+      "programUrl": "https://www.wlu.ca/programs/science/undergraduate/science-ba-or-bsc-and-mba/index.html"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "BSW",
+      "programUrl": "https://www.wlu.ca/programs/social-work/undergraduate/social-work-bsw/index.html"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/sociology-ba/index.html"
+    },
+    {
+      "officialName": "Spanish",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/spanish-ba/index.html"
+    },
+    {
+      "officialName": "User Experience Design",
+      "degreeType": "BDES",
+      "programUrl": "https://www.wlu.ca/programs/liberal-arts/undergraduate/user-experience-design-bdes/index.html"
+    },
+    {
+      "officialName": "Women and Gender Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/arts/undergraduate/women-and-gender-studies-ba/index.html"
+    },
+    {
+      "officialName": "Youth and Children’s Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.wlu.ca/programs/liberal-arts/undergraduate/youth-and-childrens-studies-ba/index.html"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Accounting",
+      "url": "https://www.wlu.ca/programs/business-and-economics/diplomas/graduate-accounting-diploma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Applied Computing",
+      "url": "https://www.wlu.ca/programs/science/graduate/applied-computing-mac/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Applied Expressive Arts and Psychotherapy",
+      "url": "https://luther.wlu.ca/future-students/programs/graduate-diploma-applied-expressive-arts-and-psychotherapy.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Applied Politics",
+      "url": "https://www.wlu.ca/programs/arts/graduate/applied-politics-map/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Arts Degree + Law Degree, University of Sussex",
+      "url": "https://www.wlu.ca/programs/interdisciplinary/arts-ba-and-law-degree-sussex/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Arts Degree + Master's Degree, Cardiff University",
+      "url": "https://www.wlu.ca/programs/interdisciplinary/arts-ba-and-masters-cardiff/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Arts Degree + Master's Degree, University of Sussex",
+      "url": "https://www.wlu.ca/programs/interdisciplinary/arts-ba-and-masters-sussex/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Biological and Chemical Sciences",
+      "url": "https://www.wlu.ca/programs/science/graduate/biological-and-chemical-sciences-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Business Administration",
+      "url": "https://www.wlu.ca/programs/business-and-economics/diplomas/business-administration-diploma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Business Administration",
+      "url": "https://www.wlu.ca/programs/business-and-economics/diplomas/business-administration-graduate-diploma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Business Administration",
+      "url": "https://www.wlu.ca/programs/business-and-economics/graduate/business-administration-mba/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Business Economics",
+      "url": "https://www.wlu.ca/programs/business-and-economics/graduate/business-economics-mabe/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Chamber Music",
+      "url": "https://www.wlu.ca/programs/music/diplomas/chamber-music-diploma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://www.wlu.ca/programs/science/graduate/chemistry-msc/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Christianity, Interfaith Dialogue, and Community Engagement",
+      "url": "https://luther.wlu.ca/future-students/programs/christianity-interfaith-dialogue-community-engagement.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Communication Studies",
+      "url": "https://www.wlu.ca/programs/arts/graduate/communication-studies-ma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Community Music",
+      "url": "https://www.wlu.ca/programs/music/graduate/community-music-ma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://www.wlu.ca/programs/science/certificates/computer-science/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Criminology",
+      "url": "https://www.wlu.ca/programs/human-and-social-sciences/graduate/criminology-ma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Cultural Analysis and Social Theory",
+      "url": "https://www.wlu.ca/programs/arts/graduate/cultural-analysis-and-social-theory-ma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Divinity",
+      "url": "https://luther.wlu.ca/future-students/programs/master-of-divinity-mdiv.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Education",
+      "url": "https://www.wlu.ca/programs/education/graduate/education-med/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Educational Studies",
+      "url": "https://www.wlu.ca/programs/education/graduate/educational-studies-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "English and Film Studies",
+      "url": "https://www.wlu.ca/programs/arts/graduate/english-and-film-studies-ma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "English and Film Studies",
+      "url": "https://www.wlu.ca/programs/arts/graduate/english-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Finance",
+      "url": "https://www.wlu.ca/programs/business-and-economics/graduate/finance-mfin/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Finance and Management Analytics",
+      "url": "https://www.wlu.ca/programs/business-and-economics/graduate/finance-mfin-and-management-analytics-msc/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Geography",
+      "url": "https://www.wlu.ca/programs/science/graduate/geography-ma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Geography",
+      "url": "https://www.wlu.ca/programs/science/graduate/environmental-studies-mes/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Geography",
+      "url": "https://www.wlu.ca/programs/science/graduate/geography-msc/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Geography",
+      "url": "https://www.wlu.ca/programs/science/graduate/geography-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Global Crime and Justice",
+      "url": "https://www.wlu.ca/programs/human-and-social-sciences/certificates/global-crime-and-justice/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Global Governance",
+      "url": "https://www.wlu.ca/programs/international-policy-and-governance/graduate/global-governance-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Global Justice, Religion and Culture",
+      "url": "https://www.wlu.ca/programs/arts/graduate/religion-and-culture-ma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Health Sciences",
+      "url": "https://www.wlu.ca/programs/science/graduate/health-sciences-msc/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "History",
+      "url": "https://www.wlu.ca/programs/arts/graduate/history-ma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "History",
+      "url": "https://www.wlu.ca/programs/arts/graduate/history-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Human Relationships",
+      "url": "https://luther.wlu.ca/future-students/programs/human-relationships-phd.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Human Rights + Master's Degree, University of Sussex",
+      "url": "https://www.wlu.ca/programs/interdisciplinary/human-rights-ba-and-masters-sussex/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Integrative Biology",
+      "url": "https://www.wlu.ca/programs/science/graduate/integrative-biology-msc/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Intermediate Economics I and II",
+      "url": "https://www.wlu.ca/programs/business-and-economics/certificates/intermediate-economics/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "International Public Policy",
+      "url": "https://www.wlu.ca/programs/international-policy-and-governance/graduate/international-public-policy-mipp/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Kinesiology",
+      "url": "https://www.wlu.ca/programs/science/graduate/kinesiology-msc/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Kinesiology",
+      "url": "https://www.wlu.ca/programs/science/graduate/kinesiology-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Management",
+      "url": "https://www.wlu.ca/programs/business-and-economics/graduate/management-msc/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Management",
+      "url": "https://www.wlu.ca/programs/business-and-economics/graduate/management-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Management Analytics",
+      "url": "https://www.wlu.ca/programs/business-and-economics/graduate/management-analytics-msc/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Mathematical and Statistical Modelling",
+      "url": "https://www.wlu.ca/programs/science/graduate/mathematical-and-statistical-modelling-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://www.wlu.ca/programs/science/graduate/mathematics-msc/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Multidisciplinary Studies",
+      "url": "https://www.wlu.ca/programs/interdisciplinary/multidisciplinary-studies-ba/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Multidisciplinary Studies + Juris Doctor, Griffith University",
+      "url": "https://www.wlu.ca/programs/interdisciplinary/multidisciplinary-studies-ba-and-juris-doctor-griffith/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Music: Collaboration, Curation, and Creative Performance",
+      "url": "https://www.wlu.ca/programs/music/graduate/music-mmus/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Music",
+      "url": "https://www.wlu.ca/programs/music/graduate/music-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Music Therapy",
+      "url": "https://www.wlu.ca/programs/music/graduate/music-therapy-mmt/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Navigating the Music Industry Ecosystem",
+      "url": "https://www.wlu.ca/programs/music/certificates/navigating-the-music-industry-ecosystem/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Opera",
+      "url": "https://www.wlu.ca/programs/music/diplomas/opera-diploma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Psychology",
+      "url": "https://www.wlu.ca/programs/science/graduate/psychology-ma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Psychology",
+      "url": "https://www.wlu.ca/programs/science/graduate/psychology-msc/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Psychology",
+      "url": "https://www.wlu.ca/programs/science/graduate/psychology-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Public Safety",
+      "url": "https://www.wlu.ca/programs/human-and-social-sciences/diplomas/public-safety-diploma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Public Safety",
+      "url": "https://www.wlu.ca/programs/human-and-social-sciences/graduate/public-safety-mps/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Religion, Culture, and Society",
+      "url": "https://www.wlu.ca/programs/arts/graduate/religion-culture-and-society-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Science Degree + Law Degree, University of Sussex",
+      "url": "https://www.wlu.ca/programs/interdisciplinary/science-bsc-and-law-degree-sussex/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Social Justice and Community Engagement",
+      "url": "https://www.wlu.ca/programs/liberal-arts/graduate/social-justice-and-community-engagement-ma/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Social Work",
+      "url": "https://www.wlu.ca/programs/social-work/graduate/social-work-msw/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Social Work",
+      "url": "https://www.wlu.ca/programs/social-work/graduate/social-work-phd/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Spiritual Care and Psychotherapy",
+      "url": "https://luther.wlu.ca/future-students/programs/graduate-diploma-spiritual-care-and-psychotherapy.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Theology",
+      "url": "https://luther.wlu.ca/future-students/programs/master-of-arts-in-theology.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "Theology and Divinity",
+      "url": "https://luther.wlu.ca/future-students/programs/master-of-arts-and-master-of-divinity.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    },
+    {
+      "officialName": "User Experience Design",
+      "url": "https://www.wlu.ca/programs/liberal-arts/graduate/user-experience-design-msc/index.html",
+      "reason": "Official all-program index row is not in an undergraduate programme path."
+    }
+  ],
+  "unresolved": []
+}

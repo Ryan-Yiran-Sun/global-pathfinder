@@ -1,0 +1,1048 @@
+{
+  "schoolId": "unsw",
+  "schoolName": "UNSW Sydney",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://www.unsw.edu.au/study/find-a-degree-or-course/degree-search-results?international=false&undergraduate=true&postgraduate=false&delivery-mode-campus=false&delivery-mode-online=false&study-mode-full-time=false&study-part-time=false&double=false&single=false&commonwealth=false&sort=title",
+  "expectedDomains": [
+    "unsw.edu.au",
+    "unsw-search.funnelback.squiz.cloud"
+  ],
+  "catalogAcademicYear": "2026 live Degree Finder",
+  "platform": "UNSW AEM Degree Finder backed by first-party configured Funnelback",
+  "discoveredCount": 203,
+  "verifiedCount": 195,
+  "excludedCount": 8,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official Undergraduate-filter row is a diploma/pathway, not a bachelor award": 7,
+    "Official Undergraduate-filter row does not identify a bachelor award": 1
+  },
+  "methodology": "Loaded the official Degree Finder with the Undergraduate filter, used the site’s published Funnelback pagination protocol, traversed all 21 result pages, cached each displayed exact title and canonical UNSW undergraduate detail URL, required the official total to equal all 203 unique URLs, retained every Bachelor award and explicitly excluded each diploma/preparation pathway returned inside the Undergraduate filter.",
+  "note": "The official live Undergraduate filter reconciles 203 unique exact detail URLs as 195 bachelor identities plus 8 explicit non-bachelor exclusions and zero unresolved. The broader 484 view-all value is not used as the Undergraduate denominator. Raw page-level browser evidence is cached for offline parser replay.",
+  "sourceUrls": [
+    "https://www.unsw.edu.au/study/find-a-degree-or-course/degree-search-results?international=false&undergraduate=true&postgraduate=false&delivery-mode-campus=false&delivery-mode-online=false&study-mode-full-time=false&study-part-time=false&double=false&single=false&commonwealth=false&sort=title",
+    "https://unsw-search.funnelback.squiz.cloud/s/search.html"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Actuarial Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-actuarial-studies"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies (Co-op)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-actuarial-studies-co-op"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies / Commerce",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-actuarial-studies-commerce"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies / Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-actuarial-studies-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies / Economics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-actuarial-studies-economics"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-actuarial-studies-honours"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies / Information Systems",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-actuarial-studies-information-systems"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-actuarial-studies-law"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies / Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-actuarial-studies-science"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies / Science (Advanced Mathematics) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-actuarial-studies-advanced-mathematics-honours"
+    },
+    {
+      "officialName": "Bachelor of Advanced Computer Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-advanced-computer-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Advanced Mathematics (Honours) / Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-advanced-mathematics-honours-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Advanced Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-advanced-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Advanced Science (Honours) / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-advanced-science-honours-arts"
+    },
+    {
+      "officialName": "Bachelor of Advanced Science (Honours) / Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-advanced-science-honours-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Advanced Science (Honours) / Engineering (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-advanced-science-honours-engineering-honours"
+    },
+    {
+      "officialName": "Bachelor of Advanced Science (Honours) / Fine Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-advanced-science-honours-fine-arts1"
+    },
+    {
+      "officialName": "Bachelor of Advanced Science (Honours) / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-advanced-science-honours-law"
+    },
+    {
+      "officialName": "Bachelor of Advanced Science (Honours) / Social Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-advanced-science-honours-social-science1"
+    },
+    {
+      "officialName": "Bachelor of Aeronautical Engineering (Honours) (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-aeronautical-canberra"
+    },
+    {
+      "officialName": "Bachelor of Applied Exercise Science / Master of Clinical Exercise Physiology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-applied-exercise-science-master-of-clinical-exercise-physiology"
+    },
+    {
+      "officialName": "Bachelor of Architectural Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-architectural-studies"
+    },
+    {
+      "officialName": "Bachelor of Architectural Studies (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-architectural-studies-honours"
+    },
+    {
+      "officialName": "Bachelor of Art Theory (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-art-theory-honours"
+    },
+    {
+      "officialName": "Bachelor of Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Arts and Social Sciences (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-arts-and-social-sciences-honours"
+    },
+    {
+      "officialName": "Bachelor of Arts (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-arts-canberra"
+    },
+    {
+      "officialName": "Bachelor of Arts / Education (Secondary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-arts-education-secondary"
+    },
+    {
+      "officialName": "Bachelor of Arts (Honours) (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-arts-honours-canberra"
+    },
+    {
+      "officialName": "Bachelor of Arts / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-arts-law"
+    },
+    {
+      "officialName": "Bachelor of Aviation (Flying)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-aviation-flying"
+    },
+    {
+      "officialName": "Bachelor of Aviation (Management)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-aviation-management"
+    },
+    {
+      "officialName": "Bachelor of Aviation (Remotely Piloted Aircraft Systems)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-aviation-remotely-piloted-aircraft-systems"
+    },
+    {
+      "officialName": "Bachelor of Biotechnology (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-biotechnology-honours"
+    },
+    {
+      "officialName": "Bachelor of Business (Bengaluru)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-business-bengaluru"
+    },
+    {
+      "officialName": "Bachelor of Business (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-business-canberra"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours) (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-business-honours-canberra"
+    },
+    {
+      "officialName": "Bachelor of City Planning (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-city-planning-honours"
+    },
+    {
+      "officialName": "Bachelor of City Planning (Honours) / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-city-planning-honours-law"
+    },
+    {
+      "officialName": "Bachelor of Civil Engineering (Honours) (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-civil-canberra"
+    },
+    {
+      "officialName": "Bachelor of Commerce",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Advanced Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-advanced-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-arts"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Aviation (Management)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-aviation-management"
+    },
+    {
+      "officialName": "Bachelor of Commerce (Co-op)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-co-op"
+    },
+    {
+      "officialName": "Bachelor of Commerce (Co-op) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-co-op-honours"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Design",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-design1"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Economics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-economics"
+    },
+    {
+      "officialName": "Bachelor of Commerce (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-honours"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Education (Secondary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-education-secondary"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Fine Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-fine-arts1"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Information Systems",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-information-systems"
+    },
+    {
+      "officialName": "Bachelor of Commerce International",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-international"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-law"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Media",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-media"
+    },
+    {
+      "officialName": "Bachelor of Commerce / Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce-science"
+    },
+    {
+      "officialName": "Bachelor of Computational Design (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-computational-design-honours"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-computer-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Computing and Cyber Security (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-computing-and-cyber-security-canberra"
+    },
+    {
+      "officialName": "Bachelor of Computing and Cyber Security (Honours) (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-computing-and-cyber-security-honours"
+    },
+    {
+      "officialName": "Bachelor of Construction Management and Property",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-construction-management-and-property"
+    },
+    {
+      "officialName": "Bachelor of Construction Management and Property (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-construction-management-and-property-honours"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-criminology-and-criminal-justice"
+    },
+    {
+      "officialName": "Bachelor of Criminology & Criminal Justice/Bachelor of Psychology (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-criminology-criminal-justice-bachelor-of-psychology-honours"
+    },
+    {
+      "officialName": "Bachelor of Criminology & Criminal Justice / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-criminology-criminal-justice-law"
+    },
+    {
+      "officialName": "Bachelor of Criminology & Criminal Justice/Psychological Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-criminology-and-criminal-justice-bachelor-of-psychological-sciences"
+    },
+    {
+      "officialName": "Bachelor of Cyber Security (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-cyber-security"
+    },
+    {
+      "officialName": "Bachelor of Cyber Security (Sydney)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-cyber-security-sydney"
+    },
+    {
+      "officialName": "Bachelor of Data Science and Decisions",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-data-science-and-decisions"
+    },
+    {
+      "officialName": "Bachelor of Data Science and Decisions",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-data-science-and-decisions-bengaluru"
+    },
+    {
+      "officialName": "Bachelor of Data Science and Decisions / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-data-science-and-decisions-law"
+    },
+    {
+      "officialName": "Bachelor of Design",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-design1"
+    },
+    {
+      "officialName": "Bachelor of Design / Education (Secondary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-design-education-secondary1"
+    },
+    {
+      "officialName": "Bachelor of Design (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-design-honours"
+    },
+    {
+      "officialName": "Bachelor of Design / Media",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-design-media"
+    },
+    {
+      "officialName": "Bachelor of Economics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-economics"
+    },
+    {
+      "officialName": "Bachelor of Economics / Advanced Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-economics-advanced-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Economics / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-economics-arts"
+    },
+    {
+      "officialName": "Bachelor of Economics (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-economics-honours"
+    },
+    {
+      "officialName": "Bachelor of Economics / Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-economics-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Economics / Education (Secondary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-economics-education-secondary"
+    },
+    {
+      "officialName": "Bachelor of Economics / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-economics-law"
+    },
+    {
+      "officialName": "Bachelor of Economics / Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-economics-science"
+    },
+    {
+      "officialName": "Bachelor of Economics / Science (Advanced Mathematics) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-economics-science-advanced-mathematics-honours"
+    },
+    {
+      "officialName": "Bachelor of Education (Primary) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-education-primary-honours"
+    },
+    {
+      "officialName": "Bachelor of Education (Secondary) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-education-secondary-honours"
+    },
+    {
+      "officialName": "Bachelor of Electrical Engineering (Honours) (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-electrical-canberra"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Aerospace Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-aerospace"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Bioinformatics)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-bioinformatics"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Biomedical Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-biomedical-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Chemical Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-chemical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Chemical Product Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-chemical-product"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Civil)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-civil"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Civil) / Surveying",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-civil-surveying"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Civil with Architecture)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-civil-architecture"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Computer)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-computer"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Electrical)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-electrical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Environmental)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-environmental"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Geoenergy & Geostorage)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-geoenergy-geostorage"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Materials Science & Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-material-science"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Materials Science & Engineering) / Commerce",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-and-materials-science-honours-commerce"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Materials Science & Engineering) / Engineering Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-materials-science-and-engineering-honours-engineering-science"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Materials Science & Engineering) / Master of Biomedical Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-and-materials-science-honours-master-of-biomedical-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Mechanical and Manufacturing Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-mechanical-manufacturing"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Mechanical Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-mechanical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Mining)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-mining"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Nuclear Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-nuclear-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Photovoltaics and Solar Energy)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-photovoltaics-solar-energy"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-arts"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Commerce",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-commerce"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Engineering Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-engineering-science"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Quantum Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-quantum"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Renewable Energy)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-renewable-energy"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Robotics and Mechatronics)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-robotics-mechatronics"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Software)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-software"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Surveying)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-surveying"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Telecommunications)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-telecommunications"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-law"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Master of Biomedical Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-master-of-biomedical-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Master of Engineering (Electrical Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-master-of-electrical-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-science"
+    },
+    {
+      "officialName": "Bachelor of Environmental Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-environmental-management"
+    },
+    {
+      "officialName": "Bachelor of Environmental Management / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-environmental-management-arts"
+    },
+    {
+      "officialName": "Bachelor of Exercise Science / Master of Physiotherapy and Exercise Physiology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-exercise-science-master-of-physiotherapy-and-exercise-physiology"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-fine-arts1"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-fine-arts-arts1"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-fine-arts-honours"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts / Education (Secondary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-fine-arts-education-secondary1"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts / Engineering (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-fine-arts-engineering-honours"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-fine-arts-law1"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts / Media",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-fine-arts-media"
+    },
+    {
+      "officialName": "Bachelor of Food Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-food-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Industrial Design (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-industrial-design-honours"
+    },
+    {
+      "officialName": "Bachelor of Information Systems",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-information-systems"
+    },
+    {
+      "officialName": "Bachelor of Information Systems (Co-op) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-information-systems-co-op-honours"
+    },
+    {
+      "officialName": "Bachelor of Information Systems / Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-information-systems-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Interior Architecture (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-interior-architecture-honours"
+    },
+    {
+      "officialName": "Bachelor of Landscape Architecture (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-landscape-architecture-honours"
+    },
+    {
+      "officialName": "Bachelor of Mechanical Engineering (Honours) (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-mechanical-canberra"
+    },
+    {
+      "officialName": "Bachelor of Media",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-media"
+    },
+    {
+      "officialName": "Bachelor of Media / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-media-arts1"
+    },
+    {
+      "officialName": "Bachelor of Media Arts (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-media-arts-honours"
+    },
+    {
+      "officialName": "Bachelor of Media (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-media-honours"
+    },
+    {
+      "officialName": "Bachelor of Media / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-media-law"
+    },
+    {
+      "officialName": "Bachelor of Media / Social Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-media-social-sciences"
+    },
+    {
+      "officialName": "Bachelor of Medical Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-medical-science"
+    },
+    {
+      "officialName": "Bachelor of Medical Studies / Doctor of Medicine",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-medical-studies-doctor-of-medicine"
+    },
+    {
+      "officialName": "Bachelor of Medical Studies / Doctor of Medicine / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-medical-studies-doctor-of-medicine-arts"
+    },
+    {
+      "officialName": "Bachelor of Medicinal Chemistry (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-medicinal-chemistry-honours"
+    },
+    {
+      "officialName": "Bachelor of Medicinal Chemistry (Honours) / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-medicinal-chemistry-honours-law"
+    },
+    {
+      "officialName": "Bachelor of Music (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-music-honours"
+    },
+    {
+      "officialName": "Bachelor of Naval Architecture Engineering (Honours) (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-engineering-honours-naval-architecture"
+    },
+    {
+      "officialName": "Bachelor of Nutrition / Master of Dietetics and Food Innovation",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-nutrition-master-of-dietetics-and-food-innovation"
+    },
+    {
+      "officialName": "Bachelor of Pharmaceutical Medicine / Master of Pharmacy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-pharmaceutical-medicine-master-of-pharmacy"
+    },
+    {
+      "officialName": "Bachelor of Politics Philosophy and Economics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-politics-philosophy-and-economics"
+    },
+    {
+      "officialName": "Bachelor of Politics, Philosophy and Economics / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-politics-philosophy-and-economics-law"
+    },
+    {
+      "officialName": "Bachelor of Psychological Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-psychological-science"
+    },
+    {
+      "officialName": "Bachelor of Psychological Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-psychological-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Psychological Science / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-psychological-science-law"
+    },
+    {
+      "officialName": "Bachelor of Psychology (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-psychology-honours"
+    },
+    {
+      "officialName": "Bachelor of Psychology (Honours) / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-psychology-honours-law"
+    },
+    {
+      "officialName": "Bachelor of Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Advanced Mathematics) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-advanced-mathematics-honours"
+    },
+    {
+      "officialName": "Bachelor of Science (Advanced Mathematics)(Honours) / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-advanced-mathematics-honours-arts"
+    },
+    {
+      "officialName": "Bachelor of Science (Advanced Mathematics) (Honours) / Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-advanced-mathematics-honours-engineering-honours"
+    },
+    {
+      "officialName": "Bachelor of Science (Advanced Mathematics) (Honours) / Commerce",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-advanced-mathematics-honours-commerce"
+    },
+    {
+      "officialName": "Bachelor of Science (Advanced Mathematics) (Honours) / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-advanced-mathematics-honours-law"
+    },
+    {
+      "officialName": "Bachelor of Science / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-arts"
+    },
+    {
+      "officialName": "Bachelor of Science (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-canberra"
+    },
+    {
+      "officialName": "Bachelor of Science (Computer Science)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Computer Science) / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-computer-science-arts"
+    },
+    {
+      "officialName": "Bachelor of Science (Computer Science) / Fine Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-computer-science-fine-arts"
+    },
+    {
+      "officialName": "Bachelor of Science (Computer Science) / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-computer-science-law"
+    },
+    {
+      "officialName": "Bachelor of Science / Education (Secondary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-education-secondary"
+    },
+    {
+      "officialName": "Bachelor of Science / Fine Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-fine-arts1"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-honours-canberra"
+    },
+    {
+      "officialName": "Bachelor of Science in Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-in-computer-science-bengaluru"
+    },
+    {
+      "officialName": "Bachelor of Science / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-law"
+    },
+    {
+      "officialName": "Bachelor of Science / Science (Computer Science)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Science / Social Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science-social-science1"
+    },
+    {
+      "officialName": "Bachelor of Social Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-social-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-social-sciences"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-social-science-law1"
+    },
+    {
+      "officialName": "Bachelor of Social Work (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-social-work-honours"
+    },
+    {
+      "officialName": "Bachelor of Social Work (Honours) / Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-social-work-arts"
+    },
+    {
+      "officialName": "Bachelor of Social Work (Honours) / Criminology & Criminal Justice",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-social-work-honours-criminology-and-criminal-justice"
+    },
+    {
+      "officialName": "Bachelor of Social Work (Honours) / Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-social-work-honours-law"
+    },
+    {
+      "officialName": "Bachelor of Social Work (Honours) / Social Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-social-work-honours-social-sciences"
+    },
+    {
+      "officialName": "Bachelor of Technology (Aeronautical Engineering) (Canberra)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-technology-aeronautical-engineering-canberra"
+    },
+    {
+      "officialName": "Bachelor of Vision Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-vision-science"
+    },
+    {
+      "officialName": "Bachelor of Vision Science / Master of Clinical Optometry",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-vision-science-clinical-optometry"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Diploma in Language Studies",
+      "url": "https://www.unsw.edu.au/study/undergraduate/diploma-language-studies",
+      "reason": "Official Undergraduate-filter row is a diploma/pathway, not a bachelor award"
+    },
+    {
+      "officialName": "Diploma of Architecture",
+      "url": "https://www.unsw.edu.au/study/undergraduate/diploma-in-architecture-",
+      "reason": "Official Undergraduate-filter row is a diploma/pathway, not a bachelor award"
+    },
+    {
+      "officialName": "Diploma of Business",
+      "url": "https://www.unsw.edu.au/study/undergraduate/diploma-in-business",
+      "reason": "Official Undergraduate-filter row is a diploma/pathway, not a bachelor award"
+    },
+    {
+      "officialName": "Diploma of Computer Science",
+      "url": "https://www.unsw.edu.au/study/undergraduate/diploma-in-computer-science",
+      "reason": "Official Undergraduate-filter row is a diploma/pathway, not a bachelor award"
+    },
+    {
+      "officialName": "Diploma of Engineering",
+      "url": "https://www.unsw.edu.au/study/undergraduate/diploma-in-engineering",
+      "reason": "Official Undergraduate-filter row is a diploma/pathway, not a bachelor award"
+    },
+    {
+      "officialName": "Diploma of Media and Communication",
+      "url": "https://www.unsw.edu.au/study/undergraduate/diploma-in-media-and-communication",
+      "reason": "Official Undergraduate-filter row is a diploma/pathway, not a bachelor award"
+    },
+    {
+      "officialName": "Diploma of Science",
+      "url": "https://www.unsw.edu.au/study/undergraduate/diploma-in-science",
+      "reason": "Official Undergraduate-filter row is a diploma/pathway, not a bachelor award"
+    },
+    {
+      "officialName": "University Preparation Program",
+      "url": "https://www.unsw.edu.au/study/undergraduate/university-preparation-program",
+      "reason": "Official Undergraduate-filter row does not identify a bachelor award"
+    }
+  ],
+  "unresolved": []
+}

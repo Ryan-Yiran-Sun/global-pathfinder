@@ -1,0 +1,38 @@
+{
+  "schoolId": "catalog-france-6",
+  "schoolName": "Institut Polytechnique de Paris",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.ip-paris.fr/en/education/undergraduate-programs",
+  "expectedDomains": [
+    "www.ip-paris.fr",
+    "programmes.polytechnique.edu"
+  ],
+  "catalogAcademicYear": "2026 live official undergraduate directory",
+  "platform": "Institut Polytechnique de Paris official Drupal undergraduate directory",
+  "discoveredCount": 1,
+  "verifiedCount": 0,
+  "excludedCount": 1,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "non-degree-granting",
+  "lifecycleSourceUrl": "https://www.ip-paris.fr/en/education/undergraduate-programs",
+  "exclusionReasons": {
+    "The IP Paris undergraduate directory explicitly states that this three-year Bachelor of Science is delivered by École Polytechnique and links to the École Polytechnique programme site. École Polytechnique is separately represented in the institution universe, so assigning this member-school award to the IP Paris alliance would duplicate and misattribute the degree.": 1
+  },
+  "methodology": "Exhausted the official IP Paris Undergraduate Programs page. It enumerates one Bachelor of Science entry only. Followed the exact Bachelor page and confirmed the awarding/delivering entity is École Polytechnique, a separately modeled member school. No alliance-awarded undergraduate degree remains after entity-boundary reconciliation.",
+  "note": "1 official undergraduate directory entry = 0 IP Paris alliance award identities + 1 explicit member-school exclusion + 0 unresolved. IP Paris graduate and doctoral programmes are outside this undergraduate denominator.",
+  "sourceUrls": [
+    "https://www.ip-paris.fr/en/education/undergraduate-programs",
+    "https://www.ip-paris.fr/en/education/bachelor-science",
+    "https://programmes.polytechnique.edu/bachelor/bachelor-of-science"
+  ],
+  "records": [],
+  "excluded": [
+    {
+      "officialName": "Bachelor of Science — École Polytechnique",
+      "url": "https://programmes.polytechnique.edu/bachelor/bachelor-of-science",
+      "reason": "The IP Paris undergraduate directory explicitly states that this three-year Bachelor of Science is delivered by École Polytechnique and links to the École Polytechnique programme site. École Polytechnique is separately represented in the institution universe, so assigning this member-school award to the IP Paris alliance would duplicate and misattribute the degree."
+    }
+  ],
+  "unresolved": []
+}

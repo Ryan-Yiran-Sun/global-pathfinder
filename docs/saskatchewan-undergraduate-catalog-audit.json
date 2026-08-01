@@ -1,0 +1,2846 @@
+{
+  "schoolId": "catalog-canada-10",
+  "schoolName": "University of Saskatchewan",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://programs.usask.ca/programs/list-of-programs.php",
+  "expectedDomains": [
+    "programs.usask.ca",
+    "admissions.usask.ca"
+  ],
+  "catalogAcademicYear": "2026-27 University Catalogue (May 1, 2026-April 30, 2027)",
+  "platform": "USask Cascade complete Undergraduate directory with recursive exact Programs expansion",
+  "discoveredCount": 466,
+  "verifiedCount": 244,
+  "excludedCount": 222,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree.": 128,
+    "Official Undergraduate row is an aggregate subject page expanded into 4 exact child program nodes; the container is not itself a separate bachelor identity.": 5,
+    "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity.": 28,
+    "Official Undergraduate row is an aggregate subject page expanded into 11 exact child program nodes; the container is not itself a separate bachelor identity.": 2,
+    "Official Undergraduate row is an aggregate subject page expanded into 10 exact child program nodes; the container is not itself a separate bachelor identity.": 2,
+    "Official Undergraduate row is an aggregate subject page expanded into 7 exact child program nodes; the container is not itself a separate bachelor identity.": 4,
+    "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity.": 11,
+    "Official Undergraduate row is an aggregate subject page expanded into 3 exact child program nodes; the container is not itself a separate bachelor identity.": 4,
+    "Official Undergraduate row is an aggregate subject page expanded into 5 exact child program nodes; the container is not itself a separate bachelor identity.": 2,
+    "Official Undergraduate row is an aggregate subject page expanded into 9 exact child program nodes; the container is not itself a separate bachelor identity.": 2,
+    "Official catalogue lists this B.Sc. only as an embedded credential within the D.M.D. route, not as a separately applicable first-entry bachelor program.": 1,
+    "Official exact page publishes a professional doctorate or law/medical credential, not a bachelor program.": 6,
+    "Official Undergraduate row is an aggregate subject page expanded into 8 exact child program nodes; the container is not itself a separate bachelor identity.": 3,
+    "Official catalogue identity is an internship or co-operative option attached to another degree, not a separate bachelor program.": 5,
+    "Official catalogue states that the Post-Degree B.S.N. route is an option within the existing B.S.N., not a separate program identity.": 1,
+    "Official exact page publishes a non-bachelor credential or pathway.": 3,
+    "Duplicate official Undergraduate directory alias points to an entry already accounted for.": 1,
+    "Official Chemical Engineering page places this route under Program Options after the complete primary Programs list; it is an option within the bachelor degree, not a separate application identity.": 3,
+    "Official exact catalogue page publishes no separate bachelor credential.": 9,
+    "Official Geological Engineering page places this route under Program Options after the complete primary Programs list; it is an option within the bachelor degree, not a separate application identity.": 1,
+    "Official Mechanical Engineering page places this route under Program Options after the complete primary Programs list; it is an option within the bachelor degree, not a separate application identity.": 1
+  },
+  "methodology": "Used every one of the 190 official Undergraduate directory rows as the top-level denominator, fetched each of the 189 unique current entry pages, recursively expanded every exact Programs section, fetched every unique child page, and accounted for both the 190 directory nodes and every child node. Aggregate containers and duplicate aliases are explicit exclusions; bachelor retention requires exact-page credential evidence. Non-bachelor certificates/minors/diplomas/recognitions, options, post-degree routes and professional doctorates are explicit exclusions. The obsolete Forest Resources Cascade link was resolved through the current official USask Admissions page and its current official catalogue link.",
+  "note": "466 official catalogue nodes = 244 verified bachelor identities + 222 explicit exclusions + 0 unresolved. Top level: 190 rows / 189 unique maintained entries; recursive expansion: 63 aggregate pages / 276 child rows / 276 unique child URLs. Exact-page credential checks completed.",
+  "sourceUrls": [
+    "https://programs.usask.ca/programs/list-of-programs.php",
+    "https://programs.usask.ca/education/aboriginal-teacher-associate-certificate-program/index.php",
+    "https://programs.usask.ca/edwards/accounting/index.php",
+    "https://programs.usask.ca/edwards/certificate-accounting-decision-making/index.php",
+    "https://programs.usask.ca/arts-and-science/advanced-french-language-and-culture/index.php",
+    "https://programs.usask.ca/arts-and-science/advanced-studio-art/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agribusiness/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agribusiness-entrepreneurship/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agricultural-biology/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agronomy/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agricultural-economics/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/animal-bioscience/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/animal-science/index.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/index.php",
+    "https://programs.usask.ca/arts-and-science/applied-gender-justice/index.php",
+    "https://programs.usask.ca/arts-and-science/applied-mathematics/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/applied-microbiology/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/applied-plant-ecology/index.php",
+    "https://programs.usask.ca/arts-and-science/anthropology/index.php",
+    "https://programs.usask.ca/arts-and-science/art-history/index.php",
+    "https://programs.usask.ca/arts-and-science/astronomy/index.php",
+    "https://programs.usask.ca/arts-and-science/biochemistry/index.php",
+    "https://programs.usask.ca/arts-and-science/biochemistry-microbiology-and-immunology/index.php",
+    "https://programs.usask.ca/arts-and-science/biology/index.php",
+    "https://programs.usask.ca/arts-and-science/biological-research/index.php",
+    "https://programs.usask.ca/arts-and-science/biomedical-foundations/index.php",
+    "https://programs.usask.ca/arts-and-science/biomedical-neuroscience/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/biotechnology/index.php",
+    "https://programs.usask.ca/edwards/certificate-business/index.php",
+    "https://programs.usask.ca/arts-and-science/business-economics/index.php",
+    "https://programs.usask.ca/arts-and-science/canadian-literature-in-english/index.php",
+    "https://programs.usask.ca/arts-and-science/catholic-studies-cert/index.php",
+    "https://programs.usask.ca/arts-and-science/cellular-physiology-and-pharmacology/index.php",
+    "https://programs.usask.ca/engineering/chemical-engineering/index.php",
+    "https://programs.usask.ca/arts-and-science/chemistry/index.php",
+    "https://programs.usask.ca/arts-and-science/chemistry-foundations/index.php",
+    "https://programs.usask.ca/arts-and-science/chemistry-foundations-ii/index.php",
+    "https://programs.usask.ca/engineering/civil-engineering/index.php",
+    "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/index.php",
+    "https://programs.usask.ca/arts-and-science/classical-medieval-latin/index.php",
+    "https://programs.usask.ca/arts-and-science/classics/index.php",
+    "https://programs.usask.ca/engineering/computer-engineering/index.php",
+    "https://programs.usask.ca/arts-and-science/computer-science/index.php",
+    "https://programs.usask.ca/arts-and-science/computing/index.php",
+    "https://programs.usask.ca/arts-and-science/creative-writing/index.php",
+    "https://programs.usask.ca/arts-and-science/crime-law-and-justice-studies/index.php",
+    "https://programs.usask.ca/arts-and-science/criminology-addictions/index.php",
+    "https://programs.usask.ca/arts-and-science/critical-perspectives-on-social-justice-and-the-common-good/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/crop-science/index.php",
+    "https://programs.usask.ca/arts-and-science/curation-studies/index.php",
+    "https://programs.usask.ca/dentistry/bsc-dental-hygiene/index.php",
+    "https://programs.usask.ca/dentistry/bsc-deth/index.php",
+    "https://programs.usask.ca/dentistry/bsc-dent/index.php",
+    "https://programs.usask.ca/dentistry/dmd/index.php",
+    "https://programs.usask.ca/arts-and-science/drama/index.php",
+    "https://programs.usask.ca/arts-and-science/economics/index.php",
+    "https://programs.usask.ca/education/certificate-in-early-childhood-education/index.php",
+    "https://programs.usask.ca/education/bachelor-of-education-bed/index.php",
+    "https://programs.usask.ca/education/language-teacher-education-program/index.php",
+    "https://programs.usask.ca/education/bed-sequential-music/index.php",
+    "https://programs.usask.ca/education/post-degree-certificate-in-education-special-education/index.php",
+    "https://programs.usask.ca/education/diploma-in-education-studies/index.php",
+    "https://programs.usask.ca/engineering/electrical-engineering/index.php",
+    "https://programs.usask.ca/engineering/eng-entrepreneurship-leading-innovative-teams/index.php",
+    "https://programs.usask.ca/engineering/cert-eng-entrepreneurship-new-product-market/index.php",
+    "https://programs.usask.ca/engineering/eng-innovation-cert/index.php",
+    "https://programs.usask.ca/engineering/engineering-physics/index.php",
+    "https://programs.usask.ca/engineering/engineering-professional-internship-program/index.php",
+    "https://programs.usask.ca/arts-and-science/english/index.php",
+    "https://programs.usask.ca/education/post-degree-certificate-in-english-as-an-additional-language-education/index.php",
+    "https://programs.usask.ca/edwards/entrepreneurship/index.php",
+    "https://programs.usask.ca/arts-and-science/environment-and-society/index.php",
+    "https://programs.usask.ca/arts-and-science/environmental-biology/index.php",
+    "https://programs.usask.ca/arts-and-science/environmental-geosciences/index.php",
+    "https://programs.usask.ca/engineering/environmental-engineering/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/environmental-science/index.php",
+    "https://programs.usask.ca/arts-and-science/ethics-justice-and-law/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/field-crop-production/index.php",
+    "https://programs.usask.ca/edwards/finance/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/food-and-bioproduct-sciences/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/food-nutrition/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/food-industry-management/index.php",
+    "https://programs.usask.ca/arts-and-science/food-science/index.php",
+    "https://admissions.usask.ca/forest-resources.php",
+    "https://programs.usask.ca/arts-and-science/formal-reasoning/index.php",
+    "https://programs.usask.ca/arts-and-science/foundational-pathways/index.php",
+    "https://programs.usask.ca/arts-and-science/foundations-studio-art/index.php",
+    "https://programs.usask.ca/arts-and-science/foundations-of-drama/index.php",
+    "https://programs.usask.ca/arts-and-science/french/index.php",
+    "https://programs.usask.ca/arts-and-science/french-english-translation/index.php",
+    "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/index.php",
+    "https://programs.usask.ca/engineering/geological-engineering/index.php",
+    "https://programs.usask.ca/arts-and-science/geology/index.php",
+    "https://programs.usask.ca/arts-and-science/geology-fundamentals/index.php",
+    "https://programs.usask.ca/arts-and-science/geomatics/certificate-geomatics.php",
+    "https://programs.usask.ca/arts-and-science/geophysics/index.php",
+    "https://programs.usask.ca/arts-and-science/german/index.php",
+    "https://programs.usask.ca/medicine/global-health/index.php",
+    "https://programs.usask.ca/arts-and-science/global-studies/index.php",
+    "https://programs.usask.ca/arts-and-science/hard-rock-geoscience/index.php",
+    "https://programs.usask.ca/arts-and-science/health-studies/index.php",
+    "https://programs.usask.ca/arts-and-science/history/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/horticulture-science/index.php",
+    "https://programs.usask.ca/pharmacy-nutrition/human-nutrition-cert/index.php",
+    "https://programs.usask.ca/pharmacy-nutrition/internationally-trained-dieticians/index.php",
+    "https://programs.usask.ca/edwards/human-resources/index.php",
+    "https://programs.usask.ca/arts-and-science/hydrology/index.php",
+    "https://programs.usask.ca/education/itep/index.php",
+    "https://programs.usask.ca/edwards/indigenous-business-administration/index.php",
+    "https://programs.usask.ca/arts-and-science/indigenous-governance-and-politics/index.php",
+    "https://programs.usask.ca/education/certificate-in-indigenous-languages/index.php",
+    "https://programs.usask.ca/arts-and-science/indigenous-studies/index.php",
+    "https://programs.usask.ca/arts-and-science/interdisciplinary-biomedical-sci/index.php",
+    "https://programs.usask.ca/arts-and-science/intermediate-french-language-and-culture/index.php",
+    "https://programs.usask.ca/arts-and-science/intermediate-studio-art/index.php",
+    "https://programs.usask.ca/edwards/international-business1/index.php",
+    "https://programs.usask.ca/dentistry/iddp/index.php",
+    "https://programs.usask.ca/education/internationally-educated-teachers-certificate-ietc/index.php",
+    "https://programs.usask.ca/arts-and-science/international-studies/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/introductory-agriculture/index.php",
+    "https://programs.usask.ca/arts-and-science/japanese-language-and-culture/index.php",
+    "https://programs.usask.ca/arts-and-science/jazz/index.php",
+    "https://programs.usask.ca/arts-and-science/jewish-christian-origins/index.php",
+    "https://programs.usask.ca/education/bsc-kin-bed-combined-program/index.php",
+    "https://programs.usask.ca/kinesiology/exercise-and-sport-studies/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/kanawayihetaytan-askiy/index.php",
+    "https://programs.usask.ca/arts-and-science/labour-studies/index.php",
+    "https://programs.usask.ca/law/juris-doctor/index.php",
+    "https://programs.usask.ca/education/certificate-in-leadership-in-post-secondary-education/index.php",
+    "https://programs.usask.ca/arts-and-science/linguistics/index.php",
+    "https://programs.usask.ca/edwards/management/index.php",
+    "https://programs.usask.ca/edwards/marketing/index.php",
+    "https://programs.usask.ca/arts-and-science/mathematical-physics/index.php",
+    "https://programs.usask.ca/arts-and-science/mathematical-modelling/index.php",
+    "https://programs.usask.ca/arts-and-science/mathematics/index.php",
+    "https://programs.usask.ca/engineering/mechanical-engineering/index.php",
+    "https://programs.usask.ca/arts-and-science/medical-language/index.php",
+    "https://programs.usask.ca/medicine/md/index.php",
+    "https://programs.usask.ca/arts-and-science/modern-languages/index.php",
+    "https://programs.usask.ca/arts-and-science/music/index.php",
+    "https://programs.usask.ca/arts-and-science/music-and-wellbeing/index.php",
+    "https://programs.usask.ca/arts-and-science/music-education/index.php",
+    "https://programs.usask.ca/nursing/bsn/index.php",
+    "https://programs.usask.ca/nursing/pdbsn/index.php",
+    "https://programs.usask.ca/pharmacy-nutrition/nutrition/index.php",
+    "https://programs.usask.ca/veterinary-medicine/certificate-one-health/index.php",
+    "https://programs.usask.ca/arts-and-science/palaeobiology/index.php",
+    "https://programs.usask.ca/arts-and-science/peace-studies/index.php",
+    "https://programs.usask.ca/pharmacy-nutrition/pharmacy/index.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/index.php",
+    "https://programs.usask.ca/arts-and-science/physics/index.php",
+    "https://programs.usask.ca/arts-and-science/political-studies/index.php",
+    "https://programs.usask.ca/arts-and-science/politics-law/index.php",
+    "https://programs.usask.ca/medicine/postgraduate-medical-training-programs/index.php",
+    "https://programs.usask.ca/education/certificate-in-practical-and-applied-arts/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/precision-agriculture/index.php",
+    "https://programs.usask.ca/engineering/professional-communication-leadership-negotiation/index.php",
+    "https://programs.usask.ca/engineering/professional-communication-persuasive-communication/index.php",
+    "https://programs.usask.ca/engineering/professional-communication-technical-professional-writing/index.php",
+    "https://programs.usask.ca/arts-and-science/psychology/index.php",
+    "https://programs.usask.ca/arts-and-science/queer-theory-gender-diversity-sexualities-studies/index.php",
+    "https://programs.usask.ca/arts-and-science/quantitative-geosciences/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/rangeland-resources/index.php",
+    "https://programs.usask.ca/arts-and-science/regional-and-urban-planning/index.php",
+    "https://programs.usask.ca/arts-and-science/religion-culture/index.php",
+    "https://programs.usask.ca/arts-and-science/religious-literacy/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/resource-economics-and-policy/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/resource-science/index.php",
+    "https://programs.usask.ca/education/suntep/index.php",
+    "https://programs.usask.ca/education/certificate-in-secondary-technical-vocational-education/index.php",
+    "https://programs.usask.ca/arts-and-science/sedimentary-geology/index.php",
+    "https://programs.usask.ca/arts-and-science/sociology/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/soil-science/index.php",
+    "https://programs.usask.ca/arts-and-science/spanish/index.php",
+    "https://programs.usask.ca/arts-and-science/spanish-language-and-culture/index.php",
+    "https://programs.usask.ca/arts-and-science/speech-development-and-diversity/index.php",
+    "https://programs.usask.ca/arts-and-science/statistical-methods/index.php",
+    "https://programs.usask.ca/arts-and-science/statistics/index.php",
+    "https://programs.usask.ca/arts-and-science/studio-art/index.php",
+    "https://programs.usask.ca/arts-and-science/study-indigenous-storytelling/index.php",
+    "https://programs.usask.ca/sens/sustainability/index.php",
+    "https://programs.usask.ca/edwards/supply-chain-management/index.php",
+    "https://programs.usask.ca/education/bachelor-of-education-bed/technical-vocational-stream.php",
+    "https://programs.usask.ca/arts-and-science/toxicology/index.php",
+    "https://programs.usask.ca/arts-and-science/ukrainian/index.php",
+    "https://programs.usask.ca/arts-and-science/ukrainian-studies/index.php",
+    "https://programs.usask.ca/arts-and-science/urban-design-cert/index.php",
+    "https://programs.usask.ca/veterinary-medicine/dvm/index.php",
+    "https://programs.usask.ca/arts-and-science/water-science-cert/index.php",
+    "https://programs.usask.ca/arts-and-science/wicehtowin-theatre/index.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agribusiness/bsc-agribusiness-honours.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agribusiness/bsc-agribusiness.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agribusiness/diploma-agbus.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agribusiness/minor-agribusiness.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agricultural-biology/bsa-honours-agricultural-biology.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agricultural-biology/bsa-agricultural-biology.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agronomy/bsa-agronomy.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agronomy/diploma-agronomy.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agricultural-economics/bsa-honours-agricultural-economics.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/agricultural-economics/bsa-agricultural-economics.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/animal-science/bsa-animal-science.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/animal-science/minor-animal-science.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/bsc-hon-applied-computing-bioinformatics.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/bsc-4-applied-computing-bioinformatics.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/bsc-hon-applied-computing-business.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/bsc-4-applied-computing-business.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/bsc-hon-applied-computing-data-analytics.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/bsc-4-applied-computing-data-analytics.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/bsc-hon-applied-computing-geomatics.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/bsc-4-applied-computing-geomatics.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/bsc-hon-applied-computing-interactive-systems-design.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/bsc-4-applied-computing-interactive-systems-design.php",
+    "https://programs.usask.ca/arts-and-science/applied-computing/professional-internship-option-applied-computing.php",
+    "https://programs.usask.ca/arts-and-science/applied-mathematics/bsc-honours-applied-mathematics.php",
+    "https://programs.usask.ca/arts-and-science/applied-mathematics/bsc-4-applied-mathematics.php",
+    "https://programs.usask.ca/arts-and-science/applied-mathematics/bsc-3-applied-mathematics.php",
+    "https://programs.usask.ca/arts-and-science/applied-mathematics/minor-applied-mathematics.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/applied-plant-ecology/bsa-applied-plant-ecology.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/applied-plant-ecology/minor-applied-plant-ecology.php",
+    "https://programs.usask.ca/arts-and-science/anthropology/ba-hon-anth.php",
+    "https://programs.usask.ca/arts-and-science/anthropology/ba-4-anth.php",
+    "https://programs.usask.ca/arts-and-science/anthropology/ba-3-anth.php",
+    "https://programs.usask.ca/arts-and-science/anthropology/ba-double-hon-major-1-anth.php",
+    "https://programs.usask.ca/arts-and-science/anthropology/ba-double-honours-anth-major-2.php",
+    "https://programs.usask.ca/arts-and-science/anthropology/bsc-honours-anthropology.php",
+    "https://programs.usask.ca/arts-and-science/anthropology/bsc-4-anthropology.php",
+    "https://programs.usask.ca/arts-and-science/anthropology/bsc-double-honours-anthropology-1.php",
+    "https://programs.usask.ca/arts-and-science/anthropology/bsc-double-honours-anthropology-2.php",
+    "https://programs.usask.ca/arts-and-science/anthropology/minor-anth.php",
+    "https://programs.usask.ca/arts-and-science/art-history/ba-honours-art-history.php",
+    "https://programs.usask.ca/arts-and-science/art-history/ba-4-art-history.php",
+    "https://programs.usask.ca/arts-and-science/art-history/ba-3-art-history.php",
+    "https://programs.usask.ca/arts-and-science/art-history/ba-double-honours-art-history-1.php",
+    "https://programs.usask.ca/arts-and-science/art-history/ba-double-honours-art-history-2.php",
+    "https://programs.usask.ca/arts-and-science/art-history/ba-double-honours-art-history-studio-art-1-2.php",
+    "https://programs.usask.ca/arts-and-science/art-history/minor-studio-art-art-history-majors.php",
+    "https://programs.usask.ca/arts-and-science/biochemistry/bsc-double-honours-biology-1-2.php",
+    "https://programs.usask.ca/arts-and-science/biochemistry/bsc-double-honours-physics-1-2.php",
+    "https://programs.usask.ca/arts-and-science/biochemistry-microbiology-and-immunology/bsc-honours-biochem-micro-immuno.php",
+    "https://programs.usask.ca/arts-and-science/biochemistry-microbiology-and-immunology/bsc-4-biochem-micro-immuno.php",
+    "https://programs.usask.ca/arts-and-science/biology/bsc-honours-biology.php",
+    "https://programs.usask.ca/arts-and-science/biology/bsc-4-biology.php",
+    "https://programs.usask.ca/arts-and-science/biology/bsc-3-biology.php",
+    "https://programs.usask.ca/arts-and-science/biology/bsc-double-honours-biology-1.php",
+    "https://programs.usask.ca/arts-and-science/biology/bsc-double-honours-biology-bioc-1-2.php",
+    "https://programs.usask.ca/arts-and-science/biology/minor-biology.php",
+    "https://programs.usask.ca/arts-and-science/biomedical-neuroscience/bsc-hon-biomed-neuroscience.php",
+    "https://programs.usask.ca/arts-and-science/biomedical-neuroscience/bsc-4-biomed-neuroscience.php",
+    "https://programs.usask.ca/arts-and-science/business-economics/ba-hon-business-economics.php",
+    "https://programs.usask.ca/arts-and-science/business-economics/ba-4-business-economics.php",
+    "https://programs.usask.ca/arts-and-science/business-economics/minor-statistics.php",
+    "https://programs.usask.ca/arts-and-science/cellular-physiology-and-pharmacology/bsc-honours-cell-physio-pharma.php",
+    "https://programs.usask.ca/arts-and-science/cellular-physiology-and-pharmacology/bsc-4-cell-physio-pharma.php",
+    "https://programs.usask.ca/engineering/chemical-engineering/be-chemical-engineering.php",
+    "https://programs.usask.ca/engineering/chemical-engineering/bioprocessing-option.php",
+    "https://programs.usask.ca/engineering/chemical-engineering/mineral-processing-option.php",
+    "https://programs.usask.ca/engineering/chemical-engineering/petroleum-option.php",
+    "https://programs.usask.ca/arts-and-science/chemistry/bsc-hon-chemistry.php",
+    "https://programs.usask.ca/arts-and-science/chemistry/bsc-4-chemistry.php",
+    "https://programs.usask.ca/arts-and-science/chemistry/bsc-3-chemistry.php",
+    "https://programs.usask.ca/arts-and-science/chemistry/double-honours-chemistry-1.php",
+    "https://programs.usask.ca/arts-and-science/chemistry/double-honours-chemistry-2.php",
+    "https://programs.usask.ca/arts-and-science/chemistry/minor-chemistry.php",
+    "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/ba-honours-cmrs.php",
+    "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/ba-4-cmrs.php",
+    "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/ba-double-honours-cmrs-1.php",
+    "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/ba-double-honours-cmrs-2.php",
+    "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/minor-cmrs.php",
+    "https://programs.usask.ca/arts-and-science/computer-science/bsc-honours-computer-science.php",
+    "https://programs.usask.ca/arts-and-science/computer-science/bsc-honours-software-computer-science.php",
+    "https://programs.usask.ca/arts-and-science/computer-science/bsc-4-computer-science.php",
+    "https://programs.usask.ca/arts-and-science/computer-science/bsc-3-computer-science.php",
+    "https://programs.usask.ca/arts-and-science/computer-science/bsc-double-honours-computer-science-1.php",
+    "https://programs.usask.ca/arts-and-science/computer-science/bsc-double-honours-computer-science-and-math-1-and-2.php",
+    "https://programs.usask.ca/arts-and-science/computer-science/bsc-double-honours-computer-science-major-2.php",
+    "https://programs.usask.ca/arts-and-science/computer-science/minor-computer-science.php",
+    "https://programs.usask.ca/arts-and-science/computer-science/professional-internship-option-cmpt.php",
+    "https://programs.usask.ca/arts-and-science/drama/bfa-honours-drama-acting.php",
+    "https://programs.usask.ca/arts-and-science/drama/bfa-honours-drama-design.php",
+    "https://programs.usask.ca/arts-and-science/drama/ba-4-drama.php",
+    "https://programs.usask.ca/arts-and-science/drama/ba-3-drama.php",
+    "https://programs.usask.ca/arts-and-science/drama/ba-double-honours-drama-1.php",
+    "https://programs.usask.ca/arts-and-science/drama/ba-double-honours-drama-2.php",
+    "https://programs.usask.ca/arts-and-science/economics/ba-honours-economics.php",
+    "https://programs.usask.ca/arts-and-science/economics/ba-4-economics.php",
+    "https://programs.usask.ca/arts-and-science/economics/ba-3-economics-new.php",
+    "https://programs.usask.ca/arts-and-science/economics/ba-double-honours-economics-1.php",
+    "https://programs.usask.ca/arts-and-science/economics/ba-double-honours-economics-2.php",
+    "https://programs.usask.ca/arts-and-science/economics/post-degree-specialization-certificate-economics.php",
+    "https://programs.usask.ca/arts-and-science/economics/minor-economics.php",
+    "https://programs.usask.ca/arts-and-science/economics/minor-statistics.php",
+    "https://programs.usask.ca/education/bed-sequential-music/bed-early-middle-sequential-music.php",
+    "https://programs.usask.ca/education/bed-sequential-music/bed-sec-sequential-music.php",
+    "https://programs.usask.ca/arts-and-science/english/ba-hon-english.php",
+    "https://programs.usask.ca/arts-and-science/english/ba-4-english.php",
+    "https://programs.usask.ca/arts-and-science/english/ba-3-english-1.php",
+    "https://programs.usask.ca/arts-and-science/english/ba-double-hon-english-1.php",
+    "https://programs.usask.ca/arts-and-science/english/ba-double-honours-english-2.php",
+    "https://programs.usask.ca/arts-and-science/english/minor-english.php",
+    "https://programs.usask.ca/arts-and-science/environment-and-society/basc-hon-environment-society-climate-change.php",
+    "https://programs.usask.ca/arts-and-science/environment-and-society/basc-hon-environment-society-environmental-challenge.php",
+    "https://programs.usask.ca/arts-and-science/environment-and-society/basc-hon-environment-society-environmental-management.php",
+    "https://programs.usask.ca/arts-and-science/environment-and-society/basc-4-environment-society-climate-change.php",
+    "https://programs.usask.ca/arts-and-science/environment-and-society/basc-4-environment-society-environmental-challenge.php",
+    "https://programs.usask.ca/arts-and-science/environment-and-society/basc-4-environment-society-environmental-management.php",
+    "https://programs.usask.ca/arts-and-science/environment-and-society/environment-and-society-co-operative-education-option.php",
+    "https://programs.usask.ca/arts-and-science/environmental-biology/bsc-hon-environmental-biology-new.php",
+    "https://programs.usask.ca/arts-and-science/environmental-biology/bsc-4-environmental-biology.php",
+    "https://programs.usask.ca/arts-and-science/environmental-geosciences/bsc-honours-enviro-geosci.php",
+    "https://programs.usask.ca/arts-and-science/environmental-geosciences/bsc-4-enviro-geosci.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/food-and-bioproduct-sciences/bsa-food-and-bioproduct-sciences.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/food-and-bioproduct-sciences/minor-food-and-bioproduct-sciences.php",
+    "https://programs.usask.ca/arts-and-science/food-science/bsc-hon-food-science.php",
+    "https://programs.usask.ca/arts-and-science/food-science/bsc-4-food-science.php",
+    "https://programs.usask.ca/arts-and-science/french/ba-honours-french.php",
+    "https://programs.usask.ca/arts-and-science/french/ba-4-french.php",
+    "https://programs.usask.ca/arts-and-science/french/ba-3-french.php",
+    "https://programs.usask.ca/arts-and-science/french/ba-double-honours-french-1.php",
+    "https://programs.usask.ca/arts-and-science/french/ba-double-honours-french-2.php",
+    "https://programs.usask.ca/arts-and-science/french/minor-french.php",
+    "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/ba-honours-gender-sexualities-and-social-justice.php",
+    "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/ba-4-gender-sexualities-and-social-justice.php",
+    "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/ba-3-gender-sexualities-and-social-justice.php",
+    "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/ba-double-honors-gender-sexualities-and-social-justice-1.php",
+    "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/ba-double-honours-gender-sexualities-and-social-justice-2.php",
+    "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/minor-gender-sexualities-and-social-justice.php",
+    "https://programs.usask.ca/engineering/geological-engineering/be-geological-engineering.php",
+    "https://programs.usask.ca/engineering/geological-engineering/be-mining-engineering-option.php",
+    "https://programs.usask.ca/arts-and-science/geology/bsc-honours-geology.php",
+    "https://programs.usask.ca/arts-and-science/geology/bsc-4-geology.php",
+    "https://programs.usask.ca/arts-and-science/geology/bsc-3-geology.php",
+    "https://programs.usask.ca/arts-and-science/geology/minor-geology.php",
+    "https://programs.usask.ca/arts-and-science/geophysics/bsc-honours-geophysics.php",
+    "https://programs.usask.ca/arts-and-science/geophysics/bsc-4-geophysics.php",
+    "https://programs.usask.ca/arts-and-science/german/minor-german.php",
+    "https://programs.usask.ca/arts-and-science/german/recognition-german.php",
+    "https://programs.usask.ca/arts-and-science/health-studies/ba-honours-health-studies-biology-development-health.php",
+    "https://programs.usask.ca/arts-and-science/health-studies/ba-honours-health-studies-individual-society-health.php",
+    "https://programs.usask.ca/arts-and-science/health-studies/ba-honours-health-studies-culture-environment-health.php",
+    "https://programs.usask.ca/arts-and-science/health-studies/ba-honours-health-studies-changing-climates-health.php",
+    "https://programs.usask.ca/arts-and-science/health-studies/ba-4-health-studies-biology-development-health.php",
+    "https://programs.usask.ca/arts-and-science/health-studies/ba-4-health-studies-individual-society-health.php",
+    "https://programs.usask.ca/arts-and-science/health-studies/ba-4-health-studies-culture-environment-health.php",
+    "https://programs.usask.ca/arts-and-science/health-studies/ba-health-studies-changing-climates-health.php",
+    "https://programs.usask.ca/arts-and-science/history/ba-honours-history.php",
+    "https://programs.usask.ca/arts-and-science/history/ba-4-history.php",
+    "https://programs.usask.ca/arts-and-science/history/ba-3-history.php",
+    "https://programs.usask.ca/arts-and-science/history/ba-double-honours-history-1.php",
+    "https://programs.usask.ca/arts-and-science/history/ba-double-honours-history-2.php",
+    "https://programs.usask.ca/arts-and-science/history/minor-history.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/horticulture-science/bsa-horticulture-science.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/horticulture-science/minor-horticulture-science.php",
+    "https://programs.usask.ca/arts-and-science/hydrology/bsc-hon-hydrology.php",
+    "https://programs.usask.ca/arts-and-science/hydrology/bsc-4-hydrology.php",
+    "https://programs.usask.ca/arts-and-science/hydrology/co-op-ed-option-hydrology.php",
+    "https://programs.usask.ca/arts-and-science/indigenous-studies/ba-honours-indigenous-studies.php",
+    "https://programs.usask.ca/arts-and-science/indigenous-studies/ba-4-indigenous-studies.php",
+    "https://programs.usask.ca/arts-and-science/indigenous-studies/ba-3-indigenous-studies.php",
+    "https://programs.usask.ca/arts-and-science/indigenous-studies/ba-double-honours-indigenous-studies-1.php",
+    "https://programs.usask.ca/arts-and-science/indigenous-studies/ba-double-honours-indigenous-studies-2.php",
+    "https://programs.usask.ca/arts-and-science/indigenous-studies/minor-indigenous-studies.php",
+    "https://programs.usask.ca/arts-and-science/interdisciplinary-biomedical-sci/bsc-hon-interdisciplinary-biomed-sci.php",
+    "https://programs.usask.ca/arts-and-science/interdisciplinary-biomedical-sci/bsc-4-interdisciplinary-biomedical-sci.php",
+    "https://programs.usask.ca/arts-and-science/international-studies/ba-honours-international-studies.php",
+    "https://programs.usask.ca/arts-and-science/international-studies/ba-4-international-studies.php",
+    "https://programs.usask.ca/kinesiology/exercise-and-sport-studies/bsc-kin-exercise.php",
+    "https://programs.usask.ca/kinesiology/exercise-and-sport-studies/bsc-kin-honours.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/kanawayihetaytan-askiy/cert-ka.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/kanawayihetaytan-askiy/dipl-ka-indigenous-lands-governance.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/kanawayihetaytan-askiy/dipl-ka-indigenous-resource-management.php",
+    "https://programs.usask.ca/law/juris-doctor/jd.php",
+    "https://programs.usask.ca/law/juris-doctor/common-law.php",
+    "https://programs.usask.ca/arts-and-science/linguistics/ba-honours-linguistics.php",
+    "https://programs.usask.ca/arts-and-science/linguistics/ba-4-linguistics-general-and-applied-linguistics-stream.php",
+    "https://programs.usask.ca/arts-and-science/linguistics/ba-4-linguistics-language-and-speech-science-stream.php",
+    "https://programs.usask.ca/arts-and-science/linguistics/ba-3-linguistics.php",
+    "https://programs.usask.ca/arts-and-science/mathematics/bsc-hon-math.php",
+    "https://programs.usask.ca/arts-and-science/mathematics/bsc-4-math.php",
+    "https://programs.usask.ca/arts-and-science/mathematics/bsc-3-math.php",
+    "https://programs.usask.ca/arts-and-science/mathematics/bsc-dbl-honours-math-major1.php",
+    "https://programs.usask.ca/arts-and-science/mathematics/dbl-honours-math-major2.php",
+    "https://programs.usask.ca/arts-and-science/mathematics/bsc-dbl-honours-math-and-comp-sci-major-1and-2.php",
+    "https://programs.usask.ca/arts-and-science/mathematics/bsc-double-hon-math-statistics-1-and-2.php",
+    "https://programs.usask.ca/arts-and-science/mathematics/mathematics-minor.php",
+    "https://programs.usask.ca/engineering/mechanical-engineering/be-mechanical-engineering.php",
+    "https://programs.usask.ca/engineering/mechanical-engineering/be-mining-option.php",
+    "https://programs.usask.ca/arts-and-science/modern-languages/ba-4-modern-languages.php",
+    "https://programs.usask.ca/arts-and-science/modern-languages/ba-3-modern-languages.php",
+    "https://programs.usask.ca/arts-and-science/music/ba-honours-music.php",
+    "https://programs.usask.ca/arts-and-science/music/ba-4-music.php",
+    "https://programs.usask.ca/arts-and-science/music/ba-3-music.php",
+    "https://programs.usask.ca/arts-and-science/music/bmus-individualized.php",
+    "https://programs.usask.ca/arts-and-science/music/bmus-performance-honours.php",
+    "https://programs.usask.ca/arts-and-science/palaeobiology/bsc-hon-palaeobiology.php",
+    "https://programs.usask.ca/arts-and-science/palaeobiology/bsc-4-palaeobiology.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/ba-honours-philosophy.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/ba-4-philosophy.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/ba-3-philosophy.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/ba-double-honours-philosophy-1.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/ba-double-honours-philosophy-2.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/philosophy-minor.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/ba-hon-philosophy-stm.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/ba-4-philosophy-stm.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/ba-3-philosophy-stm.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/ba-double-honours-philosophy-stm1.php",
+    "https://programs.usask.ca/arts-and-science/philosophy/ba-double-honours-philosophy-stm2.php",
+    "https://programs.usask.ca/arts-and-science/physics/bsc-hon-physics.php",
+    "https://programs.usask.ca/arts-and-science/physics/bsc-4-physics.php",
+    "https://programs.usask.ca/arts-and-science/physics/bsc-3-physics.php",
+    "https://programs.usask.ca/arts-and-science/physics/bsc-double-hon-physics-1.php",
+    "https://programs.usask.ca/arts-and-science/physics/bsc-double-honours-physics-2.php",
+    "https://programs.usask.ca/arts-and-science/physics/bsc-double-honours-physics-bioc-1-2.php",
+    "https://programs.usask.ca/arts-and-science/physics/minor-physics.php",
+    "https://programs.usask.ca/arts-and-science/political-studies/ba-hon-political-studies.php",
+    "https://programs.usask.ca/arts-and-science/political-studies/ba-4-political-studies.php",
+    "https://programs.usask.ca/arts-and-science/political-studies/ba-3-political-studies.php",
+    "https://programs.usask.ca/arts-and-science/political-studies/ba-double-honours-major-1-political-studies.php",
+    "https://programs.usask.ca/arts-and-science/political-studies/ba-double-honours-political-studies-2.php",
+    "https://programs.usask.ca/arts-and-science/political-studies/political-studies-minor.php",
+    "https://programs.usask.ca/arts-and-science/psychology/ba-hon-psychology.php",
+    "https://programs.usask.ca/arts-and-science/psychology/ba-4-psychology.php",
+    "https://programs.usask.ca/arts-and-science/psychology/ba-3-psychology.php",
+    "https://programs.usask.ca/arts-and-science/psychology/ba-double-hon-psychology-major-1.php",
+    "https://programs.usask.ca/arts-and-science/psychology/ba-double-honours-psychology-2.php",
+    "https://programs.usask.ca/arts-and-science/psychology/bsc-hon-psychology.php",
+    "https://programs.usask.ca/arts-and-science/psychology/bsc-4-psychology.php",
+    "https://programs.usask.ca/arts-and-science/psychology/bsc-double-honours-psychology-1.php",
+    "https://programs.usask.ca/arts-and-science/psychology/bsc-double-honours-psychology-2.php",
+    "https://programs.usask.ca/arts-and-science/psychology/minor-psychology.php",
+    "https://programs.usask.ca/arts-and-science/regional-and-urban-planning/ba-hon-regional-urban-plan.php",
+    "https://programs.usask.ca/arts-and-science/regional-and-urban-planning/ba-4-regional-urban-plan.php",
+    "https://programs.usask.ca/arts-and-science/religion-culture/ba-honours-religion-culture.php",
+    "https://programs.usask.ca/arts-and-science/religion-culture/ba-4-religion-culture.php",
+    "https://programs.usask.ca/arts-and-science/religion-culture/ba-3-religion-culture.php",
+    "https://programs.usask.ca/arts-and-science/religion-culture/ba-double-honours-religion-culture-major1.php",
+    "https://programs.usask.ca/arts-and-science/religion-culture/ba-double-honours-religion-culture-major2.php",
+    "https://programs.usask.ca/arts-and-science/religion-culture/ba-minor-religion-culture.php",
+    "https://programs.usask.ca/arts-and-science/sociology/ba-honours-sociology.php",
+    "https://programs.usask.ca/arts-and-science/sociology/ba-4-sociology.php",
+    "https://programs.usask.ca/arts-and-science/sociology/ba-3-sociology.php",
+    "https://programs.usask.ca/arts-and-science/sociology/ba-double-honours-sociology-major-1.php",
+    "https://programs.usask.ca/arts-and-science/sociology/ba-double-honours-sociology-major-2.php",
+    "https://programs.usask.ca/arts-and-science/sociology/ba-hon-sociology-ijc.php",
+    "https://programs.usask.ca/arts-and-science/sociology/ba-4-sociology-ijc.php",
+    "https://programs.usask.ca/arts-and-science/sociology/ba-3-sociology-ijc.php",
+    "https://programs.usask.ca/arts-and-science/sociology/minor-sociology.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/soil-science/bsa-soil-science.php",
+    "https://programs.usask.ca/agriculture-and-bioresources/soil-science/minor-soil-science.php",
+    "https://programs.usask.ca/arts-and-science/spanish/minor-spanish.php",
+    "https://programs.usask.ca/arts-and-science/spanish/recognition-spanish.php",
+    "https://programs.usask.ca/arts-and-science/statistics/bsc-hon-statistics.php",
+    "https://programs.usask.ca/arts-and-science/statistics/bsc-4-statistics.php",
+    "https://programs.usask.ca/arts-and-science/statistics/bsc-double-hon-statistics-major-1.php",
+    "https://programs.usask.ca/arts-and-science/statistics/bsc-double-honours-statistics-2.php",
+    "https://programs.usask.ca/arts-and-science/statistics/bsc-double-hon-statistics-math-1-and-2.php",
+    "https://programs.usask.ca/arts-and-science/statistics/minor-statistics.php",
+    "https://programs.usask.ca/arts-and-science/studio-art/bfa-honours-studio-art-new.php",
+    "https://programs.usask.ca/arts-and-science/studio-art/ba-4-studio-art.php",
+    "https://programs.usask.ca/arts-and-science/studio-art/ba-3-studio-art.php",
+    "https://programs.usask.ca/arts-and-science/studio-art/ba-double-honours-studio-art-major-1.php",
+    "https://programs.usask.ca/arts-and-science/studio-art/ba-double-honours-studio-art-2.php",
+    "https://programs.usask.ca/arts-and-science/studio-art/ba-double-honours-studio-art-history-1-2.php",
+    "https://programs.usask.ca/arts-and-science/studio-art/minor-studio-art.php",
+    "https://programs.usask.ca/arts-and-science/toxicology/bsc-hon-toxicology.php",
+    "https://programs.usask.ca/arts-and-science/toxicology/bsc-4-toxicology.php",
+    "https://programs.usask.ca/arts-and-science/toxicology/minor-toxicology.php"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Commerce (B.Comm.) - Accounting",
+      "degreeType": "Bachelor of Commerce (B.Comm.) - Accounting",
+      "programUrl": "https://programs.usask.ca/edwards/accounting/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Animal Bioscience [B.Sc.(An.Biosc.)]",
+      "degreeType": "Bachelor of Science in Animal Bioscience [B.Sc.(An.Biosc.)]",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/animal-bioscience/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science (Biomedical Science) Three-year [B.Sc. (BMSC) Three-year] - Biomedical Foundations",
+      "degreeType": "Bachelor of Science (Biomedical Science) Three-year [B.Sc. (BMSC) Three-year] - Biomedical Foundations",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biomedical-foundations/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Civil Engineering (141 credit units)",
+      "degreeType": "Bachelor of Science in Engineering (B.E.) - Civil Engineering (141 credit units)",
+      "programUrl": "https://programs.usask.ca/engineering/civil-engineering/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Computer Engineering (142 credit units)",
+      "degreeType": "Bachelor of Science in Engineering (B.E.) - Computer Engineering (142 credit units)",
+      "programUrl": "https://programs.usask.ca/engineering/computer-engineering/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) - Crop Science",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.)",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/crop-science/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Dental Hygiene [B.Sc.(DH)]",
+      "degreeType": "Bachelor of Science in Dental Hygiene [B.Sc.(DH)]",
+      "programUrl": "https://programs.usask.ca/dentistry/bsc-dental-hygiene/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Dental Therapy [B.Sc.(DT)]",
+      "degreeType": "Bachelor of Science in Dental Therapy [B.Sc.(DT)]",
+      "programUrl": "https://programs.usask.ca/dentistry/bsc-deth/index.php"
+    },
+    {
+      "officialName": "Bachelor of Education (B.Ed.)",
+      "degreeType": "Bachelor of Education (B.Ed.)",
+      "programUrl": "https://programs.usask.ca/education/bachelor-of-education-bed/index.php"
+    },
+    {
+      "officialName": "Bachelor of Education (B.Ed.) - Early/Middle Years Program (120 credit units) - Language Teacher Education Program (LTEP)",
+      "degreeType": "Bachelor of Education (B.Ed.) - Early/Middle Years Program (120 credit units)",
+      "programUrl": "https://programs.usask.ca/education/language-teacher-education-program/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Electrical Engineering (142 credit units)",
+      "degreeType": "Bachelor of Science in Engineering (B.E.) - Electrical Engineering (142 credit units)",
+      "programUrl": "https://programs.usask.ca/engineering/electrical-engineering/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Engineering Physics (149 credit units)",
+      "degreeType": "Bachelor of Science in Engineering (B.E.) - Engineering Physics (149 credit units)",
+      "programUrl": "https://programs.usask.ca/engineering/engineering-physics/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Environmental Engineering (148 credit units)",
+      "degreeType": "Bachelor of Science in Engineering (B.E.) - Environmental Engineering (148 credit units)",
+      "programUrl": "https://programs.usask.ca/engineering/environmental-engineering/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) - Environmental Science",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.)",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/environmental-science/index.php"
+    },
+    {
+      "officialName": "Bachelor of Commerce (B.Comm.) - Finance",
+      "degreeType": "Bachelor of Commerce (B.Comm.) - Finance",
+      "programUrl": "https://programs.usask.ca/edwards/finance/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Food and Nutrition [B.Sc.(F&N)]",
+      "degreeType": "Bachelor of Science in Food and Nutrition [B.Sc.(F&N)]",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/food-nutrition/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Food Industry Management [B.Sc.(FIM)]",
+      "degreeType": "Bachelor of Science in Food Industry Management [B.Sc.(FIM)]",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/food-industry-management/index.php"
+    },
+    {
+      "officialName": "Bachelor of Commerce (B.Comm.) - Human Resources",
+      "degreeType": "Bachelor of Commerce (B.Comm.) - Human Resources",
+      "programUrl": "https://programs.usask.ca/edwards/human-resources/index.php"
+    },
+    {
+      "officialName": "Bachelor of Education (B.Ed.) - Early/Middle Years ITEP Bachelor of Education (B.Ed.) - Secondary The University Catalogue is the Uni - Indian Teacher Education Program (ITEP)",
+      "degreeType": "Bachelor of Education (B.Ed.) - Early/Middle Years ITEP Bachelor of Education (B.Ed.) - Secondary The University Catalogue is the Uni",
+      "programUrl": "https://programs.usask.ca/education/itep/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science Kinesiology/Bachelor of Education Combined Program [B.Sc.(Kin.)/B.Ed.]",
+      "degreeType": "Bachelor of Science Kinesiology/Bachelor of Education Combined Program [B.Sc.(Kin.)/B.Ed.]",
+      "programUrl": "https://programs.usask.ca/education/bsc-kin-bed-combined-program/index.php"
+    },
+    {
+      "officialName": "Bachelor of Commerce (B.Comm.) - Management",
+      "degreeType": "Bachelor of Commerce (B.Comm.) - Management",
+      "programUrl": "https://programs.usask.ca/edwards/management/index.php"
+    },
+    {
+      "officialName": "Bachelor of Commerce (B.Comm.) - Marketing",
+      "degreeType": "Bachelor of Commerce (B.Comm.) - Marketing",
+      "programUrl": "https://programs.usask.ca/edwards/marketing/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Mathematical Physics The University Catalogue is the University of Saskatchewan",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours) - Mathematical Physics The University Catalogue is the University of Saskatchewan",
+      "programUrl": "https://programs.usask.ca/arts-and-science/mathematical-physics/index.php"
+    },
+    {
+      "officialName": "Bachelor of Music - Music Education",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://programs.usask.ca/arts-and-science/music-education/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Nursing (B.S.N.)",
+      "degreeType": "Bachelor of Science in Nursing (B.S.N.)",
+      "programUrl": "https://programs.usask.ca/nursing/bsn/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Nutrition [B.Sc.(Nutr.)]",
+      "degreeType": "Bachelor of Science in Nutrition [B.Sc.(Nutr.)]",
+      "programUrl": "https://programs.usask.ca/pharmacy-nutrition/nutrition/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Renewable Resource Management [B.Sc.(RRM)] - Resource Economics and Policy",
+      "degreeType": "Bachelor of Science in Renewable Resource Management [B.Sc.(RRM)]",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/resource-economics-and-policy/index.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Renewable Resource Management [B.Sc.(RRM)] - Resource Science",
+      "degreeType": "Bachelor of Science in Renewable Resource Management [B.Sc.(RRM)]",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/resource-science/index.php"
+    },
+    {
+      "officialName": "Bachelor of Education - Saskatchewan Urban Native Teacher Education Program (SUNTEP)",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://programs.usask.ca/education/suntep/index.php"
+    },
+    {
+      "officialName": "Bachelor of Commerce (B.Comm.) - Supply Chain Management",
+      "degreeType": "Bachelor of Commerce (B.Comm.) - Supply Chain Management",
+      "programUrl": "https://programs.usask.ca/edwards/supply-chain-management/index.php"
+    },
+    {
+      "officialName": "Bachelor of Education (B.Ed.) Technical Vocational Stream Bachelor of Education (B.Ed.) Technical Vocational Stream Admissions Academ",
+      "degreeType": "Bachelor of Education (B.Ed.) Technical Vocational Stream Bachelor of Education (B.Ed.) Technical Vocational Stream Admissions Academ",
+      "programUrl": "https://programs.usask.ca/education/bachelor-of-education-bed/technical-vocational-stream.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agribusiness [B.Sc.(Agbus.) Honours]",
+      "degreeType": "Bachelor of Science in Agribusiness - Honours [B.Sc.(Agbus.) Honours]",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/agribusiness/bsc-agribusiness-honours.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agribusiness [B.Sc.(Agbus.)]",
+      "degreeType": "Bachelor of Science in Agribusiness [B.Sc.(Agbus.)]",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/agribusiness/bsc-agribusiness.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) Honours - Agricultural Biology",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.) Honours",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/agricultural-biology/bsa-honours-agricultural-biology.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) - Agricultural Biology",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.)",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/agricultural-biology/bsa-agricultural-biology.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) - Agronomy",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.)",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/agronomy/bsa-agronomy.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) Honours - Agricultural Economics",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.) Honours",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/agricultural-economics/bsa-honours-agricultural-economics.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) - Agricultural Economics",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.)",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/agricultural-economics/bsa-agricultural-economics.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) - Animal Science",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.)",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/animal-science/bsa-animal-science.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Applied Computing - Bioinformatics",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours) - Bioinformatics",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-computing/bsc-hon-applied-computing-bioinformatics.php"
+    },
+    {
+      "officialName": "Bachelor of Science (B.Sc. Four-year) - Applied Computing - Bioinformatics",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year) - Bioinformatics",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-computing/bsc-4-applied-computing-bioinformatics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Applied Computing - Business",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours) - Business",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-computing/bsc-hon-applied-computing-business.php"
+    },
+    {
+      "officialName": "Bachelor of Science (B.Sc. Four-year) - Applied Computing - Business",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year) - Business",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-computing/bsc-4-applied-computing-business.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Applied Computing - Data Analytics",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours) - Data Analytics",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-computing/bsc-hon-applied-computing-data-analytics.php"
+    },
+    {
+      "officialName": "Bachelor of Science (B.Sc. Four-year) - Applied Computing - Data Analytics",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year) - Data Analytics",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-computing/bsc-4-applied-computing-data-analytics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Applied Computing - Geomatics",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours) - Geomatics",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-computing/bsc-hon-applied-computing-geomatics.php"
+    },
+    {
+      "officialName": "Bachelor of Science (B.Sc. Four-year) - Applied Computing - Geomatics",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year) - Geomatics",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-computing/bsc-4-applied-computing-geomatics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Applied Computing - Interactive System Design",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours) - Interactive Systems Design",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-computing/bsc-hon-applied-computing-interactive-systems-design.php"
+    },
+    {
+      "officialName": "Bachelor of Science (B.Sc. Four-year) - Applied Computing - Interactive System Design",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year) - Interactive Systems Design",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-computing/bsc-4-applied-computing-interactive-systems-design.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Applied Mathematics",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-mathematics/bsc-honours-applied-mathematics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Applied Mathematics",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-mathematics/bsc-4-applied-mathematics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Three-year (B.Sc. Three-year) - Applied Mathematics",
+      "degreeType": "Bachelor of Science Three-year (B.Sc. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/applied-mathematics/bsc-3-applied-mathematics.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) - Applied Plant Ecology",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.)",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/applied-plant-ecology/bsa-applied-plant-ecology.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Anthropology",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/anthropology/ba-hon-anth.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Anthropology",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/anthropology/ba-4-anth.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Anthropology",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/anthropology/ba-3-anth.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours (B.A. Honours) - Anthropology - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Anthropology - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/anthropology/ba-double-hon-major-1-anth.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours (B.A. Honours) - Anthropology - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Anthropology - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/anthropology/ba-double-honours-anth-major-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Anthropology",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/anthropology/bsc-honours-anthropology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Anthropology",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/anthropology/bsc-4-anthropology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Anthropology - Major 1",
+      "degreeType": "Bachelor of Science Double Honours (B.Sc. Honours) - Anthropology - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/anthropology/bsc-double-honours-anthropology-1.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Anthropology - Major 2 (Science Option)",
+      "degreeType": "Bachelor of Science Double Honours (B.Sc. Honours) - Anthropology - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/anthropology/bsc-double-honours-anthropology-2.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Art History",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/art-history/ba-honours-art-history.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Art History",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/art-history/ba-4-art-history.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Art History",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/art-history/ba-3-art-history.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Art History - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Double Honours) - Art History - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/art-history/ba-double-honours-art-history-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours (B.A. Honours) - Art History - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Art History - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/art-history/ba-double-honours-art-history-2.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Art History and Studio Art- Majors 1 and 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Double Honours) - Art History and Studio Art - Majors 1 and 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/art-history/ba-double-honours-art-history-studio-art-1-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Biochemistry and Biology - Majors 1 and 2",
+      "degreeType": "Bachelor of Science Double Honours (B.Sc. Honours) - Biochemistry and Biology - Majors 1 and 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biochemistry/bsc-double-honours-biology-1-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Biochemistry and Physics - Majors 1 and 2",
+      "degreeType": "Bachelor of Science Double Honours (B.Sc. Honours) - Biochemistry and Physics - Majors 1 and 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biochemistry/bsc-double-honours-physics-1-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science (Biomedical Science) Honours [B.Sc. (BMSC) Honours] - Biochemistry, Microbiology and Immunology",
+      "degreeType": "Bachelor of Science Honours [B.Sc. (BMSC) Honours]",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biochemistry-microbiology-and-immunology/bsc-honours-biochem-micro-immuno.php"
+    },
+    {
+      "officialName": "Bachelor of Science (Biomedical Science) Four-year [B.Sc. (BMSC) Four-year] - Biochemistry, Microbiology and Immunology",
+      "degreeType": "Bachelor of Science (Biomedical Science) Four-year [B.Sc. (BMSC) Four-year]",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biochemistry-microbiology-and-immunology/bsc-4-biochem-micro-immuno.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Biology",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biology/bsc-honours-biology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Biology",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biology/bsc-4-biology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Three-year (B.Sc. Three-year) - Biology",
+      "degreeType": "Bachelor of Science Three-year (B.Sc. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biology/bsc-3-biology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Biology - Major 1",
+      "degreeType": "Bachelor of Science Double Honours (B.Sc. Honours) - Biology - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biology/bsc-double-honours-biology-1.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Biology and Biochemistry - Majors 1 and 2",
+      "degreeType": "Bachelor of Science Double Honours (B.Sc. Honours) - Biology and Biochemistry - Majors 1 and 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biology/bsc-double-honours-biology-bioc-1-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science (Biomedical Science) Honours [B.Sc. (BMSC) Honours] - Biomedical Neuroscience",
+      "degreeType": "Bachelor of Science (Biomedical Science) Honours [B.Sc. (BMSC) Honours] - Biomedical Neuroscience",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biomedical-neuroscience/bsc-hon-biomed-neuroscience.php"
+    },
+    {
+      "officialName": "Bachelor of Science (BMSC) Four-year [B.Sc. (BMSC) Four-year] - Biomedical Neuroscience",
+      "degreeType": "Bachelor of Science (Biomedical Science) Four-year [B.Sc. (BMSC) Four-year] - Biomedical Neuroscience",
+      "programUrl": "https://programs.usask.ca/arts-and-science/biomedical-neuroscience/bsc-4-biomed-neuroscience.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Business Economics",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/business-economics/ba-hon-business-economics.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Business Economics",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/business-economics/ba-4-business-economics.php"
+    },
+    {
+      "officialName": "Bachelor of Science (Biomedical Science) Honours [B.Sc. (BMSC) Honours] - Cellular, Physiological and Pharmacological Sciences",
+      "degreeType": "Bachelor of Science (Biomedical Science) Honours [B.Sc. (BMSC) Honours]",
+      "programUrl": "https://programs.usask.ca/arts-and-science/cellular-physiology-and-pharmacology/bsc-honours-cell-physio-pharma.php"
+    },
+    {
+      "officialName": "Bachelor of Science (Biomedical Science) Four-year [B.Sc. (BMSC) Four-Year] - Cellular, Physiological and Pharmacological Sciences",
+      "degreeType": "Bachelor of Science (Biomedical Science) Four-Year [B.Sc. (BMSC) Four-Year]",
+      "programUrl": "https://programs.usask.ca/arts-and-science/cellular-physiology-and-pharmacology/bsc-4-cell-physio-pharma.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Chemical Engineering",
+      "degreeType": "Bachelor of Science in Engineering (B.E.) - Chemical Engineering (135 credit units)",
+      "programUrl": "https://programs.usask.ca/engineering/chemical-engineering/be-chemical-engineering.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Chemistry",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/chemistry/bsc-hon-chemistry.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Chemistry",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/chemistry/bsc-4-chemistry.php"
+    },
+    {
+      "officialName": "Bachelor of Science Three-year (B.Sc. Three-year) - Chemistry",
+      "degreeType": "Bachelor of Science Three-year (B.Sc. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/chemistry/bsc-3-chemistry.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Chemistry - Major 1",
+      "degreeType": "Bachelor of Science Double Honours (B.Sc. Honours) - Chemistry - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/chemistry/double-honours-chemistry-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Classical, Medieval & Renaissance Studies",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/ba-honours-cmrs.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Classical, Medieval and Renaissance Studies",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/ba-4-cmrs.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Classical, Medieval & Renaissance Studies - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Classical, Medieval and Renaissance Studies - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/ba-double-honours-cmrs-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Classical, Medieval & Renaissance Studies - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Classical, Medieval and Renaissance Studies - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/ba-double-honours-cmrs-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Computer Science",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/computer-science/bsc-honours-computer-science.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours Software Engineering Option (B.Sc. Honours SE) - Computer Science",
+      "degreeType": "Bachelor of Science Honours Software Engineering Option (B.Sc. Honours SE)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/computer-science/bsc-honours-software-computer-science.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Computer Science",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/computer-science/bsc-4-computer-science.php"
+    },
+    {
+      "officialName": "Bachelor of Science Three-year (B.Sc. Three-year) - Computer Science",
+      "degreeType": "Bachelor of Science Three-year (B.Sc. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/computer-science/bsc-3-computer-science.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Computer Science - Major 1",
+      "degreeType": "Bachelor of Science Double Honours - Computer Science - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/computer-science/bsc-double-honours-computer-science-1.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Computer Science and Mathematics - Major 1 & 2",
+      "degreeType": "Bachelor of Science Double Honours - Computer Science and Mathematics - Major 1 & 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/computer-science/bsc-double-honours-computer-science-and-math-1-and-2.php"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts Honours (B.F.A. Honours) - Acting",
+      "degreeType": "Bachelor of Fine Arts Honours (B.F.A. Honours) - Drama (Acting)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/drama/bfa-honours-drama-acting.php"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts Honours (B.F.A. Honours) - Design",
+      "degreeType": "Bachelor of Fine Arts Honours (B.F.A. Honours) - Drama (Design)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/drama/bfa-honours-drama-design.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Drama",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/drama/ba-4-drama.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Drama",
+      "degreeType": "Bachelor of Arts Three-Year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/drama/ba-3-drama.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Drama - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Drama - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/drama/ba-double-honours-drama-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours (B.A. Honours) - Drama - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Drama - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/drama/ba-double-honours-drama-2.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Economics",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/economics/ba-honours-economics.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Economics",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/economics/ba-4-economics.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Economics",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/economics/ba-3-economics-new.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Economics - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Economics - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/economics/ba-double-honours-economics-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours (B.A. Honours) - Economics - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Economics - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/economics/ba-double-honours-economics-2.php"
+    },
+    {
+      "officialName": "Bachelor of Education (B.Ed.) &#8211; Sequential Music - Early/Middle Years Program",
+      "degreeType": "Bachelor of Education (B.Ed.) – Sequential Music - Early/Middle Years Program",
+      "programUrl": "https://programs.usask.ca/education/bed-sequential-music/bed-early-middle-sequential-music.php"
+    },
+    {
+      "officialName": "Bachelor of Education (B.Ed.) &#8211; Sequential Music - Secondary Program",
+      "degreeType": "Bachelor of Education (B.Ed.) – Sequential Music - Secondary Program",
+      "programUrl": "https://programs.usask.ca/education/bed-sequential-music/bed-sec-sequential-music.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - English",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours) - English",
+      "programUrl": "https://programs.usask.ca/arts-and-science/english/ba-hon-english.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - English",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/english/ba-4-english.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - English",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year) - English",
+      "programUrl": "https://programs.usask.ca/arts-and-science/english/ba-3-english-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - English - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours - English - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/english/ba-double-hon-english-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Honours (B.A.& Sc. Honours) - Environment & Society - Climate Change",
+      "degreeType": "Bachelor of Arts and Science Honours (B.A.&Sc. Honours) - Climate Change",
+      "programUrl": "https://programs.usask.ca/arts-and-science/environment-and-society/basc-hon-environment-society-climate-change.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Honours (B.A.& Sc. Honours) - Environment & Society - Environmental Challenges",
+      "degreeType": "Bachelor of Arts and Science Honours (B.A.&Sc. Honours) - Environmental Challenges",
+      "programUrl": "https://programs.usask.ca/arts-and-science/environment-and-society/basc-hon-environment-society-environmental-challenge.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Honours (B.A.& Sc. Honours) - Environment & Society - Environmental Management",
+      "degreeType": "Bachelor of Arts and Science Honours (B.A.&Sc. Honours) - Environmental Management",
+      "programUrl": "https://programs.usask.ca/arts-and-science/environment-and-society/basc-hon-environment-society-environmental-management.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Four-year (B.A.& Sc. Four-year) - Environment & Society - Climate Change",
+      "degreeType": "Bachelor of Arts and Science Four-year (B.A.&Sc. Four-year) - Climate Change",
+      "programUrl": "https://programs.usask.ca/arts-and-science/environment-and-society/basc-4-environment-society-climate-change.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Four-year (B.A.& Sc. Four-year) - Environment & Society - Environmental Challenges",
+      "degreeType": "Bachelor of Arts and Science Four-year (B.A.&Sc. Four-year) - Environmental Challenges",
+      "programUrl": "https://programs.usask.ca/arts-and-science/environment-and-society/basc-4-environment-society-environmental-challenge.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Four-year (B.A.& Sc. Four-year) - Environment & Society - Environmental Management",
+      "degreeType": "Bachelor of Arts and Science Four-year (B.A.&Sc. Four-year) - Environmental Management",
+      "programUrl": "https://programs.usask.ca/arts-and-science/environment-and-society/basc-4-environment-society-environmental-management.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Environmental Biology",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/environmental-biology/bsc-hon-environmental-biology-new.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Environmental Biology",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/environmental-biology/bsc-4-environmental-biology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Environmental Geoscience",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/environmental-geosciences/bsc-honours-enviro-geosci.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Environmental Geoscience",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/environmental-geosciences/bsc-4-enviro-geosci.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) - Food and Bioproduct Sciences",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.)",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/food-and-bioproduct-sciences/bsa-food-and-bioproduct-sciences.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Food Science",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/food-science/bsc-hon-food-science.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Food Science",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/food-science/bsc-4-food-science.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - French",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/french/ba-honours-french.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - French",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/french/ba-4-french.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - French",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/french/ba-3-french.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - French - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - French - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/french/ba-double-honours-french-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours (B.A. Honours) - French - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - French - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/french/ba-double-honours-french-2.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Gender, Sexualities, and Social Justice",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/ba-honours-gender-sexualities-and-social-justice.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Gender, Sexualities, and Social Justice",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/ba-4-gender-sexualities-and-social-justice.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Gender, Sexualities, and Social Justice",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/ba-3-gender-sexualities-and-social-justice.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Gender, Sexualities, and Social Justice - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours - Gender, Sexualities, and Social Justice - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/ba-double-honors-gender-sexualities-and-social-justice-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Gender, Sexualities, and Social Justice - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours - Gender, Sexualities, and Social Justice - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/ba-double-honours-gender-sexualities-and-social-justice-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Geological Engineering",
+      "degreeType": "Bachelor of Science in Engineering (B.E.) - Geological Engineering (147 credit units)",
+      "programUrl": "https://programs.usask.ca/engineering/geological-engineering/be-geological-engineering.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Geology",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/geology/bsc-honours-geology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Geology",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/geology/bsc-4-geology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Three-year (B.Sc. Three-year) - Geology",
+      "degreeType": "Bachelor of Science Three-year (B.Sc. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/geology/bsc-3-geology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Geophysics",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/geophysics/bsc-honours-geophysics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Geophysics",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/geophysics/bsc-4-geophysics.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Honours (B.A.&Sc. Honours) - Health Studies - Biology, Development and Health",
+      "degreeType": "Bachelor of Arts and Science Honours (B.A.and Sc. Honours) - Biology, Development and Health",
+      "programUrl": "https://programs.usask.ca/arts-and-science/health-studies/ba-honours-health-studies-biology-development-health.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Honours (B.A.&Sc. Honours) - Health Studies - Individual, Society and Health",
+      "degreeType": "Bachelor of Arts and Science Honours (B.A.and Sc. Honours) - Individual, Society, and Health",
+      "programUrl": "https://programs.usask.ca/arts-and-science/health-studies/ba-honours-health-studies-individual-society-health.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Honours (B.A.&Sc. Honours) - Health Studies - Culture, Environment and Health",
+      "degreeType": "Bachelor of Arts and Science Honours (B.A.and Sc. Honours) - Culture, Environment and Health",
+      "programUrl": "https://programs.usask.ca/arts-and-science/health-studies/ba-honours-health-studies-culture-environment-health.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Honours (B.A.&Sc. Honours) - Health Studies - Changing Climates and Health",
+      "degreeType": "Bachelor of Arts and Science Honours (B.A.and Sc. Honours) - Changing Climates and Health",
+      "programUrl": "https://programs.usask.ca/arts-and-science/health-studies/ba-honours-health-studies-changing-climates-health.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Four-year (B.A.&Sc. Four-year) - Health Studies- Biology, Development and Health",
+      "degreeType": "Bachelor of Arts and Science Four-year (B.A.and Sc. Four-year) - Biology, Development and Health",
+      "programUrl": "https://programs.usask.ca/arts-and-science/health-studies/ba-4-health-studies-biology-development-health.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Four-year (B.A.&Sc. Four-year) - Health Studies- Individual, Society and Health",
+      "degreeType": "Bachelor of Arts and Science Four-year (B.A.and Sc. Four-year) - Individual, Society, and Health",
+      "programUrl": "https://programs.usask.ca/arts-and-science/health-studies/ba-4-health-studies-individual-society-health.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Four-year (B.A.&Sc. Four-year) - Health Studies- Culture , Environment and Health",
+      "degreeType": "Bachelor of Arts and Science Four-year (B.A.and Sc. Four-year) - Culture, Environment and Health",
+      "programUrl": "https://programs.usask.ca/arts-and-science/health-studies/ba-4-health-studies-culture-environment-health.php"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science Four-year (B.A.&Sc. Four-year) - Health Studies - Changing Climates and Health",
+      "degreeType": "Bachelor of Arts and Science (B.A.and Sc. Four-year) - Changing Climates and Health",
+      "programUrl": "https://programs.usask.ca/arts-and-science/health-studies/ba-health-studies-changing-climates-health.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - History",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/history/ba-honours-history.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - History",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/history/ba-4-history.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - History",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/history/ba-3-history.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - History - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours - History - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/history/ba-double-honours-history-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours (B.A. Honours) - History - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - History - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/history/ba-double-honours-history-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) - Horticulture Science",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.)",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/horticulture-science/bsa-horticulture-science.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Hydrology",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/hydrology/bsc-hon-hydrology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Hydrology",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/hydrology/bsc-4-hydrology.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Indigenous Studies",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/indigenous-studies/ba-honours-indigenous-studies.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Indigenous Studies",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/indigenous-studies/ba-4-indigenous-studies.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Indigenous Studies",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/indigenous-studies/ba-3-indigenous-studies.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Indigenous Studies - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Indigenous Studies - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/indigenous-studies/ba-double-honours-indigenous-studies-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours (B.A. Honours) - Indigenous Studies - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Indigenous Studies - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/indigenous-studies/ba-double-honours-indigenous-studies-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science (BMSC) Honours [B.Sc. (BMSC) Honours] - Interdisciplinary Biomedical Sciences",
+      "degreeType": "Bachelor of Science (Biomedical Science) Honours [B.Sc. (BMSC) Honours] - Interdisciplinary Biomedical Sciences",
+      "programUrl": "https://programs.usask.ca/arts-and-science/interdisciplinary-biomedical-sci/bsc-hon-interdisciplinary-biomed-sci.php"
+    },
+    {
+      "officialName": "Bachelor of Science (BMSC) Four-year [B.Sc. (BMSC) Four-year] - Interdisciplinary Biomedical Sciences",
+      "degreeType": "Bachelor of Science (Biomedical Science) Four-year [B.Sc. (BMSC) Four-year] – Interdisciplinary Biomedical Sciences",
+      "programUrl": "https://programs.usask.ca/arts-and-science/interdisciplinary-biomedical-sci/bsc-4-interdisciplinary-biomedical-sci.php"
+    },
+    {
+      "officialName": "Bachelor of Arts (B.A. Honours) - International Studies",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/international-studies/ba-honours-international-studies.php"
+    },
+    {
+      "officialName": "Bachelor of Arts (B.A. Four-year) - International Studies",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/international-studies/ba-4-international-studies.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Kinesiology [B.Sc.(Kin.)] - Exercise and Sport Studies",
+      "degreeType": "Bachelor of Science in Kinesiology [B.Sc.(Kin.)]",
+      "programUrl": "https://programs.usask.ca/kinesiology/exercise-and-sport-studies/bsc-kin-exercise.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Kinesiology Honours [B.Sc.(Kin.)] - Exercise and Sport Studies",
+      "degreeType": "Bachelor of Science in Kinesiology Honours [B.Sc.(Kin.)]",
+      "programUrl": "https://programs.usask.ca/kinesiology/exercise-and-sport-studies/bsc-kin-honours.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Linguistics",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/linguistics/ba-honours-linguistics.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Linguistics - General and Applied Linguistics Stream",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year) - General and Applied Linguistics Stream",
+      "programUrl": "https://programs.usask.ca/arts-and-science/linguistics/ba-4-linguistics-general-and-applied-linguistics-stream.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Linguistics - Language and Speech Sciences Stream",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year) - Language and Speech Sciences Stream",
+      "programUrl": "https://programs.usask.ca/arts-and-science/linguistics/ba-4-linguistics-language-and-speech-science-stream.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Linguistics",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/linguistics/ba-3-linguistics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Mathematics",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/mathematics/bsc-hon-math.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Mathematics",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/mathematics/bsc-4-math.php"
+    },
+    {
+      "officialName": "Bachelor of Science Three-year (B.Sc. Three-year) - Mathematics",
+      "degreeType": "Bachelor of Science Three-year (B.Sc. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/mathematics/bsc-3-math.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Mathematics - Major 1",
+      "degreeType": "Bachelor of Science Double Honours - Mathematics - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/mathematics/bsc-dbl-honours-math-major1.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Mathematics and Computer Science - Majors 1 and 2",
+      "degreeType": "Bachelor of Science Double Honours – Mathematics and Computer Science - Major 1 & 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/mathematics/bsc-dbl-honours-math-and-comp-sci-major-1and-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Mathematics and Statistics - Majors 1 and 2",
+      "degreeType": "Bachelor of Science Double Honours - Mathematics and Statistics - Majors 1 and 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/mathematics/bsc-double-hon-math-statistics-1-and-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Mechanical Engineering",
+      "degreeType": "Bachelor of Science in Engineering (B.E.) - Mechanical Engineering (150 credit units)",
+      "programUrl": "https://programs.usask.ca/engineering/mechanical-engineering/be-mechanical-engineering.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Modern Languages",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/modern-languages/ba-4-modern-languages.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Modern Languages",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/modern-languages/ba-3-modern-languages.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Music",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/music/ba-honours-music.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Music",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/music/ba-4-music.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Music",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/music/ba-3-music.php"
+    },
+    {
+      "officialName": "Bachelor of Music Individualized (B.Mus. Individualized)",
+      "degreeType": "Bachelor of Music Individualized (B.Mus. Individualized)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/music/bmus-individualized.php"
+    },
+    {
+      "officialName": "Bachelor of Music Performance Honours (B.Mus. Performance Honours)",
+      "degreeType": "Bachelor of Music Performance Honours (B.Mus. Performance Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/music/bmus-performance-honours.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Palaeobiology",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/palaeobiology/bsc-hon-palaeobiology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Palaeobiology",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/palaeobiology/bsc-4-palaeobiology.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Philosophy",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/philosophy/ba-honours-philosophy.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Philosophy",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/philosophy/ba-4-philosophy.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Philosophy",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/philosophy/ba-3-philosophy.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Philosophy - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours - Philosophy - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/philosophy/ba-double-honours-philosophy-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours (B.A. Honours) - Philosophy - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Philosophy - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/philosophy/ba-double-honours-philosophy-2.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - St. Thomas More College",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours) - Philosophy - St. Thomas More College",
+      "programUrl": "https://programs.usask.ca/arts-and-science/philosophy/ba-hon-philosophy-stm.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - St. Thomas More College",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year) - Philosophy - St. Thomas More College",
+      "programUrl": "https://programs.usask.ca/arts-and-science/philosophy/ba-4-philosophy-stm.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - St. Thomas More College",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year) - Philosophy - St. Thomas More College",
+      "programUrl": "https://programs.usask.ca/arts-and-science/philosophy/ba-3-philosophy-stm.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Philosophy - St. Thomas More College - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Philosophy - St. Thomas More College - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/philosophy/ba-double-honours-philosophy-stm1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours (B.A. Honours) - Philosophy - St. Thomas More College - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Philosophy - St. Thomas More College - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/philosophy/ba-double-honours-philosophy-stm2.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Physics",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/physics/bsc-hon-physics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Physics",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/physics/bsc-4-physics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Three-year (B.Sc. Three-year) - Physics",
+      "degreeType": "Bachelor of Science Three-year (B.Sc. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/physics/bsc-3-physics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Physics - Major 1",
+      "degreeType": "Bachelor of Science Double Honours - Physics - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/physics/bsc-double-hon-physics-1.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Physics and Biochemistry - Majors 1 and 2",
+      "degreeType": "Bachelor of Science Double Honours (B.Sc. Honours) - Physics and Biochemistry - Majors 1 and 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/physics/bsc-double-honours-physics-bioc-1-2.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Political Studies",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/political-studies/ba-hon-political-studies.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Political Studies",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/political-studies/ba-4-political-studies.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Political Studies",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/political-studies/ba-3-political-studies.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Political Studies - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours - Political Studies - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/political-studies/ba-double-honours-major-1-political-studies.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Political Studies - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours - Political Studies - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/political-studies/ba-double-honours-political-studies-2.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Psychology",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours) - Psychology",
+      "programUrl": "https://programs.usask.ca/arts-and-science/psychology/ba-hon-psychology.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Psychology",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/psychology/ba-4-psychology.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Psychology",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/psychology/ba-3-psychology.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Psychology - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours - Psychology - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/psychology/ba-double-hon-psychology-major-1.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Psychology",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/psychology/bsc-hon-psychology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Psychology",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/psychology/bsc-4-psychology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Psychology - Major 1",
+      "degreeType": "Bachelor of Science Double Honours - Psychology - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/psychology/bsc-double-honours-psychology-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Regional and Urban Planning",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/regional-and-urban-planning/ba-hon-regional-urban-plan.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Regional and Urban Planning",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/regional-and-urban-planning/ba-4-regional-urban-plan.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Religion and Culture",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/religion-culture/ba-honours-religion-culture.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Religion and Culture",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/religion-culture/ba-4-religion-culture.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Religion and Culture",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/religion-culture/ba-3-religion-culture.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Religion and Culture - Major 1",
+      "degreeType": "Bachelor of Arts Double Honours - Religion and Culture - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/religion-culture/ba-double-honours-religion-culture-major1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Sociology",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/sociology/ba-honours-sociology.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four- year) - Sociology",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four- year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/sociology/ba-4-sociology.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three- year) - Sociology",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three- year) - Sociology",
+      "programUrl": "https://programs.usask.ca/arts-and-science/sociology/ba-3-sociology.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Sociology - Major 1",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/sociology/ba-double-honours-sociology-major-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours (B.A. Honours) - Sociology - Indigenous Justice and Criminology (IJC)",
+      "degreeType": "Bachelor of Arts Honours (B.A. Honours) - Indigenous Justice and Criminology (IJC)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/sociology/ba-hon-sociology-ijc.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Sociology - Indigenous Justice and Criminology (IJC)",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year) - Indigenous Justice and Criminology (IJC)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/sociology/ba-4-sociology-ijc.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Sociology - Indigenous Justice and Criminology (IJC)",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year) - Indigenous Justice and Criminology (IJC)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/sociology/ba-3-sociology-ijc.php"
+    },
+    {
+      "officialName": "Bachelor of Science in Agriculture (B.S.A.) - Soil Science",
+      "degreeType": "Bachelor of Science in Agriculture (B.S.A.)",
+      "programUrl": "https://programs.usask.ca/agriculture-and-bioresources/soil-science/bsa-soil-science.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Statistics",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/statistics/bsc-hon-statistics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Statistics",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/statistics/bsc-4-statistics.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Statistics - Major 1",
+      "degreeType": "Bachelor of Science Double Honours - Statistics - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/statistics/bsc-double-hon-statistics-major-1.php"
+    },
+    {
+      "officialName": "Bachelor of Science Double Honours - Statistics and Mathematics - Majors 1 and 2",
+      "degreeType": "Bachelor of Science Double Honours - Statistics and Mathematics - Majors 1 and 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/statistics/bsc-double-hon-statistics-math-1-and-2.php"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts Honours (B.F.A. Honours) in Studio Art",
+      "degreeType": "Bachelor of Fine Arts Honours (B.F.A. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/studio-art/bfa-honours-studio-art-new.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Four-year (B.A. Four-year) - Studio Art",
+      "degreeType": "Bachelor of Arts Four-year (B.A. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/studio-art/ba-4-studio-art.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Three-year (B.A. Three-year) - Studio Art",
+      "degreeType": "Bachelor of Arts Three-year (B.A. Three-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/studio-art/ba-3-studio-art.php"
+    },
+    {
+      "officialName": "Bachelor of Arts - Double Honours - Studio Art - Major 1",
+      "degreeType": "Bachelor of Arts - Double Honours - Studio Art - Major 1",
+      "programUrl": "https://programs.usask.ca/arts-and-science/studio-art/ba-double-honours-studio-art-major-1.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours (B.A. Honours) - Studio Art - Major 2",
+      "degreeType": "Bachelor of Arts Double Honours (B.A. Honours) - Studio Art - Major 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/studio-art/ba-double-honours-studio-art-2.php"
+    },
+    {
+      "officialName": "Bachelor of Arts Double Honours - Studio Art and Art History- Majors 1 and 2",
+      "degreeType": "Bachelor of Arts Double Honours - Studio Art and Art History- Majors 1 and 2",
+      "programUrl": "https://programs.usask.ca/arts-and-science/studio-art/ba-double-honours-studio-art-history-1-2.php"
+    },
+    {
+      "officialName": "Bachelor of Science Honours (B.Sc. Honours) - Toxicology",
+      "degreeType": "Bachelor of Science Honours (B.Sc. Honours)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/toxicology/bsc-hon-toxicology.php"
+    },
+    {
+      "officialName": "Bachelor of Science Four-year (B.Sc. Four-year) - Toxicology",
+      "degreeType": "Bachelor of Science Four-year (B.Sc. Four-year)",
+      "programUrl": "https://programs.usask.ca/arts-and-science/toxicology/bsc-4-toxicology.php"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Aboriginal Teacher Associate Certificate Program",
+      "url": "https://programs.usask.ca/education/aboriginal-teacher-associate-certificate-program/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Accounting for Decision-Making Certificate",
+      "url": "https://programs.usask.ca/edwards/certificate-accounting-decision-making/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Advanced French Language and Culture Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/advanced-french-language-and-culture/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Advanced Studio Art Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/advanced-studio-art/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Agribusiness",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/agribusiness/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 4 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Agribusiness Entrepreneurship",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/agribusiness-entrepreneurship/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Agricultural Biology",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/agricultural-biology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Agronomy",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/agronomy/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Agricultural Economics",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/agricultural-economics/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Animal Science",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/animal-science/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Applied Computing",
+      "url": "https://programs.usask.ca/arts-and-science/applied-computing/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 11 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Applied Gender Justice Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/applied-gender-justice/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Applied Mathematics",
+      "url": "https://programs.usask.ca/arts-and-science/applied-mathematics/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 4 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Applied Microbiology",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/applied-microbiology/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Applied Plant Ecology",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/applied-plant-ecology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Anthropology",
+      "url": "https://programs.usask.ca/arts-and-science/anthropology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 10 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Art History",
+      "url": "https://programs.usask.ca/arts-and-science/art-history/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 7 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Astronomy Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/astronomy/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Biochemistry",
+      "url": "https://programs.usask.ca/arts-and-science/biochemistry/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Biochemistry, Microbiology and Immunology",
+      "url": "https://programs.usask.ca/arts-and-science/biochemistry-microbiology-and-immunology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Biology",
+      "url": "https://programs.usask.ca/arts-and-science/biology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Biological Research Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/biological-research/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Biomedical Neuroscience",
+      "url": "https://programs.usask.ca/arts-and-science/biomedical-neuroscience/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Biotechnology",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/biotechnology/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Business",
+      "url": "https://programs.usask.ca/edwards/certificate-business/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Business Economics",
+      "url": "https://programs.usask.ca/arts-and-science/business-economics/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 3 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Canadian Literature in English",
+      "url": "https://programs.usask.ca/arts-and-science/canadian-literature-in-english/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Catholic Studies Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/catholic-studies-cert/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Cellular, Physiological and Pharmacological Sciences",
+      "url": "https://programs.usask.ca/arts-and-science/cellular-physiology-and-pharmacology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "url": "https://programs.usask.ca/engineering/chemical-engineering/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 4 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://programs.usask.ca/arts-and-science/chemistry/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Chemistry Foundations I Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/chemistry-foundations/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Chemistry Foundations II Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/chemistry-foundations-ii/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Classical, Medieval and Renaissance Studies",
+      "url": "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 5 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Classical and Medieval Latin Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/classical-medieval-latin/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Classics",
+      "url": "https://programs.usask.ca/arts-and-science/classics/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://programs.usask.ca/arts-and-science/computer-science/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 9 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Computing Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/computing/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Creative Writing Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/creative-writing/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Crime, Law and Justice Studies",
+      "url": "https://programs.usask.ca/arts-and-science/crime-law-and-justice-studies/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Criminology and Addictions Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/criminology-addictions/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Critical Perspectives on Social Justice and the Common Good",
+      "url": "https://programs.usask.ca/arts-and-science/critical-perspectives-on-social-justice-and-the-common-good/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Curation Studies Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/curation-studies/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Dentistry - B.Sc.",
+      "url": "https://programs.usask.ca/dentistry/bsc-dent/index.php",
+      "reason": "Official catalogue lists this B.Sc. only as an embedded credential within the D.M.D. route, not as a separately applicable first-entry bachelor program."
+    },
+    {
+      "officialName": "Dentistry - D.M.D.",
+      "url": "https://programs.usask.ca/dentistry/dmd/index.php",
+      "reason": "Official exact page publishes a professional doctorate or law/medical credential, not a bachelor program."
+    },
+    {
+      "officialName": "Drama",
+      "url": "https://programs.usask.ca/arts-and-science/drama/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Economics",
+      "url": "https://programs.usask.ca/arts-and-science/economics/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 8 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Early Childhood Education",
+      "url": "https://programs.usask.ca/education/certificate-in-early-childhood-education/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Education - Sequential Music",
+      "url": "https://programs.usask.ca/education/bed-sequential-music/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Education - Special Education",
+      "url": "https://programs.usask.ca/education/post-degree-certificate-in-education-special-education/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Educational Studies Diploma",
+      "url": "https://programs.usask.ca/education/diploma-in-education-studies/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Engineering Entrepreneurship Certificate - Leading Innovative Teams",
+      "url": "https://programs.usask.ca/engineering/eng-entrepreneurship-leading-innovative-teams/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Engineering Entrepreneurship Certificate - New Product Market",
+      "url": "https://programs.usask.ca/engineering/cert-eng-entrepreneurship-new-product-market/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Engineering Innovation and Entrepreneurship Certificate",
+      "url": "https://programs.usask.ca/engineering/eng-innovation-cert/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Engineering Professional Internship Program",
+      "url": "https://programs.usask.ca/engineering/engineering-professional-internship-program/index.php",
+      "reason": "Official catalogue identity is an internship or co-operative option attached to another degree, not a separate bachelor program."
+    },
+    {
+      "officialName": "English",
+      "url": "https://programs.usask.ca/arts-and-science/english/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "English as an Additional Language Education",
+      "url": "https://programs.usask.ca/education/post-degree-certificate-in-english-as-an-additional-language-education/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "E ntrepreneur ship",
+      "url": "https://programs.usask.ca/edwards/entrepreneurship/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Environment and Society",
+      "url": "https://programs.usask.ca/arts-and-science/environment-and-society/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 7 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Environmental Biology",
+      "url": "https://programs.usask.ca/arts-and-science/environmental-biology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Environmental Geosciences",
+      "url": "https://programs.usask.ca/arts-and-science/environmental-geosciences/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Ethics, Justice and Law Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/ethics-justice-and-law/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Field Crop Production",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/field-crop-production/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Food and Bioproduct Sciences",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/food-and-bioproduct-sciences/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Food Science",
+      "url": "https://programs.usask.ca/arts-and-science/food-science/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Forest Resources Certificate",
+      "url": "https://admissions.usask.ca/forest-resources.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Formal Reasoning Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/formal-reasoning/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Foundational Pathways in Arts and Science Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/foundational-pathways/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Foundations of Studio Art Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/foundations-studio-art/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Foundations of Drama Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/foundations-of-drama/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "French",
+      "url": "https://programs.usask.ca/arts-and-science/french/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "French-English Translation Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/french-english-translation/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Gender, Sexualities and Social Justice",
+      "url": "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Geological Engineering",
+      "url": "https://programs.usask.ca/engineering/geological-engineering/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Geology",
+      "url": "https://programs.usask.ca/arts-and-science/geology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 4 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Geology Fundamentals Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/geology-fundamentals/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Geomatics Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/geomatics/certificate-geomatics.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Geophysics",
+      "url": "https://programs.usask.ca/arts-and-science/geophysics/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "German or Recognition",
+      "url": "https://programs.usask.ca/arts-and-science/german/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Global Health",
+      "url": "https://programs.usask.ca/medicine/global-health/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Global Studies Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/global-studies/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Hard Rock Geoscience Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/hard-rock-geoscience/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Health Studies",
+      "url": "https://programs.usask.ca/arts-and-science/health-studies/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 8 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "History",
+      "url": "https://programs.usask.ca/arts-and-science/history/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Horticulture Science",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/horticulture-science/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Human Nutrition Certificate",
+      "url": "https://programs.usask.ca/pharmacy-nutrition/human-nutrition-cert/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Human Nutrition for Internationally Trained Dietitians Certificate",
+      "url": "https://programs.usask.ca/pharmacy-nutrition/internationally-trained-dieticians/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Hydrology",
+      "url": "https://programs.usask.ca/arts-and-science/hydrology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 3 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Indigenous Business Administration Certificate",
+      "url": "https://programs.usask.ca/edwards/indigenous-business-administration/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Indigenous Governance and Politics Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/indigenous-governance-and-politics/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Indigenous Languages",
+      "url": "https://programs.usask.ca/education/certificate-in-indigenous-languages/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Indigenous Studies",
+      "url": "https://programs.usask.ca/arts-and-science/indigenous-studies/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Interdisciplinary Biomedical Sciences",
+      "url": "https://programs.usask.ca/arts-and-science/interdisciplinary-biomedical-sci/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Intermediate French Language and Culture Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/intermediate-french-language-and-culture/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Intermediate Studio Art Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/intermediate-studio-art/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "International Business Minor",
+      "url": "https://programs.usask.ca/edwards/international-business1/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "International Dental Degree Program",
+      "url": "https://programs.usask.ca/dentistry/iddp/index.php",
+      "reason": "Official exact page publishes a professional doctorate or law/medical credential, not a bachelor program."
+    },
+    {
+      "officialName": "Internationally Educated Teachers Certificate",
+      "url": "https://programs.usask.ca/education/internationally-educated-teachers-certificate-ietc/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "International Studies",
+      "url": "https://programs.usask.ca/arts-and-science/international-studies/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Introductory Agriculture Certificate",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/introductory-agriculture/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Japanese Language and Culture Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/japanese-language-and-culture/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Jazz Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/jazz/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Jewish and Christian Origins Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/jewish-christian-origins/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Kinesiology - Exercise and Sport Studies",
+      "url": "https://programs.usask.ca/kinesiology/exercise-and-sport-studies/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Kanawayihetaytan Askiy",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/kanawayihetaytan-askiy/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 3 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Labour Studies Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/labour-studies/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Law",
+      "url": "https://programs.usask.ca/law/juris-doctor/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Leadership in Post-Secondary Education",
+      "url": "https://programs.usask.ca/education/certificate-in-leadership-in-post-secondary-education/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Linguistics",
+      "url": "https://programs.usask.ca/arts-and-science/linguistics/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 4 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Mathematical Modelling Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/mathematical-modelling/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://programs.usask.ca/arts-and-science/mathematics/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 8 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "url": "https://programs.usask.ca/engineering/mechanical-engineering/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Medical Language Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/medical-language/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Medicine",
+      "url": "https://programs.usask.ca/medicine/md/index.php",
+      "reason": "Official exact page publishes a professional doctorate or law/medical credential, not a bachelor program."
+    },
+    {
+      "officialName": "Modern Languages",
+      "url": "https://programs.usask.ca/arts-and-science/modern-languages/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Music",
+      "url": "https://programs.usask.ca/arts-and-science/music/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 5 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Music and Wellbeing Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/music-and-wellbeing/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Nursing, post-degree",
+      "url": "https://programs.usask.ca/nursing/pdbsn/index.php",
+      "reason": "Official catalogue states that the Post-Degree B.S.N. route is an option within the existing B.S.N., not a separate program identity."
+    },
+    {
+      "officialName": "One Health",
+      "url": "https://programs.usask.ca/veterinary-medicine/certificate-one-health/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Palaeobiology",
+      "url": "https://programs.usask.ca/arts-and-science/palaeobiology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Peace Studies Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/peace-studies/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Pharmacy",
+      "url": "https://programs.usask.ca/pharmacy-nutrition/pharmacy/index.php",
+      "reason": "Official exact page publishes a professional doctorate or law/medical credential, not a bachelor program."
+    },
+    {
+      "officialName": "Philosophy",
+      "url": "https://programs.usask.ca/arts-and-science/philosophy/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 11 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://programs.usask.ca/arts-and-science/physics/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 7 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Political Studies",
+      "url": "https://programs.usask.ca/arts-and-science/political-studies/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Politics and Law Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/politics-law/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Postgraduate Medical Training Programs",
+      "url": "https://programs.usask.ca/medicine/postgraduate-medical-training-programs/index.php",
+      "reason": "Official exact page publishes a non-bachelor credential or pathway."
+    },
+    {
+      "officialName": "Practical and Applied Arts",
+      "url": "https://programs.usask.ca/education/certificate-in-practical-and-applied-arts/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Precision Agriculture Certificate",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/precision-agriculture/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Professional Communication - Leadership and Negotiation Certificate",
+      "url": "https://programs.usask.ca/engineering/professional-communication-leadership-negotiation/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Professional Communication - Persuasive Communication Certificate",
+      "url": "https://programs.usask.ca/engineering/professional-communication-persuasive-communication/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Professional Communication - Technical and Professional Writing Certificate",
+      "url": "https://programs.usask.ca/engineering/professional-communication-technical-professional-writing/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Psychology",
+      "url": "https://programs.usask.ca/arts-and-science/psychology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 10 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Queer Theory, Gender Diversity, and Sexualities Studies Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/queer-theory-gender-diversity-sexualities-studies/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Quantitative Geosciences Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/quantitative-geosciences/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Rangeland Resources",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/rangeland-resources/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Regional and Urban Planning",
+      "url": "https://programs.usask.ca/arts-and-science/regional-and-urban-planning/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Religion and Culture",
+      "url": "https://programs.usask.ca/arts-and-science/religion-culture/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Religious Literacy Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/religious-literacy/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Secondary Technical Vocational Education",
+      "url": "https://programs.usask.ca/education/certificate-in-secondary-technical-vocational-education/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Sedimentary Geology Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/sedimentary-geology/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Sociology",
+      "url": "https://programs.usask.ca/arts-and-science/sociology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 9 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Soil Science",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/soil-science/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Spanish",
+      "url": "https://programs.usask.ca/arts-and-science/spanish/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 2 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Spanish Language and Culture",
+      "url": "https://programs.usask.ca/arts-and-science/spanish-language-and-culture/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Speech Development and Diversity - Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/speech-development-and-diversity/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Statistical Methods Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/statistical-methods/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Statistics",
+      "url": "https://programs.usask.ca/arts-and-science/statistics/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 6 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Studio Art",
+      "url": "https://programs.usask.ca/arts-and-science/studio-art/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 7 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Study of Indigenous Storytelling Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/study-indigenous-storytelling/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Sustainability",
+      "url": "https://programs.usask.ca/sens/sustainability/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Teaching English as a Second Language Certificate",
+      "url": "https://programs.usask.ca/education/post-degree-certificate-in-english-as-an-additional-language-education/index.php",
+      "reason": "Duplicate official Undergraduate directory alias points to an entry already accounted for."
+    },
+    {
+      "officialName": "Toxicology",
+      "url": "https://programs.usask.ca/arts-and-science/toxicology/index.php",
+      "reason": "Official Undergraduate row is an aggregate subject page expanded into 3 exact child program nodes; the container is not itself a separate bachelor identity."
+    },
+    {
+      "officialName": "Ukrainian",
+      "url": "https://programs.usask.ca/arts-and-science/ukrainian/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Ukrainian Studies Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/ukrainian-studies/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Urban Design Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/urban-design-cert/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Veterinary Medicine",
+      "url": "https://programs.usask.ca/veterinary-medicine/dvm/index.php",
+      "reason": "Official exact page publishes a professional doctorate or law/medical credential, not a bachelor program."
+    },
+    {
+      "officialName": "Water Science Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/water-science-cert/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "w&#238;c&#234;htowin Theatre Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/wicehtowin-theatre/index.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Diploma in Agribusiness, Dip.(Agbus.)",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/agribusiness/diploma-agbus.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Minor in Agribusiness",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/agribusiness/minor-agribusiness.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Diploma in Agronomy, Dip.(Agrn.)",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/agronomy/diploma-agronomy.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Minor in Animal Science",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/animal-science/minor-animal-science.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Professional Internship Option",
+      "url": "https://programs.usask.ca/arts-and-science/applied-computing/professional-internship-option-applied-computing.php",
+      "reason": "Official catalogue identity is an internship or co-operative option attached to another degree, not a separate bachelor program."
+    },
+    {
+      "officialName": "Minor in Applied Mathematics",
+      "url": "https://programs.usask.ca/arts-and-science/applied-mathematics/minor-applied-mathematics.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Minor in Applied Plant Ecology",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/applied-plant-ecology/minor-applied-plant-ecology.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Minor - Anthropology",
+      "url": "https://programs.usask.ca/arts-and-science/anthropology/minor-anth.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Minor in Studio Art Requirements for Art History Majors",
+      "url": "https://programs.usask.ca/arts-and-science/art-history/minor-studio-art-art-history-majors.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Biology - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/biology/minor-biology.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Statistics - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/business-economics/minor-statistics.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Bioprocessing Option",
+      "url": "https://programs.usask.ca/engineering/chemical-engineering/bioprocessing-option.php",
+      "reason": "Official Chemical Engineering page places this route under Program Options after the complete primary Programs list; it is an option within the bachelor degree, not a separate application identity."
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Mineral Processing Option",
+      "url": "https://programs.usask.ca/engineering/chemical-engineering/mineral-processing-option.php",
+      "reason": "Official Chemical Engineering page places this route under Program Options after the complete primary Programs list; it is an option within the bachelor degree, not a separate application identity."
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Petroleum Option",
+      "url": "https://programs.usask.ca/engineering/chemical-engineering/petroleum-option.php",
+      "reason": "Official Chemical Engineering page places this route under Program Options after the complete primary Programs list; it is an option within the bachelor degree, not a separate application identity."
+    },
+    {
+      "officialName": "Double Honours - Chemistry - Major 2",
+      "url": "https://programs.usask.ca/arts-and-science/chemistry/double-honours-chemistry-2.php",
+      "reason": "Official exact catalogue page publishes no separate bachelor credential."
+    },
+    {
+      "officialName": "Chemistry - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/chemistry/minor-chemistry.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Classical, Medieval & Renaissance Studies - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/classical-medieval-and-renaissance-studies/minor-cmrs.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Double Honours - Computer Science - Major 2",
+      "url": "https://programs.usask.ca/arts-and-science/computer-science/bsc-double-honours-computer-science-major-2.php",
+      "reason": "Official exact page publishes a non-bachelor credential or pathway."
+    },
+    {
+      "officialName": "Computer Science - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/computer-science/minor-computer-science.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Professional Internship Option",
+      "url": "https://programs.usask.ca/arts-and-science/computer-science/professional-internship-option-cmpt.php",
+      "reason": "Official catalogue identity is an internship or co-operative option attached to another degree, not a separate bachelor program."
+    },
+    {
+      "officialName": "Economics - Post-Degree Specialization Certificate",
+      "url": "https://programs.usask.ca/arts-and-science/economics/post-degree-specialization-certificate-economics.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Economics - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/economics/minor-economics.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Statistics - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/economics/minor-statistics.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Double Honours - English - Major 2",
+      "url": "https://programs.usask.ca/arts-and-science/english/ba-double-honours-english-2.php",
+      "reason": "Official exact catalogue page publishes no separate bachelor credential."
+    },
+    {
+      "officialName": "English - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/english/minor-english.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Environment and Society - Co-operative Education Option",
+      "url": "https://programs.usask.ca/arts-and-science/environment-and-society/environment-and-society-co-operative-education-option.php",
+      "reason": "Official catalogue identity is an internship or co-operative option attached to another degree, not a separate bachelor program."
+    },
+    {
+      "officialName": "Minor in Food and Bioproduct Sciences",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/food-and-bioproduct-sciences/minor-food-and-bioproduct-sciences.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "French - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/french/minor-french.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Gender, Sexualities, and Social Justice - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/gender-sexualities-and-social-justice/minor-gender-sexualities-and-social-justice.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Mining Engineering Option",
+      "url": "https://programs.usask.ca/engineering/geological-engineering/be-mining-engineering-option.php",
+      "reason": "Official Geological Engineering page places this route under Program Options after the complete primary Programs list; it is an option within the bachelor degree, not a separate application identity."
+    },
+    {
+      "officialName": "Geology - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/geology/minor-geology.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "German - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/german/minor-german.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "German - Recognition",
+      "url": "https://programs.usask.ca/arts-and-science/german/recognition-german.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "History - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/history/minor-history.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Minor in Horticulture",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/horticulture-science/minor-horticulture-science.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Co-operative Education Option in Hydrology",
+      "url": "https://programs.usask.ca/arts-and-science/hydrology/co-op-ed-option-hydrology.php",
+      "reason": "Official catalogue identity is an internship or co-operative option attached to another degree, not a separate bachelor program."
+    },
+    {
+      "officialName": "Indigenous Studies - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/indigenous-studies/minor-indigenous-studies.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Kanawayihetaytan Askiy Certificate (Cert.), \"Let us Take Care of the Land\"",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/kanawayihetaytan-askiy/cert-ka.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Kanawayihetaytan Askiy Diploma in Indigenous Lands Governance, Dip.(K.A.I.L.G.)",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/kanawayihetaytan-askiy/dipl-ka-indigenous-lands-governance.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Kanawayihetaytan Askiy Diploma in Indigenous Resource Management, Dip.(K.A.I.R.M.)",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/kanawayihetaytan-askiy/dipl-ka-indigenous-resource-management.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Juris Doctor (J.D.)",
+      "url": "https://programs.usask.ca/law/juris-doctor/jd.php",
+      "reason": "Official exact page publishes a professional doctorate or law/medical credential, not a bachelor program."
+    },
+    {
+      "officialName": "French Common Law Option (CCLF)",
+      "url": "https://programs.usask.ca/law/juris-doctor/common-law.php",
+      "reason": "Official exact page publishes a non-bachelor credential or pathway."
+    },
+    {
+      "officialName": "Double Honours - Mathematics - Major 2",
+      "url": "https://programs.usask.ca/arts-and-science/mathematics/dbl-honours-math-major2.php",
+      "reason": "Official exact catalogue page publishes no separate bachelor credential."
+    },
+    {
+      "officialName": "Mathematics - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/mathematics/mathematics-minor.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering (B.E.) - Mining Option",
+      "url": "https://programs.usask.ca/engineering/mechanical-engineering/be-mining-option.php",
+      "reason": "Official Mechanical Engineering page places this route under Program Options after the complete primary Programs list; it is an option within the bachelor degree, not a separate application identity."
+    },
+    {
+      "officialName": "Philosophy - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/philosophy/philosophy-minor.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Physics - Double Honours - Major 2",
+      "url": "https://programs.usask.ca/arts-and-science/physics/bsc-double-honours-physics-2.php",
+      "reason": "Official exact catalogue page publishes no separate bachelor credential."
+    },
+    {
+      "officialName": "Physics - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/physics/minor-physics.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Political Studies - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/political-studies/political-studies-minor.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Double Honours - Psychology - Major 2 (Social Sciences option)",
+      "url": "https://programs.usask.ca/arts-and-science/psychology/ba-double-honours-psychology-2.php",
+      "reason": "Official exact catalogue page publishes no separate bachelor credential."
+    },
+    {
+      "officialName": "Double Honours - Psychology - Major 2 (Science option)",
+      "url": "https://programs.usask.ca/arts-and-science/psychology/bsc-double-honours-psychology-2.php",
+      "reason": "Official exact catalogue page publishes no separate bachelor credential."
+    },
+    {
+      "officialName": "Psychology - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/psychology/minor-psychology.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Double Honours - Religion and Culture - Major 2",
+      "url": "https://programs.usask.ca/arts-and-science/religion-culture/ba-double-honours-religion-culture-major2.php",
+      "reason": "Official exact catalogue page publishes no separate bachelor credential."
+    },
+    {
+      "officialName": "Religion and Culture - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/religion-culture/ba-minor-religion-culture.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Double Honours - Sociology - Major 2",
+      "url": "https://programs.usask.ca/arts-and-science/sociology/ba-double-honours-sociology-major-2.php",
+      "reason": "Official exact catalogue page publishes no separate bachelor credential."
+    },
+    {
+      "officialName": "Sociology - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/sociology/minor-sociology.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Minor in Soil Science",
+      "url": "https://programs.usask.ca/agriculture-and-bioresources/soil-science/minor-soil-science.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Spanish - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/spanish/minor-spanish.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Spanish - Recognition",
+      "url": "https://programs.usask.ca/arts-and-science/spanish/recognition-spanish.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Double Honours - Statistics - Major 2",
+      "url": "https://programs.usask.ca/arts-and-science/statistics/bsc-double-honours-statistics-2.php",
+      "reason": "Official exact catalogue page publishes no separate bachelor credential."
+    },
+    {
+      "officialName": "Statistics - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/statistics/minor-statistics.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Studio Art - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/studio-art/minor-studio-art.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    },
+    {
+      "officialName": "Toxicology - Minor",
+      "url": "https://programs.usask.ca/arts-and-science/toxicology/minor-toxicology.php",
+      "reason": "The exact official page identifies this route as a minor, certificate, diploma or recognition rather than a separately applicable bachelor degree."
+    }
+  ],
+  "unresolved": []
+}

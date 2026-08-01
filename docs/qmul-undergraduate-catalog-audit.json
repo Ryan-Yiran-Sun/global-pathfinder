@@ -1,0 +1,757 @@
+{
+  "schoolId": "catalog-united-kingdom-13",
+  "schoolName": "Queen Mary University of London",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/",
+  "expectedDomains": [
+    "qmul.ac.uk"
+  ],
+  "catalogAcademicYear": "2027 entry",
+  "platform": "QMUL official Undergraduate Course Finder",
+  "discoveredCount": 121,
+  "verifiedCount": 118,
+  "excludedCount": 3,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Certhe is a certificate/graduate-diploma award, not an undergraduate bachelor, integrated-master, medicine or dentistry degree.": 1,
+    "GradDip is a certificate/graduate-diploma award, not an undergraduate bachelor, integrated-master, medicine or dentistry degree.": 2
+  },
+  "methodology": "Traversed all thirteen result pages in the official 2027 course finder and asserted the published 121-result denominator. Retained bachelor, integrated-master, medicine, dentistry and intercalated degree awards; explicitly excluded only CertHE and Graduate Diploma results by their published award type.",
+  "note": "121 official 2027 results = 118 verified degree identities + 3 explicit non-degree exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/accountancy/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/accounting-and-finance/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/actuarial-science/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/aerospace-engineering/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-artificial-intelligence/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-finance-certhe-certhe/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-finance/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/biochemistry/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/biology/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/biomedical-engineering/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/biomedical-sciences/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/business-management/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/business-with-law/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/chemical-engineering/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/chemistry/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/comparative-literature-and-film/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/comparative-literature/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science-and-artificial-intelligence/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-systems-engineering/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/dental-therapy-and-hygiene/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/dentistry/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/design-engineering/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/digital-and-technology-solutions-business-analyst/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/digital-and-technology-solutions-data-analyst/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/digital-and-technology-solutions-it-consultant/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/digital-and-technology-solutions-software-engineering/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/digital-media/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/earth-and-climate-science/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-and-finance/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-and-international-finance/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-and-international-relations/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-and-politics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-finance-and-management/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-statistics-and-mathematics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/electrical-and-electronic-engineering/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-and-european-law/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-and-film/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-and-french-law/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-and-history/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-and-theatre/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-language-and-linguistics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-literature-and-linguistics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-with-creative-writing/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/environmental-science-with-business-management/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/environmental-science/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/film-and-theatre/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/film/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/finance/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/financial-mathematics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/french-and-comparative-literature/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/french-and-linguistics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/french-and-politics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/french-with-business-management/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/geography-ba/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/geography-bsc/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/geography-with-business-management/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/german-and-comparative-literature/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/german-and-linguistics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/german-and-politics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/german-with-business-management/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/global-development/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/global-law/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/graduate-diploma-in-finance-and-economics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/graduate-diploma-in-humanities-and-social-sciences/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/hispanic-studies-and-comparative-literature/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/hispanic-studies-and-linguistics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/hispanic-studies-and-politics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/hispanic-studies-with-business-management/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/history-and-international-relations/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/history-and-politics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/history/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/human-geography/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-experimental-pathology/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-global-medical-humanities/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-global-public-health/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-neuroscience/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-pharmacology-and-innovative-therapeutics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-prehospital-medicine/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-sports-and-exercise-medicine/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/international-business-analytics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/international-relations-with-business-management/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/international-relations/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/law-and-politics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/law-senior-status/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/law-with-business/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/law/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/liberal-arts/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/linguistics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/marketing-and-management/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/materials-science-and-engineering/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/mathematics-and-statistics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/mathematics-with-computing/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/mathematics-with-finance-and-accounting/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/mathematics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/mechanical-engineering/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medical-genetics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine---graduate-entry-programme-4-year-only-open-to-those-who-qualify-for-home-fees/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-malta-5-year-programme/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/modern-and-contemporary-history/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/modern-languages-french-german-russian-spanish/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/neuroscience/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/pharmaceutical-chemistry/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/pharmacology/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/physics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/politics-and-international-relations/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/politics-and-sociology/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/politics-with-business-management/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/politics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/psychology/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/robotics-engineering/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/russian-and-comparative-literature/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/russian-and-linguistics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/russian-and-politics/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/russian-with-business-management/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/theatre-and-performance/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/theatre-with-creative-writing/",
+    "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/zoology/"
+  ],
+  "records": [
+    {
+      "officialName": "Accountancy — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/accountancy"
+    },
+    {
+      "officialName": "Accounting and Finance — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/accounting-and-finance"
+    },
+    {
+      "officialName": "Actuarial Science — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/actuarial-science"
+    },
+    {
+      "officialName": "Aerospace Engineering — BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/aerospace-engineering"
+    },
+    {
+      "officialName": "Applied Artificial Intelligence — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-artificial-intelligence"
+    },
+    {
+      "officialName": "Applied Finance — BSc (Econ) (Hons)",
+      "degreeType": "BSc (Econ) (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-finance"
+    },
+    {
+      "officialName": "Biochemistry — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/biochemistry"
+    },
+    {
+      "officialName": "Biology — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/biology"
+    },
+    {
+      "officialName": "Biomedical Engineering — BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/biomedical-engineering"
+    },
+    {
+      "officialName": "Biomedical Sciences — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/biomedical-sciences"
+    },
+    {
+      "officialName": "Business Management — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/business-management"
+    },
+    {
+      "officialName": "Business with Law — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/business-with-law"
+    },
+    {
+      "officialName": "Chemical Engineering — BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/chemical-engineering"
+    },
+    {
+      "officialName": "Chemistry — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/chemistry"
+    },
+    {
+      "officialName": "Comparative Literature and Film — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/comparative-literature-and-film"
+    },
+    {
+      "officialName": "Comparative Literature — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/comparative-literature"
+    },
+    {
+      "officialName": "Computer Science and Artificial Intelligence — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science-and-artificial-intelligence"
+    },
+    {
+      "officialName": "Computer Science — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science"
+    },
+    {
+      "officialName": "Computer Systems Engineering — BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-systems-engineering"
+    },
+    {
+      "officialName": "Dental Therapy and Hygiene — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/dental-therapy-and-hygiene"
+    },
+    {
+      "officialName": "Dentistry — BDS",
+      "degreeType": "BDS",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/dentistry"
+    },
+    {
+      "officialName": "Design Engineering — BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/design-engineering"
+    },
+    {
+      "officialName": "Digital and Technology Solutions (Business Analyst) — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/digital-and-technology-solutions-business-analyst"
+    },
+    {
+      "officialName": "Digital and Technology Solutions (Data Analyst) — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/digital-and-technology-solutions-data-analyst"
+    },
+    {
+      "officialName": "Digital and Technology Solutions (IT Consultant) — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/digital-and-technology-solutions-it-consultant"
+    },
+    {
+      "officialName": "Digital and Technology Solutions (Software Engineering) — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/digital-and-technology-solutions-software-engineering"
+    },
+    {
+      "officialName": "Digital Media — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/digital-media"
+    },
+    {
+      "officialName": "Earth and Climate Science — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/earth-and-climate-science"
+    },
+    {
+      "officialName": "Economics and Finance — BSc (Econ) (Hons)",
+      "degreeType": "BSc (Econ) (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-and-finance"
+    },
+    {
+      "officialName": "Economics and International Finance — BSc (Econ) (Hons)",
+      "degreeType": "BSc (Econ) (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-and-international-finance"
+    },
+    {
+      "officialName": "Economics and International Relations — BSc (Econ) (Hons)",
+      "degreeType": "BSc (Econ) (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-and-international-relations"
+    },
+    {
+      "officialName": "Economics and Politics — BSc (Econ) (Hons)",
+      "degreeType": "BSc (Econ) (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-and-politics"
+    },
+    {
+      "officialName": "Economics, Finance and Management — BSc (Econ) (Hons)",
+      "degreeType": "BSc (Econ) (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-finance-and-management"
+    },
+    {
+      "officialName": "Economics, Statistics and Mathematics — BSc (Econ) (Hons)",
+      "degreeType": "BSc (Econ) (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics-statistics-and-mathematics"
+    },
+    {
+      "officialName": "Economics — BSc (Econ) (Hons)",
+      "degreeType": "BSc (Econ) (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering — BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/electrical-and-electronic-engineering"
+    },
+    {
+      "officialName": "English and European Law — LLB (Hons)",
+      "degreeType": "LLB (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-and-european-law"
+    },
+    {
+      "officialName": "English and Film — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-and-film"
+    },
+    {
+      "officialName": "English and French Law — LLB (Hons)",
+      "degreeType": "LLB (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-and-french-law"
+    },
+    {
+      "officialName": "English and History — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-and-history"
+    },
+    {
+      "officialName": "English and Theatre — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-and-theatre"
+    },
+    {
+      "officialName": "English Language and Linguistics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-language-and-linguistics"
+    },
+    {
+      "officialName": "English Literature and Linguistics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-literature-and-linguistics"
+    },
+    {
+      "officialName": "English with Creative Writing — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english-with-creative-writing"
+    },
+    {
+      "officialName": "English — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english"
+    },
+    {
+      "officialName": "Environmental Science with Business Management — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/environmental-science-with-business-management"
+    },
+    {
+      "officialName": "Environmental Science — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/environmental-science"
+    },
+    {
+      "officialName": "Film and Theatre — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/film-and-theatre"
+    },
+    {
+      "officialName": "Film — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/film"
+    },
+    {
+      "officialName": "Finance — BSc (Econ) (Hons)",
+      "degreeType": "BSc (Econ) (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/finance"
+    },
+    {
+      "officialName": "Financial Mathematics — MSci (Hons)",
+      "degreeType": "MSci (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/financial-mathematics"
+    },
+    {
+      "officialName": "French and Comparative Literature — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/french-and-comparative-literature"
+    },
+    {
+      "officialName": "French and Linguistics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/french-and-linguistics"
+    },
+    {
+      "officialName": "French and Politics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/french-and-politics"
+    },
+    {
+      "officialName": "French with Business Management — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/french-with-business-management"
+    },
+    {
+      "officialName": "Geography BA — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/geography-ba"
+    },
+    {
+      "officialName": "Geography BSc — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/geography-bsc"
+    },
+    {
+      "officialName": "Geography with Business Management — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/geography-with-business-management"
+    },
+    {
+      "officialName": "German and Comparative Literature — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/german-and-comparative-literature"
+    },
+    {
+      "officialName": "German and Linguistics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/german-and-linguistics"
+    },
+    {
+      "officialName": "German and Politics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/german-and-politics"
+    },
+    {
+      "officialName": "German with Business Management — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/german-with-business-management"
+    },
+    {
+      "officialName": "Global Development — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/global-development"
+    },
+    {
+      "officialName": "Global Law — LLB (Hons)",
+      "degreeType": "LLB (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/global-law"
+    },
+    {
+      "officialName": "Hispanic Studies and Comparative Literature — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/hispanic-studies-and-comparative-literature"
+    },
+    {
+      "officialName": "Hispanic Studies and Linguistics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/hispanic-studies-and-linguistics"
+    },
+    {
+      "officialName": "Hispanic Studies and Politics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/hispanic-studies-and-politics"
+    },
+    {
+      "officialName": "Hispanic Studies with Business Management — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/hispanic-studies-with-business-management"
+    },
+    {
+      "officialName": "History and International Relations — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/history-and-international-relations"
+    },
+    {
+      "officialName": "History and Politics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/history-and-politics"
+    },
+    {
+      "officialName": "History — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/history"
+    },
+    {
+      "officialName": "Human Geography — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/human-geography"
+    },
+    {
+      "officialName": "Intercalated Experimental Pathology — BSc (Intercal)",
+      "degreeType": "BSc (Intercal)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-experimental-pathology"
+    },
+    {
+      "officialName": "Intercalated Global Medical Humanities — BSc (Intercal)",
+      "degreeType": "BSc (Intercal)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-global-medical-humanities"
+    },
+    {
+      "officialName": "Intercalated Global Public Health — BSc (Intercal)",
+      "degreeType": "BSc (Intercal)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-global-public-health"
+    },
+    {
+      "officialName": "Intercalated Neuroscience — BSc (Intercal)",
+      "degreeType": "BSc (Intercal)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-neuroscience"
+    },
+    {
+      "officialName": "Intercalated Pharmacology and Innovative Therapeutics — BSc (Intercal)",
+      "degreeType": "BSc (Intercal)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-pharmacology-and-innovative-therapeutics"
+    },
+    {
+      "officialName": "Intercalated Prehospital Medicine — BSc (Intercal)",
+      "degreeType": "BSc (Intercal)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-prehospital-medicine"
+    },
+    {
+      "officialName": "Intercalated Sports and Exercise Medicine — BSc (Intercal)",
+      "degreeType": "BSc (Intercal)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/intercalated-sports-and-exercise-medicine"
+    },
+    {
+      "officialName": "International Business Analytics — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/international-business-analytics"
+    },
+    {
+      "officialName": "International Relations with Business Management — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/international-relations-with-business-management"
+    },
+    {
+      "officialName": "International Relations — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/international-relations"
+    },
+    {
+      "officialName": "Law and Politics — LLB (Hons)",
+      "degreeType": "LLB (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/law-and-politics"
+    },
+    {
+      "officialName": "Law Senior Status — LLB (Hons)",
+      "degreeType": "LLB (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/law-senior-status"
+    },
+    {
+      "officialName": "Law with Business — LLB (Hons)",
+      "degreeType": "LLB (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/law-with-business"
+    },
+    {
+      "officialName": "Law — LLB (Hons)",
+      "degreeType": "LLB (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/law"
+    },
+    {
+      "officialName": "Liberal Arts — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/liberal-arts"
+    },
+    {
+      "officialName": "Linguistics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/linguistics"
+    },
+    {
+      "officialName": "Marketing and Management — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/marketing-and-management"
+    },
+    {
+      "officialName": "Materials Science and Engineering — BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/materials-science-and-engineering"
+    },
+    {
+      "officialName": "Mathematics and Statistics — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/mathematics-and-statistics"
+    },
+    {
+      "officialName": "Mathematics with Computing — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/mathematics-with-computing"
+    },
+    {
+      "officialName": "Mathematics with Finance and Accounting — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/mathematics-with-finance-and-accounting"
+    },
+    {
+      "officialName": "Mathematics — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/mathematics"
+    },
+    {
+      "officialName": "Mechanical Engineering — BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/mechanical-engineering"
+    },
+    {
+      "officialName": "Medical Genetics — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medical-genetics"
+    },
+    {
+      "officialName": "Medicine - Graduate Entry Programme (4 year) [(only open to those who qualify for home fees] — MBBS",
+      "degreeType": "MBBS",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine---graduate-entry-programme-4-year-only-open-to-those-who-qualify-for-home-fees"
+    },
+    {
+      "officialName": "Medicine (5 Year Programme) — MBBS",
+      "degreeType": "MBBS",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme"
+    },
+    {
+      "officialName": "Medicine (Malta, 5 Year Programme) — MBBS",
+      "degreeType": "MBBS",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-malta-5-year-programme"
+    },
+    {
+      "officialName": "Modern and Contemporary History — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/modern-and-contemporary-history"
+    },
+    {
+      "officialName": "Modern Languages (French, German, Russian, Spanish) — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/modern-languages-french-german-russian-spanish"
+    },
+    {
+      "officialName": "Neuroscience — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/neuroscience"
+    },
+    {
+      "officialName": "Pharmaceutical Chemistry — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/pharmaceutical-chemistry"
+    },
+    {
+      "officialName": "Pharmacology — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/pharmacology"
+    },
+    {
+      "officialName": "Physics — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/physics"
+    },
+    {
+      "officialName": "Politics and International Relations — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/politics-and-international-relations"
+    },
+    {
+      "officialName": "Politics and Sociology — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/politics-and-sociology"
+    },
+    {
+      "officialName": "Politics with Business Management — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/politics-with-business-management"
+    },
+    {
+      "officialName": "Politics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/politics"
+    },
+    {
+      "officialName": "Psychology — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/psychology"
+    },
+    {
+      "officialName": "Robotics Engineering — BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/robotics-engineering"
+    },
+    {
+      "officialName": "Russian and Comparative Literature — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/russian-and-comparative-literature"
+    },
+    {
+      "officialName": "Russian and Linguistics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/russian-and-linguistics"
+    },
+    {
+      "officialName": "Russian and Politics — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/russian-and-politics"
+    },
+    {
+      "officialName": "Russian with Business Management — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/russian-with-business-management"
+    },
+    {
+      "officialName": "Theatre and Performance — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/theatre-and-performance"
+    },
+    {
+      "officialName": "Theatre with Creative Writing — BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/theatre-with-creative-writing"
+    },
+    {
+      "officialName": "Zoology — BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/zoology"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Applied Finance CertHE Certhe — Certhe",
+      "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-finance-certhe-certhe/",
+      "reason": "Certhe is a certificate/graduate-diploma award, not an undergraduate bachelor, integrated-master, medicine or dentistry degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Finance and Economics — GradDip",
+      "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/graduate-diploma-in-finance-and-economics/",
+      "reason": "GradDip is a certificate/graduate-diploma award, not an undergraduate bachelor, integrated-master, medicine or dentistry degree."
+    },
+    {
+      "officialName": "Graduate Diploma in Humanities and Social Sciences — GradDip",
+      "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/graduate-diploma-in-humanities-and-social-sciences/",
+      "reason": "GradDip is a certificate/graduate-diploma award, not an undergraduate bachelor, integrated-master, medicine or dentistry degree."
+    }
+  ],
+  "unresolved": []
+}

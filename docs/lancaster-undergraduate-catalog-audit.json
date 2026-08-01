@@ -1,0 +1,2865 @@
+{
+  "schoolId": "catalog-united-kingdom-15",
+  "schoolName": "Lancaster University",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/",
+  "expectedDomains": [
+    "lancaster.ac.uk"
+  ],
+  "catalogAcademicYear": "2027/28 entry",
+  "platform": "Squiz/Vue complete embedded undergraduate course directory",
+  "discoveredCount": 473,
+  "verifiedCount": 473,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Parsed the complete official courses-data payload embedded in Lancaster undergraduate courses page, selected the current 2027/28 entry cohort, required title, slug and UCAS code for every row, and asserted unique exact course URLs and UCAS codes.",
+  "note": "473 official 2027/28 Undergraduate rows = 473 verified exact identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/accounting-and-finance-bsc-hons-n400/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/accounting-and-finance-industry-bsc-hons-n401/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/accounting-and-management-bsc-hons-nn24/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/accounting-and-management-industry-bsc-hons-nn25/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/advertising-and-digital-marketing-bsc-hons-n501/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/advertising-and-digital-marketing-industry-bsc-hons-n511/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/advertising-and-digital-marketing-study-abroad-bsc-hons-n512/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/architecture-ba-hons-k100/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/architecture-placement-year-ba-hons-k101/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/architecture-study-abroad-ba-hons-k102/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-bsc-hons-c700/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-msci-hons-c706/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-placement-year-bsc-hons-c707/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-study-abroad-bsc-hons-c710/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-with-a-foundation-year-bsc-hons-c70f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biology-bsc-hons-c100/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biology-msci-hons-1m66/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biology-placement-year-bsc-hons-c104/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biology-study-abroad-bsc-hons-c105/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biology-with-a-foundation-year-bsc-hons-c10f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedical-science-bsc-hons-b990/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedical-science-msci-hons-b992/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedical-science-study-abroad-bsc-hons-b991/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedical-science-with-a-foundation-year-bsc-hons-b99f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedicine-bsc-hons-c701/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedicine-msci-hons-c703/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedicine-placement-year-bsc-hons-c708/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedicine-study-abroad-bsc-hons-c709/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedicine-with-a-foundation-year-bsc-hons-c71f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-analytics-bsc-hons-n2n1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-analytics-industry-bsc-hons-n1n3/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-analytics-study-abroad-bsc-hons-n1n4/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-and-human-resource-management-bsc-hons-n600/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-and-human-resource-management-industry-bsc-hons-n602/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-and-human-resource-management-study-abroad-bsc-hons-n601/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-economics-bsc-hons-4v13/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-economics-industry-bsc-hons-4v11/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-economics-study-abroad-bsc-hons-4v14/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-bsc-hons-n102/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-industry-bsc-hons-n104/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-international-dual-degree-bsc-hons-n105/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-study-abroad-bsc-hons-n103/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-for-entrepreneurship-bsc-hons-n1n2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-for-entrepreneurship-industry-bsc-hons-n2n2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-for-entrepreneurship-study-abroad-bsc-hons-n2n3/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-beng-hons-h800/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-meng-hons-h811/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-study-abroad-beng-hons-h812/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-study-abroad-meng-hons-h813/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-with-a-foundation-year-beng-hons-h80f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-with-placement-year-beng-hons-h814/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-with-placement-year-meng-hons-h815/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-bsc-hons-f100/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-mchem-hons-f101/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-study-abroad-bsc-hons-f1t6/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-study-abroad-mchem-hons-f1t7/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-with-a-foundation-year-bsc-hons-f10f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-with-industrial-placement-mchem-hons-f102/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chinese-studies-and-geography-ba-hons-lt71/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chinese-studies-and-history-ba-hons-t1v1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chinese-studies-and-international-relations-ba-hons-t1l2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/chinese-studies-and-linguistics-ba-hons-t1q1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-bsc-hons-g400/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-study-abroad-bsc-hons-g403/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-with-a-foundation-year-bsc-hons-g40f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-with-industrial-experience-msci-hons-g404/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/creative-writing-and-digital-media-ba-hons-p3w8/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/creative-writing-and-digital-media-placement-year-ba-hons-p3w9/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/creative-writing-and-digital-media-study-abroad-ba-hons-p3w0/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-ba-hons-m930/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-placement-year-ba-hons-m931/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-study-abroad-ba-hons-m932/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-law-ba-hons-mm13/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-law-placement-year-ba-hons-mm16/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-law-study-abroad-ba-hons-mm17/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-psychology-ba-hons-cl86/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-psychology-placement-year-ba-hons-cl87/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-psychology-study-abroad-ba-hons-cl88/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/cyber-security-bsc-hons-i900/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/cyber-security-study-abroad-bsc-hons-i901/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/cyber-security-with-a-foundation-year-bsc-hons-i90f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/cyber-security-with-industrial-experience-msci-hons-i902/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/data-science-bsc-hons-g900/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/data-science-placement-year-bsc-hons-g901/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/data-science-study-abroad-bsc-hons-g902/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/data-science-with-a-foundation-year-bsc-hons-g90f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/data-science-with-industrial-experience-msci-hons-g903/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/design-ba-hons-w281/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/design-placement-year-ba-hons-w282/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/design-study-abroad-ba-hons-w283/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/digital-media-ba-hons-p300/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/digital-media-placement-year-ba-hons-p301/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/digital-media-study-abroad-ba-hons-p302/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/earth-and-environmental-science-bsc-hons-ff68/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/earth-and-environmental-science-msci-hons-4r71/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/earth-and-environmental-science-placement-year-bsc-hons-ff78/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/earth-and-environmental-science-study-abroad-bsc-hons-ff7v/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/ecology-and-conservation-bsc-hons-c180/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/ecology-and-conservation-msci-hons-c184/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/ecology-and-conservation-placement-year-bsc-hons-c181/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/ecology-and-conservation-study-abroad-bsc-hons-c183/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-ba-hons-l110/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-bsc-hons-l100/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-industry-ba-hons-l111/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-industry-bsc-hons-l105/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-study-abroad-ba-hons-l113/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-study-abroad-bsc-hons-l101/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-finance-bsc-hons-nl31/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-finance-industry-bsc-hons-nl32/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-finance-study-abroad-bsc-hons-nl33/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-politics-ba-hons-ll22/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-politics-industry-ba-hons-ll20/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-politics-study-abroad-ba-hons-ll19/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-beng-hons-h607/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-meng-hons-h606/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-study-abroad-beng-hons-h608/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-study-abroad-meng-hons-h609/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-with-a-foundation-year-beng-hons-h60f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-with-placement-year-beng-hons-h610/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-with-placement-year-meng-hons-h611/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-beng-hons-h100/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-meng-hons-h102/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-study-abroad-beng-hons-h103/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-study-abroad-meng-hons-h104/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-with-a-foundation-year-beng-hons-h10f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-with-placement-year-beng-hons-h106/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-with-placement-year-meng-hons-h105/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-ba-hons-q304/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-placement-year-ba-hons-q305/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-study-abroad-ba-hons-q311/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-creative-writing-ba-hons-q3wv/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-creative-writing-placement-year-ba-hons-q4wv/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-creative-writing-study-abroad-ba-hons-q5wv/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-linguistics-ba-hons-qqc3/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-linguistics-placement-year-ba-hons-qqc4/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-linguistics-study-abroad-ba-hons-qqc6/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-literature-ba-hons-q302/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-literature-placement-year-ba-hons-q303/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-literature-study-abroad-ba-hons-q306/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-ba-hons-q300/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-placement-year-ba-hons-q301/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-study-abroad-ba-hons-q307/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-creative-writing-ba-hons-qw38/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-creative-writing-placement-year-ba-hons-qw39/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-creative-writing-study-abroad-ba-hons-qw40/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-history-ba-hons-qv31/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-history-placement-year-ba-hons-qv32/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-history-study-abroad-ba-hons-qv33/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-philosophy-ba-hons-qv35/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-philosophy-placement-year-ba-hons-qv34/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-philosophy-study-abroad-ba-hons-qv38/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-politics-ba-hons-ql32/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-politics-placement-year-ba-hons-ql33/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-politics-study-abroad-ba-hons-ql34/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-with-creative-writing-ba-hons-q3w8/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-with-creative-writing-placement-year-ba-hons-q3w9/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-with-creative-writing-study-abroad-ba-hons-q3w7/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/environmental-science-bsc-hons-f750/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/environmental-science-msci-hons-f850/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/environmental-science-placement-year-bsc-hons-f752/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/environmental-science-study-abroad-bsc-hons-f756/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-creative-writing-ba-hons-pw38/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-creative-writing-placement-year-ba-hons-pw39/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-creative-writing-study-abroad-ba-hons-pw40/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-english-literature-ba-hons-pq33/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-english-literature-placement-year-ba-hons-pq34/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-english-literature-study-abroad-ba-hons-pq35/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-philosophy-ba-hons-pv35/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-philosophy-placement-year-ba-hons-pv36/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-philosophy-study-abroad-ba-hons-pv37/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-theatre-ba-hons-pw34/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-theatre-placement-year-ba-hons-pw35/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-theatre-study-abroad-ba-hons-pw36/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-studies-ba-hons-p303/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-studies-placement-year-ba-hons-p304/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-studies-study-abroad-ba-hons-p305/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-media-and-cultural-studies-ba-hons-pl36/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-media-and-cultural-studies-placement-year-ba-hons-pl37/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/film-media-and-cultural-studies-study-abroad-ba-hons-pl38/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/finance-bsc-hons-n300/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/finance-industry-bsc-hons-n301/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-ba-hons-w100/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-placement-year-ba-hons-w101/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-study-abroad-ba-hons-w102/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-creative-writing-ba-hons-ww18/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-creative-writing-placement-year-ba-hons-ww19/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-creative-writing-study-abroad-ba-hons-ww20/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-design-ba-hons-w1w2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-design-placement-year-ba-hons-w1w3/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-design-study-abroad-ba-hons-w1w4/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-digital-media-ba-hons-w1p3/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-digital-media-placement-year-ba-hons-w1p4/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-digital-media-study-abroad-ba-hons-w1p5/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-film-ba-hons-wp13/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-film-placement-year-ba-hons-wp14/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-film-study-abroad-ba-hons-wp15/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-theatre-ba-hons-ww14/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-theatre-placement-year-ba-hons-ww17/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-theatre-study-abroad-ba-hons-ww13/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-computing-bsc-hons-gr41/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-english-literature-ba-hons-rq13/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-geography-ba-hons-lr71/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-history-ba-hons-rv11/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-international-relations-ba-hons-r1l2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-linguistics-ba-hons-qr11/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-mathematics-bsc-hons-gr11/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-ba-hons-l700/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-bsc-hons-f800/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-msci-hons-4r61/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-placement-year-ba-hons-l704/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-placement-year-bsc-hons-f803/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-study-abroad-ba-hons-l705/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-study-abroad-bsc-hons-f804/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-and-economics-ba-hons-ll71/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-and-economics-placement-year-ba-hons-ll72/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-computing-bsc-hons-gr42/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-english-literature-ba-hons-rq23/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-geography-ba-hons-lr72/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-history-ba-hons-rv21/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-international-relations-ba-hons-r2l2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-linguistics-ba-hons-qr12/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-mathematics-bsc-hons-gr12/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/global-religions-and-philosophy-ba-hons-v651/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/global-religions-and-philosophy-placement-year-ba-hons-v652/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/global-religions-and-philosophy-study-abroad-ba-hons-v653/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-ba-hons-v100/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-placement-year-ba-hons-v101/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-study-abroad-ba-hons-v103/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-international-relations-ba-hons-vl12/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-international-relations-placement-year-ba-hons-vl13/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-international-relations-study-abroad-ba-hons-vl14/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-philosophy-ba-hons-vvc5/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-philosophy-placement-year-ba-hons-vvc6/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-philosophy-study-abroad-ba-hons-vvc7/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-politics-ba-hons-lv21/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-politics-placement-year-ba-hons-lv22/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-politics-study-abroad-ba-hons-lv23/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-philosophy-and-politics-ba-hons-v0l0/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-philosophy-and-politics-placement-year-ba-hons-v0l1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/history-philosophy-and-politics-study-abroad-ba-hons-v0l2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/human-geography-ba-hons-l720/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/human-geography-placement-year-ba-hons-l723/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/human-geography-study-abroad-ba-hons-l724/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/international-management-bsc-hons-n123/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/international-management-industry-bsc-hons-n124/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/international-management-study-abroad-bsc-hons-n125/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-ba-hons-6t99/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-placement-year-ba-hons-6t91/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-study-abroad-ba-hons-6t92/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-with-global-religions-ba-hons-vl21/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-with-global-religions-placement-year-ba-hons-vl22/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-with-global-religions-study-abroad-ba-hons-vl23/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/language-sciences-bsc-hons-q110/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/language-sciences-placement-year-bsc-hons-q111/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/language-sciences-study-abroad-bsc-hons-q112/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/languages-and-global-cultures-ba-hons-r811/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/languages-and-global-cultures-mlang-hons-r810/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/law-llb-hons-m100/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/law-clinical-learning-llb-hons-m103/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/law-graduate-entry-llb-hons-m105/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/law-placement-year-llb-hons-m104/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/law-study-abroad-llb-hons-m101/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-criminology-llb-hons-mm12/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-criminology-placement-year-llb-hons-mm14/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-criminology-study-abroad-llb-hons-mm15/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-politics-llb-hons-m1l2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-politics-placement-year-llb-hons-m1l3/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-politics-study-abroad-llb-hons-m1l4/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/liberal-arts-ba-hons-y001/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/liberal-arts-placement-year-ba-hons-y002/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/liberal-arts-study-abroad-ba-hons-y003/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-ba-hons-q100/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-placement-year-ba-hons-q101/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-study-abroad-ba-hons-q103/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-and-philosophy-ba-hons-qv15/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-and-philosophy-placement-year-ba-hons-qv16/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-and-philosophy-study-abroad-ba-hons-qv17/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/management-year-2-entry-bsc-hons-n210/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/management-and-digital-technologies-bsc-hons-gn51/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/management-and-digital-technologies-industry-bsc-hons-gn52/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/management-and-french-studies-ba-hons-rn12/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/management-and-german-studies-ba-hons-rn41/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/management-and-spanish-studies-ba-hons-rn22/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-bsc-hons-n500/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-industry-bsc-hons-n505/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-study-abroad-bsc-hons-n502/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-and-design-bsc-hons-nw52/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-and-design-industry-bsc-hons-nw53/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-and-design-study-abroad-bsc-hons-nw54/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-management-industry-year-2-entry-bsc-hons-n5n2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-management-study-abroad-year-2-entry-bsc-hons-n5n3/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-management-year-2-entry-bsc-hons-n5n1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-with-psychology-bsc-hons-n5c8/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-with-psychology-industry-bsc-hons-n5c9/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-with-psychology-study-abroad-bsc-hons-n5c0/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-bsc-hons-g100/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-msci-hons-g101/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-placement-year-bsc-hons-g102/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-placement-year-msci-hons-g105/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-study-abroad-bsc-hons-g104/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-study-abroad-msci-hons-g103/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-a-foundation-year-bsc-hons-g10f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-bsc-hons-g1g3/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-msci-hons-g1gj/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-placement-year-bsc-hons-gcg3/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-placement-year-msci-hons-g1gk/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-study-abroad-bsc-hons-gcg4/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-study-abroad-msci-hons-g1gh/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-bsc-hons-gg14/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-msci-hons-gg1k/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-placement-year-bsc-hons-gg1l/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-placement-year-msci-hons-gg3k/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-study-abroad-bsc-hons-gg2l/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-study-abroad-msci-hons-gg2k/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-economics-bsc-hons-g1l1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-economics-placement-year-bsc-hons-g1l2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-economics-study-abroad-bsc-hons-g1l3/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-finance-bsc-hons-gn13/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-finance-placement-year-bsc-hons-gn1j/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-finance-study-abroad-bsc-hons-gn1k/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-philosophy-bsc-hons-gv15/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-philosophy-placement-year-bsc-hons-gv16/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-philosophy-study-abroad-bsc-hons-gv17/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-bsc-hons-g1i4/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-msci-hons-g1i7/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-placement-year-msci-hons-g1i9/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-placement-year-bsc-hons-g1i5/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-study-abroad-bsc-hons-g1i6/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-study-abroad-msci-hons-g1i8/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-operational-research-statistics-and-economics-morse-bsc-hons-gln0/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-operational-research-statistics-and-economics-morse-industry-bsc-hons-gln1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-operational-research-statistics-and-economics-morse-study-abroad-bsc-hons-gln2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-beng-hons-h300/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-meng-hons-h303/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-study-abroad-beng-hons-h305/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-study-abroad-meng-hons-h306/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-with-a-foundation-year-beng-hons-h30f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-with-placement-year-beng-hons-h307/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-with-placement-year-meng-hons-h308/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-beng-hons-hh63/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-meng-hons-hhh6/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-study-abroad-beng-hons-hh64/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-study-abroad-meng-hons-hhh7/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-with-a-foundation-year-beng-hons-hh6f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-with-placement-year-beng-hons-hh65/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-with-placement-year-meng-hons-hhh8/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/media-and-cultural-studies-ba-hons-lp63/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/media-and-cultural-studies-placement-year-ba-hons-lp64/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/media-and-cultural-studies-study-abroad-ba-hons-lp65/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/medicine-and-surgery-mbchb-a100/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/medicine-and-surgery-with-a-gateway-year-mbchb-a104/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-bsc-hons-gfc0/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-msci-hons-fcf3/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-placement-year-bsc-hons-gfc1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-study-abroad-bsc-hons-cfg2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-study-abroad-msci-hons-cfg1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-with-a-foundation-year-bsc-hons-gfcf/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-msci-hons-b141/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-bsc-hons-b140/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-placement-year-bsc-hons-b142/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-study-abroad-bsc-hons-b143/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-with-a-foundation-year-bsc-hons-b14f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-beng-hons-h820/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-meng-hons-h821/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-study-abroad-beng-hons-h822/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-study-abroad-meng-hons-h823/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-with-a-foundation-year-beng-hons-h82f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-with-placement-year-beng-hons-h824/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-with-placement-year-meng-hons-h825/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmaceutical-science-bsc-hons-b200/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmaceutical-science-msci-hons-b201/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmaceutical-science-placement-year-bsc-hons-b202/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmaceutical-science-study-abroad-bsc-hons-b203/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmaceutical-science-with-a-foundation-year-bsc-hons-b20f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-bsc-hons-b210/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-msci-hons-b213/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-placement-year-bsc-hons-b211/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-study-abroad-bsc-hons-b212/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-with-a-foundation-year-bsc-hons-b21f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-ba-hons-v500/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-placement-year-ba-hons-v501/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-study-abroad-ba-hons-v502/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-and-politics-ba-hons-vl52/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-and-politics-placement-year-ba-hons-vl53/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-and-politics-study-abroad-ba-hons-vl54/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-ba-hons-l0v0/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-placement-year-ba-hons-l0v1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-study-abroad-ba-hons-l0v2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physical-geography-bsc-hons-f840/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physical-geography-msci-hons-4r63/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physical-geography-placement-year-bsc-hons-f841/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physical-geography-study-abroad-bsc-hons-f848/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-bsc-hons-f300/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-mphys-hons-f303/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-placement-year-bsc-hons-f306/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-placement-year-mphys-hons-f307/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-study-abroad-bsc-hons-f304/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-study-abroad-mphys-hons-f305/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-a-foundation-year-bsc-hons-f30f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-bsc-hons-f3fm/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-mphys-hons-f3f5/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-placement-year-bsc-hons-f3f8/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-placement-year-mphys-hons-f3f9/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-study-abroad-bsc-hons-f3f1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-study-abroad-mphys-hons-f3f7/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-ba-hons-l200/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-placement-year-ba-hons-l202/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-study-abroad-ba-hons-l203/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-and-international-relations-ba-hons-l250/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-and-international-relations-placement-year-ba-hons-l251/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-and-international-relations-study-abroad-ba-hons-l252/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-with-global-religions-ba-hons-lv11/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-with-global-religions-placement-year-ba-hons-lv12/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-with-global-religions-study-abroad-ba-hons-lv13/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/psychology-bsc-hons-c800/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/psychology-study-abroad-bsc-hons-c801/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/psychology-with-a-foundation-year-bsc-hons-c80f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/psychology-and-languages-ba-hons-c8q0/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/psychology-and-linguistics-ba-hons-cq81/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/social-work-ba-hons-l500/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-ba-hons-l300/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-placement-year-ba-hons-l301/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-study-abroad-ba-hons-l302/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-criminology-ba-hons-lm39/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-criminology-placement-year-ba-hons-lm40/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-criminology-study-abroad-ba-hons-lm41/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-film-ba-hons-pl33/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-film-placement-year-ba-hons-pl34/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-film-study-abroad-ba-hons-pl35/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-media-studies-ba-hons-lp30/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-media-studies-placement-year-ba-hons-lp31/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-media-studies-study-abroad-ba-hons-lp32/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-politics-ba-hons-ll23/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-politics-placement-year-ba-hons-ll24/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-politics-study-abroad-ba-hons-ll25/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/software-engineering-bsc-hons-g602/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/software-engineering-study-abroad-bsc-hons-g603/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/software-engineering-with-a-foundation-year-bsc-hons-g60f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/software-engineering-with-industrial-experience-msci-hons-g601/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-computing-bsc-hons-gr44/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-english-literature-ba-hons-rq43/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-geography-ba-hons-lr74/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-history-ba-hons-rv41/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-international-relations-ba-hons-r4l2/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-linguistics-ba-hons-qr14/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-mathematics-bsc-hons-gr14/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sports-and-exercise-science-bsc-hons-c600/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sports-and-exercise-science-study-abroad-bsc-hons-c602/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/sports-and-exercise-science-with-a-foundation-year-bsc-hons-c60f/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-creative-writing-ba-hons-ww48/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-creative-writing-placement-year-ba-hons-ww49/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-creative-writing-study-abroad-ba-hons-ww50/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-english-literature-ba-hons-wq43/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-english-literature-placement-year-ba-hons-wq44/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-english-literature-study-abroad-ba-hons-wq45/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-performing-ba-hons-w440/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-performing-placement-year-ba-hons-w441/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-performing-study-abroad-ba-hons-w442/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-bsc-hons-f340/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-mphys-hons-f321/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-placement-year-bsc-hons-f342/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-placement-year-mphys-hons-f323/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-study-abroad-bsc-hons-f341/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-study-abroad-mphys-hons-f322/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-bsc-hons-f3gc/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-msci-hons-f3g1/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-placement-year-bsc-hons-f3g6/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-placement-year-msci-hons-f3g7/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-study-abroad-bsc-hons-f3g4/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-study-abroad-msci-hons-f3g5/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/zoology-bsc-hons-c300/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/zoology-placement-year-bsc-hons-c302/2027/",
+    "https://www.lancaster.ac.uk/study/undergraduate/courses/zoology-study-abroad-bsc-hons-c304/2027/"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting and Finance : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/accounting-and-finance-bsc-hons-n400/2027/"
+    },
+    {
+      "officialName": "Accounting and Finance (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/accounting-and-finance-industry-bsc-hons-n401/2027/"
+    },
+    {
+      "officialName": "Accounting and Management : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/accounting-and-management-bsc-hons-nn24/2027/"
+    },
+    {
+      "officialName": "Accounting and Management (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/accounting-and-management-industry-bsc-hons-nn25/2027/"
+    },
+    {
+      "officialName": "Advertising and Digital Marketing : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/advertising-and-digital-marketing-bsc-hons-n501/2027/"
+    },
+    {
+      "officialName": "Advertising and Digital Marketing (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/advertising-and-digital-marketing-industry-bsc-hons-n511/2027/"
+    },
+    {
+      "officialName": "Advertising and Digital Marketing (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/advertising-and-digital-marketing-study-abroad-bsc-hons-n512/2027/"
+    },
+    {
+      "officialName": "Architecture : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/architecture-ba-hons-k100/2027/"
+    },
+    {
+      "officialName": "Architecture (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/architecture-placement-year-ba-hons-k101/2027/"
+    },
+    {
+      "officialName": "Architecture (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/architecture-study-abroad-ba-hons-k102/2027/"
+    },
+    {
+      "officialName": "Biochemistry : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-bsc-hons-c700/2027/"
+    },
+    {
+      "officialName": "Biochemistry : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-msci-hons-c706/2027/"
+    },
+    {
+      "officialName": "Biochemistry (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-placement-year-bsc-hons-c707/2027/"
+    },
+    {
+      "officialName": "Biochemistry (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-study-abroad-bsc-hons-c710/2027/"
+    },
+    {
+      "officialName": "Biochemistry (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-with-a-foundation-year-bsc-hons-c70f/2027/"
+    },
+    {
+      "officialName": "Biology : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biology-bsc-hons-c100/2027/"
+    },
+    {
+      "officialName": "Biology : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biology-msci-hons-1m66/2027/"
+    },
+    {
+      "officialName": "Biology (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biology-placement-year-bsc-hons-c104/2027/"
+    },
+    {
+      "officialName": "Biology (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biology-study-abroad-bsc-hons-c105/2027/"
+    },
+    {
+      "officialName": "Biology (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biology-with-a-foundation-year-bsc-hons-c10f/2027/"
+    },
+    {
+      "officialName": "Biomedical Science : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedical-science-bsc-hons-b990/2027/"
+    },
+    {
+      "officialName": "Biomedical Science : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedical-science-msci-hons-b992/2027/"
+    },
+    {
+      "officialName": "Biomedical Science (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedical-science-study-abroad-bsc-hons-b991/2027/"
+    },
+    {
+      "officialName": "Biomedical Science (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedical-science-with-a-foundation-year-bsc-hons-b99f/2027/"
+    },
+    {
+      "officialName": "Biomedicine : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedicine-bsc-hons-c701/2027/"
+    },
+    {
+      "officialName": "Biomedicine : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedicine-msci-hons-c703/2027/"
+    },
+    {
+      "officialName": "Biomedicine (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedicine-placement-year-bsc-hons-c708/2027/"
+    },
+    {
+      "officialName": "Biomedicine (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedicine-study-abroad-bsc-hons-c709/2027/"
+    },
+    {
+      "officialName": "Biomedicine (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/biomedicine-with-a-foundation-year-bsc-hons-c71f/2027/"
+    },
+    {
+      "officialName": "Business Analytics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-analytics-bsc-hons-n2n1/2027/"
+    },
+    {
+      "officialName": "Business Analytics (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-analytics-industry-bsc-hons-n1n3/2027/"
+    },
+    {
+      "officialName": "Business Analytics (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-analytics-study-abroad-bsc-hons-n1n4/2027/"
+    },
+    {
+      "officialName": "Business and Human Resource Management : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-and-human-resource-management-bsc-hons-n600/2027/"
+    },
+    {
+      "officialName": "Business and Human Resource Management (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-and-human-resource-management-industry-bsc-hons-n602/2027/"
+    },
+    {
+      "officialName": "Business and Human Resource Management (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-and-human-resource-management-study-abroad-bsc-hons-n601/2027/"
+    },
+    {
+      "officialName": "Business Economics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-economics-bsc-hons-4v13/2027/"
+    },
+    {
+      "officialName": "Business Economics (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-economics-industry-bsc-hons-4v11/2027/"
+    },
+    {
+      "officialName": "Business Economics (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-economics-study-abroad-bsc-hons-4v14/2027/"
+    },
+    {
+      "officialName": "Business Management : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-bsc-hons-n102/2027/"
+    },
+    {
+      "officialName": "Business Management (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-industry-bsc-hons-n104/2027/"
+    },
+    {
+      "officialName": "Business Management (International Dual Degree) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-international-dual-degree-bsc-hons-n105/2027/"
+    },
+    {
+      "officialName": "Business Management (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-study-abroad-bsc-hons-n103/2027/"
+    },
+    {
+      "officialName": "Business Management for Entrepreneurship : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-for-entrepreneurship-bsc-hons-n1n2/2027/"
+    },
+    {
+      "officialName": "Business Management for Entrepreneurship (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-for-entrepreneurship-industry-bsc-hons-n2n2/2027/"
+    },
+    {
+      "officialName": "Business Management for Entrepreneurship (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-for-entrepreneurship-study-abroad-bsc-hons-n2n3/2027/"
+    },
+    {
+      "officialName": "Chemical Engineering : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-beng-hons-h800/2027/"
+    },
+    {
+      "officialName": "Chemical Engineering : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-meng-hons-h811/2027/"
+    },
+    {
+      "officialName": "Chemical Engineering (Study Abroad) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-study-abroad-beng-hons-h812/2027/"
+    },
+    {
+      "officialName": "Chemical Engineering (Study Abroad) : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-study-abroad-meng-hons-h813/2027/"
+    },
+    {
+      "officialName": "Chemical Engineering (with a Foundation Year) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-with-a-foundation-year-beng-hons-h80f/2027/"
+    },
+    {
+      "officialName": "Chemical Engineering with Placement Year : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-with-placement-year-beng-hons-h814/2027/"
+    },
+    {
+      "officialName": "Chemical Engineering with Placement Year : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemical-engineering-with-placement-year-meng-hons-h815/2027/"
+    },
+    {
+      "officialName": "Chemistry : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-bsc-hons-f100/2027/"
+    },
+    {
+      "officialName": "Chemistry : MChem Hons",
+      "degreeType": "MChem Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-mchem-hons-f101/2027/"
+    },
+    {
+      "officialName": "Chemistry (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-study-abroad-bsc-hons-f1t6/2027/"
+    },
+    {
+      "officialName": "Chemistry (Study Abroad) : MChem Hons",
+      "degreeType": "MChem Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-study-abroad-mchem-hons-f1t7/2027/"
+    },
+    {
+      "officialName": "Chemistry (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-with-a-foundation-year-bsc-hons-f10f/2027/"
+    },
+    {
+      "officialName": "Chemistry (with Industrial Placement) : MChem Hons",
+      "degreeType": "MChem Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chemistry-with-industrial-placement-mchem-hons-f102/2027/"
+    },
+    {
+      "officialName": "Chinese Studies and Geography : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chinese-studies-and-geography-ba-hons-lt71/2027/"
+    },
+    {
+      "officialName": "Chinese Studies and History : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chinese-studies-and-history-ba-hons-t1v1/2027/"
+    },
+    {
+      "officialName": "Chinese Studies and International Relations : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chinese-studies-and-international-relations-ba-hons-t1l2/2027/"
+    },
+    {
+      "officialName": "Chinese Studies and Linguistics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/chinese-studies-and-linguistics-ba-hons-t1q1/2027/"
+    },
+    {
+      "officialName": "Computer Science : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-bsc-hons-g400/2027/"
+    },
+    {
+      "officialName": "Computer Science (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-study-abroad-bsc-hons-g403/2027/"
+    },
+    {
+      "officialName": "Computer Science (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-with-a-foundation-year-bsc-hons-g40f/2027/"
+    },
+    {
+      "officialName": "Computer Science (with Industrial Experience) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-with-industrial-experience-msci-hons-g404/2027/"
+    },
+    {
+      "officialName": "Creative Writing and Digital Media : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/creative-writing-and-digital-media-ba-hons-p3w8/2027/"
+    },
+    {
+      "officialName": "Creative Writing and Digital Media (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/creative-writing-and-digital-media-placement-year-ba-hons-p3w9/2027/"
+    },
+    {
+      "officialName": "Creative Writing and Digital Media (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/creative-writing-and-digital-media-study-abroad-ba-hons-p3w0/2027/"
+    },
+    {
+      "officialName": "Criminology : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-ba-hons-m930/2027/"
+    },
+    {
+      "officialName": "Criminology (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-placement-year-ba-hons-m931/2027/"
+    },
+    {
+      "officialName": "Criminology (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-study-abroad-ba-hons-m932/2027/"
+    },
+    {
+      "officialName": "Criminology and Law : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-law-ba-hons-mm13/2027/"
+    },
+    {
+      "officialName": "Criminology and Law (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-law-placement-year-ba-hons-mm16/2027/"
+    },
+    {
+      "officialName": "Criminology and Law (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-law-study-abroad-ba-hons-mm17/2027/"
+    },
+    {
+      "officialName": "Criminology and Psychology : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-psychology-ba-hons-cl86/2027/"
+    },
+    {
+      "officialName": "Criminology and Psychology (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-psychology-placement-year-ba-hons-cl87/2027/"
+    },
+    {
+      "officialName": "Criminology and Psychology (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-and-psychology-study-abroad-ba-hons-cl88/2027/"
+    },
+    {
+      "officialName": "Cyber Security : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/cyber-security-bsc-hons-i900/2027/"
+    },
+    {
+      "officialName": "Cyber Security (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/cyber-security-study-abroad-bsc-hons-i901/2027/"
+    },
+    {
+      "officialName": "Cyber Security (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/cyber-security-with-a-foundation-year-bsc-hons-i90f/2027/"
+    },
+    {
+      "officialName": "Cyber Security (with Industrial Experience) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/cyber-security-with-industrial-experience-msci-hons-i902/2027/"
+    },
+    {
+      "officialName": "Data Science : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/data-science-bsc-hons-g900/2027/"
+    },
+    {
+      "officialName": "Data Science (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/data-science-placement-year-bsc-hons-g901/2027/"
+    },
+    {
+      "officialName": "Data Science (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/data-science-study-abroad-bsc-hons-g902/2027/"
+    },
+    {
+      "officialName": "Data Science (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/data-science-with-a-foundation-year-bsc-hons-g90f/2027/"
+    },
+    {
+      "officialName": "Data Science (with Industrial Experience) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/data-science-with-industrial-experience-msci-hons-g903/2027/"
+    },
+    {
+      "officialName": "Design : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/design-ba-hons-w281/2027/"
+    },
+    {
+      "officialName": "Design (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/design-placement-year-ba-hons-w282/2027/"
+    },
+    {
+      "officialName": "Design (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/design-study-abroad-ba-hons-w283/2027/"
+    },
+    {
+      "officialName": "Digital Media : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/digital-media-ba-hons-p300/2027/"
+    },
+    {
+      "officialName": "Digital Media (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/digital-media-placement-year-ba-hons-p301/2027/"
+    },
+    {
+      "officialName": "Digital Media (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/digital-media-study-abroad-ba-hons-p302/2027/"
+    },
+    {
+      "officialName": "Earth and Environmental Science : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/earth-and-environmental-science-bsc-hons-ff68/2027/"
+    },
+    {
+      "officialName": "Earth and Environmental Science : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/earth-and-environmental-science-msci-hons-4r71/2027/"
+    },
+    {
+      "officialName": "Earth and Environmental Science (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/earth-and-environmental-science-placement-year-bsc-hons-ff78/2027/"
+    },
+    {
+      "officialName": "Earth and Environmental Science (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/earth-and-environmental-science-study-abroad-bsc-hons-ff7v/2027/"
+    },
+    {
+      "officialName": "Ecology and Conservation : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/ecology-and-conservation-bsc-hons-c180/2027/"
+    },
+    {
+      "officialName": "Ecology and Conservation : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/ecology-and-conservation-msci-hons-c184/2027/"
+    },
+    {
+      "officialName": "Ecology and Conservation (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/ecology-and-conservation-placement-year-bsc-hons-c181/2027/"
+    },
+    {
+      "officialName": "Ecology and Conservation (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/ecology-and-conservation-study-abroad-bsc-hons-c183/2027/"
+    },
+    {
+      "officialName": "Economics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-ba-hons-l110/2027/"
+    },
+    {
+      "officialName": "Economics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-bsc-hons-l100/2027/"
+    },
+    {
+      "officialName": "Economics (Industry) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-industry-ba-hons-l111/2027/"
+    },
+    {
+      "officialName": "Economics (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-industry-bsc-hons-l105/2027/"
+    },
+    {
+      "officialName": "Economics (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-study-abroad-ba-hons-l113/2027/"
+    },
+    {
+      "officialName": "Economics (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-study-abroad-bsc-hons-l101/2027/"
+    },
+    {
+      "officialName": "Economics and Finance : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-finance-bsc-hons-nl31/2027/"
+    },
+    {
+      "officialName": "Economics and Finance (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-finance-industry-bsc-hons-nl32/2027/"
+    },
+    {
+      "officialName": "Economics and Finance (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-finance-study-abroad-bsc-hons-nl33/2027/"
+    },
+    {
+      "officialName": "Economics and Politics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-politics-ba-hons-ll22/2027/"
+    },
+    {
+      "officialName": "Economics and Politics (Industry) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-politics-industry-ba-hons-ll20/2027/"
+    },
+    {
+      "officialName": "Economics and Politics (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/economics-and-politics-study-abroad-ba-hons-ll19/2027/"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-beng-hons-h607/2027/"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-meng-hons-h606/2027/"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering (Study Abroad) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-study-abroad-beng-hons-h608/2027/"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering (Study Abroad) : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-study-abroad-meng-hons-h609/2027/"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering (with a Foundation Year) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-with-a-foundation-year-beng-hons-h60f/2027/"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering with Placement Year : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-with-placement-year-beng-hons-h610/2027/"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering with Placement Year : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/electronic-and-electrical-engineering-with-placement-year-meng-hons-h611/2027/"
+    },
+    {
+      "officialName": "Engineering : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-beng-hons-h100/2027/"
+    },
+    {
+      "officialName": "Engineering : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-meng-hons-h102/2027/"
+    },
+    {
+      "officialName": "Engineering (Study Abroad) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-study-abroad-beng-hons-h103/2027/"
+    },
+    {
+      "officialName": "Engineering (Study Abroad) : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-study-abroad-meng-hons-h104/2027/"
+    },
+    {
+      "officialName": "Engineering (with a Foundation Year) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-with-a-foundation-year-beng-hons-h10f/2027/"
+    },
+    {
+      "officialName": "Engineering with Placement Year : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-with-placement-year-beng-hons-h106/2027/"
+    },
+    {
+      "officialName": "Engineering with Placement Year : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/engineering-with-placement-year-meng-hons-h105/2027/"
+    },
+    {
+      "officialName": "English Language : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-ba-hons-q304/2027/"
+    },
+    {
+      "officialName": "English Language (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-placement-year-ba-hons-q305/2027/"
+    },
+    {
+      "officialName": "English Language (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-study-abroad-ba-hons-q311/2027/"
+    },
+    {
+      "officialName": "English Language and Creative Writing : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-creative-writing-ba-hons-q3wv/2027/"
+    },
+    {
+      "officialName": "English Language and Creative Writing (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-creative-writing-placement-year-ba-hons-q4wv/2027/"
+    },
+    {
+      "officialName": "English Language and Creative Writing (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-creative-writing-study-abroad-ba-hons-q5wv/2027/"
+    },
+    {
+      "officialName": "English Language and Linguistics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-linguistics-ba-hons-qqc3/2027/"
+    },
+    {
+      "officialName": "English Language and Linguistics (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-linguistics-placement-year-ba-hons-qqc4/2027/"
+    },
+    {
+      "officialName": "English Language and Linguistics (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-linguistics-study-abroad-ba-hons-qqc6/2027/"
+    },
+    {
+      "officialName": "English Language and Literature : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-literature-ba-hons-q302/2027/"
+    },
+    {
+      "officialName": "English Language and Literature (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-literature-placement-year-ba-hons-q303/2027/"
+    },
+    {
+      "officialName": "English Language and Literature (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-language-and-literature-study-abroad-ba-hons-q306/2027/"
+    },
+    {
+      "officialName": "English Literature : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-ba-hons-q300/2027/"
+    },
+    {
+      "officialName": "English Literature (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-placement-year-ba-hons-q301/2027/"
+    },
+    {
+      "officialName": "English Literature (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-study-abroad-ba-hons-q307/2027/"
+    },
+    {
+      "officialName": "English Literature and Creative Writing : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-creative-writing-ba-hons-qw38/2027/"
+    },
+    {
+      "officialName": "English Literature and Creative Writing (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-creative-writing-placement-year-ba-hons-qw39/2027/"
+    },
+    {
+      "officialName": "English Literature and Creative Writing (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-creative-writing-study-abroad-ba-hons-qw40/2027/"
+    },
+    {
+      "officialName": "English Literature and History : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-history-ba-hons-qv31/2027/"
+    },
+    {
+      "officialName": "English Literature and History (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-history-placement-year-ba-hons-qv32/2027/"
+    },
+    {
+      "officialName": "English Literature and History (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-history-study-abroad-ba-hons-qv33/2027/"
+    },
+    {
+      "officialName": "English Literature and Philosophy : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-philosophy-ba-hons-qv35/2027/"
+    },
+    {
+      "officialName": "English Literature and Philosophy (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-philosophy-placement-year-ba-hons-qv34/2027/"
+    },
+    {
+      "officialName": "English Literature and Philosophy (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-philosophy-study-abroad-ba-hons-qv38/2027/"
+    },
+    {
+      "officialName": "English Literature and Politics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-politics-ba-hons-ql32/2027/"
+    },
+    {
+      "officialName": "English Literature and Politics (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-politics-placement-year-ba-hons-ql33/2027/"
+    },
+    {
+      "officialName": "English Literature and Politics (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-and-politics-study-abroad-ba-hons-ql34/2027/"
+    },
+    {
+      "officialName": "English Literature with Creative Writing : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-with-creative-writing-ba-hons-q3w8/2027/"
+    },
+    {
+      "officialName": "English Literature with Creative Writing (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-with-creative-writing-placement-year-ba-hons-q3w9/2027/"
+    },
+    {
+      "officialName": "English Literature with Creative Writing (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/english-literature-with-creative-writing-study-abroad-ba-hons-q3w7/2027/"
+    },
+    {
+      "officialName": "Environmental Science : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/environmental-science-bsc-hons-f750/2027/"
+    },
+    {
+      "officialName": "Environmental Science : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/environmental-science-msci-hons-f850/2027/"
+    },
+    {
+      "officialName": "Environmental Science (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/environmental-science-placement-year-bsc-hons-f752/2027/"
+    },
+    {
+      "officialName": "Environmental Science (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/environmental-science-study-abroad-bsc-hons-f756/2027/"
+    },
+    {
+      "officialName": "Film and Creative Writing : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-creative-writing-ba-hons-pw38/2027/"
+    },
+    {
+      "officialName": "Film and Creative Writing (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-creative-writing-placement-year-ba-hons-pw39/2027/"
+    },
+    {
+      "officialName": "Film and Creative Writing (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-creative-writing-study-abroad-ba-hons-pw40/2027/"
+    },
+    {
+      "officialName": "Film and English Literature : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-english-literature-ba-hons-pq33/2027/"
+    },
+    {
+      "officialName": "Film and English Literature (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-english-literature-placement-year-ba-hons-pq34/2027/"
+    },
+    {
+      "officialName": "Film and English Literature (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-english-literature-study-abroad-ba-hons-pq35/2027/"
+    },
+    {
+      "officialName": "Film and Philosophy : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-philosophy-ba-hons-pv35/2027/"
+    },
+    {
+      "officialName": "Film and Philosophy (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-philosophy-placement-year-ba-hons-pv36/2027/"
+    },
+    {
+      "officialName": "Film and Philosophy (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-philosophy-study-abroad-ba-hons-pv37/2027/"
+    },
+    {
+      "officialName": "Film and Theatre : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-theatre-ba-hons-pw34/2027/"
+    },
+    {
+      "officialName": "Film and Theatre (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-theatre-placement-year-ba-hons-pw35/2027/"
+    },
+    {
+      "officialName": "Film and Theatre (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-theatre-study-abroad-ba-hons-pw36/2027/"
+    },
+    {
+      "officialName": "Film Studies : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-studies-ba-hons-p303/2027/"
+    },
+    {
+      "officialName": "Film Studies (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-studies-placement-year-ba-hons-p304/2027/"
+    },
+    {
+      "officialName": "Film Studies (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-studies-study-abroad-ba-hons-p305/2027/"
+    },
+    {
+      "officialName": "Film, Media and Cultural Studies : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-media-and-cultural-studies-ba-hons-pl36/2027/"
+    },
+    {
+      "officialName": "Film, Media and Cultural Studies (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-media-and-cultural-studies-placement-year-ba-hons-pl37/2027/"
+    },
+    {
+      "officialName": "Film, Media and Cultural Studies (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-media-and-cultural-studies-study-abroad-ba-hons-pl38/2027/"
+    },
+    {
+      "officialName": "Finance : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/finance-bsc-hons-n300/2027/"
+    },
+    {
+      "officialName": "Finance (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/finance-industry-bsc-hons-n301/2027/"
+    },
+    {
+      "officialName": "Fine Art : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-ba-hons-w100/2027/"
+    },
+    {
+      "officialName": "Fine Art (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-placement-year-ba-hons-w101/2027/"
+    },
+    {
+      "officialName": "Fine Art (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-study-abroad-ba-hons-w102/2027/"
+    },
+    {
+      "officialName": "Fine Art and Creative Writing : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-creative-writing-ba-hons-ww18/2027/"
+    },
+    {
+      "officialName": "Fine Art and Creative Writing (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-creative-writing-placement-year-ba-hons-ww19/2027/"
+    },
+    {
+      "officialName": "Fine Art and Creative Writing (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-creative-writing-study-abroad-ba-hons-ww20/2027/"
+    },
+    {
+      "officialName": "Fine Art and Design : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-design-ba-hons-w1w2/2027/"
+    },
+    {
+      "officialName": "Fine Art and Design (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-design-placement-year-ba-hons-w1w3/2027/"
+    },
+    {
+      "officialName": "Fine Art and Design (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-design-study-abroad-ba-hons-w1w4/2027/"
+    },
+    {
+      "officialName": "Fine Art and Digital Media : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-digital-media-ba-hons-w1p3/2027/"
+    },
+    {
+      "officialName": "Fine Art and Digital Media (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-digital-media-placement-year-ba-hons-w1p4/2027/"
+    },
+    {
+      "officialName": "Fine Art and Digital Media (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-digital-media-study-abroad-ba-hons-w1p5/2027/"
+    },
+    {
+      "officialName": "Fine Art and Film : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-film-ba-hons-wp13/2027/"
+    },
+    {
+      "officialName": "Fine Art and Film (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-film-placement-year-ba-hons-wp14/2027/"
+    },
+    {
+      "officialName": "Fine Art and Film (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-film-study-abroad-ba-hons-wp15/2027/"
+    },
+    {
+      "officialName": "Fine Art and Theatre : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-theatre-ba-hons-ww14/2027/"
+    },
+    {
+      "officialName": "Fine Art and Theatre (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-theatre-placement-year-ba-hons-ww17/2027/"
+    },
+    {
+      "officialName": "Fine Art and Theatre (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-and-theatre-study-abroad-ba-hons-ww13/2027/"
+    },
+    {
+      "officialName": "French Studies and Computing : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-computing-bsc-hons-gr41/2027/"
+    },
+    {
+      "officialName": "French Studies and English Literature : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-english-literature-ba-hons-rq13/2027/"
+    },
+    {
+      "officialName": "French Studies and Geography : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-geography-ba-hons-lr71/2027/"
+    },
+    {
+      "officialName": "French Studies and History : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-history-ba-hons-rv11/2027/"
+    },
+    {
+      "officialName": "French Studies and International Relations : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-international-relations-ba-hons-r1l2/2027/"
+    },
+    {
+      "officialName": "French Studies and Linguistics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-linguistics-ba-hons-qr11/2027/"
+    },
+    {
+      "officialName": "French Studies and Mathematics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/french-studies-and-mathematics-bsc-hons-gr11/2027/"
+    },
+    {
+      "officialName": "Geography : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-ba-hons-l700/2027/"
+    },
+    {
+      "officialName": "Geography : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-bsc-hons-f800/2027/"
+    },
+    {
+      "officialName": "Geography : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-msci-hons-4r61/2027/"
+    },
+    {
+      "officialName": "Geography (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-placement-year-ba-hons-l704/2027/"
+    },
+    {
+      "officialName": "Geography (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-placement-year-bsc-hons-f803/2027/"
+    },
+    {
+      "officialName": "Geography (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-study-abroad-ba-hons-l705/2027/"
+    },
+    {
+      "officialName": "Geography (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-study-abroad-bsc-hons-f804/2027/"
+    },
+    {
+      "officialName": "Geography and Economics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-and-economics-ba-hons-ll71/2027/"
+    },
+    {
+      "officialName": "Geography and Economics (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-and-economics-placement-year-ba-hons-ll72/2027/"
+    },
+    {
+      "officialName": "German Studies and Computing : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-computing-bsc-hons-gr42/2027/"
+    },
+    {
+      "officialName": "German Studies and English Literature : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-english-literature-ba-hons-rq23/2027/"
+    },
+    {
+      "officialName": "German Studies and Geography : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-geography-ba-hons-lr72/2027/"
+    },
+    {
+      "officialName": "German Studies and History : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-history-ba-hons-rv21/2027/"
+    },
+    {
+      "officialName": "German Studies and International Relations : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-international-relations-ba-hons-r2l2/2027/"
+    },
+    {
+      "officialName": "German Studies and Linguistics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-linguistics-ba-hons-qr12/2027/"
+    },
+    {
+      "officialName": "German Studies and Mathematics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/german-studies-and-mathematics-bsc-hons-gr12/2027/"
+    },
+    {
+      "officialName": "Global Religions and Philosophy : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/global-religions-and-philosophy-ba-hons-v651/2027/"
+    },
+    {
+      "officialName": "Global Religions and Philosophy (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/global-religions-and-philosophy-placement-year-ba-hons-v652/2027/"
+    },
+    {
+      "officialName": "Global Religions and Philosophy (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/global-religions-and-philosophy-study-abroad-ba-hons-v653/2027/"
+    },
+    {
+      "officialName": "History : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-ba-hons-v100/2027/"
+    },
+    {
+      "officialName": "History (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-placement-year-ba-hons-v101/2027/"
+    },
+    {
+      "officialName": "History (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-study-abroad-ba-hons-v103/2027/"
+    },
+    {
+      "officialName": "History and International Relations : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-international-relations-ba-hons-vl12/2027/"
+    },
+    {
+      "officialName": "History and International Relations (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-international-relations-placement-year-ba-hons-vl13/2027/"
+    },
+    {
+      "officialName": "History and International Relations (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-international-relations-study-abroad-ba-hons-vl14/2027/"
+    },
+    {
+      "officialName": "History and Philosophy : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-philosophy-ba-hons-vvc5/2027/"
+    },
+    {
+      "officialName": "History and Philosophy (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-philosophy-placement-year-ba-hons-vvc6/2027/"
+    },
+    {
+      "officialName": "History and Philosophy (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-philosophy-study-abroad-ba-hons-vvc7/2027/"
+    },
+    {
+      "officialName": "History and Politics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-politics-ba-hons-lv21/2027/"
+    },
+    {
+      "officialName": "History and Politics (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-politics-placement-year-ba-hons-lv22/2027/"
+    },
+    {
+      "officialName": "History and Politics (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-and-politics-study-abroad-ba-hons-lv23/2027/"
+    },
+    {
+      "officialName": "History, Philosophy and Politics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-philosophy-and-politics-ba-hons-v0l0/2027/"
+    },
+    {
+      "officialName": "History, Philosophy and Politics (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-philosophy-and-politics-placement-year-ba-hons-v0l1/2027/"
+    },
+    {
+      "officialName": "History, Philosophy and Politics (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/history-philosophy-and-politics-study-abroad-ba-hons-v0l2/2027/"
+    },
+    {
+      "officialName": "Human Geography : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/human-geography-ba-hons-l720/2027/"
+    },
+    {
+      "officialName": "Human Geography (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/human-geography-placement-year-ba-hons-l723/2027/"
+    },
+    {
+      "officialName": "Human Geography (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/human-geography-study-abroad-ba-hons-l724/2027/"
+    },
+    {
+      "officialName": "International Management : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-management-bsc-hons-n123/2027/"
+    },
+    {
+      "officialName": "International Management (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-management-industry-bsc-hons-n124/2027/"
+    },
+    {
+      "officialName": "International Management (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-management-study-abroad-bsc-hons-n125/2027/"
+    },
+    {
+      "officialName": "International Relations : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-ba-hons-6t99/2027/"
+    },
+    {
+      "officialName": "International Relations (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-placement-year-ba-hons-6t91/2027/"
+    },
+    {
+      "officialName": "International Relations (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-study-abroad-ba-hons-6t92/2027/"
+    },
+    {
+      "officialName": "International Relations with Global Religions : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-with-global-religions-ba-hons-vl21/2027/"
+    },
+    {
+      "officialName": "International Relations with Global Religions (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-with-global-religions-placement-year-ba-hons-vl22/2027/"
+    },
+    {
+      "officialName": "International Relations with Global Religions (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-with-global-religions-study-abroad-ba-hons-vl23/2027/"
+    },
+    {
+      "officialName": "Language Sciences : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/language-sciences-bsc-hons-q110/2027/"
+    },
+    {
+      "officialName": "Language Sciences (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/language-sciences-placement-year-bsc-hons-q111/2027/"
+    },
+    {
+      "officialName": "Language Sciences (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/language-sciences-study-abroad-bsc-hons-q112/2027/"
+    },
+    {
+      "officialName": "Languages and Global Cultures : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/languages-and-global-cultures-ba-hons-r811/2027/"
+    },
+    {
+      "officialName": "Languages and Global Cultures : MLang Hons",
+      "degreeType": "MLang Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/languages-and-global-cultures-mlang-hons-r810/2027/"
+    },
+    {
+      "officialName": "Law : LLB Hons",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-llb-hons-m100/2027/"
+    },
+    {
+      "officialName": "Law (Clinical Learning) : LLB Hons",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-clinical-learning-llb-hons-m103/2027/"
+    },
+    {
+      "officialName": "Law (Graduate Entry) : LLB Hons",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-graduate-entry-llb-hons-m105/2027/"
+    },
+    {
+      "officialName": "Law (Placement Year) : LLB Hons",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-placement-year-llb-hons-m104/2027/"
+    },
+    {
+      "officialName": "Law (Study Abroad) : LLB Hons",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-study-abroad-llb-hons-m101/2027/"
+    },
+    {
+      "officialName": "Law with Criminology : LLB Hons",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-criminology-llb-hons-mm12/2027/"
+    },
+    {
+      "officialName": "Law with Criminology (Placement Year) : LLB Hons",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-criminology-placement-year-llb-hons-mm14/2027/"
+    },
+    {
+      "officialName": "Law with Criminology (Study Abroad) : LLB Hons",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-criminology-study-abroad-llb-hons-mm15/2027/"
+    },
+    {
+      "officialName": "Law with Politics : LLB Hons",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-politics-llb-hons-m1l2/2027/"
+    },
+    {
+      "officialName": "Law with Politics (Placement Year) : LLB Hons",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-politics-placement-year-llb-hons-m1l3/2027/"
+    },
+    {
+      "officialName": "Law with Politics (Study Abroad) : LLB Hons",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-politics-study-abroad-llb-hons-m1l4/2027/"
+    },
+    {
+      "officialName": "Liberal Arts : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/liberal-arts-ba-hons-y001/2027/"
+    },
+    {
+      "officialName": "Liberal Arts (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/liberal-arts-placement-year-ba-hons-y002/2027/"
+    },
+    {
+      "officialName": "Liberal Arts (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/liberal-arts-study-abroad-ba-hons-y003/2027/"
+    },
+    {
+      "officialName": "Linguistics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-ba-hons-q100/2027/"
+    },
+    {
+      "officialName": "Linguistics (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-placement-year-ba-hons-q101/2027/"
+    },
+    {
+      "officialName": "Linguistics (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-study-abroad-ba-hons-q103/2027/"
+    },
+    {
+      "officialName": "Linguistics and Philosophy : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-and-philosophy-ba-hons-qv15/2027/"
+    },
+    {
+      "officialName": "Linguistics and Philosophy (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-and-philosophy-placement-year-ba-hons-qv16/2027/"
+    },
+    {
+      "officialName": "Linguistics and Philosophy (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-and-philosophy-study-abroad-ba-hons-qv17/2027/"
+    },
+    {
+      "officialName": "Management (Year 2 Entry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/management-year-2-entry-bsc-hons-n210/2027/"
+    },
+    {
+      "officialName": "Management and Digital Technologies : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/management-and-digital-technologies-bsc-hons-gn51/2027/"
+    },
+    {
+      "officialName": "Management and Digital Technologies (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/management-and-digital-technologies-industry-bsc-hons-gn52/2027/"
+    },
+    {
+      "officialName": "Management and French Studies : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/management-and-french-studies-ba-hons-rn12/2027/"
+    },
+    {
+      "officialName": "Management and German Studies : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/management-and-german-studies-ba-hons-rn41/2027/"
+    },
+    {
+      "officialName": "Management and Spanish Studies : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/management-and-spanish-studies-ba-hons-rn22/2027/"
+    },
+    {
+      "officialName": "Marketing : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-bsc-hons-n500/2027/"
+    },
+    {
+      "officialName": "Marketing (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-industry-bsc-hons-n505/2027/"
+    },
+    {
+      "officialName": "Marketing (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-study-abroad-bsc-hons-n502/2027/"
+    },
+    {
+      "officialName": "Marketing and Design : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-and-design-bsc-hons-nw52/2027/"
+    },
+    {
+      "officialName": "Marketing and Design (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-and-design-industry-bsc-hons-nw53/2027/"
+    },
+    {
+      "officialName": "Marketing and Design (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-and-design-study-abroad-bsc-hons-nw54/2027/"
+    },
+    {
+      "officialName": "Marketing Management (Industry) (Year 2 Entry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-management-industry-year-2-entry-bsc-hons-n5n2/2027/"
+    },
+    {
+      "officialName": "Marketing Management (Study Abroad) (Year 2 Entry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-management-study-abroad-year-2-entry-bsc-hons-n5n3/2027/"
+    },
+    {
+      "officialName": "Marketing Management (Year 2 Entry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-management-year-2-entry-bsc-hons-n5n1/2027/"
+    },
+    {
+      "officialName": "Marketing with Psychology : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-with-psychology-bsc-hons-n5c8/2027/"
+    },
+    {
+      "officialName": "Marketing with Psychology (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-with-psychology-industry-bsc-hons-n5c9/2027/"
+    },
+    {
+      "officialName": "Marketing with Psychology (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-with-psychology-study-abroad-bsc-hons-n5c0/2027/"
+    },
+    {
+      "officialName": "Mathematics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-bsc-hons-g100/2027/"
+    },
+    {
+      "officialName": "Mathematics : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-msci-hons-g101/2027/"
+    },
+    {
+      "officialName": "Mathematics (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-placement-year-bsc-hons-g102/2027/"
+    },
+    {
+      "officialName": "Mathematics (Placement Year) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-placement-year-msci-hons-g105/2027/"
+    },
+    {
+      "officialName": "Mathematics (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-study-abroad-bsc-hons-g104/2027/"
+    },
+    {
+      "officialName": "Mathematics (Study Abroad) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-study-abroad-msci-hons-g103/2027/"
+    },
+    {
+      "officialName": "Mathematics (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-a-foundation-year-bsc-hons-g10f/2027/"
+    },
+    {
+      "officialName": "Mathematics and Statistics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-bsc-hons-g1g3/2027/"
+    },
+    {
+      "officialName": "Mathematics and Statistics : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-msci-hons-g1gj/2027/"
+    },
+    {
+      "officialName": "Mathematics and Statistics (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-placement-year-bsc-hons-gcg3/2027/"
+    },
+    {
+      "officialName": "Mathematics and Statistics (Placement Year) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-placement-year-msci-hons-g1gk/2027/"
+    },
+    {
+      "officialName": "Mathematics and Statistics (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-study-abroad-bsc-hons-gcg4/2027/"
+    },
+    {
+      "officialName": "Mathematics and Statistics (Study Abroad) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-and-statistics-study-abroad-msci-hons-g1gh/2027/"
+    },
+    {
+      "officialName": "Mathematics with Computer Science : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-bsc-hons-gg14/2027/"
+    },
+    {
+      "officialName": "Mathematics with Computer Science : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-msci-hons-gg1k/2027/"
+    },
+    {
+      "officialName": "Mathematics with Computer Science (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-placement-year-bsc-hons-gg1l/2027/"
+    },
+    {
+      "officialName": "Mathematics with Computer Science (Placement Year) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-placement-year-msci-hons-gg3k/2027/"
+    },
+    {
+      "officialName": "Mathematics with Computer Science (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-study-abroad-bsc-hons-gg2l/2027/"
+    },
+    {
+      "officialName": "Mathematics with Computer Science (Study Abroad) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-computer-science-study-abroad-msci-hons-gg2k/2027/"
+    },
+    {
+      "officialName": "Mathematics with Economics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-economics-bsc-hons-g1l1/2027/"
+    },
+    {
+      "officialName": "Mathematics with Economics (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-economics-placement-year-bsc-hons-g1l2/2027/"
+    },
+    {
+      "officialName": "Mathematics with Economics (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-economics-study-abroad-bsc-hons-g1l3/2027/"
+    },
+    {
+      "officialName": "Mathematics with Finance : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-finance-bsc-hons-gn13/2027/"
+    },
+    {
+      "officialName": "Mathematics with Finance (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-finance-placement-year-bsc-hons-gn1j/2027/"
+    },
+    {
+      "officialName": "Mathematics with Finance (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-finance-study-abroad-bsc-hons-gn1k/2027/"
+    },
+    {
+      "officialName": "Mathematics with Philosophy : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-philosophy-bsc-hons-gv15/2027/"
+    },
+    {
+      "officialName": "Mathematics with Philosophy (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-philosophy-placement-year-bsc-hons-gv16/2027/"
+    },
+    {
+      "officialName": "Mathematics with Philosophy (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-with-philosophy-study-abroad-bsc-hons-gv17/2027/"
+    },
+    {
+      "officialName": "Mathematics, Artificial Intelligence, and Real-world Systems (MARS) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-bsc-hons-g1i4/2027/"
+    },
+    {
+      "officialName": "Mathematics, Artificial Intelligence, and Real-world Systems (MARS) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-msci-hons-g1i7/2027/"
+    },
+    {
+      "officialName": "Mathematics, Artificial Intelligence, and Real-world Systems (MARS) (Placement Year) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-placement-year-msci-hons-g1i9/2027/"
+    },
+    {
+      "officialName": "Mathematics, Artificial Intelligence, and Real-world Systems (MARS) (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-placement-year-bsc-hons-g1i5/2027/"
+    },
+    {
+      "officialName": "Mathematics, Artificial Intelligence, and Real-world Systems (MARS) (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-study-abroad-bsc-hons-g1i6/2027/"
+    },
+    {
+      "officialName": "Mathematics, Artificial Intelligence, and Real-world Systems (MARS) (Study Abroad) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-artificial-intelligence-and-realworld-systems-mars-study-abroad-msci-hons-g1i8/2027/"
+    },
+    {
+      "officialName": "Mathematics, Operational Research, Statistics and Economics (MORSE) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-operational-research-statistics-and-economics-morse-bsc-hons-gln0/2027/"
+    },
+    {
+      "officialName": "Mathematics, Operational Research, Statistics and Economics (MORSE) (Industry) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-operational-research-statistics-and-economics-morse-industry-bsc-hons-gln1/2027/"
+    },
+    {
+      "officialName": "Mathematics, Operational Research, Statistics and Economics (MORSE) (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mathematics-operational-research-statistics-and-economics-morse-study-abroad-bsc-hons-gln2/2027/"
+    },
+    {
+      "officialName": "Mechanical Engineering : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-beng-hons-h300/2027/"
+    },
+    {
+      "officialName": "Mechanical Engineering : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-meng-hons-h303/2027/"
+    },
+    {
+      "officialName": "Mechanical Engineering (Study Abroad) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-study-abroad-beng-hons-h305/2027/"
+    },
+    {
+      "officialName": "Mechanical Engineering (Study Abroad) : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-study-abroad-meng-hons-h306/2027/"
+    },
+    {
+      "officialName": "Mechanical Engineering (with a Foundation Year) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-with-a-foundation-year-beng-hons-h30f/2027/"
+    },
+    {
+      "officialName": "Mechanical Engineering with Placement Year : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-with-placement-year-beng-hons-h307/2027/"
+    },
+    {
+      "officialName": "Mechanical Engineering with Placement Year : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-with-placement-year-meng-hons-h308/2027/"
+    },
+    {
+      "officialName": "Mechatronic Engineering : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-beng-hons-hh63/2027/"
+    },
+    {
+      "officialName": "Mechatronic Engineering : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-meng-hons-hhh6/2027/"
+    },
+    {
+      "officialName": "Mechatronic Engineering (Study Abroad) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-study-abroad-beng-hons-hh64/2027/"
+    },
+    {
+      "officialName": "Mechatronic Engineering (Study Abroad) : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-study-abroad-meng-hons-hhh7/2027/"
+    },
+    {
+      "officialName": "Mechatronic Engineering (with a Foundation Year) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-with-a-foundation-year-beng-hons-hh6f/2027/"
+    },
+    {
+      "officialName": "Mechatronic Engineering with Placement Year : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-with-placement-year-beng-hons-hh65/2027/"
+    },
+    {
+      "officialName": "Mechatronic Engineering with Placement Year : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/mechatronic-engineering-with-placement-year-meng-hons-hhh8/2027/"
+    },
+    {
+      "officialName": "Media and Cultural Studies : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/media-and-cultural-studies-ba-hons-lp63/2027/"
+    },
+    {
+      "officialName": "Media and Cultural Studies (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/media-and-cultural-studies-placement-year-ba-hons-lp64/2027/"
+    },
+    {
+      "officialName": "Media and Cultural Studies (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/media-and-cultural-studies-study-abroad-ba-hons-lp65/2027/"
+    },
+    {
+      "officialName": "Medicine and Surgery : MBChB",
+      "degreeType": "MBChB",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/medicine-and-surgery-mbchb-a100/2027/"
+    },
+    {
+      "officialName": "Medicine and Surgery with a Gateway Year : MBChB",
+      "degreeType": "MBChB",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/medicine-and-surgery-with-a-gateway-year-mbchb-a104/2027/"
+    },
+    {
+      "officialName": "Natural Sciences : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-bsc-hons-gfc0/2027/"
+    },
+    {
+      "officialName": "Natural Sciences : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-msci-hons-fcf3/2027/"
+    },
+    {
+      "officialName": "Natural Sciences (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-placement-year-bsc-hons-gfc1/2027/"
+    },
+    {
+      "officialName": "Natural Sciences (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-study-abroad-bsc-hons-cfg2/2027/"
+    },
+    {
+      "officialName": "Natural Sciences (Study Abroad) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-study-abroad-msci-hons-cfg1/2027/"
+    },
+    {
+      "officialName": "Natural Sciences (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/natural-sciences-with-a-foundation-year-bsc-hons-gfcf/2027/"
+    },
+    {
+      "officialName": "Neuroscience : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-msci-hons-b141/2027/"
+    },
+    {
+      "officialName": "Neuroscience : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-bsc-hons-b140/2027/"
+    },
+    {
+      "officialName": "Neuroscience (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-placement-year-bsc-hons-b142/2027/"
+    },
+    {
+      "officialName": "Neuroscience (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-study-abroad-bsc-hons-b143/2027/"
+    },
+    {
+      "officialName": "Neuroscience (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-with-a-foundation-year-bsc-hons-b14f/2027/"
+    },
+    {
+      "officialName": "Nuclear Engineering : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-beng-hons-h820/2027/"
+    },
+    {
+      "officialName": "Nuclear Engineering : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-meng-hons-h821/2027/"
+    },
+    {
+      "officialName": "Nuclear Engineering (Study Abroad) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-study-abroad-beng-hons-h822/2027/"
+    },
+    {
+      "officialName": "Nuclear Engineering (Study Abroad) : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-study-abroad-meng-hons-h823/2027/"
+    },
+    {
+      "officialName": "Nuclear Engineering (with a Foundation Year) : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-with-a-foundation-year-beng-hons-h82f/2027/"
+    },
+    {
+      "officialName": "Nuclear Engineering with Placement Year : BEng Hons",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-with-placement-year-beng-hons-h824/2027/"
+    },
+    {
+      "officialName": "Nuclear Engineering with Placement Year : MEng Hons",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/nuclear-engineering-with-placement-year-meng-hons-h825/2027/"
+    },
+    {
+      "officialName": "Pharmaceutical Science : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmaceutical-science-bsc-hons-b200/2027/"
+    },
+    {
+      "officialName": "Pharmaceutical Science : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmaceutical-science-msci-hons-b201/2027/"
+    },
+    {
+      "officialName": "Pharmaceutical Science (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmaceutical-science-placement-year-bsc-hons-b202/2027/"
+    },
+    {
+      "officialName": "Pharmaceutical Science (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmaceutical-science-study-abroad-bsc-hons-b203/2027/"
+    },
+    {
+      "officialName": "Pharmaceutical Science (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmaceutical-science-with-a-foundation-year-bsc-hons-b20f/2027/"
+    },
+    {
+      "officialName": "Pharmacology : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-bsc-hons-b210/2027/"
+    },
+    {
+      "officialName": "Pharmacology : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-msci-hons-b213/2027/"
+    },
+    {
+      "officialName": "Pharmacology (Placement year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-placement-year-bsc-hons-b211/2027/"
+    },
+    {
+      "officialName": "Pharmacology (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-study-abroad-bsc-hons-b212/2027/"
+    },
+    {
+      "officialName": "Pharmacology (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-with-a-foundation-year-bsc-hons-b21f/2027/"
+    },
+    {
+      "officialName": "Philosophy : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-ba-hons-v500/2027/"
+    },
+    {
+      "officialName": "Philosophy (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-placement-year-ba-hons-v501/2027/"
+    },
+    {
+      "officialName": "Philosophy (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-study-abroad-ba-hons-v502/2027/"
+    },
+    {
+      "officialName": "Philosophy and Politics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-and-politics-ba-hons-vl52/2027/"
+    },
+    {
+      "officialName": "Philosophy and Politics (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-and-politics-placement-year-ba-hons-vl53/2027/"
+    },
+    {
+      "officialName": "Philosophy and Politics (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-and-politics-study-abroad-ba-hons-vl54/2027/"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-ba-hons-l0v0/2027/"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-placement-year-ba-hons-l0v1/2027/"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-study-abroad-ba-hons-l0v2/2027/"
+    },
+    {
+      "officialName": "Physical Geography : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physical-geography-bsc-hons-f840/2027/"
+    },
+    {
+      "officialName": "Physical Geography : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physical-geography-msci-hons-4r63/2027/"
+    },
+    {
+      "officialName": "Physical Geography (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physical-geography-placement-year-bsc-hons-f841/2027/"
+    },
+    {
+      "officialName": "Physical Geography (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physical-geography-study-abroad-bsc-hons-f848/2027/"
+    },
+    {
+      "officialName": "Physics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-bsc-hons-f300/2027/"
+    },
+    {
+      "officialName": "Physics : MPhys Hons",
+      "degreeType": "MPhys Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-mphys-hons-f303/2027/"
+    },
+    {
+      "officialName": "Physics (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-placement-year-bsc-hons-f306/2027/"
+    },
+    {
+      "officialName": "Physics (Placement Year) : MPhys Hons",
+      "degreeType": "MPhys Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-placement-year-mphys-hons-f307/2027/"
+    },
+    {
+      "officialName": "Physics (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-study-abroad-bsc-hons-f304/2027/"
+    },
+    {
+      "officialName": "Physics (Study Abroad) : MPhys Hons",
+      "degreeType": "MPhys Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-study-abroad-mphys-hons-f305/2027/"
+    },
+    {
+      "officialName": "Physics (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-a-foundation-year-bsc-hons-f30f/2027/"
+    },
+    {
+      "officialName": "Physics with Astrophysics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-bsc-hons-f3fm/2027/"
+    },
+    {
+      "officialName": "Physics with Astrophysics : MPhys Hons",
+      "degreeType": "MPhys Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-mphys-hons-f3f5/2027/"
+    },
+    {
+      "officialName": "Physics with Astrophysics (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-placement-year-bsc-hons-f3f8/2027/"
+    },
+    {
+      "officialName": "Physics with Astrophysics (Placement Year) : MPhys Hons",
+      "degreeType": "MPhys Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-placement-year-mphys-hons-f3f9/2027/"
+    },
+    {
+      "officialName": "Physics with Astrophysics (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-study-abroad-bsc-hons-f3f1/2027/"
+    },
+    {
+      "officialName": "Physics with Astrophysics (Study Abroad) : MPhys Hons",
+      "degreeType": "MPhys Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/physics-with-astrophysics-study-abroad-mphys-hons-f3f7/2027/"
+    },
+    {
+      "officialName": "Politics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-ba-hons-l200/2027/"
+    },
+    {
+      "officialName": "Politics (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-placement-year-ba-hons-l202/2027/"
+    },
+    {
+      "officialName": "Politics (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-study-abroad-ba-hons-l203/2027/"
+    },
+    {
+      "officialName": "Politics and International Relations : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-and-international-relations-ba-hons-l250/2027/"
+    },
+    {
+      "officialName": "Politics and International Relations (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-and-international-relations-placement-year-ba-hons-l251/2027/"
+    },
+    {
+      "officialName": "Politics and International Relations (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-and-international-relations-study-abroad-ba-hons-l252/2027/"
+    },
+    {
+      "officialName": "Politics with Global Religions : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-with-global-religions-ba-hons-lv11/2027/"
+    },
+    {
+      "officialName": "Politics with Global Religions (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-with-global-religions-placement-year-ba-hons-lv12/2027/"
+    },
+    {
+      "officialName": "Politics with Global Religions (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/politics-with-global-religions-study-abroad-ba-hons-lv13/2027/"
+    },
+    {
+      "officialName": "Psychology : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/psychology-bsc-hons-c800/2027/"
+    },
+    {
+      "officialName": "Psychology (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/psychology-study-abroad-bsc-hons-c801/2027/"
+    },
+    {
+      "officialName": "Psychology (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/psychology-with-a-foundation-year-bsc-hons-c80f/2027/"
+    },
+    {
+      "officialName": "Psychology and Languages : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/psychology-and-languages-ba-hons-c8q0/2027/"
+    },
+    {
+      "officialName": "Psychology and Linguistics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/psychology-and-linguistics-ba-hons-cq81/2027/"
+    },
+    {
+      "officialName": "Social Work : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/social-work-ba-hons-l500/2027/"
+    },
+    {
+      "officialName": "Sociology : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-ba-hons-l300/2027/"
+    },
+    {
+      "officialName": "Sociology (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-placement-year-ba-hons-l301/2027/"
+    },
+    {
+      "officialName": "Sociology (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-study-abroad-ba-hons-l302/2027/"
+    },
+    {
+      "officialName": "Sociology and Criminology : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-criminology-ba-hons-lm39/2027/"
+    },
+    {
+      "officialName": "Sociology and Criminology (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-criminology-placement-year-ba-hons-lm40/2027/"
+    },
+    {
+      "officialName": "Sociology and Criminology (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-criminology-study-abroad-ba-hons-lm41/2027/"
+    },
+    {
+      "officialName": "Sociology and Film : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-film-ba-hons-pl33/2027/"
+    },
+    {
+      "officialName": "Sociology and Film (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-film-placement-year-ba-hons-pl34/2027/"
+    },
+    {
+      "officialName": "Sociology and Film (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-film-study-abroad-ba-hons-pl35/2027/"
+    },
+    {
+      "officialName": "Sociology and Media Studies : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-media-studies-ba-hons-lp30/2027/"
+    },
+    {
+      "officialName": "Sociology and Media Studies (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-media-studies-placement-year-ba-hons-lp31/2027/"
+    },
+    {
+      "officialName": "Sociology and Media Studies (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-media-studies-study-abroad-ba-hons-lp32/2027/"
+    },
+    {
+      "officialName": "Sociology and Politics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-politics-ba-hons-ll23/2027/"
+    },
+    {
+      "officialName": "Sociology and Politics (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-politics-placement-year-ba-hons-ll24/2027/"
+    },
+    {
+      "officialName": "Sociology and Politics (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sociology-and-politics-study-abroad-ba-hons-ll25/2027/"
+    },
+    {
+      "officialName": "Software Engineering : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/software-engineering-bsc-hons-g602/2027/"
+    },
+    {
+      "officialName": "Software Engineering (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/software-engineering-study-abroad-bsc-hons-g603/2027/"
+    },
+    {
+      "officialName": "Software Engineering (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/software-engineering-with-a-foundation-year-bsc-hons-g60f/2027/"
+    },
+    {
+      "officialName": "Software Engineering (with Industrial Experience) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/software-engineering-with-industrial-experience-msci-hons-g601/2027/"
+    },
+    {
+      "officialName": "Spanish Studies and Computing : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-computing-bsc-hons-gr44/2027/"
+    },
+    {
+      "officialName": "Spanish Studies and English Literature : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-english-literature-ba-hons-rq43/2027/"
+    },
+    {
+      "officialName": "Spanish Studies and Geography : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-geography-ba-hons-lr74/2027/"
+    },
+    {
+      "officialName": "Spanish Studies and History : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-history-ba-hons-rv41/2027/"
+    },
+    {
+      "officialName": "Spanish Studies and International Relations : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-international-relations-ba-hons-r4l2/2027/"
+    },
+    {
+      "officialName": "Spanish Studies and Linguistics : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-linguistics-ba-hons-qr14/2027/"
+    },
+    {
+      "officialName": "Spanish Studies and Mathematics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/spanish-studies-and-mathematics-bsc-hons-gr14/2027/"
+    },
+    {
+      "officialName": "Sports and Exercise Science : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sports-and-exercise-science-bsc-hons-c600/2027/"
+    },
+    {
+      "officialName": "Sports and Exercise Science (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sports-and-exercise-science-study-abroad-bsc-hons-c602/2027/"
+    },
+    {
+      "officialName": "Sports and Exercise Science (with a Foundation Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/sports-and-exercise-science-with-a-foundation-year-bsc-hons-c60f/2027/"
+    },
+    {
+      "officialName": "Theatre and Creative Writing : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-creative-writing-ba-hons-ww48/2027/"
+    },
+    {
+      "officialName": "Theatre and Creative Writing (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-creative-writing-placement-year-ba-hons-ww49/2027/"
+    },
+    {
+      "officialName": "Theatre and Creative Writing (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-creative-writing-study-abroad-ba-hons-ww50/2027/"
+    },
+    {
+      "officialName": "Theatre and English Literature : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-english-literature-ba-hons-wq43/2027/"
+    },
+    {
+      "officialName": "Theatre and English Literature (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-english-literature-placement-year-ba-hons-wq44/2027/"
+    },
+    {
+      "officialName": "Theatre and English Literature (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-english-literature-study-abroad-ba-hons-wq45/2027/"
+    },
+    {
+      "officialName": "Theatre and Performing : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-performing-ba-hons-w440/2027/"
+    },
+    {
+      "officialName": "Theatre and Performing (Placement Year) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-performing-placement-year-ba-hons-w441/2027/"
+    },
+    {
+      "officialName": "Theatre and Performing (Study Abroad) : BA Hons",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-performing-study-abroad-ba-hons-w442/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-bsc-hons-f340/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics : MPhys Hons",
+      "degreeType": "MPhys Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-mphys-hons-f321/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-placement-year-bsc-hons-f342/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics (Placement Year) : MPhys Hons",
+      "degreeType": "MPhys Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-placement-year-mphys-hons-f323/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-study-abroad-bsc-hons-f341/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics (Study Abroad) : MPhys Hons",
+      "degreeType": "MPhys Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-study-abroad-mphys-hons-f322/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics with Mathematics : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-bsc-hons-f3gc/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics with Mathematics : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-msci-hons-f3g1/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics with Mathematics (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-placement-year-bsc-hons-f3g6/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics with Mathematics (Placement Year) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-placement-year-msci-hons-f3g7/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics with Mathematics (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-study-abroad-bsc-hons-f3g4/2027/"
+    },
+    {
+      "officialName": "Theoretical Physics with Mathematics (Study Abroad) : MSci Hons",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/theoretical-physics-with-mathematics-study-abroad-msci-hons-f3g5/2027/"
+    },
+    {
+      "officialName": "Zoology : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/zoology-bsc-hons-c300/2027/"
+    },
+    {
+      "officialName": "Zoology (Placement Year) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/zoology-placement-year-bsc-hons-c302/2027/"
+    },
+    {
+      "officialName": "Zoology (Study Abroad) : BSc Hons",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.lancaster.ac.uk/study/undergraduate/courses/zoology-study-abroad-bsc-hons-c304/2027/"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

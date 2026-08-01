@@ -1,0 +1,772 @@
+{
+  "schoolId": "catalog-australia-1",
+  "schoolName": "University of Sydney",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.sydney.edu.au/courses/search.html",
+  "expectedDomains": [
+    "sydney.edu.au",
+    "universityofsydneyproduction10somjans.org.coveo.com"
+  ],
+  "catalogAcademicYear": "Live official Courses Search checked 2026-07-31",
+  "platform": "University of Sydney Coveo Atomic complete Courses Search",
+  "discoveredCount": 148,
+  "verifiedCount": 145,
+  "excludedCount": 3,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official Undergraduate-filtered result awards a diploma rather than a bachelor degree": 3
+  },
+  "methodology": "Reproduced the first-party Coveo Atomic query configured in the University of Sydney course finder, applied its indexed commoncontenttype=Courses and usyd_courses_studylevel=uc constraints, requested the complete result set in one deterministic response, asserted the official 148-result denominator and 148 unique exact URLs, retained every Bachelor-awarding identity, and explicitly excluded each diploma-only award.",
+  "note": "148 official Courses + Undergraduate results = 145 verified bachelor or integrated bachelor identities + 3 diploma-only exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.sydney.edu.au/courses/search.html",
+    "https://universityofsydneyproduction10somjans.org.coveo.com/rest/search/v2"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Commerce",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce0.html"
+    },
+    {
+      "officialName": "Bachelor of Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science.html"
+    },
+    {
+      "officialName": "Bachelor of Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts.html"
+    },
+    {
+      "officialName": "Bachelor of Commerce (2026 entry)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce.html"
+    },
+    {
+      "officialName": "Bachelor of Psychology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-psychology.html"
+    },
+    {
+      "officialName": "Bachelor of Commerce and Bachelor of Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce-and-bachelor-of-science0.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Mechanical Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-mechanical-engineering2.html"
+    },
+    {
+      "officialName": "Bachelor of Advanced Computing and Bachelor of Commerce",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-advanced-computing-and-bachelor-of-commerce0.html"
+    },
+    {
+      "officialName": "Bachelor of Commerce and Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce-and-bachelor-of-laws0.html"
+    },
+    {
+      "officialName": "Bachelor of Economics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours and Bachelor of Commerce",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-and-bachelor-of-commerce0.html"
+    },
+    {
+      "officialName": "Bachelor of Commerce and Bachelor of Arts",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce-and-bachelor-of-arts0.html"
+    },
+    {
+      "officialName": "Bachelor of Music (Composition)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-music-composition.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Dual Degree: Sciences Po, France)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts-dual-degree-sciences-po-france0.html"
+    },
+    {
+      "officialName": "Bachelor of Economics (Dual Degree: Sciences Po, France)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics-dual-degree-sciences-po-france0.html"
+    },
+    {
+      "officialName": "Bachelor of Agricultural Science Honours",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-agricultural-science-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Agricultural Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-agricultural-science.html"
+    },
+    {
+      "officialName": "Bachelor of Pharmacy and Management (Honours) and Master of Pharmacy Practice",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-pharmacy-and-management-honours-and-master-of-pharmacy-practice.html"
+    },
+    {
+      "officialName": "Bachelor of Economics and Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics-and-bachelor-of-laws.html"
+    },
+    {
+      "officialName": "Bachelor of Science and Master of Nursing",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-and-master-of-nursing0.html"
+    },
+    {
+      "officialName": "Bachelor of Applied Science (Exercise and Sport Science) Honours",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-applied-science-exercise-and-sport-science-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Commerce (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Biomedicine and Health",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-biomedicine-and-health.html"
+    },
+    {
+      "officialName": "Bachelor of Science and Doctor of Medicine",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-and-doctor-of-medicine.html"
+    },
+    {
+      "officialName": "Bachelor of Languages",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-languages.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours and Bachelor of Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-and-bachelor-of-science1.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Advanced)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-advanced.html"
+    },
+    {
+      "officialName": "Bachelor of Science and Bachelor of Arts",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-and-bachelor-of-arts.html"
+    },
+    {
+      "officialName": "Bachelor of Design (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-design-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Mechatronic Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-mechatronic-engineering2.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Environmental Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-environmental-engineering.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours and Bachelor of Project Management",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-and-bachelor-of-project-management.html"
+    },
+    {
+      "officialName": "Bachelor of Economics and Bachelor of Arts",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics-and-bachelor-of-arts.html"
+    },
+    {
+      "officialName": "Bachelor of Education (Health and Physical Education)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-education-health-and-physical-education0.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Civil Engineering) and Bachelor of Design in Architecture",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-civil-engineering-and-bachelor-of-design-in-architecture0.html"
+    },
+    {
+      "officialName": "Bachelor of Science and Bachelor of Advanced Studies (Advanced)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-and-bachelor-of-advanced-studies-advanced.html"
+    },
+    {
+      "officialName": "Bachelor of Architecture and Environments (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-architecture-and-environments-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Economics and Bachelor of Advanced Studies",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics-and-bachelor-of-advanced-studies.html"
+    },
+    {
+      "officialName": "Bachelor of Economics (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Design in Architecture (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-design-in-architecture-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Music (Music Education)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-music-music-education.html"
+    },
+    {
+      "officialName": "Bachelor of Commerce and Bachelor of Advanced Studies (Dalyell Scholars)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce-and-bachelor-of-advanced-studies-dalyell-scholars.html"
+    },
+    {
+      "officialName": "Bachelor of Medical Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-medical-science-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Music",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-music.html"
+    },
+    {
+      "officialName": "Bachelor of Music (Performance)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-music-performance.html"
+    },
+    {
+      "officialName": "Bachelor of Arts and Bachelor of Advanced Studies (Dalyell Scholars)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts-and-bachelor-of-advanced-studies-dalyell-scholars.html"
+    },
+    {
+      "officialName": "Bachelor of Science and Bachelor of Advanced Studies (Dalyell Scholars)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-and-bachelor-of-advanced-studies-dalyell-scholars.html"
+    },
+    {
+      "officialName": "Bachelor of Arts and Doctor of Medicine",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts-and-doctor-of-medicine.html"
+    },
+    {
+      "officialName": "Bachelor of Liberal Arts and Science (Advanced)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-liberal-arts-and-science-advanced0.html"
+    },
+    {
+      "officialName": "Bachelor of Arts and Master of Nursing",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts-and-master-of-nursing0.html"
+    },
+    {
+      "officialName": "Bachelor of Liberal Arts and Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-liberal-arts-and-science.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Health) and Master of Nursing",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-health-and-master-of-nursing0.html"
+    },
+    {
+      "officialName": "Bachelor of Nursing (Advanced Studies)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-nursing-advanced-studies0.html"
+    },
+    {
+      "officialName": "Bachelor of Wildlife Conservation (Taronga)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-wildlife-conservation-taronga.html"
+    },
+    {
+      "officialName": "Bachelor of Wildlife Conservation (Taronga) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-wildlife-conservation-taronga-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Veterinary Biology and Doctor of Veterinary Medicine",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-veterinary-biology-and-doctor-of-veterinary-medicine0.html"
+    },
+    {
+      "officialName": "Bachelor of Education (Primary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-education-primary0.html"
+    },
+    {
+      "officialName": "Bachelor of Education (Secondary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-education-secondary.html"
+    },
+    {
+      "officialName": "Bachelor of Architecture and Environments",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-architecture-and-environments.html"
+    },
+    {
+      "officialName": "Bachelor of Mathematical Sciences (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-mathematical-sciences-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours and Bachelor of Science (Medical Science)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-and-bachelor-of-science-medical-science.html"
+    },
+    {
+      "officialName": "Bachelor of Mathematical Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-mathematical-sciences.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours and Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-and-bachelor-of-laws1.html"
+    },
+    {
+      "officialName": "Bachelor of Science and Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-and-bachelor-of-laws.html"
+    },
+    {
+      "officialName": "Bachelor of Arts and Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts-and-bachelor-of-laws.html"
+    },
+    {
+      "officialName": "Bachelor of Advanced Computing",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-advanced-computing.html"
+    },
+    {
+      "officialName": "Bachelor of Oral Health",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-oral-health.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Medical Science)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-medical-science.html"
+    },
+    {
+      "officialName": "Bachelor of Design and Bachelor of Advanced Studies (Interaction Design)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-design-and-bachelor-of-advanced-studies-interaction-design.html"
+    },
+    {
+      "officialName": "Bachelor of Education and Bachelor of Advanced Studies (Secondary)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-education-and-bachelor-of-advanced-studies-secondary.html"
+    },
+    {
+      "officialName": "Bachelor of Pharmacy (Honours) and Master of Pharmacy Practice",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-pharmacy-honours-and-master-of-pharmacy-practice.html"
+    },
+    {
+      "officialName": "Bachelor of Music and Bachelor of Advanced Studies (Composition)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-music-and-bachelor-of-advanced-studies-composition.html"
+    },
+    {
+      "officialName": "Bachelor of Music and Bachelor of Advanced Studies (Performance)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-music-and-bachelor-of-advanced-studies-performance.html"
+    },
+    {
+      "officialName": "Bachelor of Science and Bachelor of Advanced Studies (Medical Science)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-and-bachelor-of-advanced-studies-medical-science.html"
+    },
+    {
+      "officialName": "Bachelor of Science and Bachelor of Advanced Studies (Health)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-and-bachelor-of-advanced-studies-health.html"
+    },
+    {
+      "officialName": "Bachelor of Science and Bachelor of Advanced Studies",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-and-bachelor-of-advanced-studies.html"
+    },
+    {
+      "officialName": "Bachelor of Arts and Bachelor of Advanced Studies",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts-and-bachelor-of-advanced-studies.html"
+    },
+    {
+      "officialName": "Bachelor of Visual Arts and Bachelor of Advanced Studies",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-visual-arts-and-bachelor-of-advanced-studies.html"
+    },
+    {
+      "officialName": "Bachelor of Commerce and Bachelor of Advanced Studies",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce-and-bachelor-of-advanced-studies.html"
+    },
+    {
+      "officialName": "Bachelor of International Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-international-studies.html"
+    },
+    {
+      "officialName": "Bachelor of Media and Communications",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-media-and-communications.html"
+    },
+    {
+      "officialName": "Bachelor of Animal and Veterinary Bioscience",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-animal-and-veterinary-bioscience.html"
+    },
+    {
+      "officialName": "Bachelor of Politics, Philosophy, and Economics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-politics-philosophy-and-economics.html"
+    },
+    {
+      "officialName": "Bachelor of Design (Interaction Design)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-design-interaction-design.html"
+    },
+    {
+      "officialName": "Bachelor of Education (Early Childhood)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-education-early-childhood0.html"
+    },
+    {
+      "officialName": "Bachelor of Applied Science (Exercise and Sport Science)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-applied-science-exercise-and-sport-science0.html"
+    },
+    {
+      "officialName": "Bachelor of Visual Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-visual-arts.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Health)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-health.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours and Bachelor of Arts",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-and-bachelor-of-arts1.html"
+    },
+    {
+      "officialName": "Bachelor of Advanced Computing and Bachelor of Science (Medical Science)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-advanced-computing-and-bachelor-of-science-medical-science.html"
+    },
+    {
+      "officialName": "Bachelor of Advanced Studies (Honours)(Politics and International Relations)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-advanced-studies-honours-politics-and-international-relations.html"
+    },
+    {
+      "officialName": "Bachelor of International Studies (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-international-studies-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Politics, Philosophy, and Economics (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-politics-philosophy-and-economics-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Biomedical Engineering) and Bachelor of Science (Health)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-biomedical-engineering-and-bachelor-of-science-health.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Software Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-software-engineering1.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours with Space",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-with-space.html"
+    },
+    {
+      "officialName": "Bachelor of Advanced Computing and Bachelor of Science (Health)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-advanced-computing-and-bachelor-of-science-health.html"
+    },
+    {
+      "officialName": "Bachelor of Advanced Computing and Bachelor of Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-advanced-computing-and-bachelor-of-science.html"
+    },
+    {
+      "officialName": "Bachelor of Science and Master of Nutrition and Dietetics",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-and-master-of-nutrition-and-dietetics.html"
+    },
+    {
+      "officialName": "Bachelor of Animal and Veterinary Bioscience (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-animal-and-veterinary-bioscience-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Psychology Honours",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-psychology-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Aeronautical Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-aeronautical-engineering2.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Biomedical Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-biomedical-engineering2.html"
+    },
+    {
+      "officialName": "Bachelor of Liberal Arts and Science (Extended)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-liberal-arts-and-science-extended.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Extended)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-extended.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Extended)(Health)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-extended-health.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Extended)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts-extended.html"
+    },
+    {
+      "officialName": "Bachelor of Project Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-project-management0.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Arts and Bachelor of Social Work",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts-and-bachelor-of-social-work.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Chemical and Biomolecular Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-chemical-and-biomolecular-engineering2.html"
+    },
+    {
+      "officialName": "Bachelor of Visual Arts (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-visual-arts-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Dalyell Scholars)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-dalyell-scholars.html"
+    },
+    {
+      "officialName": "Bachelor of Applied Science (Physiotherapy)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-applied-science-physiotherapy.html"
+    },
+    {
+      "officialName": "Bachelor of Nursing Post Registration (Singapore)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-nursing-post-registration-singapore.html"
+    },
+    {
+      "officialName": "Bachelor of Nursing (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-nursing-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Electrical Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-electrical-engineering2.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours (Flexible First Year)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-flexible-first-year.html"
+    },
+    {
+      "officialName": "Bachelor of Applied Science (Occupational Therapy)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-applied-science-occupational-therapy0.html"
+    },
+    {
+      "officialName": "Bachelor of Applied Science (Exercise Physiology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-applied-science-exercise-physiology7.html"
+    },
+    {
+      "officialName": "Bachelor of Social Work",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-social-work0.html"
+    },
+    {
+      "officialName": "Bachelor of Applied Science (Diagnostic Radiography)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-applied-science-diagnostic-radiography.html"
+    },
+    {
+      "officialName": "Bachelor of Applied Science (Speech Pathology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-applied-science-speech-pathology.html"
+    },
+    {
+      "officialName": "Bachelor of Design in Architecture (Honours) and Master of Architecture",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-design-in-architecture-honours-and-master-of-architecture.html"
+    },
+    {
+      "officialName": "Bachelor of Design in Architecture",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-design-in-architecture.html"
+    },
+    {
+      "officialName": "Bachelor of Media and Communications (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-media-and-communications-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Languages (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-languages-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Liberal Arts and Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-liberal-arts-and-science-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Health Sciences (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-health-sciences-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Project Management (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-project-management-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Music Studies (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-music-studies-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Advanced Studies (Media and Communications)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-advanced-studies-media-and-communications0.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Media and Communications) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts-media-and-communications-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Liberal Arts and Science (Advanced)(Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-liberal-arts-and-science-advanced-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Political, Economic and Social Sciences (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-political-economic-and-social-sciences-honours.html"
+    },
+    {
+      "officialName": "Bachelor of International and Global Studies (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-international-and-global-studies-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Languages) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts-languages-honours.html"
+    },
+    {
+      "officialName": "Bachelor of Commerce and Bachelor of Arts (2026 entry)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce-and-bachelor-of-arts.html"
+    },
+    {
+      "officialName": "Bachelor of Engineering Honours and Bachelor of Commerce (2026 entry)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-engineering-honours-and-bachelor-of-commerce1.html"
+    },
+    {
+      "officialName": "Bachelor of Commerce and Bachelor of Science (2026 entry)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce-and-bachelor-of-science.html"
+    },
+    {
+      "officialName": "Bachelor of Advanced Computing and Bachelor of Commerce (2026 entry)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-advanced-computing-and-bachelor-of-commerce.html"
+    },
+    {
+      "officialName": "Bachelor of Commerce and Bachelor of Laws (2026 entry)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce-and-bachelor-of-laws.html"
+    },
+    {
+      "officialName": "Bachelor of Liberal Arts and Science (Advanced) (2026 entry)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-liberal-arts-and-science-advanced.html"
+    },
+    {
+      "officialName": "Bachelor of Liberal Arts and Science (2026 entry)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-liberal-arts-and-science0.html"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Diploma of Language Studies",
+      "url": "https://www.sydney.edu.au/courses/courses/uc/diploma-of-language-studies0.html",
+      "reason": "Official Undergraduate-filtered result awards a diploma rather than a bachelor degree"
+    },
+    {
+      "officialName": "Diploma of Music",
+      "url": "https://www.sydney.edu.au/courses/courses/uc/diploma-of-music.html",
+      "reason": "Official Undergraduate-filtered result awards a diploma rather than a bachelor degree"
+    },
+    {
+      "officialName": "Diploma of Arts",
+      "url": "https://www.sydney.edu.au/courses/courses/uc/diploma-of-arts0.html",
+      "reason": "Official Undergraduate-filtered result awards a diploma rather than a bachelor degree"
+    }
+  ],
+  "unresolved": []
+}

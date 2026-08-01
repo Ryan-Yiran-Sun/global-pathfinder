@@ -1,0 +1,757 @@
+{
+  "schoolId": "catalog-united-kingdom-24",
+  "schoolName": "University of Leicester",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://le.ac.uk/study/undergraduates/courses/26-27",
+  "expectedDomains": [
+    "le.ac.uk"
+  ],
+  "catalogAcademicYear": "2026/27",
+  "platform": "Leicester complete official undergraduate programme-document directory",
+  "discoveredCount": 121,
+  "verifiedCount": 119,
+  "excludedCount": 2,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official directory row is a continuing professional development course rather than an undergraduate degree identity.": 1,
+    "Official directory row is explicitly a graduate-entry route and is outside the school-leaver undergraduate-entry scope.": 1
+  },
+  "methodology": "Enumerated every unique programme-document link rendered in the university official 2026/27 undergraduate directory. Undergraduate degrees, integrated masters, named foundation routes and explicitly labelled partner/distance/top-up/apprenticeship routes remain exact identities; CPD and graduate-entry rows are explicitly excluded.",
+  "note": "121 official rows = 119 verified undergraduate-entry identities + 2 explicit exclusions + 0 unresolved. Restricted routes are retained and visibly labelled rather than silently presented as ordinary school-leaver options.",
+  "sourceUrls": [
+    "https://le.ac.uk/study/undergraduates/courses/26-27",
+    "https://le.ac.uk/course-doc-links/ug/a/26-27/accounting-and-finance-bsc",
+    "https://le.ac.uk/course-doc-links/ug/a/26-27/accounting-bsc",
+    "https://le.ac.uk/course-doc-links/ug/a/26-27/aerospace-engineering-beng-meng",
+    "https://le.ac.uk/course-doc-links/ug/a/26-27/ancient-history-and-archaeology-ba",
+    "https://le.ac.uk/course-doc-links/ug/a/26-27/ancient-history-and-classical-archaeology-ba-dl",
+    "https://le.ac.uk/course-doc-links/ug/a/26-27/ancient-history-and-history-ba",
+    "https://le.ac.uk/course-doc-links/ug/a/26-27/ancient-history-ba",
+    "https://le.ac.uk/course-doc-links/ug/a/26-27/applied-psychology-bsc",
+    "https://le.ac.uk/course-doc-links/ug/a/26-27/archaeology-ba",
+    "https://le.ac.uk/course-doc-links/ug/a/26-27/archaeology-ba-dl",
+    "https://le.ac.uk/course-doc-links/ug/a/26-27/archaeology-bsc",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/biological-sciences-all-specialisms-bsc",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/biological-sciences-all-specialisms-mbiolsci",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/biological-sciences-foundation-year",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/biological-sciences-international-foundation-year",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/biomedical-engineering-beng-meng",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/business-administration-bsc-top-up",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/business-and-law-ba",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/business-and-management-ba",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/business-and-management-bsc",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/business-computing-bsc",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/business-economics-bsc",
+    "https://le.ac.uk/course-doc-links/ug/b/26-27/business-foundation-year",
+    "https://le.ac.uk/course-doc-links/ug/c/26-27/chemistry-bsc-dalian",
+    "https://le.ac.uk/course-doc-links/ug/c/26-27/chemistry-bsc",
+    "https://le.ac.uk/course-doc-links/ug/c/26-27/chemistry-mchem",
+    "https://le.ac.uk/course-doc-links/ug/c/26-27/clinical-sciences-bsc",
+    "https://le.ac.uk/course-doc-links/ug/c/26-27/clinical-sciences-cqmu-dual-award-bsc",
+    "https://le.ac.uk/course-doc-links/ug/c/26-27/communication-advertising-and-public-relations-ba",
+    "https://le.ac.uk/course-doc-links/ug/c/26-27/computer-science-bsc-mcomp",
+    "https://le.ac.uk/course-doc-links/ug/c/26-27/creative-computing-bsc",
+    "https://le.ac.uk/course-doc-links/ug/c/26-27/criminology-bsc",
+    "https://le.ac.uk/course-doc-links/ug/c/26-27/criminology-with-forensic-psychology-bsc",
+    "https://le.ac.uk/course-doc-links/ug/d/26-27/diagnostic-radiography-bsc",
+    "https://le.ac.uk/course-doc-links/ug/e/26-27/economics-and-accounting-bsc",
+    "https://le.ac.uk/course-doc-links/ug/e/26-27/economics-and-data-analytics-bsc",
+    "https://le.ac.uk/course-doc-links/ug/e/26-27/economics-bsc",
+    "https://le.ac.uk/course-doc-links/ug/e/26-27/electrical-and-electronic-engineering-beng-meng",
+    "https://le.ac.uk/course-doc-links/ug/e/26-27/english-and-history-ba",
+    "https://le.ac.uk/course-doc-links/ug/e/26-27/english-ba",
+    "https://le.ac.uk/course-doc-links/ug/e/26-27/english-with-creative-writing-ba",
+    "https://le.ac.uk/course-doc-links/ug/e/26-27/environmental-science-bsc",
+    "https://le.ac.uk/course-doc-links/ug/e/26-27/environmental-science-bsc-dalian",
+    "https://le.ac.uk/course-doc-links/ug/f/26-27/finance-bsc",
+    "https://le.ac.uk/course-doc-links/ug/f/26-27/financial-economics-and-banking-bsc",
+    "https://le.ac.uk/course-doc-links/ug/f/26-27/fundamentals-of-space-systems-regulations-and-applications-cpd",
+    "https://le.ac.uk/course-doc-links/ug/g/26-27/general-engineering-beng-meng",
+    "https://le.ac.uk/course-doc-links/ug/g/26-27/geography-bsc",
+    "https://le.ac.uk/course-doc-links/ug/g/26-27/geology-bsc",
+    "https://le.ac.uk/course-doc-links/ug/g/26-27/geology-mgeol",
+    "https://le.ac.uk/course-doc-links/ug/g/26-27/geology-with-palaeontology-bsc",
+    "https://le.ac.uk/course-doc-links/ug/g/26-27/geology-with-palaeontology-mgeol",
+    "https://le.ac.uk/course-doc-links/ug/h/26-27/history-and-american-studies-ba",
+    "https://le.ac.uk/course-doc-links/ug/h/26-27/history-and-archaeology-ba",
+    "https://le.ac.uk/course-doc-links/ug/h/26-27/history-and-politics-ba",
+    "https://le.ac.uk/course-doc-links/ug/h/26-27/history-ba",
+    "https://le.ac.uk/course-doc-links/ug/h/26-27/human-resource-management-ba",
+    "https://le.ac.uk/course-doc-links/ug/h/26-27/human-resource-management-bsc-dl",
+    "https://le.ac.uk/course-doc-links/ug/i/26-27/international-business-management-bsc",
+    "https://le.ac.uk/course-doc-links/ug/i/26-27/international-relations-and-history-ba",
+    "https://le.ac.uk/course-doc-links/ug/i/26-27/international-relations-ba",
+    "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-and-english-ba",
+    "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-and-marketing-ba",
+    "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-and-media-ba",
+    "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-and-politics-ba",
+    "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-ba",
+    "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-with-creative-writing-ba",
+    "https://le.ac.uk/course-doc-links/ug/l/26-27/law-graduate-entry-llb",
+    "https://le.ac.uk/course-doc-links/ug/l/26-27/law-llb",
+    "https://le.ac.uk/course-doc-links/ug/l/26-27/law-llb-jd-pathway",
+    "https://le.ac.uk/course-doc-links/ug/l/26-27/law-with-criminology-llb",
+    "https://le.ac.uk/course-doc-links/ug/l/26-27/law-with-politics-llb",
+    "https://le.ac.uk/course-doc-links/ug/l/26-27/llb-maitrise-in-english-and-french-law",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/marketing-ba",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/mathematics-and-actuarial-science-bsc-mmath",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/mathematics-bsc-mmath",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/mathematics-dli-bsc",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/mathematics-with-data-science-and-artificial-intelligence-bsc",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/mechanical-engineering-beng-dalian",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/mechanical-engineering-beng-meng",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/media-and-communication-ba",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/media-society-and-culture-ba",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/medical-biochemistry-bsc",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/medical-genetics-bsc",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/medical-microbiology-bsc",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/medical-physiology-bsc",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/medicinal-chemistry-bsc",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/medicinal-chemistry-mchem",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/medicine-foundation-year",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/medicine-international-foundation-year",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/medicine-mbchb",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/midwifery-with-leadership-msci",
+    "https://le.ac.uk/course-doc-links/ug/m/26-27/modern-and-contemporary-history-ba",
+    "https://le.ac.uk/course-doc-links/ug/n/26-27/nursing-with-leadership-dual-field-msci",
+    "https://le.ac.uk/course-doc-links/ug/n/26-27/nursing-with-leadership-single-field-adult-nursing-msci",
+    "https://le.ac.uk/course-doc-links/ug/o/26-27/operating-department-practice-bsc",
+    "https://le.ac.uk/course-doc-links/ug/o/26-27/optometry-moptom",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/pharmaceutical-chemistry-bsc-dalian",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/pharmacy-mpharm",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/physical-geography-and-geology-bsc",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/physics-bsc-mphys",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/physics-with-astrophysics-bsc-mphys",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/physics-with-climate-science-bsc-mphys",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/physics-with-data-science-bsc-mphys",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/physics-with-space-science-bsc-mphys",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/physiotherapy-bsc",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/physiotherapy-cqmu-dual-award-bsc",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/physiotherapy-foundation-year",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/politics-and-economics-ba",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/politics-and-international-relations-ba",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/politics-and-sociology-ba",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/politics-ba",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/psychology-bsc",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/psychology-cqmu-bsc",
+    "https://le.ac.uk/course-doc-links/ug/p/26-27/psychology-with-cognitive-neuroscience-bsc",
+    "https://le.ac.uk/course-doc-links/ug/s/26-27/saah-foundation-year",
+    "https://le.ac.uk/course-doc-links/ug/s/26-27/sociology-ba",
+    "https://le.ac.uk/course-doc-links/ug/s/26-27/sociology-with-criminology-ba",
+    "https://le.ac.uk/course-doc-links/ug/s/26-27/software-engineering-bsc",
+    "https://le.ac.uk/course-doc-links/ug/s/26-27/stem-foundation-year",
+    "https://le.ac.uk/course-doc-links/ug/s/26-27/stem-ify"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting and Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/a/26-27/accounting-and-finance-bsc"
+    },
+    {
+      "officialName": "Accounting BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/a/26-27/accounting-bsc"
+    },
+    {
+      "officialName": "Aerospace Engineering BEng MEng",
+      "degreeType": "MEng / BEng",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/a/26-27/aerospace-engineering-beng-meng"
+    },
+    {
+      "officialName": "Ancient History and Archaeology BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/a/26-27/ancient-history-and-archaeology-ba"
+    },
+    {
+      "officialName": "Ancient History and Classical Archaeology BA DL",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/a/26-27/ancient-history-and-classical-archaeology-ba-dl"
+    },
+    {
+      "officialName": "Ancient History and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/a/26-27/ancient-history-and-history-ba"
+    },
+    {
+      "officialName": "Ancient History BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/a/26-27/ancient-history-ba"
+    },
+    {
+      "officialName": "Applied Psychology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/a/26-27/applied-psychology-bsc"
+    },
+    {
+      "officialName": "Archaeology BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/a/26-27/archaeology-ba"
+    },
+    {
+      "officialName": "Archaeology BA DL",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/a/26-27/archaeology-ba-dl"
+    },
+    {
+      "officialName": "Archaeology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/a/26-27/archaeology-bsc"
+    },
+    {
+      "officialName": "Biological Sciences All Specialisms BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/biological-sciences-all-specialisms-bsc"
+    },
+    {
+      "officialName": "Biological Sciences All Specialisms MBiolSci",
+      "degreeType": "MBiolSci",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/biological-sciences-all-specialisms-mbiolsci"
+    },
+    {
+      "officialName": "Biological Sciences Foundation Year",
+      "degreeType": "Foundation Year",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/biological-sciences-foundation-year"
+    },
+    {
+      "officialName": "Biological Sciences International Foundation Year",
+      "degreeType": "Foundation Year",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/biological-sciences-international-foundation-year"
+    },
+    {
+      "officialName": "Biomedical Engineering BEng MEng",
+      "degreeType": "MEng / BEng",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/biomedical-engineering-beng-meng"
+    },
+    {
+      "officialName": "Business Administration BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/business-administration-bsc-top-up"
+    },
+    {
+      "officialName": "Business and Law BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/business-and-law-ba"
+    },
+    {
+      "officialName": "Business and Management BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/business-and-management-ba"
+    },
+    {
+      "officialName": "Business and Management BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/business-and-management-bsc"
+    },
+    {
+      "officialName": "Business Computing BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/business-computing-bsc"
+    },
+    {
+      "officialName": "Business Economics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/business-economics-bsc"
+    },
+    {
+      "officialName": "Business Foundation Year",
+      "degreeType": "Foundation Year",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/b/26-27/business-foundation-year"
+    },
+    {
+      "officialName": "Chemistry BSc (Dalian)",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/c/26-27/chemistry-bsc-dalian"
+    },
+    {
+      "officialName": "Chemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/c/26-27/chemistry-bsc"
+    },
+    {
+      "officialName": "Chemistry MChem",
+      "degreeType": "MChem",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/c/26-27/chemistry-mchem"
+    },
+    {
+      "officialName": "Clinical Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/c/26-27/clinical-sciences-bsc"
+    },
+    {
+      "officialName": "Clinical Sciences CQMU Dual Award BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/c/26-27/clinical-sciences-cqmu-dual-award-bsc"
+    },
+    {
+      "officialName": "Communication, Advertising and Public Relations BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/c/26-27/communication-advertising-and-public-relations-ba"
+    },
+    {
+      "officialName": "Computer Science BSc MComp",
+      "degreeType": "MComp / BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/c/26-27/computer-science-bsc-mcomp"
+    },
+    {
+      "officialName": "Creative Computing BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/c/26-27/creative-computing-bsc"
+    },
+    {
+      "officialName": "Criminology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/c/26-27/criminology-bsc"
+    },
+    {
+      "officialName": "Criminology with Forensic Psychology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/c/26-27/criminology-with-forensic-psychology-bsc"
+    },
+    {
+      "officialName": "Diagnostic Radiography BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/d/26-27/diagnostic-radiography-bsc"
+    },
+    {
+      "officialName": "Economics and Accounting BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/e/26-27/economics-and-accounting-bsc"
+    },
+    {
+      "officialName": "Economics and Data Analytics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/e/26-27/economics-and-data-analytics-bsc"
+    },
+    {
+      "officialName": "Economics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/e/26-27/economics-bsc"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering BEng MEng",
+      "degreeType": "MEng / BEng",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/e/26-27/electrical-and-electronic-engineering-beng-meng"
+    },
+    {
+      "officialName": "English and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/e/26-27/english-and-history-ba"
+    },
+    {
+      "officialName": "English BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/e/26-27/english-ba"
+    },
+    {
+      "officialName": "English with Creative Writing BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/e/26-27/english-with-creative-writing-ba"
+    },
+    {
+      "officialName": "Environmental Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/e/26-27/environmental-science-bsc"
+    },
+    {
+      "officialName": "Environmental Science BSc Dalian",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/e/26-27/environmental-science-bsc-dalian"
+    },
+    {
+      "officialName": "Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/f/26-27/finance-bsc"
+    },
+    {
+      "officialName": "Financial Economics and Banking BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/f/26-27/financial-economics-and-banking-bsc"
+    },
+    {
+      "officialName": "General Engineering BEng MEng",
+      "degreeType": "MEng / BEng",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/g/26-27/general-engineering-beng-meng"
+    },
+    {
+      "officialName": "Geography BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/g/26-27/geography-bsc"
+    },
+    {
+      "officialName": "Geology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/g/26-27/geology-bsc"
+    },
+    {
+      "officialName": "Geology MGeol",
+      "degreeType": "MGeol",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/g/26-27/geology-mgeol"
+    },
+    {
+      "officialName": "Geology with Palaeontology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/g/26-27/geology-with-palaeontology-bsc"
+    },
+    {
+      "officialName": "Geology with Palaeontology MGeol",
+      "degreeType": "MGeol",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/g/26-27/geology-with-palaeontology-mgeol"
+    },
+    {
+      "officialName": "History and American Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/h/26-27/history-and-american-studies-ba"
+    },
+    {
+      "officialName": "History and Archaeology BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/h/26-27/history-and-archaeology-ba"
+    },
+    {
+      "officialName": "History and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/h/26-27/history-and-politics-ba"
+    },
+    {
+      "officialName": "History BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/h/26-27/history-ba"
+    },
+    {
+      "officialName": "Human Resource Management BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/h/26-27/human-resource-management-ba"
+    },
+    {
+      "officialName": "Human Resource Management BSc DL",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/h/26-27/human-resource-management-bsc-dl"
+    },
+    {
+      "officialName": "International Business Management BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/i/26-27/international-business-management-bsc"
+    },
+    {
+      "officialName": "International Relations and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/i/26-27/international-relations-and-history-ba"
+    },
+    {
+      "officialName": "International Relations BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/i/26-27/international-relations-ba"
+    },
+    {
+      "officialName": "Journalism and English BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-and-english-ba"
+    },
+    {
+      "officialName": "Journalism and Marketing BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-and-marketing-ba"
+    },
+    {
+      "officialName": "Journalism and Media BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-and-media-ba"
+    },
+    {
+      "officialName": "Journalism and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-and-politics-ba"
+    },
+    {
+      "officialName": "Journalism BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-ba"
+    },
+    {
+      "officialName": "Journalism with Creative Writing BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/j/26-27/journalism-with-creative-writing-ba"
+    },
+    {
+      "officialName": "Law LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/l/26-27/law-llb"
+    },
+    {
+      "officialName": "Law LLB JD Pathway",
+      "degreeType": "LLB",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/l/26-27/law-llb-jd-pathway"
+    },
+    {
+      "officialName": "Law with Criminology LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/l/26-27/law-with-criminology-llb"
+    },
+    {
+      "officialName": "Law with Politics LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/l/26-27/law-with-politics-llb"
+    },
+    {
+      "officialName": "LLB Maitrise in English and French Law",
+      "degreeType": "LLB",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/l/26-27/llb-maitrise-in-english-and-french-law"
+    },
+    {
+      "officialName": "Marketing BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/marketing-ba"
+    },
+    {
+      "officialName": "Mathematics and Actuarial Science BSc MMath",
+      "degreeType": "MMath / BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/mathematics-and-actuarial-science-bsc-mmath"
+    },
+    {
+      "officialName": "Mathematics BSc MMath",
+      "degreeType": "MMath / BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/mathematics-bsc-mmath"
+    },
+    {
+      "officialName": "Mathematics DLI BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/mathematics-dli-bsc"
+    },
+    {
+      "officialName": "Mathematics with Data Science and Artificial Intelligence BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/mathematics-with-data-science-and-artificial-intelligence-bsc"
+    },
+    {
+      "officialName": "Mechanical Engineering BEng Dalian",
+      "degreeType": "BEng",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/mechanical-engineering-beng-dalian"
+    },
+    {
+      "officialName": "Mechanical Engineering BEng MEng",
+      "degreeType": "MEng / BEng",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/mechanical-engineering-beng-meng"
+    },
+    {
+      "officialName": "Media and Communication BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/media-and-communication-ba"
+    },
+    {
+      "officialName": "Media, Society and Culture BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/media-society-and-culture-ba"
+    },
+    {
+      "officialName": "Medical Biochemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/medical-biochemistry-bsc"
+    },
+    {
+      "officialName": "Medical Genetics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/medical-genetics-bsc"
+    },
+    {
+      "officialName": "Medical Microbiology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/medical-microbiology-bsc"
+    },
+    {
+      "officialName": "Medical Physiology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/medical-physiology-bsc"
+    },
+    {
+      "officialName": "Medicinal Chemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/medicinal-chemistry-bsc"
+    },
+    {
+      "officialName": "Medicinal Chemistry MChem",
+      "degreeType": "MChem",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/medicinal-chemistry-mchem"
+    },
+    {
+      "officialName": "Medicine Foundation Year",
+      "degreeType": "Foundation Year",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/medicine-foundation-year"
+    },
+    {
+      "officialName": "Medicine International Foundation Year",
+      "degreeType": "Foundation Year",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/medicine-international-foundation-year"
+    },
+    {
+      "officialName": "Medicine MBChB",
+      "degreeType": "MBChB",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/medicine-mbchb"
+    },
+    {
+      "officialName": "Midwifery with Leadership MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/midwifery-with-leadership-msci"
+    },
+    {
+      "officialName": "Modern and Contemporary History BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/m/26-27/modern-and-contemporary-history-ba"
+    },
+    {
+      "officialName": "Nursing with Leadership Dual Field MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/n/26-27/nursing-with-leadership-dual-field-msci"
+    },
+    {
+      "officialName": "Nursing with Leadership Single Field Adult Nursing MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/n/26-27/nursing-with-leadership-single-field-adult-nursing-msci"
+    },
+    {
+      "officialName": "Operating Department Practice BSc/Integrated Apprenticeship",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/o/26-27/operating-department-practice-bsc"
+    },
+    {
+      "officialName": "Optometry MOptom",
+      "degreeType": "MOptom",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/o/26-27/optometry-moptom"
+    },
+    {
+      "officialName": "Pharmaceutical Chemistry BSc (Dalian)",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/pharmaceutical-chemistry-bsc-dalian"
+    },
+    {
+      "officialName": "Pharmacy MPharm",
+      "degreeType": "MPharm",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/pharmacy-mpharm"
+    },
+    {
+      "officialName": "Physical Geography and Geology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/physical-geography-and-geology-bsc"
+    },
+    {
+      "officialName": "Physics BSc MPhys",
+      "degreeType": "MPhys / BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/physics-bsc-mphys"
+    },
+    {
+      "officialName": "Physics with Astrophysics BSc MPhys",
+      "degreeType": "MPhys / BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/physics-with-astrophysics-bsc-mphys"
+    },
+    {
+      "officialName": "Physics with Climate Science BSc MPhys",
+      "degreeType": "MPhys / BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/physics-with-climate-science-bsc-mphys"
+    },
+    {
+      "officialName": "Physics with Data Science BSc MPhys",
+      "degreeType": "MPhys / BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/physics-with-data-science-bsc-mphys"
+    },
+    {
+      "officialName": "Physics with Space Science BSc MPhys",
+      "degreeType": "MPhys / BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/physics-with-space-science-bsc-mphys"
+    },
+    {
+      "officialName": "Physiotherapy BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/physiotherapy-bsc"
+    },
+    {
+      "officialName": "Physiotherapy CQMU Dual Award BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/physiotherapy-cqmu-dual-award-bsc"
+    },
+    {
+      "officialName": "Physiotherapy Foundation Year",
+      "degreeType": "Foundation Year",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/physiotherapy-foundation-year"
+    },
+    {
+      "officialName": "Politics and Economics BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/politics-and-economics-ba"
+    },
+    {
+      "officialName": "Politics and International Relations BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/politics-and-international-relations-ba"
+    },
+    {
+      "officialName": "Politics and Sociology BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/politics-and-sociology-ba"
+    },
+    {
+      "officialName": "Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/politics-ba"
+    },
+    {
+      "officialName": "Psychology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/psychology-bsc"
+    },
+    {
+      "officialName": "Psychology CQMU BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/psychology-cqmu-bsc"
+    },
+    {
+      "officialName": "Psychology with Cognitive Neuroscience BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/p/26-27/psychology-with-cognitive-neuroscience-bsc"
+    },
+    {
+      "officialName": "Social Sciences, Arts and Humanities Foundation Year",
+      "degreeType": "Foundation Year",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/s/26-27/saah-foundation-year"
+    },
+    {
+      "officialName": "Sociology BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/s/26-27/sociology-ba"
+    },
+    {
+      "officialName": "Sociology with Criminology BA",
+      "degreeType": "BA",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/s/26-27/sociology-with-criminology-ba"
+    },
+    {
+      "officialName": "Software Engineering BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/s/26-27/software-engineering-bsc"
+    },
+    {
+      "officialName": "STEM Foundation Year",
+      "degreeType": "Foundation Year",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/s/26-27/stem-foundation-year"
+    },
+    {
+      "officialName": "STEM International Foundation Year",
+      "degreeType": "Foundation Year",
+      "programUrl": "https://le.ac.uk/course-doc-links/ug/s/26-27/stem-ify"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Fundamentals of Space Systems Regulations and Applications CPD",
+      "url": "https://le.ac.uk/course-doc-links/ug/f/26-27/fundamentals-of-space-systems-regulations-and-applications-cpd",
+      "reason": "Official directory row is a continuing professional development course rather than an undergraduate degree identity."
+    },
+    {
+      "officialName": "Law Graduate Entry LLB",
+      "url": "https://le.ac.uk/course-doc-links/ug/l/26-27/law-graduate-entry-llb",
+      "reason": "Official directory row is explicitly a graduate-entry route and is outside the school-leaver undergraduate-entry scope."
+    }
+  ],
+  "unresolved": []
+}

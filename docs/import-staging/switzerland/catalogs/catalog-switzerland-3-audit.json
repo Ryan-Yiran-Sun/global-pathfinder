@@ -1,0 +1,375 @@
+{
+  "schoolId": "catalog-switzerland-3",
+  "schoolName": "University of Geneva",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.unige.ch/bachelor-master/",
+  "expectedDomains": [
+    "unige.ch"
+  ],
+  "catalogAcademicYear": "2026-2027 live Bachelor directory",
+  "platform": "Official Concrete CMS page-category API with exact Bachelor pages",
+  "discoveredCount": 58,
+  "verifiedCount": 58,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Read the official page-category association endpoint used by the UNIGE Bachelor/Master directory, selected category 272 (Bachelor), deduplicated exact Concrete CMS page ids, then cached and required every exact page to publish its Bachelor badge.",
+  "note": "58 official Bachelor-category pages = 58 verified exact identities + 0 excluded + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.unige.ch/bachelor-master/api/unige_filter_cards/get_page_categories/119/fr_FR/btUnigeFilterCards",
+    "https://www.unige.ch/bachelor-master/bachelors/archeologie-classique",
+    "https://www.unige.ch/bachelor-master/bachelors/archeologie-prehistorique",
+    "https://www.unige.ch/bachelor-master/bachelors/biochimie",
+    "https://www.unige.ch/bachelor-master/bachelors/biologie",
+    "https://www.unige.ch/bachelor-master/bachelors/chimie",
+    "https://www.unige.ch/bachelor-master/bachelors/communication-multilingue",
+    "https://www.unige.ch/bachelor-master/bachelors/droit",
+    "https://www.unige.ch/bachelor-master/bachelors/economie-et-management",
+    "https://www.unige.ch/bachelor-master/bachelors/economie-politique-et-histoire-economique",
+    "https://www.unige.ch/bachelor-master/bachelors/egyptologie-et-copte",
+    "https://www.unige.ch/bachelor-master/bachelors/etudes-chinoises",
+    "https://www.unige.ch/bachelor-master/bachelors/etudes-classiques",
+    "https://www.unige.ch/bachelor-master/bachelors/etudes-japonaises",
+    "https://www.unige.ch/bachelor-master/bachelors/histoire-et-civilisation-du-moyen-age",
+    "https://www.unige.ch/bachelor-master/bachelors/etudes-mesopotamiennes",
+    "https://www.unige.ch/bachelor-master/bachelors/etudes-russes",
+    "https://www.unige.ch/bachelor-master/bachelors/francais-langue-etrangere",
+    "https://www.unige.ch/bachelor-master/bachelors/geographie-et-environnement",
+    "https://www.unige.ch/bachelor-master/bachelors/histoire-ancienne",
+    "https://www.unige.ch/bachelor-master/bachelors/histoire-de-lart",
+    "https://www.unige.ch/bachelor-master/bachelors/histoire-et-anthropologie-des-religions",
+    "https://www.unige.ch/bachelor-master/bachelors/histoire-generale",
+    "https://www.unige.ch/bachelor-master/bachelors/langue-et-litterature-anglaises",
+    "https://www.unige.ch/bachelor-master/bachelors/langue-et-litterature-armeniennes",
+    "https://www.unige.ch/bachelor-master/bachelors/langue-et-litterature-francaises",
+    "https://www.unige.ch/bachelor-master/bachelors/langue-et-litterature-grecques",
+    "https://www.unige.ch/bachelor-master/bachelors/langue-et-litterature-italiennes",
+    "https://www.unige.ch/bachelor-master/bachelors/langues-et-litteratures-latines",
+    "https://www.unige.ch/bachelor-master/bachelors/langue-litterature-et-civilisation-allemandes",
+    "https://www.unige.ch/bachelor-master/bachelors/langue-litterature-et-civilisation-arabes",
+    "https://www.unige.ch/bachelor-master/bachelors/langue-litterature-et-civilisation-grecques-modernes",
+    "https://www.unige.ch/bachelor-master/bachelors/langue-litterature-et-culture-hispaniques",
+    "https://www.unige.ch/bachelor-master/bachelors/lettres",
+    "https://www.unige.ch/bachelor-master/bachelors/linguistique",
+    "https://www.unige.ch/bachelor-master/bachelors/litterature-comparee",
+    "https://www.unige.ch/bachelor-master/bachelors/mathematiques",
+    "https://www.unige.ch/bachelor-master/bachelors/mathematiques-informatique-et-sciences-numeriques",
+    "https://www.unige.ch/bachelor-master/bachelors/medecine-dentaire",
+    "https://www.unige.ch/bachelor-master/bachelors/medecine-humaine",
+    "https://www.unige.ch/bachelor-master/bachelors/musicologie",
+    "https://www.unige.ch/bachelor-master/bachelors/philosophie",
+    "https://www.unige.ch/bachelor-master/bachelors/physique",
+    "https://www.unige.ch/bachelor-master/bachelors/psychologie",
+    "https://www.unige.ch/bachelor-master/bachelors/relations-internationales",
+    "https://www.unige.ch/bachelor-master/bachelors/sciences-biomedicales",
+    "https://www.unige.ch/bachelor-master/bachelors/sciences-computationnelles",
+    "https://www.unige.ch/bachelor-master/bachelors/sciences-computationnelles-et-relations-internationales",
+    "https://www.unige.ch/bachelor-master/bachelors/sciences-de-leducation-orientation-education-et-formation",
+    "https://www.unige.ch/bachelor-master/bachelors/sciences-de-leducation-orientation-enseignement-primaire",
+    "https://www.unige.ch/bachelor-master/bachelors/sciences-de-la-terre-et-de-lenvironnement",
+    "https://www.unige.ch/bachelor-master/bachelors/sciences-informatiques",
+    "https://www.unige.ch/bachelor-master/bachelors/sciences-pharmaceutiques",
+    "https://www.unige.ch/bachelor-master/bachelors/sciences-politiques",
+    "https://www.unige.ch/bachelor-master/bachelors/sociologie",
+    "https://www.unige.ch/bachelor-master/bachelors/systemes-dinformation-et-business-analytics",
+    "https://www.unige.ch/bachelor-master/bachelors/systemes-d-information-et-science-des-services",
+    "https://www.unige.ch/bachelor-master/bachelors/theologie-par-formation-a-distance",
+    "https://www.unige.ch/bachelor-master/bachelors/theologie-par-formation-en-presence"
+  ],
+  "records": [
+    {
+      "officialName": "Archéologie classique",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/archeologie-classique"
+    },
+    {
+      "officialName": "Archéologie préhistorique",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/archeologie-prehistorique"
+    },
+    {
+      "officialName": "Biochimie",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/biochimie"
+    },
+    {
+      "officialName": "Biologie",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/biologie"
+    },
+    {
+      "officialName": "Chimie",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/chimie"
+    },
+    {
+      "officialName": "Communication multilingue",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/communication-multilingue"
+    },
+    {
+      "officialName": "Droit",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/droit"
+    },
+    {
+      "officialName": "Économie et management",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/economie-et-management"
+    },
+    {
+      "officialName": "Économie politique et histoire économique",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/economie-politique-et-histoire-economique"
+    },
+    {
+      "officialName": "Egyptologie et copte",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/egyptologie-et-copte"
+    },
+    {
+      "officialName": "Études chinoises",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/etudes-chinoises"
+    },
+    {
+      "officialName": "Études classiques",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/etudes-classiques"
+    },
+    {
+      "officialName": "Études japonaises",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/etudes-japonaises"
+    },
+    {
+      "officialName": "Études médiévales: littératures françaises (français, latin, occitan), cultures et histoire",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/histoire-et-civilisation-du-moyen-age"
+    },
+    {
+      "officialName": "Études mésopotamiennes",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/etudes-mesopotamiennes"
+    },
+    {
+      "officialName": "Études russes",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/etudes-russes"
+    },
+    {
+      "officialName": "Français langue étrangère",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/francais-langue-etrangere"
+    },
+    {
+      "officialName": "Géographie et environnement",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/geographie-et-environnement"
+    },
+    {
+      "officialName": "Histoire ancienne",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/histoire-ancienne"
+    },
+    {
+      "officialName": "Histoire de l'art",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/histoire-de-lart"
+    },
+    {
+      "officialName": "Histoire et anthropologie des religions",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/histoire-et-anthropologie-des-religions"
+    },
+    {
+      "officialName": "Histoire générale",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/histoire-generale"
+    },
+    {
+      "officialName": "Langue et littérature anglaises",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/langue-et-litterature-anglaises"
+    },
+    {
+      "officialName": "Langue et littérature arméniennes",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/langue-et-litterature-armeniennes"
+    },
+    {
+      "officialName": "Langue et littérature françaises",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/langue-et-litterature-francaises"
+    },
+    {
+      "officialName": "Langue et littérature grecques",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/langue-et-litterature-grecques"
+    },
+    {
+      "officialName": "Langue et littérature italiennes",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/langue-et-litterature-italiennes"
+    },
+    {
+      "officialName": "Langue et littérature latines",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/langues-et-litteratures-latines"
+    },
+    {
+      "officialName": "Langue, littérature et civilisation allemandes",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/langue-litterature-et-civilisation-allemandes"
+    },
+    {
+      "officialName": "Langue, littérature et civilisation arabes",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/langue-litterature-et-civilisation-arabes"
+    },
+    {
+      "officialName": "Langue, littérature et civilisation grecques modernes",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/langue-litterature-et-civilisation-grecques-modernes"
+    },
+    {
+      "officialName": "Langue, littérature et culture hispaniques",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/langue-litterature-et-culture-hispaniques"
+    },
+    {
+      "officialName": "Lettres",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/lettres"
+    },
+    {
+      "officialName": "Linguistique",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/linguistique"
+    },
+    {
+      "officialName": "Littérature comparée",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/litterature-comparee"
+    },
+    {
+      "officialName": "Mathématiques",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/mathematiques"
+    },
+    {
+      "officialName": "Mathématiques, informatique et sciences numériques",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/mathematiques-informatique-et-sciences-numeriques"
+    },
+    {
+      "officialName": "Médecine dentaire",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/medecine-dentaire"
+    },
+    {
+      "officialName": "Médecine humaine",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/medecine-humaine"
+    },
+    {
+      "officialName": "Musicologie",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/musicologie"
+    },
+    {
+      "officialName": "Philosophie",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/philosophie"
+    },
+    {
+      "officialName": "Physique",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/physique"
+    },
+    {
+      "officialName": "Psychologie",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/psychologie"
+    },
+    {
+      "officialName": "Relations internationales",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/relations-internationales"
+    },
+    {
+      "officialName": "Sciences biomédicales",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/sciences-biomedicales"
+    },
+    {
+      "officialName": "Sciences computationnelles",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/sciences-computationnelles"
+    },
+    {
+      "officialName": "Sciences computationnelles et relations internationales",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/sciences-computationnelles-et-relations-internationales"
+    },
+    {
+      "officialName": "Sciences de l'éducation, orientation éducation et formation",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/sciences-de-leducation-orientation-education-et-formation"
+    },
+    {
+      "officialName": "Sciences de l'éducation, orientation enseignement primaire",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/sciences-de-leducation-orientation-enseignement-primaire"
+    },
+    {
+      "officialName": "Sciences de la Terre et de l'environnement",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/sciences-de-la-terre-et-de-lenvironnement"
+    },
+    {
+      "officialName": "Sciences informatiques",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/sciences-informatiques"
+    },
+    {
+      "officialName": "Sciences pharmaceutiques",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/sciences-pharmaceutiques"
+    },
+    {
+      "officialName": "Sciences politiques",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/sciences-politiques"
+    },
+    {
+      "officialName": "Sociologie",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/sociologie"
+    },
+    {
+      "officialName": "Systèmes d'information et business analytics",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/systemes-dinformation-et-business-analytics"
+    },
+    {
+      "officialName": "Systèmes d'information et science des services",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/systemes-d-information-et-science-des-services"
+    },
+    {
+      "officialName": "Théologie par formation à distance",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/theologie-par-formation-a-distance"
+    },
+    {
+      "officialName": "Théologie par formation en présence",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.unige.ch/bachelor-master/bachelors/theologie-par-formation-en-presence"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

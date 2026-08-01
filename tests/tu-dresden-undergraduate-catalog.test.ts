@@ -1,0 +1,6 @@
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+import { parseTuDresdenPage, parseTuDresdenResults } from '../scripts/adapters/tu-dresden-undergraduate-catalog'
+
+test('TU Dresden SINS result parser deduplicates official autoids',()=>{const html='<a class="teaser teaser-with-more" href="https://tu-dresden.de/sins/297"><h2>Angewandte Informatik</h2></a><a class="teaser" href="https://tu-dresden.de/sins/297"><h2>Angewandte Informatik</h2></a>';assert.deepEqual(parseTuDresdenResults(html),[{autoid:'297',officialName:'Angewandte Informatik',programUrl:'https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=297'}])})
+test('TU Dresden exact parser requires a published Bachelor credential',()=>{const html='<h1 class="highlight-quick-info"><span>Studiengang</span><span>Angewandte Informatik (Bachelor)</span><span>akkreditiert</span></h1><main>Abschluss Bachelor of Science Regelstudienzeit Vollzeitstudium 6 Semester Unterrichtssprache Deutsch Studiengebühren pro Semester Semesterbeitrag Studienart (Studientyp) Direktstudium (grundständig) Studienbeginn</main>';const page=parseTuDresdenPage(html);assert.equal(page.degree,'Bachelor of Science');assert.equal(page.teachingLanguage,'Deutsch');assert.match(page.heading,/Angewandte Informatik/)})

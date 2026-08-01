@@ -1,0 +1,507 @@
+{
+  "schoolId": "catalog-australia-0",
+  "schoolName": "Australian National University",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://programsandcourses.anu.edu.au/Catalogue",
+  "expectedDomains": [
+    "programsandcourses.anu.edu.au"
+  ],
+  "catalogAcademicYear": "2026",
+  "platform": "ANU official catalogue API",
+  "discoveredCount": 96,
+  "verifiedCount": 96,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "exclusionReasons": {},
+  "methodology": "Queried the public ANU catalogue endpoint with the Undergraduate career scope and ShowAll=true; deduplicated stable academic plan codes and retained every returned program identity.",
+  "note": "All 96 undergraduate endpoint rows were retained as exact official program identities.",
+  "sourceUrls": [
+    "https://programsandcourses.anu.edu.au/Catalogue",
+    "https://programsandcourses.anu.edu.au/data/ProgramSearch/GetProgramsUnderGraduate"
+  ],
+  "records": [
+    {
+      "officialName": "Flexible Double Degree - Arts, Social  Sciences, Business, Science",
+      "degreeType": "Undergraduate degree pathway",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/4050FDD"
+    },
+    {
+      "officialName": "Bachelor of Accounting",
+      "degreeType": "Bachelor of Accounting",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BACCT"
+    },
+    {
+      "officialName": "Bachelor of Accounting (Honours)",
+      "degreeType": "Bachelor of Accounting ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HACCT"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies",
+      "degreeType": "Bachelor of Actuarial Studies",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BACTS"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies (Honours)",
+      "degreeType": "Bachelor of Actuarial Studies ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HACTS"
+    },
+    {
+      "officialName": "Bachelor of Advanced Computing (Honours)",
+      "degreeType": "Bachelor of Advanced Computing ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/AACOM"
+    },
+    {
+      "officialName": "Bachelor of Advanced Computing (Research and Development) (Honours)",
+      "degreeType": "Bachelor of Advanced Computing ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/AACRD"
+    },
+    {
+      "officialName": "Bachelor of Applied Data Analytics",
+      "degreeType": "Bachelor of Applied Data Analytics",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BADAN"
+    },
+    {
+      "officialName": "Bachelor of Applied Data Analytics (Honours)",
+      "degreeType": "Bachelor of Applied Data Analytics ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HADAN"
+    },
+    {
+      "officialName": "Bachelor of Archaeological Practice (Honours)",
+      "degreeType": "Bachelor of Archaeological Practice ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HAPRC"
+    },
+    {
+      "officialName": "Bachelor of Art History and Curatorship (Honours)",
+      "degreeType": "Bachelor of Art History and Curatorship ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HAHCR"
+    },
+    {
+      "officialName": "Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BARTS"
+    },
+    {
+      "officialName": "Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HART2"
+    },
+    {
+      "officialName": "Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HARTS"
+    },
+    {
+      "officialName": "Bachelor of Arts (with Year in Asia)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BARTY"
+    },
+    {
+      "officialName": "Bachelor of Asia-Pacific Affairs",
+      "degreeType": "Bachelor of Asia-Pacific Affairs",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BAPAF"
+    },
+    {
+      "officialName": "Bachelor of Asia-Pacific Affairs (Ritsumeikan)",
+      "degreeType": "Bachelor of Asia-Pacific Affairs ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BAPAR"
+    },
+    {
+      "officialName": "Bachelor of Asian Studies",
+      "degreeType": "Bachelor of Asian Studies",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BASIA"
+    },
+    {
+      "officialName": "Bachelor of Asian Studies (Honours)",
+      "degreeType": "Bachelor of Asian Studies ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HASIA"
+    },
+    {
+      "officialName": "Bachelor of Asian Studies (with Year in Asia)",
+      "degreeType": "Bachelor of Asian Studies ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BASY"
+    },
+    {
+      "officialName": "Bachelor of Biotechnology",
+      "degreeType": "Bachelor of Biotechnology",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BBIOT"
+    },
+    {
+      "officialName": "Bachelor of Biotechnology (Honours)",
+      "degreeType": "Bachelor of Biotechnology ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HBIOT"
+    },
+    {
+      "officialName": "Bachelor of Business Administration",
+      "degreeType": "Bachelor of Business Administration",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BBUSA"
+    },
+    {
+      "officialName": "Bachelor of Business Administration (Honours)",
+      "degreeType": "Bachelor of Business Administration ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HBUSA"
+    },
+    {
+      "officialName": "Bachelor of Classical Studies (Honours)",
+      "degreeType": "Bachelor of Classical Studies ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HCLAS"
+    },
+    {
+      "officialName": "Bachelor of Commerce",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BCOMM"
+    },
+    {
+      "officialName": "Bachelor of Commerce (Honours)",
+      "degreeType": "Bachelor of Commerce ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HCOMM"
+    },
+    {
+      "officialName": "Bachelor of Computing",
+      "degreeType": "Bachelor of Computing",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BCOMP"
+    },
+    {
+      "officialName": "Bachelor of Computing (Honours)",
+      "degreeType": "Bachelor of Computing ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HCOMP"
+    },
+    {
+      "officialName": "Bachelor of Criminology",
+      "degreeType": "Bachelor of Criminology",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BCRIM"
+    },
+    {
+      "officialName": "Bachelor of Criminology (Honours)",
+      "degreeType": "Bachelor of Criminology ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HCRIM"
+    },
+    {
+      "officialName": "Bachelor of Design",
+      "degreeType": "Bachelor of Design",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BDESN"
+    },
+    {
+      "officialName": "Bachelor of Design (Honours)",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HDESN"
+    },
+    {
+      "officialName": "Bachelor of Development Studies (Honours)",
+      "degreeType": "Bachelor of Development Studies ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HDEVS"
+    },
+    {
+      "officialName": "Bachelor of Development Studies (with Year in Asia)",
+      "degreeType": "Bachelor of Development Studies ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BDEVY"
+    },
+    {
+      "officialName": "Bachelor of Economics",
+      "degreeType": "Bachelor of Economics",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BECON"
+    },
+    {
+      "officialName": "Bachelor of Economics (Honours)",
+      "degreeType": "Bachelor of Economics ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HECON"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/AENGI"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) in Software Engineering",
+      "degreeType": "Bachelor of Engineering ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/AENSE"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Research and Development) (Honours)",
+      "degreeType": "Bachelor of Engineering ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/AENRD"
+    },
+    {
+      "officialName": "Bachelor of Environment and Sustainability",
+      "degreeType": "Bachelor of Environment and Sustainability",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BENSU"
+    },
+    {
+      "officialName": "Bachelor of Environment and Sustainability (Honours)",
+      "degreeType": "Bachelor of Environment and Sustainability ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HENSU"
+    },
+    {
+      "officialName": "Bachelor of Finance",
+      "degreeType": "Bachelor of Finance",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BFINN"
+    },
+    {
+      "officialName": "Bachelor of Finance (Honours)",
+      "degreeType": "Bachelor of Finance ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HFINN"
+    },
+    {
+      "officialName": "Bachelor of Finance, Economics and Statistics (Honours)",
+      "degreeType": "Bachelor of Finance",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/AFEST"
+    },
+    {
+      "officialName": "Bachelor of Genetics",
+      "degreeType": "Bachelor of Genetics",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BGENE"
+    },
+    {
+      "officialName": "Bachelor of Genetics (Honours)",
+      "degreeType": "Bachelor of Genetics ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HGENE"
+    },
+    {
+      "officialName": "Bachelor of Health Science",
+      "degreeType": "Bachelor of Health Science",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BHLTH"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Honours)",
+      "degreeType": "Bachelor of Health Science ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HHLTH"
+    },
+    {
+      "officialName": "Bachelor of Information Technology",
+      "degreeType": "Bachelor of Information Technology",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BIT"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Honours)",
+      "degreeType": "Bachelor of Information Technology ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HIT"
+    },
+    {
+      "officialName": "Bachelor of International Business",
+      "degreeType": "Bachelor of International Business",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BINBS"
+    },
+    {
+      "officialName": "Bachelor of International Business (Honours)",
+      "degreeType": "Bachelor of International Business ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HINBS"
+    },
+    {
+      "officialName": "Bachelor of International Relations",
+      "degreeType": "Bachelor of International Relations",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BIR"
+    },
+    {
+      "officialName": "Bachelor of International Relations (Honours)",
+      "degreeType": "Bachelor of International Relations ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HIR"
+    },
+    {
+      "officialName": "Bachelor of International Relations (With Year in Asia)",
+      "degreeType": "Bachelor of International Relations ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BIRY"
+    },
+    {
+      "officialName": "Bachelor of International Security Studies",
+      "degreeType": "Bachelor of International Security Studies",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BINSS"
+    },
+    {
+      "officialName": "Bachelor of International Security Studies (Honours)",
+      "degreeType": "Bachelor of International Security Studies ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HINSS"
+    },
+    {
+      "officialName": "Bachelor of International Security Studies (with Year in Asia)",
+      "degreeType": "Bachelor of International Security Studies ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BINSY"
+    },
+    {
+      "officialName": "Bachelor of Languages",
+      "degreeType": "Bachelor of Languages",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BLANG"
+    },
+    {
+      "officialName": "Bachelor of Languages (Honours)",
+      "degreeType": "Bachelor of Languages ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HLANG"
+    },
+    {
+      "officialName": "Bachelor of Languages (with Year in Asia)",
+      "degreeType": "Bachelor of Languages ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BLANY"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours)",
+      "degreeType": "Bachelor of Laws ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/ALLB"
+    },
+    {
+      "officialName": "Bachelor of Mathematical Sciences",
+      "degreeType": "Bachelor of Mathematical Sciences",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BMASC"
+    },
+    {
+      "officialName": "Bachelor of Mathematical Sciences (Honours)",
+      "degreeType": "Bachelor of Mathematical Sciences ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HMASC"
+    },
+    {
+      "officialName": "Bachelor of Medical Science",
+      "degreeType": "Bachelor of Medical Science",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BMEDS"
+    },
+    {
+      "officialName": "Bachelor of Medical Science (Honours)",
+      "degreeType": "Bachelor of Medical Science ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HMEDS"
+    },
+    {
+      "officialName": "Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BMUSI"
+    },
+    {
+      "officialName": "Bachelor of Music (Honours)",
+      "degreeType": "Bachelor of Music ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HMUSI"
+    },
+    {
+      "officialName": "Bachelor of Pacific Studies",
+      "degreeType": "Bachelor of Pacific Studies",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BPAST"
+    },
+    {
+      "officialName": "Bachelor of Pacific Studies (Honours)",
+      "degreeType": "Bachelor of Pacific Studies ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HPAST"
+    },
+    {
+      "officialName": "Bachelor of Philosophy (Honours) - Science",
+      "degreeType": "Bachelor of Philosophy ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/APHSC"
+    },
+    {
+      "officialName": "Bachelor of Philosophy (Honours)—Humanities and Social Sciences",
+      "degreeType": "Bachelor of Philosophy ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/AHUSS"
+    },
+    {
+      "officialName": "Bachelor of Philosophy, Neuroscience, and Psychology",
+      "degreeType": "Bachelor of Philosophy",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BPNP"
+    },
+    {
+      "officialName": "Bachelor of Political Science",
+      "degreeType": "Bachelor of Political Science",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BPLSC"
+    },
+    {
+      "officialName": "Bachelor of Political Science (Honours)",
+      "degreeType": "Bachelor of Political Science ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HPLSC"
+    },
+    {
+      "officialName": "Bachelor of Politics, Philosophy and Economics",
+      "degreeType": "Bachelor of Politics",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BPPE"
+    },
+    {
+      "officialName": "Bachelor of Politics, Philosophy and Economics (Honours)",
+      "degreeType": "Bachelor of Politics",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HPPE"
+    },
+    {
+      "officialName": "Bachelor of Public Policy",
+      "degreeType": "Bachelor of Public Policy",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BPPOL"
+    },
+    {
+      "officialName": "Bachelor of Public Policy (Honours)",
+      "degreeType": "Bachelor of Public Policy ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HPPOL"
+    },
+    {
+      "officialName": "Bachelor of Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BSC"
+    },
+    {
+      "officialName": "Bachelor of Science (Advanced) (Honours)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/ASCAD"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HSC"
+    },
+    {
+      "officialName": "Bachelor of Science (Psychology)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BSPSY"
+    },
+    {
+      "officialName": "Bachelor of Science (Psychology) (Honours)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HSPSY"
+    },
+    {
+      "officialName": "Bachelor of Science (with Year in Asia)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BSCY"
+    },
+    {
+      "officialName": "Bachelor of Statistics",
+      "degreeType": "Bachelor of Statistics",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BSTAT"
+    },
+    {
+      "officialName": "Bachelor of Statistics (Honours)",
+      "degreeType": "Bachelor of Statistics ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HSTAT"
+    },
+    {
+      "officialName": "Bachelor of Visual Arts",
+      "degreeType": "Bachelor of Visual Arts",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/BVART"
+    },
+    {
+      "officialName": "Bachelor of Visual Arts (Honours)",
+      "degreeType": "Bachelor of Visual Arts ",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/HVART"
+    },
+    {
+      "officialName": "Diploma of Languages",
+      "degreeType": "Undergraduate degree pathway",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/ELANG"
+    },
+    {
+      "officialName": "Diploma of Studies",
+      "degreeType": "Undergraduate degree pathway",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/ESTD"
+    },
+    {
+      "officialName": "Flexible Double Degree - Advanced Computing (Honours)",
+      "degreeType": "Undergraduate degree pathway",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/4850FDD"
+    },
+    {
+      "officialName": "Flexible Double Degree - Engineering",
+      "degreeType": "Undergraduate degree pathway",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/4855FDD"
+    },
+    {
+      "officialName": "Flexible Double Degree - Law (Honours)",
+      "degreeType": "Undergraduate degree pathway",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/4350FDD"
+    },
+    {
+      "officialName": "Flexible Double Degree PhB Advanced Arts Social Sciences Business & Science",
+      "degreeType": "Undergraduate degree pathway",
+      "programUrl": "https://programsandcourses.anu.edu.au/2026/program/4569FDD"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

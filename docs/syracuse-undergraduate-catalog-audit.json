@@ -1,0 +1,1501 @@
+{
+  "schoolId": "catalog-united-states-34",
+  "schoolName": "Syracuse University",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.syracuse.edu/academics/programs/?level=undergraduate",
+  "expectedDomains": [
+    "syracuse.edu",
+    "syr.edu",
+    "syr.catalog.acalog.com"
+  ],
+  "catalogAcademicYear": "Fall 2026 live directory",
+  "platform": "Official data-hub academic programs API",
+  "discoveredCount": 268,
+  "verifiedCount": 127,
+  "excludedCount": 141,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential.": 139,
+    "Official directory marks the bachelor program paused and not accepting Fall 2026 applications.": 2
+  },
+  "methodology": "Called the same public official data-hub API configured by the Syracuse program finder, asserted the complete API total, selected every row carrying the structured Undergraduate level, retained active bachelor credentials, and explicitly reconciled paused bachelor, minor, associate, certificate and advising rows as exclusions. Legacy exact catalog URLs remain on Syracuse's institution-managed Acalog host.",
+  "note": "268 official Undergraduate rows = 127 active bachelor identities + 141 explicit non-current/non-bachelor exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.syracuse.edu/academics/programs/?level=undergraduate",
+    "https://data-hub.apps.syr.edu/api/v2/academic-programs/?fields=name%2Cacademic_field%2Ctopics%2Clevel%2Cfocus_of_study%2Curl%2Ccourse_catalog_url%2Ccredits%2Cschools%2Clocation%2Cget_delivery_method_display%2Ctags&limit=600",
+    "https://coursecatalog.syracuse.edu/undergraduate/management/accounting-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/african-american-studies-ba/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/anthropology-ba/",
+    "https://coursecatalog.syracuse.edu/undergraduate/architecture/architecture-barch/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/art-history-ba/",
+    "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/film-media-arts/art-photography-bfa/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/biology-ba/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/chemistry-ba/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/classics-ba/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/communication-sciences-disorders-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/communication-rhetorical-studies/communication-rhetorical-studies-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/computer-engineering-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/computer-science-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/design/design-futures-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/earth-sciences-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/economics-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/electrical-engineering-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/english-textual-studies-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/entrepreneurship-emerging-enterprises-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/finance-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/forensic-science-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/geography-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/history-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/human-development-family-science-bs/",
+    "https://coursecatalog.syr.edu/preview_program.php?catoid=35&poid=18187&returnto=4518",
+    "https://courses.syracuse.edu/undergraduate/majors/linguistic-studies-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/mathematics-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/music-history-cultures-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/music-industry",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18045",
+    "https://courses.syracuse.edu/undergraduate/majors/physics-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/policy-studies-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/political-science-ba/",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18059&returnto=4514&redirect",
+    "https://courses.syracuse.edu/undergraduate/majors/public-health-bs/",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18211&returnto=4520&redirect",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18062&returnto=4514&redirect#:~:text=The%20academic%20study%20of%20religion,convictions%2C%20actions%2C%20and%20expressions.",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18213&returnto=4520",
+    "https://courses.syracuse.edu/undergraduate/majors/sociology-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/sport-analytics-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/sport-management-bs/",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18088&returnto=4514&redirect",
+    "https://coursecatalog.syr.edu/preview_program.php?catoid=17&poid=8890&returnto=2244",
+    "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/cybersecurity-administration-bps/",
+    "https://courses.syracuse.edu/undergraduate/majors/liberal-studies/",
+    "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/applied-data-predictive-analytics-bps/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/biology-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/chemistry-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/economics-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/physics-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/psychology-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/forensic-science-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/mathematics-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/public-communications/advertising-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/aerospace-engineering-bs/",
+    "https://www.syracuse.edu/academics/programs/applied-mathematics-ba/",
+    "https://www.syracuse.edu/academics/programs/applied-mathematics-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/biochemistry-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/biomedical-engineering-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/biotechnology-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/management/business-analytics-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/business-management-bps/",
+    "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/chemical-engineering-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/civil-engineering-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/classical-civilization-ba/",
+    "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/design/communications-design-bfa/",
+    "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/film-media-arts/computer-art-animation-bfa/",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/creative-writing-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/drama-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/environment-sustainability-policy-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/environment-sustainability-policy-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/environmental-engineering-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/environmental-interior-design-bfa/",
+    "https://courses.syracuse.edu/undergraduate/majors/fashion-design/",
+    "https://courses.syracuse.edu/undergraduate/majors/film-bfa/",
+    "https://courses.syracuse.edu/undergraduate/majors/general-accounting-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/geology-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/health-humanities-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/health-exercise-science-bs/",
+    "https://coursecatalog.syr.edu/preview_program.php?catoid=35&poid=18245&returnto=4523",
+    "https://coursecatalog.syr.edu/preview_program.php?catoid=35&poid=18246&hl=%22Industrial+and+Interaction+Design%22&returnto=search",
+    "https://coursecatalog.syracuse.edu/undergraduate/information-studies/innovation-society-technology-bs/#requirementstext",
+    "https://courses.syracuse.edu/undergraduate/majors/international-relations-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/management-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/marketing-management-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/mechanical-engineering-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/modern-foreign-language-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/music-bs",
+    "https://courses.syracuse.edu/undergraduate/majors/musical-theater-bfa/",
+    "https://courses.syracuse.edu/undergraduate/majors/neuroscience-ba/",
+    "https://courses.syracuse.edu/undergraduate/majors/neuroscience-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/nutrition-bs/",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18055&returnto=4514&redirect",
+    "https://courses.syracuse.edu/undergraduate/majors/public-relations-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/recording-entertainment-industries-bs/",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18070&returnto=4514&redirect",
+    "https://coursecatalog.syracuse.edu/undergraduate/education/education-and-society-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/education/social-work/social-work-bs/",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18087&returnto=4514&redirect",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18268&returnto=4523&redirect",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18319&returnto=4523&redirect",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18320&returnto=4523&redirect",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18216&returnto=4520",
+    "https://syr.catalog.acalog.com/preview_program.php?catoid=35&poid=18226&returnto=4512",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18270&returnto=4523&redirect",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18092",
+    "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/drama/acting-bfa/",
+    "https://coursecatalog.syracuse.edu/undergraduate/information-studies/applied-data-analytics-bs/",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18416",
+    "https://courses.syracuse.edu/undergraduate/majors/environmental-geoscience-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/sport/sport-management/esports-communications-management-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/international-relations-bs/",
+    "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18223&returnto=4522&redirect",
+    "https://online.syracuse.edu/academics/undergraduate/bachelors-in-project-management",
+    "https://courses.syracuse.edu/undergraduate/majors/law-society-policy-ba/",
+    "https://coursecatalog.syracuse.edu/undergraduate/sport/sport-management/management-sport-management-dual-bs/",
+    "https://courses.syracuse.edu/undergraduate/majors/public-health-bs-mph/",
+    "https://coursecatalog.syracuse.edu/undergraduate/education/inclusive-adolescent-education-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/education/inclusive-adolescent-education-bs/",
+    "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=21595&returnto=4777",
+    "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19288",
+    "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/astronomy-ba/",
+    "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/ai-in-business-process-automation-bps/",
+    "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/artificial-intelligence-science-bs/",
+    "https://coursecatalog.syracuse.edu/undergraduate/information-studies/integrative-artificial-intelligence-bs/",
+    "https://www.syracuse.edu/academics/undergraduate-majors-minors/illustration/",
+    "https://professionalstudies.syracuse.edu/academics/online/interdisciplinary-studies/"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/management/accounting-bs/"
+    },
+    {
+      "officialName": "African American Studies, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/african-american-studies-ba/"
+    },
+    {
+      "officialName": "Anthropology, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/anthropology-ba/"
+    },
+    {
+      "officialName": "Architecture, B.Arch.",
+      "degreeType": "B.Arch.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/architecture/architecture-barch/"
+    },
+    {
+      "officialName": "Art History, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/art-history-ba/"
+    },
+    {
+      "officialName": "Art Photography, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/film-media-arts/art-photography-bfa/"
+    },
+    {
+      "officialName": "Biology, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/biology-ba/"
+    },
+    {
+      "officialName": "Chemistry, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/chemistry-ba/"
+    },
+    {
+      "officialName": "Classics (Greek and Latin), B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/classics-ba/"
+    },
+    {
+      "officialName": "Communication Sciences and Disorders, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/communication-sciences-disorders-bs/"
+    },
+    {
+      "officialName": "Communication and Rhetorical Studies, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/communication-rhetorical-studies/communication-rhetorical-studies-bs/"
+    },
+    {
+      "officialName": "Computer Engineering, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/computer-engineering-bs/"
+    },
+    {
+      "officialName": "Computer Science, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/computer-science-bs/"
+    },
+    {
+      "officialName": "Design Futures, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/design/design-futures-bs/"
+    },
+    {
+      "officialName": "Earth Sciences, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/earth-sciences-ba/"
+    },
+    {
+      "officialName": "Economics, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/economics-bs/"
+    },
+    {
+      "officialName": "Electrical Engineering, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/electrical-engineering-bs/"
+    },
+    {
+      "officialName": "English and Textual Studies, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/english-textual-studies-ba/"
+    },
+    {
+      "officialName": "Entrepreneurship and Emerging Enterprises, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/entrepreneurship-emerging-enterprises-bs/"
+    },
+    {
+      "officialName": "Finance, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/finance-bs/"
+    },
+    {
+      "officialName": "Forensic Science, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/forensic-science-ba/"
+    },
+    {
+      "officialName": "Geography, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/geography-ba/"
+    },
+    {
+      "officialName": "History, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/history-ba/"
+    },
+    {
+      "officialName": "Human Development and Family Science, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/human-development-family-science-bs/"
+    },
+    {
+      "officialName": "Information Management and Technology, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syr.edu/preview_program.php?catoid=35&poid=18187&returnto=4518"
+    },
+    {
+      "officialName": "Linguistic Studies, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/linguistic-studies-ba/"
+    },
+    {
+      "officialName": "Mathematics, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/mathematics-ba/"
+    },
+    {
+      "officialName": "Music History and Cultures, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/music-history-cultures-ba/"
+    },
+    {
+      "officialName": "Music Industry, B.Mus.",
+      "degreeType": "B.Mus.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/music-industry"
+    },
+    {
+      "officialName": "Philosophy, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18045"
+    },
+    {
+      "officialName": "Physics, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/physics-ba/"
+    },
+    {
+      "officialName": "Policy Studies, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/policy-studies-ba/"
+    },
+    {
+      "officialName": "Political Science, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/political-science-ba/"
+    },
+    {
+      "officialName": "Psychology, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18059&returnto=4514&redirect"
+    },
+    {
+      "officialName": "Public Health, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/public-health-bs/"
+    },
+    {
+      "officialName": "Real Estate, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18211&returnto=4520&redirect"
+    },
+    {
+      "officialName": "Religion, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18062&returnto=4514&redirect#:~:text=The%20academic%20study%20of%20religion,convictions%2C%20actions%2C%20and%20expressions."
+    },
+    {
+      "officialName": "Retail Management, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18213&returnto=4520"
+    },
+    {
+      "officialName": "Sociology, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/sociology-ba/"
+    },
+    {
+      "officialName": "Sport Analytics, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/sport-analytics-bs/"
+    },
+    {
+      "officialName": "Sport Management, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/sport-management-bs/"
+    },
+    {
+      "officialName": "Women’s and Gender Studies, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18088&returnto=4514&redirect"
+    },
+    {
+      "officialName": "Organizational Development and Leadership, Online B.P.S.",
+      "degreeType": "Online B.P.S.",
+      "programUrl": "https://coursecatalog.syr.edu/preview_program.php?catoid=17&poid=8890&returnto=2244"
+    },
+    {
+      "officialName": "Cybersecurity Administration, Online B.P.S.",
+      "degreeType": "Online B.P.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/cybersecurity-administration-bps/"
+    },
+    {
+      "officialName": "Liberal Studies, Online B.A.",
+      "degreeType": "Online B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/liberal-studies/"
+    },
+    {
+      "officialName": "Applied Data and Predictive Analytics, Online B.P.S.",
+      "degreeType": "Online B.P.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/applied-data-predictive-analytics-bps/"
+    },
+    {
+      "officialName": "Biology, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/biology-bs/"
+    },
+    {
+      "officialName": "Chemistry, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/chemistry-bs/"
+    },
+    {
+      "officialName": "Economics, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/economics-ba/"
+    },
+    {
+      "officialName": "Physics, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/physics-bs/"
+    },
+    {
+      "officialName": "Psychology, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/psychology-ba/"
+    },
+    {
+      "officialName": "Forensic Science, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/forensic-science-bs/"
+    },
+    {
+      "officialName": "Mathematics, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/mathematics-bs/"
+    },
+    {
+      "officialName": "Advertising, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/public-communications/advertising-bs/"
+    },
+    {
+      "officialName": "Aerospace Engineering, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/aerospace-engineering-bs/"
+    },
+    {
+      "officialName": "Applied Mathematics, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://www.syracuse.edu/academics/programs/applied-mathematics-ba/"
+    },
+    {
+      "officialName": "Applied Mathematics, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://www.syracuse.edu/academics/programs/applied-mathematics-bs/"
+    },
+    {
+      "officialName": "Biochemistry, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/biochemistry-bs/"
+    },
+    {
+      "officialName": "Biomedical Engineering, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/biomedical-engineering-bs/"
+    },
+    {
+      "officialName": "Biotechnology, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/biotechnology-bs/"
+    },
+    {
+      "officialName": "Business Analytics, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/management/business-analytics-bs/"
+    },
+    {
+      "officialName": "Business Management, Online B.P.S.",
+      "degreeType": "Online B.P.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/business-management-bps/"
+    },
+    {
+      "officialName": "Chemical Engineering, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/chemical-engineering-bs/"
+    },
+    {
+      "officialName": "Civil Engineering, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/civil-engineering-bs/"
+    },
+    {
+      "officialName": "Classical Civilization, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/classical-civilization-ba/"
+    },
+    {
+      "officialName": "Communications Design, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/design/communications-design-bfa/"
+    },
+    {
+      "officialName": "Computer Art and Animation, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/film-media-arts/computer-art-animation-bfa/"
+    },
+    {
+      "officialName": "Creative Writing, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/creative-writing-ba/"
+    },
+    {
+      "officialName": "Drama, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/drama-bs/"
+    },
+    {
+      "officialName": "Environment, Sustainability and Policy, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/environment-sustainability-policy-ba/"
+    },
+    {
+      "officialName": "Environment, Sustainability and Policy, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/environment-sustainability-policy-bs/"
+    },
+    {
+      "officialName": "Environmental Engineering, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/environmental-engineering-bs/"
+    },
+    {
+      "officialName": "Environmental and Interior Design, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/environmental-interior-design-bfa/"
+    },
+    {
+      "officialName": "Fashion Design, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/fashion-design/"
+    },
+    {
+      "officialName": "Film, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/film-bfa/"
+    },
+    {
+      "officialName": "General Accounting, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/general-accounting-bs/"
+    },
+    {
+      "officialName": "Geology, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/geology-bs/"
+    },
+    {
+      "officialName": "Health Humanities, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/health-humanities-ba/"
+    },
+    {
+      "officialName": "Health and Exercise Science, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/health-exercise-science-bs/"
+    },
+    {
+      "officialName": "Illustration, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://coursecatalog.syr.edu/preview_program.php?catoid=35&poid=18245&returnto=4523"
+    },
+    {
+      "officialName": "Industrial and Interaction Design, B.I.D.",
+      "degreeType": "B.I.D.",
+      "programUrl": "https://coursecatalog.syr.edu/preview_program.php?catoid=35&poid=18246&hl=%22Industrial+and+Interaction+Design%22&returnto=search"
+    },
+    {
+      "officialName": "Innovation, Society and Technology, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/information-studies/innovation-society-technology-bs/#requirementstext"
+    },
+    {
+      "officialName": "International Relations, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/international-relations-ba/"
+    },
+    {
+      "officialName": "Management, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/management-bs/"
+    },
+    {
+      "officialName": "Marketing Management, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/marketing-management-bs/"
+    },
+    {
+      "officialName": "Mechanical Engineering, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/mechanical-engineering-bs/"
+    },
+    {
+      "officialName": "World Languages and Culture, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/modern-foreign-language-ba/"
+    },
+    {
+      "officialName": "Music, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/music-bs"
+    },
+    {
+      "officialName": "Musical Theater, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/musical-theater-bfa/"
+    },
+    {
+      "officialName": "Neuroscience, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/neuroscience-ba/"
+    },
+    {
+      "officialName": "Neuroscience, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/neuroscience-bs/"
+    },
+    {
+      "officialName": "Nutrition, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/nutrition-bs/"
+    },
+    {
+      "officialName": "Political Philosophy, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18055&returnto=4514&redirect"
+    },
+    {
+      "officialName": "Public Relations, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/public-relations-bs/"
+    },
+    {
+      "officialName": "Recording and Entertainment Industries (Bandier Program), B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/recording-entertainment-industries-bs/"
+    },
+    {
+      "officialName": "Russian Language, Literature, and Culture, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18070&returnto=4514&redirect"
+    },
+    {
+      "officialName": "Education and Society, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/education/education-and-society-bs/"
+    },
+    {
+      "officialName": "Social Work, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/education/social-work/social-work-bs/"
+    },
+    {
+      "officialName": "Spanish Language, Literature, and Culture, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18087&returnto=4514&redirect"
+    },
+    {
+      "officialName": "Stage Management, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18268&returnto=4523&redirect"
+    },
+    {
+      "officialName": "Studio Arts, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18319&returnto=4523&redirect"
+    },
+    {
+      "officialName": "Studio Arts, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18320&returnto=4523&redirect"
+    },
+    {
+      "officialName": "Supply Chain Management, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18216&returnto=4520"
+    },
+    {
+      "officialName": "Television, Radio and Film, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://syr.catalog.acalog.com/preview_program.php?catoid=35&poid=18226&returnto=4512"
+    },
+    {
+      "officialName": "Theater Design and Technology, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18270&returnto=4523&redirect"
+    },
+    {
+      "officialName": "Writing and Rhetoric, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18092"
+    },
+    {
+      "officialName": "Acting, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/drama/acting-bfa/"
+    },
+    {
+      "officialName": "Applied Data Science, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/information-studies/applied-data-analytics-bs/"
+    },
+    {
+      "officialName": "Policy Studies, Online B.P.S.",
+      "degreeType": "Online B.P.S.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18416"
+    },
+    {
+      "officialName": "Environmental Geoscience, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/environmental-geoscience-bs/"
+    },
+    {
+      "officialName": "Esports Communications and Management, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/sport/sport-management/esports-communications-management-bs/"
+    },
+    {
+      "officialName": "International Relations, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/international-relations-bs/"
+    },
+    {
+      "officialName": "Visual Communications, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18223&returnto=4522&redirect"
+    },
+    {
+      "officialName": "Project Management, Online B.P.S.",
+      "degreeType": "Online B.P.S.",
+      "programUrl": "https://online.syracuse.edu/academics/undergraduate/bachelors-in-project-management"
+    },
+    {
+      "officialName": "Law, Society and Policy, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/law-society-policy-ba/"
+    },
+    {
+      "officialName": "Management and Sport Management Dual, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/sport/sport-management/management-sport-management-dual-bs/"
+    },
+    {
+      "officialName": "Public Health Accelerated, B.S./MPH",
+      "degreeType": "B.S./MPH",
+      "programUrl": "https://courses.syracuse.edu/undergraduate/majors/public-health-bs-mph/"
+    },
+    {
+      "officialName": "Inclusive Childhood Education, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/education/inclusive-adolescent-education-bs/"
+    },
+    {
+      "officialName": "Inclusive Adolescent Education, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/education/inclusive-adolescent-education-bs/"
+    },
+    {
+      "officialName": "Strategic Communications, Online B.P.S.",
+      "degreeType": "Online B.P.S.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=21595&returnto=4777"
+    },
+    {
+      "officialName": "Journalism, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19288"
+    },
+    {
+      "officialName": "Astronomy, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/astronomy-ba/"
+    },
+    {
+      "officialName": "AI in Business Process Automation, Online B.P.S.",
+      "degreeType": "Online B.P.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/ai-in-business-process-automation-bps/"
+    },
+    {
+      "officialName": "Artificial Intelligence Science, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/artificial-intelligence-science-bs/"
+    },
+    {
+      "officialName": "Integrative Artificial Intelligence, B.S.",
+      "degreeType": "B.S.",
+      "programUrl": "https://coursecatalog.syracuse.edu/undergraduate/information-studies/integrative-artificial-intelligence-bs/"
+    },
+    {
+      "officialName": "Illustration and Animation, B.F.A.",
+      "degreeType": "B.F.A.",
+      "programUrl": "https://www.syracuse.edu/academics/undergraduate-majors-minors/illustration/"
+    },
+    {
+      "officialName": "Interdisciplinary, Online B.P.S.",
+      "degreeType": "Online B.P.S.",
+      "programUrl": "https://professionalstudies.syracuse.edu/academics/online/interdisciplinary-studies/"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Accounting, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/management/accounting-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "African American Studies, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/african-american-studies-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Anthropology, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/anthropology-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Architecture, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/architecture/architecture-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Art History, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/art-history-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Art Photography, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/film-media-arts/art-photography-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Biology, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/biology-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Chemistry, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/chemistry-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Classics (Greek and Latin), Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/classics-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Communication Sciences and Disorders, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/communication-sciences-disorders-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Communication and Rhetorical Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18236&returnto=4523&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Computer Engineering, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/computer-engineering-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Computer Science, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/computer-science-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Earth Sciences, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19046&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Economics, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19049&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Electrical Engineering, Minor",
+      "url": "https://coursecatalog.syr.edu/preview_program.php?catoid=35&poid=18157&hl&_gl=1*1x90tb*_gcl_aw*R0NMLjE3MTgyMTYyMzIuQ2p3S0NBandqcVd6QmhBcUVpd0FRbXRnVDBkcEhWRmdHRWFqaHBGWWE1dFRVU2ZsTXJaOUJya2NMVExzM2xydVI4azBaT2pkbzBIc3NCb0NXR01RQXZEX0J3RQ..*_gcl_dc*R0NMLjE3MTI4NjA3NjIuQ2owS0NRandsTjZ3QmhDY0FSSXNBS1p2RDVnblAwckc2WkZMNF82R1BrNVptUFJWaHA4X2FaZTduakZyNEp",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "English and Textual Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19054&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Entrepreneurship and Emerging Enterprises, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/entrepreneurship-emerging-enterprises/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Finance, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/finance/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Fine Arts, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19062&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Forensic Science, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19063&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "French and Francophone Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19067&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Geography, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/geography/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "History, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/history/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "History of Architecture, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19079&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Human Development and Family Science, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/human-development-family-science/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Information Management and Technology, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19255&returnto=4783",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Linguistic Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19092&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Mathematics, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19096&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Middle Eastern Studies, Minor",
+      "url": "https://artsandsciences.syracuse.edu/degree-programs/middle-eastern-studies-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Music History and Cultures, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19107&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Music Industry, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19322&returnto=4788",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Philosophy, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18046&returnto=4514&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Physics, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19116&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Policy Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18057&returnto=4514&redirect#:~:text=The%20Policy%20Studies%20Minor%20provides,courses%20numbered%20300%20or%20above.",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Political Science, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18053",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Psychology, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19128&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Public Health, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/public-health/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Real Estate, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18212&hl=%22accounting%22&returnto=search",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Religion, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18063&returnto=4514&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Retail Management, Minor",
+      "url": "https://coursecatalog.syr.edu/preview_program.php?catoid=35&poid=18214&returnto=4520&_gl=1*yf7u73*_ga*MTExNTUwMzc1Ny4xNzAzMTg0ODEz*_ga_Q3GE95RMW7*MTcxMDMzOTM0NS4yLjEuMTcxMDM0MDQ5Mi4wLjAuMA..*_ga_QT13NN6N9S*MTcxMDMzNjk4Mi4xNjcuMS4xNzEwMzQwNDkzLjU1LjAuMA..*_gcl_aw*R0NMLjE3MTAxNjg4MTEuQ2p3S0NBancxN3F2QmhCckVpd0ExclU5dzZvcWtkaURYNGkxSzJYeDBMZ2VfdmZvbTJ0",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Sociology, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18083&returnto=4514&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Sport Analytics, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/sport-analytics/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Sport Management, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/sport-management/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Women's and Gender Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19156&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Liberal Arts, Online A.A.",
+      "url": "https://coursecatalog.syr.edu/preview_program.php?catoid=17&poid=8894&returnto=2244",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Organizational Development and Leadership, Online Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/creative-leadership/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Project Management, Minor",
+      "url": "https://coursecatalog.syr.edu/preview_program.php?catoid=17&poid=10612&returnto=2244",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Addiction Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19233&hl=%22addiction+studies+%22&returnto=search",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Animation and Visual Effects, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/film-media-arts/animation-visual-effects-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Applied Statistics, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/applied-statistics-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Arabic, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/arabic-studies-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Asian/Asian American Studies, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/asian-asian-american-studies-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Atrocity Studies and the Practices of Social Justice, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/education/atrocity-studies-practices-social-justice-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Bioprocess Science, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/suny-esf/bioprocess-science-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Business, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/management/business-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Ceramics, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/art/ceramics-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Child and Family Policy, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/child-family-policy-studies-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Chinese Language, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/chinese-language-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Chinese Studies, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/chinese-studies-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Civil Engineering, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/engineering-computer-science/civil-engineering-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Classical Civilization, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/classical-civilization-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Cognitive Science, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/cognitive-science-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Photography, Video and Design, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/photography-video-design/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Computer Gaming, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/visual-performing-arts/film-media-arts/computer-gaming-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Construction Management, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/suny-esf/construction-management-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Creative Writing, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/creative-writing-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Dance Appreciation and Practice, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/education/dance-appreciation-practice-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Disability Studies, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/education/disability-studies-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Education Studies, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/education/education-studies-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Energy Systems, Minor",
+      "url": "https://coursecatalog.syr.edu/preview_program.php?catoid=35&poid=18160&hl&_gl=1*e14142*_gcl_aw*R0NMLjE3MTgyMTYyMzIuQ2p3S0NBandqcVd6QmhBcUVpd0FRbXRnVDBkcEhWRmdHRWFqaHBGWWE1dFRVU2ZsTXJaOUJya2NMVExzM2xydVI4azBaT2pkbzBIc3NCb0NXR01RQXZEX0J3RQ..*_gcl_dc*R0NMLjE3MTI4NjA3NjIuQ2owS0NRandsTjZ3QmhDY0FSSXNBS1p2RDVnblAwckc2WkZMNF82R1BrNVptUFJWaHA4X2FaZTduakZyNEp",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Engineering and Computer Science Management, Minor",
+      "url": "https://coursecatalog.syr.edu/preview_program.php?catoid=38&poid=19207&returnto=4781",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Environment and Society, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/environment-society/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Fashion Design, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19419&returnto=4788&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "German, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19071&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Gerontology (Interdisciplinary), Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/gerontology-interdisciplinary/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Global Political Economy, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19073&returnto=4779",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Global Security Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19074&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "IT Innovation, Design, and Startups, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19256&hl=%22innovation+design+and+startups%22&returnto=search&_gl=1*cs5svg*_ga*MTExNTUwMzc1Ny4xNzAzMTg0ODEz*_ga_65S0N1FWNY*MTcyMDcyMzYzMi4xLjEuMTcyMDcyNDgzNy41OS4wLjA.*_ga_S5CXSPXYHM*MTcyMDcyMzYzMi4xLjEuMTcyMDcyNDgzNy4wLjAuMA..",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Italian, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19083&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Jazz and Commercial Music Minor, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19314&returnto=4788#:~:text=The%20Minor%20in%20Jazz%20and,vocal%20jazz%20and%20commercial%20music.",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Jewelry and Metalsmithing, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/jewelry-metalsmithing",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Jewish Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19086&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Landscape Architecture, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19349&returnto=4795",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Latin American Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19087&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Lesbian, Gay, Bisexual, Transgender, and Queer (LGBTQ) Studies, Minor",
+      "url": "https://thecollege.syr.edu/degree-programs/lesbian-gay-bisexual-and-transgender-lgbt-studies-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Logic, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19093&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Management Studies, Minor",
+      "url": "https://whitman.syracuse.edu/undergraduate/whitman-minors-in-management",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Marketing, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/marketing/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Medical Anthropology, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19100&returnto=4779",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Medieval and Renaissance Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19102&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Mindfulness and Contemplative Studies, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/mindfulness-contemplative-studies/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Museum Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19421&returnto=4788&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Music Composition, B.Mus.",
+      "url": "https://courses.syracuse.edu/undergraduate/majors/music-composition",
+      "reason": "Official directory marks the bachelor program paused and not accepting Fall 2026 applications."
+    },
+    {
+      "officialName": "Music Performance, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19323&returnto=4788",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Native American and Indigenous Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19109&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Nutrition, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/nutrition/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Painting, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19326&returnto=4788&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Paper Science, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19351&returnto=4795",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Coaching, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/education/physical-education-coaching-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Pre-Dental Advising Program, Advising Program",
+      "url": "https://thecollege.syr.edu/student-success/pre-health-advising-overview/pre-dental/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Pre-Law Advising Program, Advising Program",
+      "url": "https://artsandsciences.syracuse.edu/student-success/pre-law-advising/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Pre-Med Advising Program, Advising Program",
+      "url": "https://artsandsciences.syracuse.edu/student-success/pre-health-advising-overview/pre-med/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Pre-Veterinary Advising Program, Advising Program",
+      "url": "https://artsandsciences.syracuse.edu/student-success/pre-health-advising-overview/pre-pa-pre-vet-and-nursing-schools/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Pre-Physician Assistant, Advising Program",
+      "url": "https://artsandsciences.syracuse.edu/student-success/pre-health-advising-overview/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Private Music Study, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19330&returnto=4788&redirect#:~:text=The%20Minor%20in%20Private%20Music%20Study%20requires%20eighteen%20credits%20of,or%20other%20selected%20music%20courses.",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Public Communications Studies, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/public-communications-studies/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Recreation Resource and Protected Area Management, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18285&returnto=4530",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Renewable Energy, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18286&returnto=4530",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Russian, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18067&returnto=4514&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Sculpture, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18265&returnto=4523&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Social Justice, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/education/social-work/social-justice-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Sound Recording Technology, B.Mus.",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18336",
+      "reason": "Official directory marks the bachelor program paused and not accepting Fall 2026 applications."
+    },
+    {
+      "officialName": "South Asian Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18084&returnto=4514&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Spanish, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18085&returnto=4514&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Sport Event Management, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/sport-event-management/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Strategic Management, Online Executive Education",
+      "url": "https://coursecatalog.syr.edu/preview_program.php?catoid=35&poid=18215&returnto=4520&_gl=1*1pibe28*_ga*MTExNTUwMzc1Ny4xNzAzMTg0ODEz*_ga_Q3GE95RMW7*MTcxMDQyNjY4Ni4zLjAuMTcxMDQyNjY4Ni4wLjAuMA..*_ga_QT13NN6N9S*MTcxMDQyNDcxNi4xNzEuMS4xNzEwNDI2Njg3LjU5LjAuMA..*_gcl_aw*R0NMLjE3MTAxNjg4MTEuQ2p3S0NBancxN3F2QmhCckVpd0ExclU5dzZvcWtkaURYNGkxSzJYeDBMZ2VfdmZvbTJ",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Sustainable Construction Management, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18287&returnto=4530",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Theater, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18241&returnto=4523&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Undecided, Explore Your Options: Find a Major",
+      "url": "https://www.syracuse.edu/academics/selecting-a-major/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Visual Culture, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18271&returnto=4523&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Writing, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=35&poid=18091&returnto=4514&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Liberal Arts, A.A.",
+      "url": "https://coursecatalog.syr.edu/preview_program.php?catoid=17&poid=8894&returnto=2244",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Cannabis Studies, Online Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/cannabis-studies-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Design Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19420&returnto=4788",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Cannabis Studies, Online Certificate",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/cannabis-studies-certificate/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Emerging Sport Enterprise, Minor",
+      "url": "https://courses.syracuse.edu/undergraduate/minors/emerging-sport-enterprise/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Infrastructure, Cities, and the Future, Minor",
+      "url": "https://coursecatalog.syr.edu/preview_program.php?catoid=38&poid=19433&returnto=4781",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Japanese Studies, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19393&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Material Science and Engineering, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=20038&returnto=4777",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Professional and Technical Writing, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19411&returnto=4779&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Sustainability in Design, Minor",
+      "url": "https://courses.syracuse.edu/preview_program.php?catoid=38&poid=19483&returnto=4788&redirect",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Applied Data Science, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/information-studies/applied-data-analytics-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Applications of AI, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/information-studies/applications-of-ai-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Cybersecurity Studies, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/information-studies/cybersecurity-studies-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Healthcare Management, Minor",
+      "url": "https://www.maxwell.syr.edu/academics/public-health-department/undergraduate-studies",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Civic and Community Engagement, Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/arts-sciences/civic-and-community-engagement-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Environmental Engineering, Minor",
+      "url": "https://ecs.syracuse.edu/academics/minors/environmental-engineering",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "AI in Business Applications, Online Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/ai-in-business-applications-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "Applied Digital Automation Minor, Online Minor",
+      "url": "https://coursecatalog.syracuse.edu/undergraduate/professional-studies/applied-digital-automation-minor/",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    },
+    {
+      "officialName": "AI Science and Engineering, Minor",
+      "url": "https://ecs.syracuse.edu/academics/minors/ai-science-and-engineering-coming-fall-2026",
+      "reason": "Official undergraduate row is a minor, associate degree, certificate, advising/exploration route or other non-bachelor credential."
+    }
+  ],
+  "unresolved": []
+}

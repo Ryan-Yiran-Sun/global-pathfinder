@@ -1,0 +1,12 @@
+import { resolve } from 'node:path'
+import { writeJsonAtomic } from '../lib/atomic-json'
+import { currentHongKongDate, type CatalogReconciliation, writeCatalogAudit } from '../lib/catalog-reconciliation'
+
+const root=process.cwd(),schoolId='catalog-france-6',undergraduateUrl='https://www.ip-paris.fr/en/education/undergraduate-programs',bachelorUrl='https://www.ip-paris.fr/en/education/bachelor-science',memberProgramUrl='https://programmes.polytechnique.edu/bachelor/bachelor-of-science'
+const main=async()=>{
+ const checkedAt=currentHongKongDate(),result:CatalogReconciliation={schoolId,schoolName:'Institut Polytechnique de Paris',catalogUrl:undergraduateUrl,expectedDomains:['www.ip-paris.fr','programmes.polytechnique.edu'],catalogAcademicYear:'2026 live official undergraduate directory',platform:'Institut Polytechnique de Paris official Drupal undergraduate directory',sourceUrls:[undergraduateUrl,bachelorUrl,memberProgramUrl],checkedAt,discoveredCount:1,records:[],exclusions:[{officialName:'Bachelor of Science — École Polytechnique',url:memberProgramUrl,reason:'The IP Paris undergraduate directory explicitly states that this three-year Bachelor of Science is delivered by École Polytechnique and links to the École Polytechnique programme site. École Polytechnique is separately represented in the institution universe, so assigning this member-school award to the IP Paris alliance would duplicate and misattribute the degree.'}],unresolved:[],lifecycleStatus:'non-degree-granting',lifecycleSourceUrl:undergraduateUrl,methodology:'Exhausted the official IP Paris Undergraduate Programs page. It enumerates one Bachelor of Science entry only. Followed the exact Bachelor page and confirmed the awarding/delivering entity is École Polytechnique, a separately modeled member school. No alliance-awarded undergraduate degree remains after entity-boundary reconciliation.',note:'1 official undergraduate directory entry = 0 IP Paris alliance award identities + 1 explicit member-school exclusion + 0 unresolved. IP Paris graduate and doctoral programmes are outside this undergraduate denominator.'}
+ await writeCatalogAudit(resolve(root,'docs/catalog-france-6-undergraduate-catalog-audit.json'),result)
+ await writeJsonAtomic(resolve(root,'docs/staging/france-catalog-batch/catalog-france-6.catalog-reconciliation.json'),result)
+ console.log('Institut Polytechnique de Paris: 1 = 0 verified alliance awards + 1 member-school exclusion + 0 unresolved.')
+}
+await main()

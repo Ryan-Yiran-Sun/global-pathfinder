@@ -1,0 +1,298 @@
+{
+  "schoolId": "catalog-united-kingdom-36",
+  "schoolName": "SOAS University of London",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.soas.ac.uk/study/find-course?course_type=13",
+  "expectedDomains": [
+    "soas.ac.uk"
+  ],
+  "catalogAcademicYear": "Live official directory checked 2026-07-31",
+  "platform": "SOAS Drupal Search API complete undergraduate filter",
+  "discoveredCount": 45,
+  "verifiedCount": 45,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Queried the same official JSON:API and filters used by the SOAS course finder, retaining only Course type = Undergraduate (taxonomy value 13). Reconciled every returned result by unique official path; flexible combination-course identities are not expanded or inferred beyond the official row.",
+  "note": "45 official Undergraduate-filter results = 45 verified exact identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.soas.ac.uk/study/find-course?course_type=13",
+    "https://www.soas.ac.uk/jsonapi/index/site?page%5Blimit%5D=500&filter%5Bprefilter_type-filter%5D%5Bcondition%5D%5Bpath%5D=prefilter_type&filter%5Bprefilter_type-filter%5D%5Bcondition%5D%5Boperator%5D=IN&filter%5Bprefilter_type-filter%5D%5Bcondition%5D%5Bvalue%5D%5B%5D=course&filter%5Bprefilter_course_type-filter%5D%5Bcondition%5D%5Bpath%5D=prefilter_course_type&filter%5Bprefilter_course_type-filter%5D%5Bcondition%5D%5Boperator%5D=IN&filter%5Bprefilter_course_type-filter%5D%5Bcondition%5D%5Bvalue%5D%5B%5D=13&filter%5Bprefilter_course_type-filter%5D%5Bcondition%5D%5Bvalue%5D%5B%5D=14&filter%5Bprefilter_course_type-filter%5D%5Bcondition%5D%5Bvalue%5D%5B%5D=34&filter%5Bprefilter_course_type-filter%5D%5Bcondition%5D%5Bvalue%5D%5B%5D=35&filter%5Bprefilter_course_type-filter%5D%5Bcondition%5D%5Bvalue%5D%5B%5D=37&filter%5Bprefilter_course_type-filter%5D%5Bcondition%5D%5Bvalue%5D%5B%5D=38&filter%5Bprefilter_course_type-filter%5D%5Bcondition%5D%5Bvalue%5D%5B%5D=39&filter%5Bprefilter_course_type-filter%5D%5Bcondition%5D%5Bvalue%5D%5B%5D=3534&filter%5Bcourse_type-filter%5D%5Bcondition%5D%5Bpath%5D=course_type&filter%5Bcourse_type-filter%5D%5Bcondition%5D%5Boperator%5D=IN&filter%5Bcourse_type-filter%5D%5Bcondition%5D%5Bvalue%5D%5B%5D=13&sort%5Bcourse_degree_sort_weight%5D%5Bpath%5D=course_degree_sort_weight&sort%5Bcourse_degree_sort_weight%5D%5Bdirection%5D=asc&sort%5Bpage_title%5D%5Bpath%5D=page_title&sort%5Bpage_title%5D%5Bdirection%5D=asc&fields%5Bnode--course%5D=path%2Ctitle%2Cfield_teaser_summary%2Cfield_image%2Cfield_department",
+    "https://www.soas.ac.uk/study/find-course/ba-africa-and-black-diaspora-and",
+    "https://www.soas.ac.uk/study/find-course/ba-arabic",
+    "https://www.soas.ac.uk/study/find-course/ba-arabic-and",
+    "https://www.soas.ac.uk/study/find-course/ba-chinese",
+    "https://www.soas.ac.uk/study/find-course/ba-chinese-and",
+    "https://www.soas.ac.uk/study/find-course/ba-creative-arts-and",
+    "https://www.soas.ac.uk/study/find-course/ba-digital-media-culture-and",
+    "https://www.soas.ac.uk/study/find-course/ba-east-asian-studies",
+    "https://www.soas.ac.uk/study/find-course/ba-east-asian-studies-and",
+    "https://www.soas.ac.uk/study/find-course/ba-economics",
+    "https://www.soas.ac.uk/study/find-course/ba-economics-and",
+    "https://www.soas.ac.uk/study/find-course/ba-film-studies-and-0",
+    "https://www.soas.ac.uk/study/find-course/ba-global-development",
+    "https://www.soas.ac.uk/study/find-course/ba-global-development-and",
+    "https://www.soas.ac.uk/study/find-course/ba-global-liberal-arts",
+    "https://www.soas.ac.uk/study/find-course/ba-history",
+    "https://www.soas.ac.uk/study/find-course/ba-history-and",
+    "https://www.soas.ac.uk/study/find-course/ba-history-art-and",
+    "https://www.soas.ac.uk/study/find-course/ba-international-relations",
+    "https://www.soas.ac.uk/study/find-course/ba-international-relations-and",
+    "https://www.soas.ac.uk/study/find-course/ba-japanese",
+    "https://www.soas.ac.uk/study/find-course/ba-japanese-and",
+    "https://www.soas.ac.uk/study/find-course/ba-korean",
+    "https://www.soas.ac.uk/study/find-course/ba-korean-and",
+    "https://www.soas.ac.uk/study/find-course/ba-languages-and-cultures-middle-east-africa-south-and-southeast-asia",
+    "https://www.soas.ac.uk/study/find-course/ba-languages-and-cultures-middle-east-africa-south-and-southeast-asia-and",
+    "https://www.soas.ac.uk/study/find-course/ba-law-and",
+    "https://www.soas.ac.uk/study/find-course/ba-linguistics-and",
+    "https://www.soas.ac.uk/study/find-course/ba-management-and",
+    "https://www.soas.ac.uk/study/find-course/ba-music-and",
+    "https://www.soas.ac.uk/study/find-course/ba-politics",
+    "https://www.soas.ac.uk/study/find-course/ba-politics-and-international-relations",
+    "https://www.soas.ac.uk/study/find-course/ba-politics-and",
+    "https://www.soas.ac.uk/study/find-course/ba-social-anthropology",
+    "https://www.soas.ac.uk/study/find-course/ba-social-anthropology-and",
+    "https://www.soas.ac.uk/study/find-course/ba-world-philosophies",
+    "https://www.soas.ac.uk/study/find-course/ba-world-philosopies-and",
+    "https://www.soas.ac.uk/study/find-course/ba/bsc-business-management-economics-and-law-foundation-year",
+    "https://www.soas.ac.uk/study/find-course/ba/bsc-social-sciences-arts-and-humanities-foundation-year",
+    "https://www.soas.ac.uk/study/find-course/bsc-accounting-and-finance",
+    "https://www.soas.ac.uk/study/find-course/bsc-development-economics",
+    "https://www.soas.ac.uk/study/find-course/bsc-economics",
+    "https://www.soas.ac.uk/study/find-course/bsc-management",
+    "https://www.soas.ac.uk/study/find-course/bsc-politics-philosophy-and-economics",
+    "https://www.soas.ac.uk/study/find-course/llb"
+  ],
+  "records": [
+    {
+      "officialName": "BA Africa and Black Diaspora and ...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-africa-and-black-diaspora-and"
+    },
+    {
+      "officialName": "BA Arabic",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-arabic"
+    },
+    {
+      "officialName": "BA Arabic and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-arabic-and"
+    },
+    {
+      "officialName": "BA Chinese",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-chinese"
+    },
+    {
+      "officialName": "BA Chinese and ...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-chinese-and"
+    },
+    {
+      "officialName": "BA Creative Arts and ...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-creative-arts-and"
+    },
+    {
+      "officialName": "BA Digital Media, Culture and ...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-digital-media-culture-and"
+    },
+    {
+      "officialName": "BA East Asian Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-east-asian-studies"
+    },
+    {
+      "officialName": "BA East Asian Studies and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-east-asian-studies-and"
+    },
+    {
+      "officialName": "BA Economics",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-economics"
+    },
+    {
+      "officialName": "BA Economics and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-economics-and"
+    },
+    {
+      "officialName": "BA Film Studies and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-film-studies-and-0"
+    },
+    {
+      "officialName": "BA Global Development",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-global-development"
+    },
+    {
+      "officialName": "BA Global Development and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-global-development-and"
+    },
+    {
+      "officialName": "BA Global Liberal Arts",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-global-liberal-arts"
+    },
+    {
+      "officialName": "BA History",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-history"
+    },
+    {
+      "officialName": "BA History and ...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-history-and"
+    },
+    {
+      "officialName": "BA History of Art and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-history-art-and"
+    },
+    {
+      "officialName": "BA International Relations",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-international-relations"
+    },
+    {
+      "officialName": "BA International Relations and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-international-relations-and"
+    },
+    {
+      "officialName": "BA Japanese",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-japanese"
+    },
+    {
+      "officialName": "BA Japanese and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-japanese-and"
+    },
+    {
+      "officialName": "BA Korean",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-korean"
+    },
+    {
+      "officialName": "BA Korean and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-korean-and"
+    },
+    {
+      "officialName": "BA Languages and Cultures (Middle East, Africa, South and Southeast Asia)",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-languages-and-cultures-middle-east-africa-south-and-southeast-asia"
+    },
+    {
+      "officialName": "BA Languages and Cultures (Middle East, Africa, South and Southeast Asia) and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-languages-and-cultures-middle-east-africa-south-and-southeast-asia-and"
+    },
+    {
+      "officialName": "BA Law and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-law-and"
+    },
+    {
+      "officialName": "BA Linguistics and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-linguistics-and"
+    },
+    {
+      "officialName": "BA Management and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-management-and"
+    },
+    {
+      "officialName": "BA Music and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-music-and"
+    },
+    {
+      "officialName": "BA Politics",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-politics"
+    },
+    {
+      "officialName": "BA Politics and International Relations",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-politics-and-international-relations"
+    },
+    {
+      "officialName": "BA Politics and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-politics-and"
+    },
+    {
+      "officialName": "BA Social Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-social-anthropology"
+    },
+    {
+      "officialName": "BA Social Anthropology and...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-social-anthropology-and"
+    },
+    {
+      "officialName": "BA World Philosophies",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-world-philosophies"
+    },
+    {
+      "officialName": "BA World Philosopies and ...",
+      "degreeType": "BA",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba-world-philosopies-and"
+    },
+    {
+      "officialName": "BA/BSc Business, Management, Economics and Law with Foundation Year",
+      "degreeType": "BA/BSc",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba/bsc-business-management-economics-and-law-foundation-year"
+    },
+    {
+      "officialName": "BA/BSc Social Sciences, Arts and Humanities with Foundation Year",
+      "degreeType": "BA/BSc",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/ba/bsc-social-sciences-arts-and-humanities-foundation-year"
+    },
+    {
+      "officialName": "BSc Accounting and Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/bsc-accounting-and-finance"
+    },
+    {
+      "officialName": "BSc Development Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/bsc-development-economics"
+    },
+    {
+      "officialName": "BSc Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/bsc-economics"
+    },
+    {
+      "officialName": "BSc Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/bsc-management"
+    },
+    {
+      "officialName": "BSc Politics, Philosophy and Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/bsc-politics-philosophy-and-economics"
+    },
+    {
+      "officialName": "LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://www.soas.ac.uk/study/find-course/llb"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

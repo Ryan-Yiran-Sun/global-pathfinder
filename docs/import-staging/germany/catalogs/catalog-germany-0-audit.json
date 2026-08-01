@@ -1,0 +1,1697 @@
+{
+  "schoolId": "catalog-germany-0",
+  "schoolName": "Heidelberg University",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.uni-heidelberg.de/en/study/all-subjects",
+  "expectedDomains": [
+    "uni-heidelberg.de"
+  ],
+  "catalogAcademicYear": "2026 live Study Finder",
+  "platform": "Official embedded Study Finder degree variants and exact subject-shape pages",
+  "discoveredCount": 277,
+  "verifiedCount": 149,
+  "excludedCount": 128,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route.": 76,
+    "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route.": 22,
+    "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route.": 20,
+    "Official variant Legum Magister (LL.M.) is graduate-entry and not an undergraduate-entry route.": 3,
+    "Official variant Vocational Teaching (M.Ed.) is graduate-entry and not an undergraduate-entry route.": 1,
+    "Official variant Master, continuing education is graduate-entry and not an undergraduate-entry route.": 6
+  },
+  "methodology": "Parsed every exact degree-variant object embedded in the official 103-subject Study Finder. Bachelor percentage variants, State Examination, undergraduate vocational-teaching components and Magister Theologiae are undergraduate-entry; Masters, M.Ed., LL.M. and continuing-education variants are explicit exclusions. Every accepted path was checked against its exact official page title.",
+  "note": "277 exact official variants = 149 verified undergraduate-entry + 128 graduate exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.uni-heidelberg.de/en/study/all-subjects",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/american-studies/american-studies-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/american-studies/american-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/ancient-history/ancient-history-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/ancient-history/ancient-history-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/ancient-history/ancient-history-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/anthropology/anthropology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/anthropology/anthropology-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/anthropology/anthropology-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/anthropology/sociocultural-anthropology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/art-history-and-museology-heidelberg-and-paris/art-history-and-museology-heidelberg-and-paris-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/assyriology/assyriology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/assyriology/assyriology-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/assyriology/assyriology-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/assyriology/assyriology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/biochemistry/biochemistry-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/biochemistry/biochemistry-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/biology/biology-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/biology/biology-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/biomedical-engineering/biomedical-engineering-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/biosciences/biosciences-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/byzantine-archaeology-and-art-history/byzantine-archaeology-and-art-history-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/byzantine-archaeology-and-art-history/byzantine-archaeology-and-art-history-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/byzantine-archaeology-and-art-history/byzantine-archaeology-and-art-history-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/chinese-studies/chinese-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/chinese-studies/chinese-studies-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/chinese-studies/chinese-studies-master-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/chinese-studies/chinese-studies-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/christianity-and-culture/christianity-and-culture-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/christianity-and-culture/christianity-and-culture-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/christianity-and-culture/christianity-and-culture-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/classical-and-modern-literature/classical-and-modern-literature-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/classical-archaeology/classical-archaeology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/classical-archaeology/classical-archaeology-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/classical-archaeology/classical-archaeology-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/classical-archaeology/classical-archaeology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/communication-and-society-in-ibero-america/communication-and-society-in-ibero-america-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/communication-literature-and-media-in-modern-south-asian-languages/communication-literature-and-media-in-modern-south-asian-languages-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/comparative-german-studies/comparative-german-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/comparative-german-studies/comparative-german-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/comparative-german-studies/comparative-german-studies-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/comparative-german-studies/comparative-german-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/computer-engineering/computer-engineering-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/computer-science-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/computer-science-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/computer-science-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/computer-science-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/conference-interpreting/conference-interpreting-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/corporate-restructuring/corporate-restructuring-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/cultural-heritage-and-protection-of-cultural-goods/cultural-heritage-and-protection-of-cultural-goods-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/dentistry/dentistry-state-examination",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/earth-sciences/earth-sciences-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/earth-sciences/earth-sciences-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/earth-sciences/geology-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/east-asian-art-history/east-asian-art-history-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/east-asian-art-history/east-asian-art-history-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/east-asian-studies/east-asian-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/east-asian-studies/east-asian-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/east-asian-studies/east-asian-studies-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/eastern-european-and-east-central-european-studies/east-european-and-east-central-european-studies-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/eastern-european-and-east-central-european-studies/east-european-and-east-central-european-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/eastern-european-and-east-central-european-studies/east-european-and-east-central-european-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/eastern-european-and-east-central-european-studies/east-european-and-east-central-european-studies-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/education-studies/education-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/education-studies/education-studies-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/education-studies-with-a-focus-on-organisational-development/education-studies-with-a-focus-on-organisational-development-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/egyptology/egyptology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/egyptology/egyptology-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/egyptology/egyptology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-degree-programme-component-in-the-master-of-education-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-bachelor-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/european-art-history/european-art-history-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/european-art-history/european-art-history-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/european-art-history/european-art-history-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/european-art-history/european-art-history-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/french-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/french-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/french-degree-programme-component-in-the-master-of-education-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/frenchromance-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/frenchromance-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/frenchromance-studies-bachelor-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/french-transcultural-studies-literature-and-language-contact-within-the-francophone-area-heidelberg/frenchtranscultural-studies-literature-and-language-contact-within-the-francophone-area-heidelberg",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/geoarchaeology/geoarchaeology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/german-as-a-foreign-language-german-as-a-second-language/german-as-a-foreign-language-german-as-a-second-language-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-degree-programme-component-in-the-master-of-education-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-studies-bachelor-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-studies-literature-knowledge-language-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/german-french-masters-degree-in-history-heidelberg-and-paris/german-french-masters-degree-in-history-heidelberg-and-paris-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/gerontology-health-and-care/gerontology-health-and-care-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/gerontology-health-and-care/gerontology-health-and-care-bachelor-67",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/gerontology-health-and-care/gerontology-health-and-care-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/global-history/global-history-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/governance-of-risk-and-resources/governance-of-risk-and-resources-master-continuing-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/greekclassical-philology/greek-classical-philology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/greekclassical-philology/greek-classical-philology-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/greekclassical-philology/greek-classical-philology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/greekclassical-philology/greek-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/greekclassical-philology/greek-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/health-services-research-and-implementation-science-in-health-systems/health-services-research-and-implementation-science-in-health-systems-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/historical-methodology/historical-methodology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/international-health/international-health-master-continuing-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/international-law/international-law-santiago-de-chile-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/interprofessional-health-care/interprofessional-health-care-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/interreligious-studies/interreligious-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/italian-italy-in-contact-literature-arts-languages-cultures/italianitaly-in-contact-literature-arts-languages-cultures-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/italian-romance-studies/italian-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/italian-romance-studies/italian-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/italian-romance-studies/italianromance-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/italian-romance-studies/italianromance-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/italian-romance-studies/italianromance-studies-bachelor-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/japanese-studies/japanese-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/japanese-studies/japanese-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-master-of-education-teaching-degree-at-gymnasium-secondary-schools",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-master-of-education-teaching-degree-at-gymnasium-secondary-schools-as-supplementary",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/latinclassical-philology/latin-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/latinclassical-philology/latin-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/latinclassical-philology/latin-classical-philology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/latinclassical-philology/latin-classical-philology-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/latinclassical-philology/latin-classical-philology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/law/law-legum-magister",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/law/law-staatsexamen",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/management-ethics-and-innovation-in-the-non-profit-sector-diaconal-leadership-and-governance/management-ethics-and-innovation-in-the-non-profit-sector-diaconal-leadership-and-governance-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/master-classics/master-classics-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-of-machine-learning-and-data-science-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/matter-to-life/matter-to-life-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/medical-biometrybiostatistics/medical-biometrybiostatistics-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/medical-education/medical-education-master-continuing-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/medical-informatics/medical-informatics-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/medical-informatics/medical-informatics-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-heidelberg/medicine-study-location-heidelberg-staatsexamen",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-mannheim/medicine-study-location-mannheim-staatsexamen",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/medieval-studies/medieval-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/middle-eastern-studies/middle-eastern-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/middle-eastern-studies/middle-eastern-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/middle-eastern-studies/middle-eastern-studies-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/middle-eastern-studies/middle-eastern-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/molecular-biosciences/molecular-biosciences-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/molecular-biotechnology/molecular-biotechnology-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/molecular-biotechnology/molecular-biotechnology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/molecular-systems-science-and-engineering/molecular-systems-science-and-engineering-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/musicology/musicology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/musicology/musicology-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/musicology/musicology-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/musicology/musicology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/near-eastern-archaeology/near-eastern-archaeology-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/near-eastern-archaeology/near-eastern-archaeology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/near-eastern-archaeology/near-eastern-archaeology-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/near-eastern-archaeology/near-eastern-archaeology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/near-eastern-studies/near-eastern-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/pharmacy/pharmacy-staatsexamen",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophyethics-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophy-and-philosophyethics-bachelor-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophy-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophy-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophy-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophy-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophyethics-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophyethics-degree-programme-component-in-the-master-of-education-vocational-teaching",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/physics/astronomy-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-master-fast-track",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/physiotherapiewissenschaft/physiotherapiewissenschaft",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/popularkulturen/popular-cultures-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/portugueseromance-studies/portugueseromance-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/pre-and-protohistory/pre-and-protohistory-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/pre-and-protohistory/pre-and-protohistory-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/pre-and-protohistory/prehistory-and-protohistory-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-bachelor-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-magister-theologiae",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-degree-programme-component-in-the-master-of-education-vocational-teaching",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/theological-studies-master-continuing-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/psychology/psychology-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/psychology/psychology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/psychology/psychology-in-research-and-application-masters-course",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/psychology/psychology-in-clinical-psychology-and-psychotherapy-master-of-science",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/public-law/public-law-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/religious-studies/religious-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/religious-studies/religious-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/religious-studies/religious-studies-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/religious-studies/religious-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/scientific-computing/scientific-computing-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/semitic-studies/semitic-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/semitic-studies/semitic-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/semitic-studies/semitic-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-and-eastern-european-studies/slavic-and-eastern-european-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-studies/russian-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-studies/russian-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-studies/slavic-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-studies/slavic-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-studies/slavic-studies-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/sociology/sociology-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/sociology/sociology-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/sociology/sociology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/south-asian-cultural-and-religious-historyclassical-indology/south-asian-cultural-and-religious-historyclassical-indology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/south-asian-studies/south-asian-studies-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/south-asian-studies/south-asian-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/south-asian-studies/south-asian-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/south-asian-studies/south-asian-studies-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/development-environment-societies-and-history-in-south-asia/development-environment-societies-and-history-of-south-asia-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-ibero-american-studies-contact-theory-and-methods/ibero-american-studies-spanish-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanishromance-studies-bachelor-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanish-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanish-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanish-degree-programme-component-in-the-master-of-education-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanishromance-studies-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanishromance-studies-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-bachelor-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-degree-programme-component-in-the-master-of-education",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-degree-programme-component-in-the-master-of-education-vocational-teaching-profession",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-master-of-education-extension-subject",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-science-bachelor-25",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-science-bachelor-50",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-science-bachelor-75",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sports-and-exercise-throughout-life-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/transcultural-studies/transcultural-studies-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/translation-studies/translation-studies-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/translation-studies/translation-communication-language-technology-master",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/translation-studies-for-information-technologies/translation-and-communication-technologies-bachelor-100",
+    "https://www.uni-heidelberg.de/en/study/all-subjects/translational-medical-research/translational-medical-research-master"
+  ],
+  "records": [
+    {
+      "officialName": "American Studies – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/american-studies/american-studies-bachelor-100"
+    },
+    {
+      "officialName": "Ancient History – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/ancient-history/ancient-history-bachelor-25"
+    },
+    {
+      "officialName": "Ancient History – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/ancient-history/ancient-history-bachelor-50"
+    },
+    {
+      "officialName": "Anthropology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/anthropology/anthropology-bachelor-25"
+    },
+    {
+      "officialName": "Anthropology – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/anthropology/anthropology-bachelor-50"
+    },
+    {
+      "officialName": "Anthropology – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/anthropology/anthropology-bachelor-75"
+    },
+    {
+      "officialName": "Assyriology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/assyriology/assyriology-bachelor-25"
+    },
+    {
+      "officialName": "Assyriology – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/assyriology/assyriology-bachelor-50"
+    },
+    {
+      "officialName": "Assyriology – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/assyriology/assyriology-bachelor-75"
+    },
+    {
+      "officialName": "Biochemistry – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/biochemistry/biochemistry-bachelor-100"
+    },
+    {
+      "officialName": "Biology – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/biology/biology-bachelor-50"
+    },
+    {
+      "officialName": "Biosciences – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/biosciences/biosciences-bachelor-100"
+    },
+    {
+      "officialName": "Byzantine Archaeology and Art History – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/byzantine-archaeology-and-art-history/byzantine-archaeology-and-art-history-bachelor-25"
+    },
+    {
+      "officialName": "Byzantine Archaeology and Art History – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/byzantine-archaeology-and-art-history/byzantine-archaeology-and-art-history-bachelor-50"
+    },
+    {
+      "officialName": "Chemistry – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-bachelor-100"
+    },
+    {
+      "officialName": "Chemistry – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-bachelor-50"
+    },
+    {
+      "officialName": "Chinese Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/chinese-studies/chinese-studies-bachelor-25"
+    },
+    {
+      "officialName": "Christianity and Culture – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/christianity-and-culture/christianity-and-culture-bachelor-25"
+    },
+    {
+      "officialName": "Christianity and Culture – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/christianity-and-culture/christianity-and-culture-bachelor-50"
+    },
+    {
+      "officialName": "Classical Archaeology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/classical-archaeology/classical-archaeology-bachelor-25"
+    },
+    {
+      "officialName": "Classical Archaeology – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/classical-archaeology/classical-archaeology-bachelor-50"
+    },
+    {
+      "officialName": "Classical Archaeology – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/classical-archaeology/classical-archaeology-bachelor-75"
+    },
+    {
+      "officialName": "Comparative German Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/comparative-german-studies/comparative-german-studies-bachelor-25"
+    },
+    {
+      "officialName": "Comparative German Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/comparative-german-studies/comparative-german-studies-bachelor-50"
+    },
+    {
+      "officialName": "Comparative German Studies – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/comparative-german-studies/comparative-german-studies-bachelor-75"
+    },
+    {
+      "officialName": "Computational Linguistics – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-bachelor-100"
+    },
+    {
+      "officialName": "Computational Linguistics – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-bachelor-25"
+    },
+    {
+      "officialName": "Computational Linguistics – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-bachelor-50"
+    },
+    {
+      "officialName": "Computational Linguistics – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-bachelor-75"
+    },
+    {
+      "officialName": "Computer Science – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/computer-science-bachelor-100"
+    },
+    {
+      "officialName": "Computer Science – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/computer-science-bachelor-50"
+    },
+    {
+      "officialName": "Dentistry – State Examination",
+      "degreeType": "State Examination",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/dentistry/dentistry-state-examination"
+    },
+    {
+      "officialName": "Earth Sciences – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/earth-sciences/earth-sciences-bachelor-100"
+    },
+    {
+      "officialName": "East Asian Art History – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/east-asian-art-history/east-asian-art-history-bachelor-25"
+    },
+    {
+      "officialName": "East Asian Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/east-asian-studies/east-asian-studies-bachelor-25"
+    },
+    {
+      "officialName": "East Asian Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/east-asian-studies/east-asian-studies-bachelor-50"
+    },
+    {
+      "officialName": "East Asian Studies – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/east-asian-studies/east-asian-studies-bachelor-75"
+    },
+    {
+      "officialName": "East European and East Central European Studies - Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/eastern-european-and-east-central-european-studies/east-european-and-east-central-european-studies-bachelor-100"
+    },
+    {
+      "officialName": "East European and East Central European Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/eastern-european-and-east-central-european-studies/east-european-and-east-central-european-studies-bachelor-25"
+    },
+    {
+      "officialName": "East European and East Central European Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/eastern-european-and-east-central-european-studies/east-european-and-east-central-european-studies-bachelor-50"
+    },
+    {
+      "officialName": "East European and East Central European Studies – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/eastern-european-and-east-central-european-studies/east-european-and-east-central-european-studies-bachelor-75"
+    },
+    {
+      "officialName": "Economics – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-bachelor-100"
+    },
+    {
+      "officialName": "Economics – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-bachelor-25"
+    },
+    {
+      "officialName": "Economics – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-bachelor-50"
+    },
+    {
+      "officialName": "Education Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/education-studies/education-studies-bachelor-25"
+    },
+    {
+      "officialName": "Education Studies – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/education-studies/education-studies-bachelor-75"
+    },
+    {
+      "officialName": "Egyptology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/egyptology/egyptology-bachelor-25"
+    },
+    {
+      "officialName": "Egyptology – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/egyptology/egyptology-bachelor-50"
+    },
+    {
+      "officialName": "English – Degree Programme Component in the Master of Education Vocational Teaching Profession",
+      "degreeType": "Vocational Teaching Programme Component",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-degree-programme-component-in-the-master-of-education-vocational-teaching-profession"
+    },
+    {
+      "officialName": "English Studies - bachelor vocational teaching profession",
+      "degreeType": "Bachelor 33%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-bachelor-vocational-teaching-profession"
+    },
+    {
+      "officialName": "English Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-bachelor-25"
+    },
+    {
+      "officialName": "English Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-bachelor-50"
+    },
+    {
+      "officialName": "English Studies – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-bachelor-75"
+    },
+    {
+      "officialName": "European Art History – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/european-art-history/european-art-history-bachelor-25"
+    },
+    {
+      "officialName": "European Art History – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/european-art-history/european-art-history-bachelor-50"
+    },
+    {
+      "officialName": "European Art History – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/european-art-history/european-art-history-bachelor-75"
+    },
+    {
+      "officialName": "French – Degree Programme Component in the Master of Education Vocational Teaching Profession",
+      "degreeType": "Vocational Teaching Programme Component",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/french-degree-programme-component-in-the-master-of-education-vocational-teaching-profession"
+    },
+    {
+      "officialName": "French/Romance Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/frenchromance-studies-bachelor-25"
+    },
+    {
+      "officialName": "French/Romance Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/frenchromance-studies-bachelor-50"
+    },
+    {
+      "officialName": "French/Romance Studies – bachelor vocational teaching profession",
+      "degreeType": "Bachelor 33%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/frenchromance-studies-bachelor-vocational-teaching-profession"
+    },
+    {
+      "officialName": "Geography – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-bachelor-100"
+    },
+    {
+      "officialName": "Geography – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-bachelor-25"
+    },
+    {
+      "officialName": "Geography – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-bachelor-50"
+    },
+    {
+      "officialName": "German – Degree Programme Component in the Master of Education Vocational Teaching Profession",
+      "degreeType": "Vocational Teaching Programme Component",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-degree-programme-component-in-the-master-of-education-vocational-teaching-profession"
+    },
+    {
+      "officialName": "German Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-studies-bachelor-25"
+    },
+    {
+      "officialName": "German Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-studies-bachelor-50"
+    },
+    {
+      "officialName": "German Studies – bachelor vocational teaching profession",
+      "degreeType": "Bachelor 33%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-studies-bachelor-vocational-teaching-profession"
+    },
+    {
+      "officialName": "Gerontology, Health, and Care – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/gerontology-health-and-care/gerontology-health-and-care-bachelor-25"
+    },
+    {
+      "officialName": "Gerontology, Health, and Care – Bachelor 67%",
+      "degreeType": "Bachelor 67%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/gerontology-health-and-care/gerontology-health-and-care-bachelor-67"
+    },
+    {
+      "officialName": "Greek / Classical Philology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/greekclassical-philology/greek-classical-philology-bachelor-25"
+    },
+    {
+      "officialName": "Greek / Classical Philology – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/greekclassical-philology/greek-classical-philology-bachelor-50"
+    },
+    {
+      "officialName": "Historical Methodology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/historical-methodology/historical-methodology-bachelor-25"
+    },
+    {
+      "officialName": "History – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-bachelor-25"
+    },
+    {
+      "officialName": "History – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-bachelor-50"
+    },
+    {
+      "officialName": "History – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-bachelor-75"
+    },
+    {
+      "officialName": "Interprofessional Health Care – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/interprofessional-health-care/interprofessional-health-care-bachelor-100"
+    },
+    {
+      "officialName": "Italian/Romance Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/italian-romance-studies/italianromance-studies-bachelor-25"
+    },
+    {
+      "officialName": "Italian/Romance Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/italian-romance-studies/italianromance-studies-bachelor-50"
+    },
+    {
+      "officialName": "Italian/Romance Studies – bachelor vocational teaching profession",
+      "degreeType": "Bachelor 33%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/italian-romance-studies/italianromance-studies-bachelor-vocational-teaching-profession"
+    },
+    {
+      "officialName": "Japanese Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/japanese-studies/japanese-studies-bachelor-25"
+    },
+    {
+      "officialName": "Jewish Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-bachelor-25"
+    },
+    {
+      "officialName": "Jewish Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-bachelor-50"
+    },
+    {
+      "officialName": "Jewish Studies – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-bachelor-75"
+    },
+    {
+      "officialName": "Latin / Classical Philology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/latinclassical-philology/latin-classical-philology-bachelor-25"
+    },
+    {
+      "officialName": "Latin / Classical Philology – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/latinclassical-philology/latin-classical-philology-bachelor-50"
+    },
+    {
+      "officialName": "Law – Staatsexamen",
+      "degreeType": "State Examination",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/law/law-staatsexamen"
+    },
+    {
+      "officialName": "Mathematics – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-bachelor-100"
+    },
+    {
+      "officialName": "Mathematics – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-bachelor-50"
+    },
+    {
+      "officialName": "Medical Informatics – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/medical-informatics/medical-informatics-bachelor-100"
+    },
+    {
+      "officialName": "Medicine (study location Heidelberg) – Staatsexamen",
+      "degreeType": "State Examination",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-heidelberg/medicine-study-location-heidelberg-staatsexamen"
+    },
+    {
+      "officialName": "Medicine (study location Mannheim) – Staatsexamen",
+      "degreeType": "State Examination",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-mannheim/medicine-study-location-mannheim-staatsexamen"
+    },
+    {
+      "officialName": "Middle Eastern Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/middle-eastern-studies/middle-eastern-studies-bachelor-25"
+    },
+    {
+      "officialName": "Middle Eastern Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/middle-eastern-studies/middle-eastern-studies-bachelor-50"
+    },
+    {
+      "officialName": "Middle Eastern Studies – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/middle-eastern-studies/middle-eastern-studies-bachelor-75"
+    },
+    {
+      "officialName": "Molecular Biotechnology – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/molecular-biotechnology/molecular-biotechnology-bachelor-100"
+    },
+    {
+      "officialName": "Musicology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/musicology/musicology-bachelor-25"
+    },
+    {
+      "officialName": "Musicology – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/musicology/musicology-bachelor-50"
+    },
+    {
+      "officialName": "Musicology – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/musicology/musicology-bachelor-75"
+    },
+    {
+      "officialName": "Near Eastern Archaeology - Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/near-eastern-archaeology/near-eastern-archaeology-bachelor-75"
+    },
+    {
+      "officialName": "Near Eastern Archaeology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/near-eastern-archaeology/near-eastern-archaeology-bachelor-25"
+    },
+    {
+      "officialName": "Near Eastern Archaeology – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/near-eastern-archaeology/near-eastern-archaeology-bachelor-50"
+    },
+    {
+      "officialName": "Pharmacy – Staatsexamen",
+      "degreeType": "State Examination",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/pharmacy/pharmacy-staatsexamen"
+    },
+    {
+      "officialName": "Philosophy and Philosophy/Ethics - bachelor vocational teaching profession",
+      "degreeType": "Bachelor 33%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophy-and-philosophyethics-bachelor-vocational-teaching-profession"
+    },
+    {
+      "officialName": "Philosophy – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophy-bachelor-25"
+    },
+    {
+      "officialName": "Philosophy – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophy-bachelor-50"
+    },
+    {
+      "officialName": "Philosophy – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophy-bachelor-75"
+    },
+    {
+      "officialName": "Philosophy/Ethics – Degree Programme Component in the Master of Education Vocational Teaching Profession",
+      "degreeType": "Vocational Teaching Programme Component",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophyethics-degree-programme-component-in-the-master-of-education-vocational-teaching"
+    },
+    {
+      "officialName": "Physics – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-bachelor-100"
+    },
+    {
+      "officialName": "Physics – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-bachelor-50"
+    },
+    {
+      "officialName": "Physiotherapiewissenschaft",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/physiotherapiewissenschaft/physiotherapiewissenschaft"
+    },
+    {
+      "officialName": "Political Science – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-bachelor-25"
+    },
+    {
+      "officialName": "Political Science – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-bachelor-50"
+    },
+    {
+      "officialName": "Political Science – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-bachelor-75"
+    },
+    {
+      "officialName": "Portuguese/Romance Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/portugueseromance-studies/portugueseromance-studies-bachelor-25"
+    },
+    {
+      "officialName": "Pre- and Protohistory – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/pre-and-protohistory/pre-and-protohistory-bachelor-50"
+    },
+    {
+      "officialName": "Prehistory and Protohistory – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/pre-and-protohistory/prehistory-and-protohistory-bachelor-25"
+    },
+    {
+      "officialName": "Protestant Theology - bachelor vocational teaching profession",
+      "degreeType": "Bachelor 33%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-bachelor-vocational-teaching-profession"
+    },
+    {
+      "officialName": "Protestant Theology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-bachelor-25"
+    },
+    {
+      "officialName": "Protestant Theology – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-bachelor-50"
+    },
+    {
+      "officialName": "Protestant Theology – Magister Theologiae",
+      "degreeType": "Magister Theologiae",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-magister-theologiae"
+    },
+    {
+      "officialName": "Protestant Theology – Degree Programme Component in the Master of Education Vocational Teaching Profession",
+      "degreeType": "Vocational Teaching Programme Component",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-degree-programme-component-in-the-master-of-education-vocational-teaching"
+    },
+    {
+      "officialName": "Psychology – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/psychology/psychology-bachelor-100"
+    },
+    {
+      "officialName": "Psychology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/psychology/psychology-bachelor-25"
+    },
+    {
+      "officialName": "Public Law – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/public-law/public-law-bachelor-25"
+    },
+    {
+      "officialName": "Religious Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/religious-studies/religious-studies-bachelor-25"
+    },
+    {
+      "officialName": "Religious Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/religious-studies/religious-studies-bachelor-50"
+    },
+    {
+      "officialName": "Religious Studies – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/religious-studies/religious-studies-bachelor-75"
+    },
+    {
+      "officialName": "Semitic Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/semitic-studies/semitic-studies-bachelor-25"
+    },
+    {
+      "officialName": "Semitic Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/semitic-studies/semitic-studies-bachelor-50"
+    },
+    {
+      "officialName": "Slavic Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-studies/slavic-studies-bachelor-25"
+    },
+    {
+      "officialName": "Slavic Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-studies/slavic-studies-bachelor-50"
+    },
+    {
+      "officialName": "Slavic Studies – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-studies/slavic-studies-bachelor-75"
+    },
+    {
+      "officialName": "Sociology – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/sociology/sociology-bachelor-100"
+    },
+    {
+      "officialName": "Sociology – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/sociology/sociology-bachelor-25"
+    },
+    {
+      "officialName": "South Asian Studies – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/south-asian-studies/south-asian-studies-bachelor-100"
+    },
+    {
+      "officialName": "South Asian Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/south-asian-studies/south-asian-studies-bachelor-25"
+    },
+    {
+      "officialName": "South Asian Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/south-asian-studies/south-asian-studies-bachelor-50"
+    },
+    {
+      "officialName": "South Asian Studies – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/south-asian-studies/south-asian-studies-bachelor-75"
+    },
+    {
+      "officialName": "Spanish/Romance Studies – bachelor vocational teaching profession",
+      "degreeType": "Bachelor 33%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanishromance-studies-bachelor-vocational-teaching-profession"
+    },
+    {
+      "officialName": "Spanish – Degree Programme Component in the Master of Education Vocational Teaching Profession",
+      "degreeType": "Vocational Teaching Programme Component",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanish-degree-programme-component-in-the-master-of-education-vocational-teaching-profession"
+    },
+    {
+      "officialName": "Spanish/Romance Studies – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanishromance-studies-bachelor-25"
+    },
+    {
+      "officialName": "Spanish/Romance Studies – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanishromance-studies-bachelor-50"
+    },
+    {
+      "officialName": "Sport - Bachelor vocational teaching profession",
+      "degreeType": "Bachelor 33%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-bachelor-vocational-teaching-profession"
+    },
+    {
+      "officialName": "Sport – Degree Programme Component in the Master of Education Vocational Teaching Profession",
+      "degreeType": "Vocational Teaching Programme Component",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-degree-programme-component-in-the-master-of-education-vocational-teaching-profession"
+    },
+    {
+      "officialName": "Sport Science – Bachelor 25%",
+      "degreeType": "Bachelor 25%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-science-bachelor-25"
+    },
+    {
+      "officialName": "Sport Science – Bachelor 50%",
+      "degreeType": "Bachelor 50%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-science-bachelor-50"
+    },
+    {
+      "officialName": "Sport Science – Bachelor 75%",
+      "degreeType": "Bachelor 75%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-science-bachelor-75"
+    },
+    {
+      "officialName": "Translation Studies – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/translation-studies/translation-studies-bachelor-100"
+    },
+    {
+      "officialName": "Translation and communication technologies – Bachelor 100%",
+      "degreeType": "Bachelor 100%",
+      "programUrl": "https://www.uni-heidelberg.de/en/study/all-subjects/translation-studies-for-information-technologies/translation-and-communication-technologies-bachelor-100"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/american-studies/american-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/ancient-history/ancient-history-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/anthropology/sociocultural-anthropology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/art-history-and-museology-heidelberg-and-paris/art-history-and-museology-heidelberg-and-paris-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/assyriology/assyriology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/biochemistry/biochemistry-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/biology/biology-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/biomedical-engineering/biomedical-engineering-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/byzantine-archaeology-and-art-history/byzantine-archaeology-and-art-history-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/chinese-studies/chinese-studies-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/chinese-studies/chinese-studies-master-100",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/chinese-studies/chinese-studies-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/christianity-and-culture/christianity-and-culture-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/classical-and-modern-literature/classical-and-modern-literature-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/classical-archaeology/classical-archaeology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/communication-and-society-in-ibero-america/communication-and-society-in-ibero-america-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/communication-literature-and-media-in-modern-south-asian-languages/communication-literature-and-media-in-modern-south-asian-languages-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/comparative-german-studies/comparative-german-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-engineering/computer-engineering-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/computer-science-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/computer-science-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/conference-interpreting/conference-interpreting-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Legum Magister (LL.M.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/corporate-restructuring/corporate-restructuring-master",
+      "reason": "Official variant Legum Magister (LL.M.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/cultural-heritage-and-protection-of-cultural-goods/cultural-heritage-and-protection-of-cultural-goods-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/earth-sciences/earth-sciences-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/earth-sciences/geology-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/east-asian-art-history/east-asian-art-history-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/education-studies-with-a-focus-on-organisational-development/education-studies-with-a-focus-on-organisational-development-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/egyptology/egyptology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/european-art-history/european-art-history-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/french-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/french-romance-studies/french-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/french-transcultural-studies-literature-and-language-contact-within-the-francophone-area-heidelberg/frenchtranscultural-studies-literature-and-language-contact-within-the-francophone-area-heidelberg",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/geoarchaeology/geoarchaeology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/german-as-a-foreign-language-german-as-a-second-language/german-as-a-foreign-language-german-as-a-second-language-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/german-studies/german-studies-literature-knowledge-language-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/german-french-masters-degree-in-history-heidelberg-and-paris/german-french-masters-degree-in-history-heidelberg-and-paris-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Vocational Teaching (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/gerontology-health-and-care/gerontology-health-and-care-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Vocational Teaching (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/global-history/global-history-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, continuing education",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/governance-of-risk-and-resources/governance-of-risk-and-resources-master-continuing-education",
+      "reason": "Official variant Master, continuing education is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/greekclassical-philology/greek-classical-philology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/greekclassical-philology/greek-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/greekclassical-philology/greek-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/health-services-research-and-implementation-science-in-health-systems/health-services-research-and-implementation-science-in-health-systems-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, continuing education",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/international-health/international-health-master-continuing-education",
+      "reason": "Official variant Master, continuing education is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Legum Magister (LL.M.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/international-law/international-law-santiago-de-chile-master",
+      "reason": "Official variant Legum Magister (LL.M.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/interreligious-studies/interreligious-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/italian-italy-in-contact-literature-arts-languages-cultures/italianitaly-in-contact-literature-arts-languages-cultures-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/italian-romance-studies/italian-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/italian-romance-studies/italian-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/japanese-studies/japanese-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-master-of-education-teaching-degree-at-gymnasium-secondary-schools",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/jewish-studies/jewish-studies-master-of-education-teaching-degree-at-gymnasium-secondary-schools-as-supplementary",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/latinclassical-philology/latin-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/latinclassical-philology/latin-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/latinclassical-philology/latin-classical-philology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Legum Magister (LL.M.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/law/law-legum-magister",
+      "reason": "Official variant Legum Magister (LL.M.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, continuing education",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/management-ethics-and-innovation-in-the-non-profit-sector-diaconal-leadership-and-governance/management-ethics-and-innovation-in-the-non-profit-sector-diaconal-leadership-and-governance-master",
+      "reason": "Official variant Master, continuing education is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/master-classics/master-classics-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-of-machine-learning-and-data-science-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/matter-to-life/matter-to-life-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, continuing education",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/medical-biometrybiostatistics/medical-biometrybiostatistics-master",
+      "reason": "Official variant Master, continuing education is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, continuing education",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/medical-education/medical-education-master-continuing-education",
+      "reason": "Official variant Master, continuing education is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/medical-informatics/medical-informatics-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/medieval-studies/medieval-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/middle-eastern-studies/middle-eastern-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/molecular-biosciences/molecular-biosciences-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/molecular-biotechnology/molecular-biotechnology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/molecular-systems-science-and-engineering/molecular-systems-science-and-engineering-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/musicology/musicology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/near-eastern-archaeology/near-eastern-archaeology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/near-eastern-studies/near-eastern-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophyethics-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophy-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophyethics-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/physics/astronomy-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-master-fast-track",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/popularkulturen/popular-cultures-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/pre-and-protohistory/pre-and-protohistory-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/protestant-theology-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, continuing education",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology/theological-studies-master-continuing-education",
+      "reason": "Official variant Master, continuing education is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/psychology/psychology-in-research-and-application-masters-course",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/psychology/psychology-in-clinical-psychology-and-psychotherapy-master-of-science",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/religious-studies/religious-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/scientific-computing/scientific-computing-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/semitic-studies/semitic-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-and-eastern-european-studies/slavic-and-eastern-european-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-studies/russian-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/slavic-studies/russian-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/sociology/sociology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/south-asian-cultural-and-religious-historyclassical-indology/south-asian-cultural-and-religious-historyclassical-indology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/development-environment-societies-and-history-in-south-asia/development-environment-societies-and-history-of-south-asia-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-ibero-american-studies-contact-theory-and-methods/ibero-american-studies-spanish-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanish-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/spanish-romance-studies/spanish-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education (M.Ed.)",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-degree-programme-component-in-the-master-of-education",
+      "reason": "Official variant Master of Education (M.Ed.) is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master of Education Extension Subject",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sport-master-of-education-extension-subject",
+      "reason": "Official variant Master of Education Extension Subject is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/sport-science/sports-and-exercise-throughout-life-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/transcultural-studies/transcultural-studies-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/translation-studies/translation-communication-language-technology-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    },
+    {
+      "officialName": "Master, consecutive",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/translational-medical-research/translational-medical-research-master",
+      "reason": "Official variant Master, consecutive is graduate-entry and not an undergraduate-entry route."
+    }
+  ],
+  "unresolved": []
+}

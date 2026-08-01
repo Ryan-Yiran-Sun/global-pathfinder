@@ -1,0 +1,2151 @@
+{
+  "schoolId": "bristol",
+  "schoolName": "University of Bristol",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/",
+  "expectedDomains": [
+    "bristol.ac.uk"
+  ],
+  "catalogAcademicYear": "2027 entry",
+  "platform": "University of Bristol complete official sitemap route inventory",
+  "discoveredCount": 353,
+  "verifiedCount": 265,
+  "excludedCount": 88,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official 2027 undergraduate subject landing page, not an individual award identity.": 63,
+    "Official CMS utility child object, not a student-facing award identity.": 13,
+    "Official CMS utility object, not a student-facing award identity.": 4,
+    "The official 2027 undergraduate sitemap object is a foundation or CertHE pathway rather than a bachelor/integrated undergraduate degree.": 8
+  },
+  "methodology": "Enumerated every official /study/undergraduate/2027/ sitemap object. Retained exact two-segment current degree routes, explicitly excluded subject landing pages, CMS utility descendants and non-degree foundation/CertHE routes. The complete sitemap denominator is reconciled without pagination or inferred missing pages.",
+  "note": "353 official 2027 objects = 265 exact degree identities + 88 explicit non-degree/directory/utility exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.bristol.ac.uk/sitemap-all.xml",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/dentistry/bds-gateway-to-dentistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/pharmacology/bsc-pharmacology-with-study-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/anatomy/bsc-applied-anatomy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-data-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-with-study-abroad-in-a-modern-language/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/meng-mechanical-and-electrical-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-mechanical-and-electrical-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics-with-statistics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-business-and-management-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/religion-theology/ba-religion-and-theology-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-and-classical-studies/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics-with-study-abroad-in-a-modern-language/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-design-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/msci-biochemistry-with-medical-biochemistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics-computing/msci-physics-with-computing/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/bsc-neuroscience-with-study-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/msci-chemistry-with-industrial-experience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/marts-history-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-mechanical-and-electrical-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry-with-medical-biochemistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-medical-microbiology-with-study-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics-with-study-abroad-in-a-modern-language/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/bsc-philosophy-and-politics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/ba-theatre-and-film/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-finance-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geography/bsc-geography-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/meng-electrical-and-electronic-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/film-television/ba-film-and-television/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-economics-and-accounting/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-social-policy-with-criminology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/bsc-politics-and-sociology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/artificial-intelligence/beng-artificial-intelligence/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physiology/bsc-physiological-science-with-study-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/meng-engineering-mathematics-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-politics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-mathematics-and-computer-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/meng-design-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/ba-theatre-and-performance-studies/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/marketing/bsc-marketing/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/dentistry/bds-dentistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/liberal-arts/mlibarts-liberal-arts-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/meng-civil-engineering-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-economics-and-accounting-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-econometrics-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-management-with-professional-placement/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/beng-engineering-mathematics-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/history/ba-history/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geography/bsc-geography/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/meng-aerospace-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/meng-electrical-and-electronic-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics-with-industrial-experience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/ba-economics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/meng-engineering-mathematics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geology/msci-geology-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geoscience/bsc-environmental-geoscience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/meng-aerospace-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemical-physics/msci-chemical-physics-with-industrial-experience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/sociology/bsc-sociology-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/meng-mechanical-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/marts-theatre-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/msci-chemistry-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science-with-artificial-intelligence/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/foundation-years/certhe-foundation-in-science-engineering-and-mathematics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physiology/bsc-physiological-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/meng-mechanical-engineering-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics-with-statistics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics-and-physics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/liberal-arts/ba-liberal-arts/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-comparative-literatures-and-cultures-and-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physiology/msci-physiological-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-psychology-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-management/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-zoology-with-a-professional-placement/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/education/bsc-psychology-in-education-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/criminology/bsc-criminology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/medicine/mb-chb-medicine/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/ancient-history/ba-ancient-history/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-economics-and-management/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/msci-cancer-biology-and-immunology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-data-science-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-politics-and-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/meng-electrical-and-electronic-engineering-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics-with-international-experience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-medicine/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-theatre-and-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/bsc-philosophy-and-economics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/bsc-philosophy-and-economics-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-biology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics-with-statistics-for-finance/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry-with-study-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-finance/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/dental-therapy/bdt-dental-therapy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-virology-and-immunology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-social-policy-and-sociology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/foundation-years/certhe-foundation-in-arts-and-social-sciences/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law-and-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-and-management-with-study-abroad-in-a-modern-language/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/ba-philosophy-and-theology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/education/bsc-education-studies-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemical-physics/bsc-chemical-physics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/film-television/ba-film-and-english/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-zoology-with-a-professional-placement/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geoscience/msci-environmental-geoscience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-finance/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-business-management/bsc-international-business-management/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/meng-mechanical-and-electrical-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-zoology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/anatomy/msci-applied-anatomy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-business-management/bsc-international-business-management-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science-with-artificial-intelligence/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-biology-with-professional-placement/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-social-policy-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/medicine/mb-chb-gateway-to-medicine/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics-with-astrophysics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics-computing/msci-physics-with-computing-with-industrial-experience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-music-and-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-politics-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-biology-with-professional-placement/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/bsc-politics-and-international-relations/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/bvsc-veterinary-science-accelerated-graduate-entry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-finance/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/beng-design-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry-with-computing/bsc-chemistry-with-computing/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/meng-engineering-mathematics-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cellular-and-molecular-medicine-with-study-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics-with-study-abroad-in-a-modern-language/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/msci-neuroscience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/pharmacology/bsc-pharmacology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/msci-biochemistry-with-molecular-biology-and-biotechnology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/education/bsc-psychology-in-education/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-plant-sciences-with-professional-placement/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/msci-virology-and-immunology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-zoology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics-and-philosophy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-and-history/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-finance-with-professional-placement/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/marts-anthropology-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-geography-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-dentistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/marts-film-and-television-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geoscience/msci-environmental-geoscience-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry-with-computing/msci-chemistry-with-computing/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/meng-computer-science-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/childhood-studies/bsc-childhood-studies/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-economics-and-management-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/beng-civil-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/beng-mechanical-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-management-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-plant-sciences/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-business-and-economics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/sociology/bsc-sociology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-business-management/bsc-international-business-management-with-study-abroad-in-a-modern-language/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-electrical-and-electronic-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/vet-nursing/bsc-veterinary-nursing-and-companion-animal-behaviour/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/classical-studies/ba-classical-studies/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/meng-aerospace-engineering-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/ba-theatre-and-english/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-accounting-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cellular-and-molecular-medicine/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics-and-physics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/dental-hygiene/bdh-dental-hygiene/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/bsc-politics-and-international-relations-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-history-and-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/beng-engineering-mathematics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-finance-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-science-technology-engineering-and-mathematics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/comparative-literatures-cultures/ba-comparative-literatures-and-cultures/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/education/bsc-education-studies/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geology/bsc-geology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-international-social-and-public-policy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/sociology/bsc-sociology-and-philosophy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/music/ba-music/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics/bsc-physics-with-astrophysics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/msci-chemistry-with-study-abroad-in-a-modern-language/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/childhood-studies/bsc-childhood-studies-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/msci-chemistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law-with-study-in-continental-europe/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-and-philosophy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/pharmacology/msci-pharmacology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/bvsc-veterinary-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/marts-music-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/anthropology/ba-archaeology-and-anthropology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/msci-medical-microbiology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics-and-philosophy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/msci-psychology-and-neuroscience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/msci-biochemistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-mathematics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-arts-law-and-social-sciences/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-virology-and-immunology-with-study-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/criminology/bsc-criminology-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-plant-sciences-with-professional-placement/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/meng-mechanical-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/palaeontology-evolution/bsc-palaeontology-and-evolution/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-economics-and-accounting-with-professional-placement/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-economics-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cancer-biology-and-immunology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/beng-mechanical-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/bsc-neuroscience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/beng-aerospace-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemical-physics/msci-chemical-physics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-analytics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-social-policy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-and-management-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/beng-design-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-data-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-econometrics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/meng-civil-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-plant-sciences/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/meng-civil-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-electrical-and-electronic-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geology/msci-geology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry-with-molecular-biology-and-biotechnology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics-and-philosophy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/marketing/bsc-marketing-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-english-and-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/history/ba-history-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/msci-cellular-and-molecular-medicine/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics-computing/bsc-physics-with-computing/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-mathematics-and-computer-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-international-social-and-public-policy-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-international-business-management-and-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/anthropology/ba-anthropology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-history-of-art-and-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biomedical-sciences/bsc-biomedical-sciences/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/classics/ba-classics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/beng-aerospace-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-philosophy-and-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cancer-biology-and-immunology-with-study-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/history-art/ba-history-of-art/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics/bsc-physics-and-philosophy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/dental-nursing/certhe-dental-nursing/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/bvsc-gateway-to-veterinary-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/marketing/bsc-marketing-with-study-abroad-in-a-modern-language/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-social-policy-and-politics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/beng-civil-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/bsc-chemistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-medical-microbiology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/palaeontology-evolution/msci-palaeontology-and-evolution/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/ba-philosophy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/meng-design-engineering-with-a-year-in-industry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geography/bsc-geography-with-study-abroad-in-a-modern-language/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-film-and-modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-biology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics/bsc-physics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-and-management/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-physics-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-theoretical-physics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/religion-theology/ba-religion-and-theology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science-with-artificial-intelligence-with-study-abroad/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-finance-with-innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/classics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/dental-nursing/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-business-management/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/history-art/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physiology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/classical-studies/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-electrical-and-electronic-engineering//",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/history/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/english/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry-with-computing/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geoscience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/dentistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/law/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/pharmacology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/anthropology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/anatomy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/childhood-studies/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/vet-nursing/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemical-physics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/criminology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/education/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/psychology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/comparative-literatures-cultures/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/palaeontology-evolution/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/liberal-arts/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/religion-theology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/ancient-history/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/foundation-years/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/artificial-intelligence/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/medicine/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/physics-computing/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/film-television/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/dental-hygiene/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/geography/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biomedical-sciences/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/sociology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/maths/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/marketing/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/music/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/subject-grid---students-in-action/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/dental-nursing/certhe-dental-nursing/programme-template-settings/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/programme-template-settings/admissions-statement-caveat/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-business-and-economics/programme-template-settings/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-arts-law-and-social-sciences/programme-template-settings/hero-buttons/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-dentistry/programme-template-settings/hero-buttons/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-medicine/programme-template-settings/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/dental-nursing/certhe-dental-nursing/programme-template-settings/hero-buttons/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/subject-grid---students-in-action/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-science-technology-engineering-and-mathematics/programme-template-settings/hero-buttons/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-dentistry/programme-template-settings/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/subject-grid---students-in-action/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/programme-template-settings/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-arts-law-and-social-sciences/programme-template-settings/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/programme-template-settings/next-steps/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/subject-grid---students-in-action/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-medicine/programme-template-settings/hero-buttons/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/subject-grid---students-in-action/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-science-technology-engineering-and-mathematics/programme-template-settings/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/programme-template-settings/hero-buttons/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-business-and-economics/programme-template-settings/hero-buttons/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/programme-template-settings/promotional-banner/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/subject-grid---students-in-action/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/subject-grid---students-in-action/"
+  ],
+  "records": [
+    {
+      "officialName": "BDS Gateway to Dentistry",
+      "degreeType": "BDS",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/dentistry/bds-gateway-to-dentistry/"
+    },
+    {
+      "officialName": "MSci Mathematics with Study Abroad",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics-with-study-abroad/"
+    },
+    {
+      "officialName": "MSci Physics",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics/"
+    },
+    {
+      "officialName": "BSc Pharmacology with Study in Industry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/pharmacology/bsc-pharmacology-with-study-in-industry/"
+    },
+    {
+      "officialName": "BSc Applied Anatomy",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/anatomy/bsc-applied-anatomy/"
+    },
+    {
+      "officialName": "BSc Data Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-data-science/"
+    },
+    {
+      "officialName": "BSc Economics with Study Abroad in a Modern Language",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-with-study-abroad-in-a-modern-language/"
+    },
+    {
+      "officialName": "MEng Mechanical and Electrical Engineering with a Year in Industry",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/meng-mechanical-and-electrical-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "BEng Mechanical and Electrical Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-mechanical-and-electrical-engineering/"
+    },
+    {
+      "officialName": "MSci Mathematics with Statistics",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics-with-statistics/"
+    },
+    {
+      "officialName": "MSci Business and Management with Innovation",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-business-and-management-with-innovation/"
+    },
+    {
+      "officialName": "BA Religion and Theology with Study Abroad",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/religion-theology/ba-religion-and-theology-with-study-abroad/"
+    },
+    {
+      "officialName": "BA English and Classical Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-and-classical-studies/"
+    },
+    {
+      "officialName": "MSci Mathematics with Study Abroad in a Modern Language",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics-with-study-abroad-in-a-modern-language/"
+    },
+    {
+      "officialName": "MSci Design with Innovation",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-design-with-innovation/"
+    },
+    {
+      "officialName": "MSci Biochemistry with Medical Biochemistry",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/msci-biochemistry-with-medical-biochemistry/"
+    },
+    {
+      "officialName": "MSci Physics with Computing",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics-computing/msci-physics-with-computing/"
+    },
+    {
+      "officialName": "BSc Neuroscience with Study in Industry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/bsc-neuroscience-with-study-in-industry/"
+    },
+    {
+      "officialName": "MSci Chemistry with Industrial Experience",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/msci-chemistry-with-industrial-experience/"
+    },
+    {
+      "officialName": "BSc Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics/"
+    },
+    {
+      "officialName": "LLB Law with Study Abroad",
+      "degreeType": "LLB",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law-with-study-abroad/"
+    },
+    {
+      "officialName": "MArts History with Innovation",
+      "degreeType": "MArts",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/marts-history-with-innovation/"
+    },
+    {
+      "officialName": "BA Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-modern-languages/"
+    },
+    {
+      "officialName": "BEng Mechanical and Electrical Engineering with a Year in Industry",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-mechanical-and-electrical-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "BSc Biochemistry with Medical Biochemistry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry-with-medical-biochemistry/"
+    },
+    {
+      "officialName": "BSc Biochemistry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry/"
+    },
+    {
+      "officialName": "BSc Medical Microbiology with Study in Industry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-medical-microbiology-with-study-in-industry/"
+    },
+    {
+      "officialName": "MSci Physics with Study Abroad in a Modern Language",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics-with-study-abroad-in-a-modern-language/"
+    },
+    {
+      "officialName": "BSc Philosophy and Politics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/bsc-philosophy-and-politics/"
+    },
+    {
+      "officialName": "BA Theatre and Film",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/ba-theatre-and-film/"
+    },
+    {
+      "officialName": "BSc Economics and Finance with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-finance-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Geography with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/geography/bsc-geography-with-study-abroad/"
+    },
+    {
+      "officialName": "MEng Electrical and Electronic Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/meng-electrical-and-electronic-engineering/"
+    },
+    {
+      "officialName": "BA Film and Television",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/film-television/ba-film-and-television/"
+    },
+    {
+      "officialName": "BSc Economics and Accounting",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-economics-and-accounting/"
+    },
+    {
+      "officialName": "BSc Social Policy with Criminology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-social-policy-with-criminology/"
+    },
+    {
+      "officialName": "BSc Politics and Sociology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/bsc-politics-and-sociology/"
+    },
+    {
+      "officialName": "BEng Artificial Intelligence",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/artificial-intelligence/beng-artificial-intelligence/"
+    },
+    {
+      "officialName": "BSc Physiological Science with Study in Industry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physiology/bsc-physiological-science-with-study-in-industry/"
+    },
+    {
+      "officialName": "MEng Engineering Mathematics with Study Abroad",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/meng-engineering-mathematics-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Economics and Politics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-politics/"
+    },
+    {
+      "officialName": "MEng Computer Science",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science/"
+    },
+    {
+      "officialName": "MEng Mathematics and Computer Science",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-mathematics-and-computer-science/"
+    },
+    {
+      "officialName": "MEng Design Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/meng-design-engineering/"
+    },
+    {
+      "officialName": "BA Theatre and Performance Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/ba-theatre-and-performance-studies/"
+    },
+    {
+      "officialName": "BSc Marketing",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/marketing/bsc-marketing/"
+    },
+    {
+      "officialName": "BDS Dentistry",
+      "degreeType": "BDS",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/dentistry/bds-dentistry/"
+    },
+    {
+      "officialName": "MLibArts Liberal Arts with Study Abroad",
+      "degreeType": "MLibArts",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/liberal-arts/mlibarts-liberal-arts-with-study-abroad/"
+    },
+    {
+      "officialName": "MEng Civil Engineering with Study Abroad",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/meng-civil-engineering-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Economics and Accounting with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-economics-and-accounting-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Economics and Econometrics with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-econometrics-with-study-abroad/"
+    },
+    {
+      "officialName": "LLB Law",
+      "degreeType": "LLB",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law/"
+    },
+    {
+      "officialName": "BSc Accounting and Management with Professional Placement",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-management-with-professional-placement/"
+    },
+    {
+      "officialName": "BEng Engineering Mathematics with a Year in Industry",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/beng-engineering-mathematics-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "BA History",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/history/ba-history/"
+    },
+    {
+      "officialName": "BSc Geography",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/geography/bsc-geography/"
+    },
+    {
+      "officialName": "MEng Aerospace Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/meng-aerospace-engineering/"
+    },
+    {
+      "officialName": "MEng Electrical and Electronic Engineering with a Year in Industry",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/meng-electrical-and-electronic-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "MSci Physics with Industrial Experience",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics-with-industrial-experience/"
+    },
+    {
+      "officialName": "BA Economics",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/ba-economics/"
+    },
+    {
+      "officialName": "MEng Engineering Mathematics",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/meng-engineering-mathematics/"
+    },
+    {
+      "officialName": "MSci Geology with Study Abroad",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/geology/msci-geology-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Environmental Geoscience",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/geoscience/bsc-environmental-geoscience/"
+    },
+    {
+      "officialName": "MEng Aerospace Engineering with a Year in Industry",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/meng-aerospace-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "MSci Chemical Physics with Industrial Experience",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/chemical-physics/msci-chemical-physics-with-industrial-experience/"
+    },
+    {
+      "officialName": "BSc Sociology with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/sociology/bsc-sociology-with-study-abroad/"
+    },
+    {
+      "officialName": "MEng Mechanical Engineering with a Year in Industry",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/meng-mechanical-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "MArts Theatre with Innovation",
+      "degreeType": "MArts",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/marts-theatre-with-innovation/"
+    },
+    {
+      "officialName": "MSci Chemistry with Study Abroad",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/msci-chemistry-with-study-abroad/"
+    },
+    {
+      "officialName": "MEng Computer Science with Artificial Intelligence",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science-with-artificial-intelligence/"
+    },
+    {
+      "officialName": "BSc Physiological Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physiology/bsc-physiological-science/"
+    },
+    {
+      "officialName": "MEng Mechanical Engineering with Study Abroad",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/meng-mechanical-engineering-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Mathematics with Statistics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics-with-statistics/"
+    },
+    {
+      "officialName": "MSci Mathematics and Physics",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics-and-physics/"
+    },
+    {
+      "officialName": "BA Liberal Arts",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/liberal-arts/ba-liberal-arts/"
+    },
+    {
+      "officialName": "BA Comparative Literatures and Cultures and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-comparative-literatures-and-cultures-and-modern-languages/"
+    },
+    {
+      "officialName": "MSci Physiological Science",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physiology/msci-physiological-science/"
+    },
+    {
+      "officialName": "MSci Psychology with Innovation",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-psychology-with-innovation/"
+    },
+    {
+      "officialName": "BSc Accounting and Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-management/"
+    },
+    {
+      "officialName": "MSci Zoology with a Professional Placement",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-zoology-with-a-professional-placement/"
+    },
+    {
+      "officialName": "BSc Psychology in Education with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/education/bsc-psychology-in-education-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Criminology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/criminology/bsc-criminology/"
+    },
+    {
+      "officialName": "MB ChB Medicine",
+      "degreeType": "MB ChB",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/medicine/mb-chb-medicine/"
+    },
+    {
+      "officialName": "BA Ancient History",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/ancient-history/ba-ancient-history/"
+    },
+    {
+      "officialName": "BSc Economics and Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-economics-and-management/"
+    },
+    {
+      "officialName": "MSci Cancer Biology and Immunology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/msci-cancer-biology-and-immunology/"
+    },
+    {
+      "officialName": "BSc Data Science with a Year in Industry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-data-science-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "BA Politics and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-politics-and-modern-languages/"
+    },
+    {
+      "officialName": "MEng Electrical and Electronic Engineering with Study Abroad",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/meng-electrical-and-electronic-engineering-with-study-abroad/"
+    },
+    {
+      "officialName": "MSci Physics with International Experience",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics-with-international-experience/"
+    },
+    {
+      "officialName": "BA Theatre and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-theatre-and-modern-languages/"
+    },
+    {
+      "officialName": "BSc Philosophy and Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/bsc-philosophy-and-economics/"
+    },
+    {
+      "officialName": "BSc Philosophy and Economics with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/bsc-philosophy-and-economics-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Biology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-biology/"
+    },
+    {
+      "officialName": "BSc Mathematics with Statistics for Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics-with-statistics-for-finance/"
+    },
+    {
+      "officialName": "BSc Biochemistry with Study in Industry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry-with-study-in-industry/"
+    },
+    {
+      "officialName": "BSc Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-finance/"
+    },
+    {
+      "officialName": "BDT Dental Therapy",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/dental-therapy/bdt-dental-therapy/"
+    },
+    {
+      "officialName": "BSc Virology and Immunology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-virology-and-immunology/"
+    },
+    {
+      "officialName": "BA English with Study Abroad",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Social Policy and Sociology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-social-policy-and-sociology/"
+    },
+    {
+      "officialName": "LLB Law and Modern Languages",
+      "degreeType": "LLB",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law-and-modern-languages/"
+    },
+    {
+      "officialName": "BSc Business and Management with Study Abroad in a Modern Language",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-and-management-with-study-abroad-in-a-modern-language/"
+    },
+    {
+      "officialName": "BA Philosophy and Theology",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/ba-philosophy-and-theology/"
+    },
+    {
+      "officialName": "BSc Education Studies with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/education/bsc-education-studies-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Chemical Physics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/chemical-physics/bsc-chemical-physics/"
+    },
+    {
+      "officialName": "BSc Computer Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/"
+    },
+    {
+      "officialName": "BA Film and English",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/film-television/ba-film-and-english/"
+    },
+    {
+      "officialName": "BSc Zoology with a Professional Placement",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-zoology-with-a-professional-placement/"
+    },
+    {
+      "officialName": "MSci Environmental Geoscience",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/geoscience/msci-environmental-geoscience/"
+    },
+    {
+      "officialName": "BSc Economics and Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-finance/"
+    },
+    {
+      "officialName": "BSc International Business Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/international-business-management/bsc-international-business-management/"
+    },
+    {
+      "officialName": "MEng Mechanical and Electrical Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/meng-mechanical-and-electrical-engineering/"
+    },
+    {
+      "officialName": "MSci Zoology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-zoology/"
+    },
+    {
+      "officialName": "MSci Applied Anatomy",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/anatomy/msci-applied-anatomy/"
+    },
+    {
+      "officialName": "BSc International Business Management with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/international-business-management/bsc-international-business-management-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Computer Science with Artificial Intelligence",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science-with-artificial-intelligence/"
+    },
+    {
+      "officialName": "MSci Biology with Professional Placement",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-biology-with-professional-placement/"
+    },
+    {
+      "officialName": "BSc Social Policy with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-social-policy-with-study-abroad/"
+    },
+    {
+      "officialName": "MB ChB Gateway to Medicine",
+      "degreeType": "MB ChB",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/medicine/mb-chb-gateway-to-medicine/"
+    },
+    {
+      "officialName": "BSc Economics with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-with-study-abroad/"
+    },
+    {
+      "officialName": "MEng Computer Science with Study Abroad",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science-with-study-abroad/"
+    },
+    {
+      "officialName": "MSci Physics with Astrophysics",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics-with-astrophysics/"
+    },
+    {
+      "officialName": "MSci Physics with Computing with Industrial Experience",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics-computing/msci-physics-with-computing-with-industrial-experience/"
+    },
+    {
+      "officialName": "BA Music and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-music-and-modern-languages/"
+    },
+    {
+      "officialName": "BSc Economics and Politics with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-politics-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Biology with Professional Placement",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-biology-with-professional-placement/"
+    },
+    {
+      "officialName": "BSc Politics and International Relations",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/bsc-politics-and-international-relations/"
+    },
+    {
+      "officialName": "BVSc Veterinary Science: Accelerated Graduate Entry",
+      "degreeType": "BVSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/bvsc-veterinary-science-accelerated-graduate-entry/"
+    },
+    {
+      "officialName": "BSc Accounting and Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-finance/"
+    },
+    {
+      "officialName": "BEng Design Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/beng-design-engineering/"
+    },
+    {
+      "officialName": "BSc Chemistry with Computing",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry-with-computing/bsc-chemistry-with-computing/"
+    },
+    {
+      "officialName": "MEng Engineering Mathematics with a Year in Industry",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/meng-engineering-mathematics-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "BSc Cellular and Molecular Medicine with Study in Industry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cellular-and-molecular-medicine-with-study-in-industry/"
+    },
+    {
+      "officialName": "BSc Mathematics with Study Abroad in a Modern Language",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics-with-study-abroad-in-a-modern-language/"
+    },
+    {
+      "officialName": "MSci Neuroscience",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/msci-neuroscience/"
+    },
+    {
+      "officialName": "BSc Pharmacology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/pharmacology/bsc-pharmacology/"
+    },
+    {
+      "officialName": "MSci Biochemistry with Molecular Biology and Biotechnology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/msci-biochemistry-with-molecular-biology-and-biotechnology/"
+    },
+    {
+      "officialName": "BSc Psychology in Education",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/education/bsc-psychology-in-education/"
+    },
+    {
+      "officialName": "MSci Plant Sciences with Professional Placement",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-plant-sciences-with-professional-placement/"
+    },
+    {
+      "officialName": "MSci Virology and Immunology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/msci-virology-and-immunology/"
+    },
+    {
+      "officialName": "BSc Zoology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-zoology/"
+    },
+    {
+      "officialName": "BSc Mathematics and Philosophy",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics-and-philosophy/"
+    },
+    {
+      "officialName": "BA English and History",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-and-history/"
+    },
+    {
+      "officialName": "BSc Accounting and Finance with Professional Placement",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-finance-with-professional-placement/"
+    },
+    {
+      "officialName": "MArts Anthropology with Innovation",
+      "degreeType": "MArts",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/marts-anthropology-with-innovation/"
+    },
+    {
+      "officialName": "MSci Geography with Innovation",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-geography-with-innovation/"
+    },
+    {
+      "officialName": "MArts Film and Television with Innovation",
+      "degreeType": "MArts",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/marts-film-and-television-with-innovation/"
+    },
+    {
+      "officialName": "MSci Environmental Geoscience with Study Abroad",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/geoscience/msci-environmental-geoscience-with-study-abroad/"
+    },
+    {
+      "officialName": "MSci Chemistry with Computing",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry-with-computing/msci-chemistry-with-computing/"
+    },
+    {
+      "officialName": "MEng Computer Science with Innovation",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/meng-computer-science-with-innovation/"
+    },
+    {
+      "officialName": "BSc Childhood Studies",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/childhood-studies/bsc-childhood-studies/"
+    },
+    {
+      "officialName": "BSc Economics and Management with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-economics-and-management-with-study-abroad/"
+    },
+    {
+      "officialName": "BEng Civil Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/beng-civil-engineering/"
+    },
+    {
+      "officialName": "BEng Mechanical Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/beng-mechanical-engineering/"
+    },
+    {
+      "officialName": "BSc Accounting and Management with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-management-with-study-abroad/"
+    },
+    {
+      "officialName": "MSci Plant Sciences",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-plant-sciences/"
+    },
+    {
+      "officialName": "BSc Sociology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/sociology/bsc-sociology/"
+    },
+    {
+      "officialName": "BSc International Business Management with Study Abroad in a Modern Language",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/international-business-management/bsc-international-business-management-with-study-abroad-in-a-modern-language/"
+    },
+    {
+      "officialName": "BEng Electrical and Electronic Engineering with a Year in Industry",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-electrical-and-electronic-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "BSc Veterinary Nursing and Companion Animal Behaviour",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/vet-nursing/bsc-veterinary-nursing-and-companion-animal-behaviour/"
+    },
+    {
+      "officialName": "BA Classical Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/classical-studies/ba-classical-studies/"
+    },
+    {
+      "officialName": "MEng Aerospace Engineering with Study Abroad",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/meng-aerospace-engineering-with-study-abroad/"
+    },
+    {
+      "officialName": "BA Theatre and English",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/ba-theatre-and-english/"
+    },
+    {
+      "officialName": "MSci Accounting with Innovation",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-accounting-with-innovation/"
+    },
+    {
+      "officialName": "BSc Cellular and Molecular Medicine",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cellular-and-molecular-medicine/"
+    },
+    {
+      "officialName": "BSc Mathematics and Physics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics-and-physics/"
+    },
+    {
+      "officialName": "BDH Dental Hygiene",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/dental-hygiene/bdh-dental-hygiene/"
+    },
+    {
+      "officialName": "BSc Politics and International Relations with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/bsc-politics-and-international-relations-with-study-abroad/"
+    },
+    {
+      "officialName": "BA History and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-history-and-modern-languages/"
+    },
+    {
+      "officialName": "BEng Engineering Mathematics",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/beng-engineering-mathematics/"
+    },
+    {
+      "officialName": "BSc Accounting and Finance with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-finance-with-study-abroad/"
+    },
+    {
+      "officialName": "BA Comparative Literatures and Cultures",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/comparative-literatures-cultures/ba-comparative-literatures-and-cultures/"
+    },
+    {
+      "officialName": "BSc Education Studies",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/education/bsc-education-studies/"
+    },
+    {
+      "officialName": "BSc Geology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/geology/bsc-geology/"
+    },
+    {
+      "officialName": "BSc International Social and Public Policy",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-international-social-and-public-policy/"
+    },
+    {
+      "officialName": "BSc Sociology and Philosophy",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/sociology/bsc-sociology-and-philosophy/"
+    },
+    {
+      "officialName": "BA Music",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/music/ba-music/"
+    },
+    {
+      "officialName": "BSc Physics with Astrophysics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics/bsc-physics-with-astrophysics/"
+    },
+    {
+      "officialName": "MSci Chemistry with Study Abroad in a Modern Language",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/msci-chemistry-with-study-abroad-in-a-modern-language/"
+    },
+    {
+      "officialName": "BSc Childhood Studies with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/childhood-studies/bsc-childhood-studies-with-study-abroad/"
+    },
+    {
+      "officialName": "MSci Chemistry",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/msci-chemistry/"
+    },
+    {
+      "officialName": "LLB Law with Study in Continental Europe",
+      "degreeType": "LLB",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law-with-study-in-continental-europe/"
+    },
+    {
+      "officialName": "BA English and Philosophy",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-and-philosophy/"
+    },
+    {
+      "officialName": "MSci Pharmacology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/pharmacology/msci-pharmacology/"
+    },
+    {
+      "officialName": "BVSc Veterinary Science",
+      "degreeType": "BVSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/bvsc-veterinary-science/"
+    },
+    {
+      "officialName": "MArts Music with Innovation",
+      "degreeType": "MArts",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/marts-music-with-innovation/"
+    },
+    {
+      "officialName": "BA Archaeology and Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/anthropology/ba-archaeology-and-anthropology/"
+    },
+    {
+      "officialName": "MSci Medical Microbiology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/msci-medical-microbiology/"
+    },
+    {
+      "officialName": "MSci Physics and Philosophy",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-physics-and-philosophy/"
+    },
+    {
+      "officialName": "MSci Psychology and Neuroscience",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/msci-psychology-and-neuroscience/"
+    },
+    {
+      "officialName": "MSci Biochemistry",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/msci-biochemistry/"
+    },
+    {
+      "officialName": "BSc Economics and Mathematics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-mathematics/"
+    },
+    {
+      "officialName": "BSc Virology and Immunology with Study in Industry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-virology-and-immunology-with-study-in-industry/"
+    },
+    {
+      "officialName": "BSc Criminology with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/criminology/bsc-criminology-with-study-abroad/"
+    },
+    {
+      "officialName": "BSc Plant Sciences with Professional Placement",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-plant-sciences-with-professional-placement/"
+    },
+    {
+      "officialName": "MEng Mechanical Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/meng-mechanical-engineering/"
+    },
+    {
+      "officialName": "BSc Palaeontology and Evolution",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/palaeontology-evolution/bsc-palaeontology-and-evolution/"
+    },
+    {
+      "officialName": "BSc Economics and Accounting with Professional Placement",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-economics-and-accounting-with-professional-placement/"
+    },
+    {
+      "officialName": "MSci Economics with Innovation",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-economics-with-innovation/"
+    },
+    {
+      "officialName": "BSc Cancer Biology and Immunology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cancer-biology-and-immunology/"
+    },
+    {
+      "officialName": "BEng Mechanical Engineering with a Year in Industry",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/beng-mechanical-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "MSci Mathematics",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics/"
+    },
+    {
+      "officialName": "BA English",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english/"
+    },
+    {
+      "officialName": "BSc Neuroscience",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/bsc-neuroscience/"
+    },
+    {
+      "officialName": "BEng Aerospace Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/beng-aerospace-engineering/"
+    },
+    {
+      "officialName": "MSci Chemical Physics",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/chemical-physics/msci-chemical-physics/"
+    },
+    {
+      "officialName": "BSc Business Analytics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-analytics/"
+    },
+    {
+      "officialName": "BSc Social Policy",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-social-policy/"
+    },
+    {
+      "officialName": "BSc Business and Management with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-and-management-with-study-abroad/"
+    },
+    {
+      "officialName": "BEng Design Engineering with a Year in Industry",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/beng-design-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "BSc Economics and Data Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-data-science/"
+    },
+    {
+      "officialName": "BSc Economics and Econometrics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-econometrics/"
+    },
+    {
+      "officialName": "MEng Civil Engineering",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/meng-civil-engineering/"
+    },
+    {
+      "officialName": "BSc Plant Sciences",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/bsc-plant-sciences/"
+    },
+    {
+      "officialName": "MEng Civil Engineering with a Year in Industry",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/meng-civil-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "BEng Electrical and Electronic Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-electrical-and-electronic-engineering/"
+    },
+    {
+      "officialName": "MSci Geology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/geology/msci-geology/"
+    },
+    {
+      "officialName": "BSc Biochemistry with Molecular Biology and Biotechnology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry-with-molecular-biology-and-biotechnology/"
+    },
+    {
+      "officialName": "MSci Mathematics and Philosophy",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/msci-mathematics-and-philosophy/"
+    },
+    {
+      "officialName": "BSc Mathematics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/bsc-mathematics/"
+    },
+    {
+      "officialName": "BSc Marketing with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/marketing/bsc-marketing-with-study-abroad/"
+    },
+    {
+      "officialName": "BA English and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-english-and-modern-languages/"
+    },
+    {
+      "officialName": "BA History with Study Abroad",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/history/ba-history-with-study-abroad/"
+    },
+    {
+      "officialName": "MSci Cellular and Molecular Medicine",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/msci-cellular-and-molecular-medicine/"
+    },
+    {
+      "officialName": "BSc Physics with Computing",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics-computing/bsc-physics-with-computing/"
+    },
+    {
+      "officialName": "BSc Mathematics and Computer Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-mathematics-and-computer-science/"
+    },
+    {
+      "officialName": "BSc International Social and Public Policy with Study Abroad",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-international-social-and-public-policy-with-study-abroad/"
+    },
+    {
+      "officialName": "BA International Business Management and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-international-business-management-and-modern-languages/"
+    },
+    {
+      "officialName": "BA Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/anthropology/ba-anthropology/"
+    },
+    {
+      "officialName": "BA History of Art and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-history-of-art-and-modern-languages/"
+    },
+    {
+      "officialName": "BSc Biomedical Sciences",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biomedical-sciences/bsc-biomedical-sciences/"
+    },
+    {
+      "officialName": "BA Classics",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/classics/ba-classics/"
+    },
+    {
+      "officialName": "BEng Aerospace Engineering with a Year in Industry",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/beng-aerospace-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "BA Philosophy and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-philosophy-and-modern-languages/"
+    },
+    {
+      "officialName": "BSc Cancer Biology and Immunology with Study in Industry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cancer-biology-and-immunology-with-study-in-industry/"
+    },
+    {
+      "officialName": "BA History of Art",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/history-art/ba-history-of-art/"
+    },
+    {
+      "officialName": "BSc Physics and Philosophy",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics/bsc-physics-and-philosophy/"
+    },
+    {
+      "officialName": "BVSc Gateway to Veterinary Science",
+      "degreeType": "BVSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/bvsc-gateway-to-veterinary-science/"
+    },
+    {
+      "officialName": "BSc Marketing with Study Abroad in a Modern Language",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/marketing/bsc-marketing-with-study-abroad-in-a-modern-language/"
+    },
+    {
+      "officialName": "BSc Social Policy and Politics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/bsc-social-policy-and-politics/"
+    },
+    {
+      "officialName": "BEng Civil Engineering with a Year in Industry",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/beng-civil-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "BSc Chemistry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/bsc-chemistry/"
+    },
+    {
+      "officialName": "BSc Medical Microbiology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-medical-microbiology/"
+    },
+    {
+      "officialName": "MSci Palaeontology and Evolution",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/palaeontology-evolution/msci-palaeontology-and-evolution/"
+    },
+    {
+      "officialName": "BA Philosophy",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/ba-philosophy/"
+    },
+    {
+      "officialName": "MEng Design Engineering with a Year in Industry",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/meng-design-engineering-with-a-year-in-industry/"
+    },
+    {
+      "officialName": "BSc Geography with Study Abroad in a Modern Language",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/geography/bsc-geography-with-study-abroad-in-a-modern-language/"
+    },
+    {
+      "officialName": "BA Film and Modern Languages",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/ba-film-and-modern-languages/"
+    },
+    {
+      "officialName": "MSci Biology",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/msci-biology/"
+    },
+    {
+      "officialName": "BSc Physics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics/bsc-physics/"
+    },
+    {
+      "officialName": "BSc Business and Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-and-management/"
+    },
+    {
+      "officialName": "MSci Physics with Innovation",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-physics-with-innovation/"
+    },
+    {
+      "officialName": "MSci Theoretical Physics",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/physics/msci-theoretical-physics/"
+    },
+    {
+      "officialName": "BA Religion and Theology",
+      "degreeType": "BA",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/religion-theology/ba-religion-and-theology/"
+    },
+    {
+      "officialName": "MEng Computer Science with Artificial Intelligence with Study Abroad",
+      "degreeType": "MEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science-with-artificial-intelligence-with-study-abroad/"
+    },
+    {
+      "officialName": "MSci Finance with Innovation",
+      "degreeType": "MSci",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/msci-finance-with-innovation/"
+    },
+    {
+      "officialName": "BEng Electrical and Electronic Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-electrical-and-electronic-engineering//"
+    },
+    {
+      "officialName": "subject grid - students in action",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/subject-grid---students-in-action/"
+    },
+    {
+      "officialName": "subject grid - students in action",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/subject-grid---students-in-action/"
+    },
+    {
+      "officialName": "subject grid - students in action",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/subject-grid---students-in-action/"
+    },
+    {
+      "officialName": "subject grid - students in action",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/subject-grid---students-in-action/"
+    },
+    {
+      "officialName": "subject grid - students in action",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/subject-grid---students-in-action/"
+    },
+    {
+      "officialName": "subject grid - students in action",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/subject-grid---students-in-action/"
+    },
+    {
+      "officialName": "subject grid - students in action",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/subject-grid---students-in-action/"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "classics",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/classics/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "dental-nursing",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/dental-nursing/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "physics",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/physics/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "international-business-management",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-business-management/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "vet-science",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "history-art",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/history-art/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "physiology",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/physiology/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "classical-studies",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/classical-studies/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "international-foundation-programme",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "history",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/history/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "geology",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/geology/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "english",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/english/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "chemistry-with-computing",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry-with-computing/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "electrical-electronic-engineering",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "modern-languages",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/modern-languages/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "geoscience",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/geoscience/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "biological-sciences",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/biological-sciences/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "civil-engineering",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "dentistry",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/dentistry/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "law",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/law/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "biochemistry",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "innovation",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/innovation/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "politics-international-relations",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "pharmacology",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/pharmacology/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "mechanical-engineering",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "economics",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "anthropology",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/anthropology/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "anatomy",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/anatomy/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "aerospace",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "engineering-maths",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "childhood-studies",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/childhood-studies/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "vet-nursing",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/vet-nursing/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "cellular-molecular",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "chemical-physics",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/chemical-physics/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "criminology",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/criminology/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "education",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/education/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "psychology",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/psychology/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "comparative-literatures-cultures",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/comparative-literatures-cultures/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "palaeontology-evolution",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/palaeontology-evolution/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "liberal-arts",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/liberal-arts/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "business-and-management",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "religion-theology",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/religion-theology/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "computer-science",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "design-engineering",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "social-policy",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/social-policy/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "ancient-history",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/ancient-history/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "foundation-years",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/foundation-years/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "artificial-intelligence",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/artificial-intelligence/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "neuroscience",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "medicine",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/medicine/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "chemistry",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/chemistry/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "accounting-finance",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "physics-computing",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/physics-computing/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "film-television",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/film-television/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "dental-hygiene",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/dental-hygiene/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "geography",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/geography/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "biomedical-sciences",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/biomedical-sciences/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "sociology",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/sociology/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "maths",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/maths/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "theatre",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "marketing",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/marketing/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "philosophy",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "music",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/music/",
+      "reason": "Official 2027 undergraduate subject landing page, not an individual award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/programme-template-settings/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/dental-nursing/certhe-dental-nursing/programme-template-settings/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Admissions Statement Caveat",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/programme-template-settings/admissions-statement-caveat/",
+      "reason": "Official CMS utility object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-business-and-economics/programme-template-settings/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-arts-law-and-social-sciences/programme-template-settings/hero-buttons/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-dentistry/programme-template-settings/hero-buttons/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-medicine/programme-template-settings/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/dental-nursing/certhe-dental-nursing/programme-template-settings/hero-buttons/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-science-technology-engineering-and-mathematics/programme-template-settings/hero-buttons/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-dentistry/programme-template-settings/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-arts-law-and-social-sciences/programme-template-settings/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Next Steps",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/programme-template-settings/next-steps/",
+      "reason": "Official CMS utility object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-medicine/programme-template-settings/hero-buttons/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-science-technology-engineering-and-mathematics/programme-template-settings/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Hero Buttons",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/programme-template-settings/hero-buttons/",
+      "reason": "Official CMS utility object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Programme template settings object",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-business-and-economics/programme-template-settings/hero-buttons/",
+      "reason": "Official CMS utility child object, not a student-facing award identity."
+    },
+    {
+      "officialName": "Promotional Banner",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/programme-template-settings/promotional-banner/",
+      "reason": "Official CMS utility object, not a student-facing award identity."
+    },
+    {
+      "officialName": "CertHE Foundation in Science, Engineering and Mathematics",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/foundation-years/certhe-foundation-in-science-engineering-and-mathematics/",
+      "reason": "The official 2027 undergraduate sitemap object is a foundation or CertHE pathway rather than a bachelor/integrated undergraduate degree."
+    },
+    {
+      "officialName": "International Foundation Programme for Medicine",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-medicine/",
+      "reason": "The official 2027 undergraduate sitemap object is a foundation or CertHE pathway rather than a bachelor/integrated undergraduate degree."
+    },
+    {
+      "officialName": "CertHE Foundation in Arts and Social Sciences",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/foundation-years/certhe-foundation-in-arts-and-social-sciences/",
+      "reason": "The official 2027 undergraduate sitemap object is a foundation or CertHE pathway rather than a bachelor/integrated undergraduate degree."
+    },
+    {
+      "officialName": "International Foundation Programme for Dentistry",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-for-dentistry/",
+      "reason": "The official 2027 undergraduate sitemap object is a foundation or CertHE pathway rather than a bachelor/integrated undergraduate degree."
+    },
+    {
+      "officialName": "International Foundation Programme (Business and Economics)",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-business-and-economics/",
+      "reason": "The official 2027 undergraduate sitemap object is a foundation or CertHE pathway rather than a bachelor/integrated undergraduate degree."
+    },
+    {
+      "officialName": "International Foundation Programme (Science, Technology, Engineering and Mathematics)",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-science-technology-engineering-and-mathematics/",
+      "reason": "The official 2027 undergraduate sitemap object is a foundation or CertHE pathway rather than a bachelor/integrated undergraduate degree."
+    },
+    {
+      "officialName": "International Foundation Programme (Arts, Law, and Social Sciences)",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-arts-law-and-social-sciences/",
+      "reason": "The official 2027 undergraduate sitemap object is a foundation or CertHE pathway rather than a bachelor/integrated undergraduate degree."
+    },
+    {
+      "officialName": "CertHE Dental Nursing",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/dental-nursing/certhe-dental-nursing/",
+      "reason": "The official 2027 undergraduate sitemap object is a foundation or CertHE pathway rather than a bachelor/integrated undergraduate degree."
+    }
+  ],
+  "unresolved": []
+}

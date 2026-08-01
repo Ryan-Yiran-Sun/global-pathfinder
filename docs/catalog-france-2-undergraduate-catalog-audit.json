@@ -1,0 +1,52 @@
+{
+  "schoolId": "catalog-france-2",
+  "schoolName": "ESSEC Business School",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://essec.edu/en/programmes/our-bachelors/",
+  "expectedDomains": [
+    "essec.edu"
+  ],
+  "catalogAcademicYear": "2026 live official Bachelor directory",
+  "platform": "ESSEC Contentful-backed official All our bachelors directory",
+  "discoveredCount": 5,
+  "verifiedCount": 5,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Read the institution's official Bachelor-specific directory or programme hub and retained each distinct current Bachelor-level award exactly once. Graduate, executive, short-course, news, event, guide, exchange and non-award route pages do not enter the discovery denominator. Reconciliation invariant: discovered = verified + excluded + unresolved.",
+  "note": "The official All our bachelors payload presents five distinct current award identities. Language-, curriculum- and entry-route pages for the same award are consolidated; summer/youth programmes, Masters and executive education are outside the directory denominator.",
+  "sourceUrls": [
+    "https://essec.edu/en/programmes/our-bachelors/"
+  ],
+  "records": [
+    {
+      "officialName": "ESSEC Global BBA",
+      "degreeType": "Global BBA",
+      "programUrl": "https://essec.edu/en/program/global-bba-international/"
+    },
+    {
+      "officialName": "Bachelor ACT",
+      "degreeType": "Bachelor",
+      "programUrl": "https://essec.edu/fr/programme/bachelor-act/"
+    },
+    {
+      "officialName": "Bachelor HEPTA",
+      "degreeType": "Bachelor",
+      "programUrl": "https://essec.edu/fr/programme/bachelor-hepta/"
+    },
+    {
+      "officialName": "BSc in Artificial Intelligence, Data & Management Sciences",
+      "degreeType": "Bachelor of Science (BSc)",
+      "programUrl": "https://essec.edu/en/program/bsc-artificial-intelligence-data-management-sciences-international/"
+    },
+    {
+      "officialName": "International Program in Business Administration (IPBA)",
+      "degreeType": "Bachelor double-degree pathway",
+      "programUrl": "https://essec.edu/en/program/international-program-in-business-administration-ipba/"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

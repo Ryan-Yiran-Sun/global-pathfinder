@@ -1,0 +1,1673 @@
+{
+  "schoolId": "toronto",
+  "schoolName": "University of Toronto",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://future.utoronto.ca/undergraduate-programs",
+  "expectedDomains": [
+    "future.utoronto.ca"
+  ],
+  "catalogAcademicYear": "Live official directory checked 2026-07-31",
+  "platform": "University of Toronto first-party unpaginated undergraduate program-listing API",
+  "discoveredCount": 329,
+  "verifiedCount": 329,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Used the exact first-party JSON endpoint called by the official Future Students undergraduate directory. Asserted one unpaginated 329-row payload, 329 unique combinations of program name, detail alias, campus, program type, degree and experiential-learning flag, 273 unique shared detail aliases, required bachelor-level degree labels on every row, and independently confirmed that the rendered official directory contains the same 329 rows.",
+  "note": "329 official directory rows = 329 exact undergraduate program/campus/type/degree identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://future.utoronto.ca/undergraduate-programs",
+    "https://future.utoronto.ca/api/program-listing"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting",
+      "degreeType": "BBA, BCom",
+      "programUrl": "https://future.utoronto.ca/program/accounting"
+    },
+    {
+      "officialName": "Accounting (Rotman Commerce)",
+      "degreeType": "BCom",
+      "programUrl": "https://future.utoronto.ca/program/accounting"
+    },
+    {
+      "officialName": "Accounting + Master of Accounting & Finance",
+      "degreeType": "BBA + MAccFin",
+      "programUrl": "https://future.utoronto.ca/program/accounting"
+    },
+    {
+      "officialName": "Business, Science and Entrepreneurship",
+      "degreeType": "BBA",
+      "programUrl": "https://future.utoronto.ca/program/business-science-and-entrepreneurship"
+    },
+    {
+      "officialName": "Commerce (BCom)",
+      "degreeType": "BCom",
+      "programUrl": "https://future.utoronto.ca/program/commerce"
+    },
+    {
+      "officialName": "Commerce (HBA)",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/commerce"
+    },
+    {
+      "officialName": "Digital Enterprise Management",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/digital-enterprise-management"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/economics"
+    },
+    {
+      "officialName": "Economics (BCom)",
+      "degreeType": "BCom",
+      "programUrl": "https://future.utoronto.ca/program/economics"
+    },
+    {
+      "officialName": "Economics and Mathematics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/economics-and-mathematics"
+    },
+    {
+      "officialName": "Economics for Management Studies (BBA)",
+      "degreeType": "BBA",
+      "programUrl": "https://future.utoronto.ca/program/economics-management-studies-bba"
+    },
+    {
+      "officialName": "Economics for Management Studies (HBA)",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/economics-management-studies-ba"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "BBA, BCom",
+      "programUrl": "https://future.utoronto.ca/program/finance"
+    },
+    {
+      "officialName": "Finance and Economics (Rotman Commerce)",
+      "degreeType": "BCom",
+      "programUrl": "https://future.utoronto.ca/program/finance-and-economics"
+    },
+    {
+      "officialName": "Finance and Statistics: Quantitative Finance",
+      "degreeType": "BBA + HBSc",
+      "programUrl": "https://future.utoronto.ca/program/management-finance-and-statistics"
+    },
+    {
+      "officialName": "Financial Economics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/financial-economics"
+    },
+    {
+      "officialName": "Human Resources",
+      "degreeType": "BBA",
+      "programUrl": "https://future.utoronto.ca/program/human-resources"
+    },
+    {
+      "officialName": "Information Technology",
+      "degreeType": "BBA",
+      "programUrl": "https://future.utoronto.ca/program/information-technology"
+    },
+    {
+      "officialName": "International Business",
+      "degreeType": "BBA",
+      "programUrl": "https://future.utoronto.ca/program/international-business"
+    },
+    {
+      "officialName": "Management",
+      "degreeType": "BBA",
+      "programUrl": "https://future.utoronto.ca/program/management"
+    },
+    {
+      "officialName": "Management (HBA)",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/management-hba"
+    },
+    {
+      "officialName": "Management (Rotman Commerce)",
+      "degreeType": "BCom",
+      "programUrl": "https://future.utoronto.ca/program/management-bcom"
+    },
+    {
+      "officialName": "Marketing",
+      "degreeType": "BBA, BCom",
+      "programUrl": "https://future.utoronto.ca/program/marketing"
+    },
+    {
+      "officialName": "Strategic Management",
+      "degreeType": "BBA",
+      "programUrl": "https://future.utoronto.ca/program/strategic-management"
+    },
+    {
+      "officialName": "Applied Data Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/applied-data-science"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/computer-science"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/data-science"
+    },
+    {
+      "officialName": "Information Security",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/information-security"
+    },
+    {
+      "officialName": "Technology, Coding and Society",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/technology-coding-and-society"
+    },
+    {
+      "officialName": "Architectural Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/architectural-studies"
+    },
+    {
+      "officialName": "Art & Art History",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/art-and-art-history"
+    },
+    {
+      "officialName": "Art History",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/art-history"
+    },
+    {
+      "officialName": "Art History & Visual Culture",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/art-history-visual-culture"
+    },
+    {
+      "officialName": "Arts and Media Management",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/arts-and-media-management"
+    },
+    {
+      "officialName": "Arts Management",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/arts-management"
+    },
+    {
+      "officialName": "Communication, Culture, Information, and Technology",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/communication-culture-information-and-technology"
+    },
+    {
+      "officialName": "Studio Art",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/studio-art"
+    },
+    {
+      "officialName": "Visual Culture",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/visual-culture"
+    },
+    {
+      "officialName": "Visual Culture & Communication",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/visual-culture-and-communication"
+    },
+    {
+      "officialName": "Visual Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/visual-studies"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "BASc",
+      "programUrl": "https://future.utoronto.ca/program/chemical-engineering"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "BASc",
+      "programUrl": "https://future.utoronto.ca/program/civil-engineering"
+    },
+    {
+      "officialName": "Computer Engineering",
+      "degreeType": "BASc",
+      "programUrl": "https://future.utoronto.ca/program/computer-engineering"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "BASc",
+      "programUrl": "https://future.utoronto.ca/program/electical-engineering"
+    },
+    {
+      "officialName": "Engineering Science",
+      "degreeType": "BASc in Engineering Science",
+      "programUrl": "https://future.utoronto.ca/program/engineering-science"
+    },
+    {
+      "officialName": "Industrial Engineering",
+      "degreeType": "BASc",
+      "programUrl": "https://future.utoronto.ca/program/industrial-engineering"
+    },
+    {
+      "officialName": "Materials Engineering",
+      "degreeType": "BASc",
+      "programUrl": "https://future.utoronto.ca/program/materials-engineering"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "BASc",
+      "programUrl": "https://future.utoronto.ca/program/mechanical-engineering"
+    },
+    {
+      "officialName": "Mineral Engineering",
+      "degreeType": "BASc",
+      "programUrl": "https://future.utoronto.ca/program/mineral-engineering"
+    },
+    {
+      "officialName": "Animal Physiology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/animal-physiology"
+    },
+    {
+      "officialName": "Anthropology (HBSc)",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/anthropology-hbsc"
+    },
+    {
+      "officialName": "Anthropology: Evolutionary",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/anthropology-evolutionary"
+    },
+    {
+      "officialName": "Anthropology: Evolutionary (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/anthropology-evolutionary"
+    },
+    {
+      "officialName": "Applied Genetics and Biotechnology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/applied-genetics-and-biotechnology"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biochemistry"
+    },
+    {
+      "officialName": "Biochemistry (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/biochemistry"
+    },
+    {
+      "officialName": "Biodiversity and Conservation Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biodiversity-and-conservation-biology"
+    },
+    {
+      "officialName": "Bioinformatics and Computational Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/bioinformatics-and-computational-biology"
+    },
+    {
+      "officialName": "Biological Chemistry",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biological-chemistry"
+    },
+    {
+      "officialName": "Biological Physics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biological-physics"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biology"
+    },
+    {
+      "officialName": "Biology (Health Sciences Stream)",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biology"
+    },
+    {
+      "officialName": "Biology for Health Sciences",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biology-health-sciences"
+    },
+    {
+      "officialName": "Biomedical Communications",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biomedical-communications"
+    },
+    {
+      "officialName": "Biomedical Toxicology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biomedical-toxicology"
+    },
+    {
+      "officialName": "Biotechnology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biotechnology"
+    },
+    {
+      "officialName": "Cell and Molecular Biology",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/cell-and-molecular-biology"
+    },
+    {
+      "officialName": "Comparative Physiology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/comparative-physiology"
+    },
+    {
+      "officialName": "Conservation and Biodiversity",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biodiversity-and-conservation-biology"
+    },
+    {
+      "officialName": "Conservation and Biodiversity (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/biodiversity-and-conservation-biology"
+    },
+    {
+      "officialName": "Forensic Anthropology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/forensic-anthropology"
+    },
+    {
+      "officialName": "Forensic Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/forensic-biology"
+    },
+    {
+      "officialName": "Forensic Chemistry",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/forensic-chemistry"
+    },
+    {
+      "officialName": "Forensic Psychology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/forensic-psychology"
+    },
+    {
+      "officialName": "Forensic Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/forensic-science"
+    },
+    {
+      "officialName": "Genome Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/genome-biology"
+    },
+    {
+      "officialName": "Global Health",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/global-health"
+    },
+    {
+      "officialName": "Health and Disease",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/health-and-disease"
+    },
+    {
+      "officialName": "Health Humanities",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/health-humanities"
+    },
+    {
+      "officialName": "Health Policy",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/health-policy"
+    },
+    {
+      "officialName": "Human Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/human-biology"
+    },
+    {
+      "officialName": "Human Biology (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/human-biology"
+    },
+    {
+      "officialName": "Immunology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/immunology"
+    },
+    {
+      "officialName": "Integrative Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/integrative-biology"
+    },
+    {
+      "officialName": "Integrative Biology (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/integrative-biology"
+    },
+    {
+      "officialName": "Kinesiology and Physical Education",
+      "degreeType": "BKin",
+      "programUrl": "https://future.utoronto.ca/program/kinesiology"
+    },
+    {
+      "officialName": "Medical Anthropology",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/medical-anthropology"
+    },
+    {
+      "officialName": "Medicinal & Biological Chemistry",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/medicinal-biological-chemistry"
+    },
+    {
+      "officialName": "Medicinal & Biological Chemistry (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/medicinal-biological-chemistry"
+    },
+    {
+      "officialName": "Mental Health Studies",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/mental-health-studies"
+    },
+    {
+      "officialName": "Mental Health Studies (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/mental-health-studies"
+    },
+    {
+      "officialName": "Molecular Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/molecular-biology"
+    },
+    {
+      "officialName": "Molecular Biology and Biotechnology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/molecular-biology-and-biotechnology"
+    },
+    {
+      "officialName": "Molecular Biology and Biotechnology (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/molecular-biology-and-biotechnology"
+    },
+    {
+      "officialName": "Molecular Biology, Immunology & Disease",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/molecular-biology-immunology-disease"
+    },
+    {
+      "officialName": "Molecular Biology, Immunology & Disease (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/molecular-biology-immunology-disease"
+    },
+    {
+      "officialName": "Molecular Genetics and Microbiology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/molecular-genetics-and-microbiology"
+    },
+    {
+      "officialName": "Neuroscience",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/neuroscience"
+    },
+    {
+      "officialName": "Neuroscience (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/neuroscience"
+    },
+    {
+      "officialName": "Nutritional Sciences",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/nutritional-sciences"
+    },
+    {
+      "officialName": "Paleontology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/paleontology"
+    },
+    {
+      "officialName": "Paramedicine",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/paramedicine"
+    },
+    {
+      "officialName": "Pathobiology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/pathobiology"
+    },
+    {
+      "officialName": "Pharmaceutical Chemistry",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/pharmaceutical-chemistry"
+    },
+    {
+      "officialName": "Pharmacology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/pharmacology"
+    },
+    {
+      "officialName": "Pharmacology and Biomedical Toxicology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/pharmacology-and-biomedical-toxicology"
+    },
+    {
+      "officialName": "Physiology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/physiology"
+    },
+    {
+      "officialName": "Plant Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/plant-biology"
+    },
+    {
+      "officialName": "Plant Biology (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/plant-biology"
+    },
+    {
+      "officialName": "Population Health",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/population-health"
+    },
+    {
+      "officialName": "Population Health (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/population-health"
+    },
+    {
+      "officialName": "Psycholinguistics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/psycholinguistics"
+    },
+    {
+      "officialName": "Psycholinguistics (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/psycholinguistics"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/psychology"
+    },
+    {
+      "officialName": "Psychology (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/psychology"
+    },
+    {
+      "officialName": "Psychology Research",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/psychology-research"
+    },
+    {
+      "officialName": "Public Health ",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/public-health"
+    },
+    {
+      "officialName": "Quantitative Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/quantitative-biology"
+    },
+    {
+      "officialName": "African Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/african-studies"
+    },
+    {
+      "officialName": "Asian Canadian Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/asian-canadian-studies"
+    },
+    {
+      "officialName": "Book and Media Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/book-and-media-studies"
+    },
+    {
+      "officialName": "Buddhist Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/buddhist-studies"
+    },
+    {
+      "officialName": "Business German",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/german"
+    },
+    {
+      "officialName": "Canadian Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/canadian-studies"
+    },
+    {
+      "officialName": "Caribbean Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/caribbean-studies"
+    },
+    {
+      "officialName": "Celtic Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/celtic-studies"
+    },
+    {
+      "officialName": "Chinese Language and Culture",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/chinese-language-and-culture"
+    },
+    {
+      "officialName": "Christianity and Culture",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/christianity-and-culture"
+    },
+    {
+      "officialName": "Christianity and Education",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/christianity-and-education"
+    },
+    {
+      "officialName": "Classical Civilization",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/classical-civilization"
+    },
+    {
+      "officialName": "Classical Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/classical-studies"
+    },
+    {
+      "officialName": "Classics (Greek and Latin)",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/classics-greek-and-latin"
+    },
+    {
+      "officialName": "Cognitive Science (HBA)",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/cognitive-science-hba"
+    },
+    {
+      "officialName": "Contemporary Asian Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/contemporary-asian-studies-program-dr-david-chu"
+    },
+    {
+      "officialName": "Creative Writing",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/creative-writing"
+    },
+    {
+      "officialName": "Creativity & Society",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/creativity-and-society"
+    },
+    {
+      "officialName": "Diaspora and Transnational Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/diaspora-and-transnational-studies"
+    },
+    {
+      "officialName": "Digital Humanities",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/digital-humanities"
+    },
+    {
+      "officialName": "Dramaturgy and Drama Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/dramaturgy-and-drama-studies"
+    },
+    {
+      "officialName": "East Asian Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/east-asian-studies"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/english"
+    },
+    {
+      "officialName": "English Language Linguistics",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/english-language-linguistics"
+    },
+    {
+      "officialName": "English/Chinese Translation",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/englishchinese-translation"
+    },
+    {
+      "officialName": "Film Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/film-studies"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/french"
+    },
+    {
+      "officialName": "French Language",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/french"
+    },
+    {
+      "officialName": "French Language and French Linguistics",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/french"
+    },
+    {
+      "officialName": "French Language and Literature",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/french"
+    },
+    {
+      "officialName": "French Language Learning",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/french"
+    },
+    {
+      "officialName": "French Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/french"
+    },
+    {
+      "officialName": "Functional French",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/functional-french"
+    },
+    {
+      "officialName": "Game Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/game-studies"
+    },
+    {
+      "officialName": "German Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/german"
+    },
+    {
+      "officialName": "German Studies in English",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/german"
+    },
+    {
+      "officialName": "Global Asia Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/global-asia-studies"
+    },
+    {
+      "officialName": "Global Leadership",
+      "degreeType": "BBA, HBA",
+      "programUrl": "https://future.utoronto.ca/program/global-leadership"
+    },
+    {
+      "officialName": "Greek",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/greek"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/history"
+    },
+    {
+      "officialName": "History and Philosophy of Science and Technology",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/history-and-philosophy-science-and-technology"
+    },
+    {
+      "officialName": "Indigenous Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/indigenous-studies"
+    },
+    {
+      "officialName": "Islamic Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/islamic-studies"
+    },
+    {
+      "officialName": "Italian",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/italian"
+    },
+    {
+      "officialName": "Italian Culture and Communication Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/italian"
+    },
+    {
+      "officialName": "Italian Language & Culture",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/italian"
+    },
+    {
+      "officialName": "Jewish Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/jewish-studies"
+    },
+    {
+      "officialName": "Journalism",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/journalism"
+    },
+    {
+      "officialName": "Language Teaching and Learning: French",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/language-teaching-and-learning-french"
+    },
+    {
+      "officialName": "Language Teaching and Learning: French & Italian",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/language-teaching-and-learning-french-italian"
+    },
+    {
+      "officialName": "Language Teaching and Learning: Italian",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/language-teaching-and-learning-italian"
+    },
+    {
+      "officialName": "Latin",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/latin"
+    },
+    {
+      "officialName": "Latin American & Caribbean Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/latin-american-and-caribbean-studies"
+    },
+    {
+      "officialName": "Latin American Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/latin-american-studies"
+    },
+    {
+      "officialName": "Linguistics",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/linguistics"
+    },
+    {
+      "officialName": "Literature and Critical Theory",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/literature-and-critical-theory"
+    },
+    {
+      "officialName": "Literature and Critical Theory: Comparative Literature Stream",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/literature-and-critical-theory"
+    },
+    {
+      "officialName": "Literature and Critical Theory: Cultural Theory Stream",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/literature-and-critical-theory"
+    },
+    {
+      "officialName": "Logic",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/logic"
+    },
+    {
+      "officialName": "Media and Communication Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/media-and-communication-studies"
+    },
+    {
+      "officialName": "Media Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/media-studies"
+    },
+    {
+      "officialName": "Mediaeval Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/mediaeval-studies"
+    },
+    {
+      "officialName": "Near and Middle Eastern Civilizations",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/near-and-middle-eastern-civilizations"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/philosophy"
+    },
+    {
+      "officialName": "Philosophy of Science",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/philosophy-science"
+    },
+    {
+      "officialName": "Portuguese",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/portuguese"
+    },
+    {
+      "officialName": "Professional Writing and Communication",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/professional-writing-and-communication"
+    },
+    {
+      "officialName": "Religion",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/religion"
+    },
+    {
+      "officialName": "Renaissance Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/renaissance-studies"
+    },
+    {
+      "officialName": "Slavic and East European Languages and Cultures",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/slavic-and-east-european-languages-and-cultures"
+    },
+    {
+      "officialName": "Slavic and East European Literature in Translation",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/slavic-and-east-european-languages-and-cultures"
+    },
+    {
+      "officialName": "South Asian Humanities",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/south-asian-studies"
+    },
+    {
+      "officialName": "South Asian Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/south-asian-studies"
+    },
+    {
+      "officialName": "Spanish",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/spanish"
+    },
+    {
+      "officialName": "Women and Gender Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/women-and-gender-studies"
+    },
+    {
+      "officialName": "Women, Gender and Sexuality Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/women-and-gender-studies"
+    },
+    {
+      "officialName": "Women’s and Gender Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/women-and-gender-studies"
+    },
+    {
+      "officialName": "Writing and Rhetoric",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/writing-and-rhetoric"
+    },
+    {
+      "officialName": "Yiddish, Al and Malka Green Program",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/yiddish-studies"
+    },
+    {
+      "officialName": "Actuarial Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/actuarial-science"
+    },
+    {
+      "officialName": "Applied Mathematics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/applied-mathematics"
+    },
+    {
+      "officialName": "Applied Statistics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/applied-statistics"
+    },
+    {
+      "officialName": "Astronomical Sciences",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/astronomical-sciences"
+    },
+    {
+      "officialName": "Astronomy",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/astronomy"
+    },
+    {
+      "officialName": "Astronomy and Astrophysics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/astronomy-and-astrophysics"
+    },
+    {
+      "officialName": "Astronomy and Physics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/astronomy-and-physics"
+    },
+    {
+      "officialName": "Biophysics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/biophysics"
+    },
+    {
+      "officialName": "Chemical Physics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/chemical-physics"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/chemistry"
+    },
+    {
+      "officialName": "Chemistry (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/chemistry"
+    },
+    {
+      "officialName": "Cognitive Science (HBSc)",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/cognitive-science-hbsc"
+    },
+    {
+      "officialName": "Materials Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/materials-science"
+    },
+    {
+      "officialName": "Mathematical Applications in Economics and Finance",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/mathematical-applications-economics-and-finance"
+    },
+    {
+      "officialName": "Mathematical Sciences",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/mathematical-sciences"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/mathematics"
+    },
+    {
+      "officialName": "Mathematics and Its Applications: Physical Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/mathematics-and-its-applications-physical-science"
+    },
+    {
+      "officialName": "Mathematics and Its Applications: Probability/Statistics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/mathematics-and-its-applications-probabilitystatistics"
+    },
+    {
+      "officialName": "Mathematics and Its Applications: Teaching",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/mathematics-and-its-applications-teaching"
+    },
+    {
+      "officialName": "Mathematics and Philosophy",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/mathematics-and-philosophy"
+    },
+    {
+      "officialName": "Mathematics and Physics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/mathematics-and-physics"
+    },
+    {
+      "officialName": "Physical and Mathematical Sciences",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/physical-and-mathematical-sciences"
+    },
+    {
+      "officialName": "Physical Sciences",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/physical-sciences"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/physics"
+    },
+    {
+      "officialName": "Physics and Astrophysics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/physics-and-astrophysics"
+    },
+    {
+      "officialName": "Physics and Philosophy",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/physics-and-philosophy"
+    },
+    {
+      "officialName": "Planetary Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/planetary-science"
+    },
+    {
+      "officialName": "Statistical Science: Methods and Practice",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/statistical-science"
+    },
+    {
+      "officialName": "Statistical Science: Theory and Methods",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/statistical-science"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/statistics"
+    },
+    {
+      "officialName": "Synthetic and Catalytic Chemistry",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/synthetic-and-catalytic-chemistry"
+    },
+    {
+      "officialName": "Drama",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/drama"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/music"
+    },
+    {
+      "officialName": "Music Education (Classical)",
+      "degreeType": "MusBac",
+      "programUrl": "https://future.utoronto.ca/program/music-classical"
+    },
+    {
+      "officialName": "Music Education (Jazz)",
+      "degreeType": "MusBac",
+      "programUrl": "https://future.utoronto.ca/program/music-jazz"
+    },
+    {
+      "officialName": "Music Industry & Technology",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/music-industry-and-technology"
+    },
+    {
+      "officialName": "Music Performance (Classical)",
+      "degreeType": "MusBacPerf",
+      "programUrl": "https://future.utoronto.ca/program/music-classical"
+    },
+    {
+      "officialName": "Music Performance (Jazz)",
+      "degreeType": "MusBacPerf",
+      "programUrl": "https://future.utoronto.ca/program/music-jazz"
+    },
+    {
+      "officialName": "Music with Ensemble Option",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/music"
+    },
+    {
+      "officialName": "Music: Composition (Classical)",
+      "degreeType": "MusBac",
+      "programUrl": "https://future.utoronto.ca/program/music-classical"
+    },
+    {
+      "officialName": "Music: History, Culture & Theory (Classical)",
+      "degreeType": "MusBac",
+      "programUrl": "https://future.utoronto.ca/program/music-classical"
+    },
+    {
+      "officialName": "Music: Interdisciplinary Music Studies (Classical)",
+      "degreeType": "MusBac",
+      "programUrl": "https://future.utoronto.ca/program/music-classical"
+    },
+    {
+      "officialName": "Music: Interdisciplinary Music Studies (Jazz)",
+      "degreeType": "MusBac",
+      "programUrl": "https://future.utoronto.ca/program/music-jazz"
+    },
+    {
+      "officialName": "Theatre and Drama Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/theatre-and-drama-studies"
+    },
+    {
+      "officialName": "Theatre and Performance",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/theatre-and-performance"
+    },
+    {
+      "officialName": "Aging and Society ",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/aging-and-society"
+    },
+    {
+      "officialName": "American Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/american-studies"
+    },
+    {
+      "officialName": "Anthropology (HBA)",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/anthropology-hba"
+    },
+    {
+      "officialName": "Anthropology: General",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/anthropology-hba"
+    },
+    {
+      "officialName": "Anthropology: Society, Culture, and Language",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/anthropology-hba"
+    },
+    {
+      "officialName": "Anthropology: Socio-Cultural",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/anthropology-socio-cultural"
+    },
+    {
+      "officialName": "Archaeology",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/archaeology"
+    },
+    {
+      "officialName": "Bioethics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/bioethics"
+    },
+    {
+      "officialName": "Biomedical Ethics",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/biomedical-ethics"
+    },
+    {
+      "officialName": "Cinema Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/cinema-studies"
+    },
+    {
+      "officialName": "City Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/city-studies"
+    },
+    {
+      "officialName": "Criminology & Socio-Legal Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/criminology"
+    },
+    {
+      "officialName": "Criminology, Law & Society",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/criminology"
+    },
+    {
+      "officialName": "Critical Migration Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/critical-migration-studies"
+    },
+    {
+      "officialName": "Critical Studies in Equity and Solidarity",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/critical-studies-equity-and-solidarity"
+    },
+    {
+      "officialName": "Culture, Creativity and Cities",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/culture-creativity-amd-cities"
+    },
+    {
+      "officialName": "Economics & Political Science",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/economics-and-political-science"
+    },
+    {
+      "officialName": "Education and Society",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/education-and-society"
+    },
+    {
+      "officialName": "Education Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/education-studies"
+    },
+    {
+      "officialName": "Ethics, Law & Society",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/ethics-society-and-law"
+    },
+    {
+      "officialName": "Ethics, Society and Law",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/ethics-society-and-law"
+    },
+    {
+      "officialName": "European Affairs",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/european-studies"
+    },
+    {
+      "officialName": "Exceptionality in Human Learning",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/exceptionality-human-learning"
+    },
+    {
+      "officialName": "Food Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/food-studies"
+    },
+    {
+      "officialName": "History of Religions",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/history-religions"
+    },
+    {
+      "officialName": "Industrial Relations and Human Resources",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/industrial-relations-and-human-resources"
+    },
+    {
+      "officialName": "International Affairs",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/international-affairs"
+    },
+    {
+      "officialName": "International Development Studies (Co-op) (HBA)",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/international-development-studies-hba"
+    },
+    {
+      "officialName": "International Development Studies (Co-op) (HBSc)",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/international-development-studies-hbsc"
+    },
+    {
+      "officialName": "International Development Studies (HBA)",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/international-development-studies-hba"
+    },
+    {
+      "officialName": "International Development Studies (HBSc)",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/international-development-studies-hbsc"
+    },
+    {
+      "officialName": "International Relations",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/international-relations"
+    },
+    {
+      "officialName": "Material Culture and Semiotics",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/material-culture-and-semiotics"
+    },
+    {
+      "officialName": "Peace, Conflict and Justice",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/peace-conflict-and-justice"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/political-science"
+    },
+    {
+      "officialName": "Public Law",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/public-law"
+    },
+    {
+      "officialName": "Public Policy",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/public-policy"
+    },
+    {
+      "officialName": "Science, Technology and Society",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/science-technology-and-society"
+    },
+    {
+      "officialName": "Sexual Diversity Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/sexual-diversity-studies"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/sociology"
+    },
+    {
+      "officialName": "Urban Public Policy and Governance",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/urban-public-policy-and-governance"
+    },
+    {
+      "officialName": "Urban Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/urban-studies"
+    },
+    {
+      "officialName": "Work and Organizations: Humanities Contexts",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/work-and-organizations-humanities-contexts"
+    },
+    {
+      "officialName": "Work and Organizations: Sciences Contexts",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/work-and-organizations-sciences-contexts"
+    },
+    {
+      "officialName": "Work and Organizations: Social Sciences Contexts",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/work-and-organizations-social-sciences-contexts"
+    },
+    {
+      "officialName": "Applied Climatology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/applied-climatology"
+    },
+    {
+      "officialName": "Climate Change Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/climate-change-studies"
+    },
+    {
+      "officialName": "Earth and Environmental Systems",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/earth-and-environmental-systems"
+    },
+    {
+      "officialName": "Earth Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/earth-science"
+    },
+    {
+      "officialName": "Ecology & Evolution",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/ecology-evolution"
+    },
+    {
+      "officialName": "Ecology and Evolutionary Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/ecology-evolution"
+    },
+    {
+      "officialName": "Environment and Behaviour",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/environment-and-behaviour"
+    },
+    {
+      "officialName": "Environment and Energy",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/environment-and-energy"
+    },
+    {
+      "officialName": "Environment and Health",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/environment-and-health"
+    },
+    {
+      "officialName": "Environment and Toxicology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/environment-and-toxicology"
+    },
+    {
+      "officialName": "Environmental Anthropology",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/environmental-anthropology"
+    },
+    {
+      "officialName": "Environmental Biology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/environmental-biology"
+    },
+    {
+      "officialName": "Environmental Chemistry",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/environmental-chemistry"
+    },
+    {
+      "officialName": "Environmental Chemistry (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/environmental-chemistry"
+    },
+    {
+      "officialName": "Environmental Economics",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/environmental-economics"
+    },
+    {
+      "officialName": "Environmental Ethics",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/environmental-ethics"
+    },
+    {
+      "officialName": "Environmental Geography",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/environmental-geography"
+    },
+    {
+      "officialName": "Environmental Geoscience",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/environmental-geosciences"
+    },
+    {
+      "officialName": "Environmental Geoscience (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/environmental-geosciences"
+    },
+    {
+      "officialName": "Environmental Geosciences",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/environmental-geosciences"
+    },
+    {
+      "officialName": "Environmental Law and Policy",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/environmental-law-and-policy"
+    },
+    {
+      "officialName": "Environmental Management",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/environmental-management"
+    },
+    {
+      "officialName": "Environmental Physics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/environmental-physics"
+    },
+    {
+      "officialName": "Environmental Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/environmental-science"
+    },
+    {
+      "officialName": "Environmental Science (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/environmental-science"
+    },
+    {
+      "officialName": "Environmental Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/environmental-studies"
+    },
+    {
+      "officialName": "Forest Conservation",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/forest-conservation"
+    },
+    {
+      "officialName": "Forest Conservation Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/forest-conservation-science"
+    },
+    {
+      "officialName": "Geographic Information Science",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/geographic-information-science"
+    },
+    {
+      "officialName": "Geographical Information Systems",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/geographical-information-systems"
+    },
+    {
+      "officialName": "Geography (HBA)",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/geography-hba"
+    },
+    {
+      "officialName": "Geography (HBSc)",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/geography-hbsc"
+    },
+    {
+      "officialName": "Geology",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/geology"
+    },
+    {
+      "officialName": "Geophysics",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/geophysics"
+    },
+    {
+      "officialName": "Geoscience",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/geoscience"
+    },
+    {
+      "officialName": "GeoSpatial Data Science",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/geospatial-data-science"
+    },
+    {
+      "officialName": "Global Environmental Change",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/global-environmental-change"
+    },
+    {
+      "officialName": "Global Environmental Change (Health Sciences Stream)",
+      "degreeType": "HBSc + HSC",
+      "programUrl": "https://future.utoronto.ca/program/global-environmental-change"
+    },
+    {
+      "officialName": "Human Geography",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/human-geography"
+    },
+    {
+      "officialName": "Natural Sciences & Environmental Management",
+      "degreeType": "HBSc",
+      "programUrl": "https://future.utoronto.ca/program/natural-sciences-and-environmental-management"
+    },
+    {
+      "officialName": "Physical and Human Geography",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/physical-human-geography"
+    },
+    {
+      "officialName": "Sustainability",
+      "degreeType": "HBA",
+      "programUrl": "https://future.utoronto.ca/program/sustainability"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

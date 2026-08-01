@@ -1,0 +1,24 @@
+import { resolve } from 'node:path'
+import type { UndergraduateProgramIdentity } from '../../src/types'
+import { catalogSlug,catalogSubjectAreas,currentHongKongDate,importCatalogReconciliation,readOfficialJsonOrEvidence,type CatalogExclusion,type CatalogReconciliation,writeCatalogAudit } from '../lib/catalog-reconciliation'
+
+const schoolId='catalog-united-states-46',schoolName='University of Arizona',catalogUrl='https://api.prod.ds.trellis.arizona.edu/api/v1/majors',expectedCount=691,expectedBachelor=351
+const evidencePath=resolve(process.cwd(),'docs/catalog-evidence/university-arizona/all-programs-api.json'),auditPath=resolve(process.cwd(),'docs/university-arizona-undergraduate-catalog-audit.json')
+type Row={degreeClass:string;name:string;academicPlan:string;academicSubPlan:string|null;compositeAcademicPlan:string;degreeType:string;academicCareer:string;collegeName:string;description:string;courseLocations:string[];preMajorRequired:boolean;url:string|null;metaTitle:string}
+
+const main=async()=>{
+  const checkedAt=currentHongKongDate(),rows=JSON.parse(await readOfficialJsonOrEvidence(catalogUrl,evidencePath,process.argv.includes('--refresh'),{minLength:2_500_000,timeoutMs:120_000})) as Row[]
+  if(rows.length!==expectedCount)throw new Error(`${schoolName}: expected ${expectedCount} official API rows, found ${rows.length}.`)
+  if(new Set(rows.map(row=>row.compositeAcademicPlan)).size!==expectedCount)throw new Error(`${schoolName}: composite academic-plan identities are not unique.`)
+  const bachelors=rows.filter(row=>row.degreeClass==='bachelor')
+  if(bachelors.length!==expectedBachelor||bachelors.some(row=>row.academicCareer!=='UGRD'||!row.name||!row.degreeType))throw new Error(`${schoolName}: bachelor classification invariant failed.`)
+  const records:UndergraduateProgramIdentity[]=bachelors.map((row,index)=>{
+    const fallback=`https://www.arizona.edu/degree-search/majors/${encodeURIComponent(row.compositeAcademicPlan)}`
+    const officialUrl=row.url&&/^https?:\/\//i.test(row.url)?row.url.replace(/^http:\/\//i,'https://'):fallback
+    return {id:`program-${schoolId}-${catalogSlug(row.name)}-${catalogSlug(row.compositeAcademicPlan)}-${String(index+1).padStart(3,'0')}`,schoolId,officialName:row.name,degreeType:row.degreeType,subjectAreas:catalogSubjectAreas(row.name),programUrl:officialUrl,sourceUrl:catalogUrl,sourceName:'University of Arizona official Degree Search majors API',checkedAt,status:'verified-identity',discoveryMethod:'official-course-catalog',confidence:.999,note:`Exact current bachelor identity retained because the official API classifies degreeClass=bachelor and academicCareer=UGRD. Academic plan: ${row.compositeAcademicPlan}; college: ${row.collegeName}; published location(s): ${(row.courseLocations||[]).join(', ')||'not separately stated'}.${row.preMajorRequired?' Official API marks a pre-major requirement.':''}`,canonicalProgramKey:row.compositeAcademicPlan,catalogAcademicYear:`Live official Degree Search API checked ${checkedAt}`,catalogSourceUrl:catalogUrl,campus:(row.courseLocations||[]).join(', ')||'See official Degree Search',teachingLanguage:['English'],attendanceMode:'unknown',deliveryMode:(row.courseLocations||[]).some(value=>/online/i.test(value))?'hybrid':'on-campus',currentStatus:'current'}
+  })
+  const exclusions:CatalogExclusion[]=rows.filter(row=>row.degreeClass!=='bachelor').map(row=>({officialName:`${row.name} (${row.degreeType})`,url:row.url&&/^https?:\/\//i.test(row.url)?row.url:catalogUrl,reason:`Official API classifies degreeClass=${row.degreeClass} and academicCareer=${row.academicCareer}; outside bachelor scope.`}))
+  const result:CatalogReconciliation={schoolId,schoolName,catalogUrl,expectedDomains:['api.prod.ds.trellis.arizona.edu','arizona.edu'],catalogAcademicYear:`Live official Degree Search API checked ${checkedAt}`,platform:'University of Arizona official Degree Search complete majors API',sourceUrls:[catalogUrl],checkedAt,discoveredCount:expectedCount,records,exclusions,unresolved:[],methodology:'Consumed the complete public API used by the official University of Arizona Degree Search, asserted 691 unique composite academic-plan identities, retained every row explicitly classified degreeClass=bachelor and academicCareer=UGRD, and explicitly excluded every master, doctoral and certificate identity using the same official fields.',note:`${expectedCount} official API program identities = ${records.length} exact bachelor identities + ${exclusions.length} official non-bachelor exclusions + 0 unresolved.`}
+  await writeCatalogAudit(auditPath,result);if(!process.argv.includes('--audit-only'))await importCatalogReconciliation(result);process.stdout.write(`${schoolName}: ${expectedCount} = ${records.length} verified + ${exclusions.length} excluded + 0 unresolved.\n`)
+}
+await main()

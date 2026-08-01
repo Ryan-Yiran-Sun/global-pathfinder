@@ -1,0 +1,8 @@
+import assert from 'node:assert/strict'
+import { readFile } from 'node:fs/promises'
+import test from 'node:test'
+import { classifyNtnuStudies, parseNtnuProgrammePage } from '../scripts/adapters/ntnu-undergraduate-batch'
+
+test('NTNU classifier retains only current admitting bachelor routes',()=>{const bachelor={studyprogStudyLevel:'Bachelor 3 years',hasAdmission:true},closed={studyprogStudyLevel:'Bachelor 3 years',hasAdmission:false},master={studyprogStudyLevel:'Master 2 years',hasAdmission:true};const result=classifyNtnuStudies({numFound:3,docs:[bachelor,closed,master]} as never);assert.equal(result.verified.length,1);assert.equal(result.excluded.length,2)})
+test('NTNU exact page parser extracts language and deadline',()=>{const parsed=parseNtnuProgrammePage('<title>Aquaculture</title><h2>Admission</h2><p>General admission.</p><p><strong>Language of instruction</strong>: Norwegian</p><p>The application deadline for the programme is <strong>April 15th.</strong></p>');assert.equal(parsed.language,'Norwegian');assert.equal(parsed.deadline,'April 15th')})
+test('NTNU staged package closes all invariants',{skip:process.env.NTNU_PACKAGE_READY!=='1'},async()=>{const payload=JSON.parse(await readFile('docs/import-packages/ntnu-2026-2027.json','utf8'));const catalog=payload.catalogs[0],cost=payload.costs[0],requirements=payload.requirements[0];assert.equal(catalog.discoveredCount,catalog.records.length+catalog.exclusions.length);assert.equal(catalog.unresolved.length,0);assert.equal(catalog.records.length,91);assert.equal(cost.records.length,91);assert.equal(requirements.records.length,455);assert.equal(requirements.unresolved.length,0)})

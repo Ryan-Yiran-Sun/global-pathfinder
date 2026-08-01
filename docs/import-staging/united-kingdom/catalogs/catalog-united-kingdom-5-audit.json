@@ -1,0 +1,1536 @@
+{
+  "schoolId": "catalog-united-kingdom-5",
+  "schoolName": "University of Southampton",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.southampton.ac.uk/courses",
+  "expectedDomains": [
+    "southampton.ac.uk"
+  ],
+  "catalogAcademicYear": "2026 live undergraduate CourseFinder",
+  "platform": "Official Drupal CourseFinder undergraduate cards plus exact course pages",
+  "discoveredCount": 251,
+  "verifiedCount": 248,
+  "excludedCount": 3,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "The official undergraduate CourseFinder card remains in the directory, but its exact URL currently redirects to the general CourseFinder and no longer publishes an awarded qualification page.": 3
+  },
+  "methodology": "Enumerated every card explicitly marked ug_course_v1 in the official CourseFinder, deduplicated exact URLs, then required each exact page to publish a course heading and the statement that the qualification is awarded by the University of Southampton. Stale cards redirecting to the directory are explicit exclusions.",
+  "note": "251 official undergraduate cards = 248 verified exact identities + 3 stale-card exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.southampton.ac.uk/courses",
+    "https://www.southampton.ac.uk/courses/accounting-finance-degree-bsc",
+    "https://www.southampton.ac.uk/courses/accounting-finance-with-placement-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/accounting-finance-with-study-abroad-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/accounting-taxation-degree-bsc",
+    "https://www.southampton.ac.uk/courses/accounting-taxation-with-placement-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/acoustical-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/acoustical-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/aeronautics-astronautics-degree-beng",
+    "https://www.southampton.ac.uk/courses/aeronautics-astronautics-degree-meng",
+    "https://www.southampton.ac.uk/courses/aeronautics-astronautics-aerodynamics-degree-meng",
+    "https://www.southampton.ac.uk/courses/aeronautics-astronautics-spacecraft-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/aerospace-electronic-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/aerospace-electronic-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/ancient-history-degree-ba",
+    "https://www.southampton.ac.uk/courses/ancient-history-history-degree-ba",
+    "https://www.southampton.ac.uk/courses/ancient-history-history-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/ancient-history-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/archaeology-degree-ba",
+    "https://www.southampton.ac.uk/courses/ancient-history-archaeology-degree-ba",
+    "https://www.southampton.ac.uk/courses/ancient-history-archaeology-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/archaeology-anthropology-degree-ba",
+    "https://www.southampton.ac.uk/courses/archaeology-anthropology-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/archaeology-history-degree-ba",
+    "https://www.southampton.ac.uk/courses/archaeology-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/artificial-intelligence-degree-beng",
+    "https://www.southampton.ac.uk/courses/artificial-intelligence-degree-meng",
+    "https://www.southampton.ac.uk/courses/astrophysics-with-year-abroad-degree-mphys",
+    "https://www.southampton.ac.uk/courses/audiology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/audiology-degree-msci",
+    "https://www.southampton.ac.uk/courses/biochemistry-degree-msci",
+    "https://www.southampton.ac.uk/courses/biochemistry-degree-bsc",
+    "https://www.southampton.ac.uk/courses/biology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/biology-degree-msci",
+    "https://www.southampton.ac.uk/courses/biology-marine-biology-degree-msci",
+    "https://www.southampton.ac.uk/courses/biology-marine-biology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/biomedical-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/biomedical-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/biomedical-engineering-mechanics-degree-beng",
+    "https://www.southampton.ac.uk/courses/biomedical-engineering-mechanics-degree-meng",
+    "https://www.southampton.ac.uk/courses/medical-engineering-with-industrial-placement-year-degree-meng",
+    "https://www.southampton.ac.uk/courses/biomedical-engineering-with-industrial-studies-degree-meng",
+    "https://www.southampton.ac.uk/courses/biomedical-sciences-degree-msci",
+    "https://www.southampton.ac.uk/courses/biomedical-sciences-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-analytics-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-analytics-with-placement-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-analytics-with-study-abroad-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-entrepreneurship-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-entrepreneurship-with-placement-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-entrepreneurship-with-study-abroad-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-management-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-management-accounting-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-management-accounting-with-placement-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-management-human-resource-management-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-management-human-resource-management-with-placement-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-management-with-placement-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-management-with-study-abroad-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-artificial-intelligence-degree-bsc",
+    "https://www.southampton.ac.uk/courses/cardiac-physiology-healthcare-science-degree-bsc",
+    "https://www.southampton.ac.uk/courses/chemical-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/chemical-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/chemistry-degree-mchem",
+    "https://www.southampton.ac.uk/courses/chemistry-degree-bsc",
+    "https://www.southampton.ac.uk/courses/chemistry-digital-methods-computational-modelling-degree-bsc",
+    "https://www.southampton.ac.uk/courses/chemistry-digital-methods-computational-modelling-degree-mchem",
+    "https://www.southampton.ac.uk/courses/chemistry-with-external-placement-degree-mchem",
+    "https://www.southampton.ac.uk/courses/chemistry-with-medicinal-chemistry-degree-bsc",
+    "https://www.southampton.ac.uk/courses/chemistry-with-medicinal-chemistry-degree-mchem",
+    "https://www.southampton.ac.uk/courses/chemistry-with-year-long-industry-experience-degree-mchem",
+    "https://www.southampton.ac.uk/courses/civil-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/civil-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/civil-engineering-architectural-design-degree-meng",
+    "https://www.southampton.ac.uk/courses/computer-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/computer-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/computer-science-degree-meng",
+    "https://www.southampton.ac.uk/courses/computer-science-degree-bsc",
+    "https://www.southampton.ac.uk/courses/computer-science-with-artificial-intelligence-degree-meng",
+    "https://www.southampton.ac.uk/courses/computer-science-with-cyber-security-degree-meng",
+    "https://www.southampton.ac.uk/courses/creative-computing-degree-bsc",
+    "https://www.southampton.ac.uk/courses/criminology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/criminology-psychology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/earth-sciences-degree-bsc",
+    "https://www.southampton.ac.uk/courses/earth-sciences-degree-msci",
+    "https://www.southampton.ac.uk/courses/economics-degree-ba",
+    "https://www.southampton.ac.uk/courses/economics-degree-mecon",
+    "https://www.southampton.ac.uk/courses/economics-degree-bsc",
+    "https://www.southampton.ac.uk/courses/economics-accounting-degree-bsc",
+    "https://www.southampton.ac.uk/courses/economics-actuarial-science-degree-bsc",
+    "https://www.southampton.ac.uk/courses/economics-business-management-degree-bsc",
+    "https://www.southampton.ac.uk/courses/economics-finance-degree-bsc",
+    "https://www.southampton.ac.uk/courses/economics-with-data-science-degree-bsc",
+    "https://www.southampton.ac.uk/courses/education-degree-bsc",
+    "https://www.southampton.ac.uk/courses/education-psychology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/electrical-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/electrical-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/electrical-electronic-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/electrical-electronic-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/electronic-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/electronic-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/electronic-engineering-with-artificial-intelligence-degree-meng",
+    "https://www.southampton.ac.uk/courses/electronic-engineering-with-computer-systems-degree-meng",
+    "https://www.southampton.ac.uk/courses/electronic-engineering-with-nanotechnology-degree-meng",
+    "https://www.southampton.ac.uk/courses/electronic-engineering-with-photonics-degree-meng",
+    "https://www.southampton.ac.uk/courses/electronic-engineering-with-wireless-communications-degree-meng",
+    "https://www.southampton.ac.uk/courses/english-degree-ba",
+    "https://www.southampton.ac.uk/courses/english-language-linguistics-degree-ba",
+    "https://www.southampton.ac.uk/courses/english-language-linguistics-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/english-language-literature-degree-ba",
+    "https://www.southampton.ac.uk/courses/english-history-degree-ba",
+    "https://www.southampton.ac.uk/courses/english-history-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/one-modern-language-english-degree-ba",
+    "https://www.southampton.ac.uk/courses/english-with-creative-writing-degree-ba",
+    "https://www.southampton.ac.uk/courses/environmental-geoscience-degree-bsc",
+    "https://www.southampton.ac.uk/courses/environmental-geoscience-degree-msci",
+    "https://www.southampton.ac.uk/courses/environmental-science-degree-bsc",
+    "https://www.southampton.ac.uk/courses/european-legal-studies-degree-llb",
+    "https://www.southampton.ac.uk/courses/fashion-design-degree-ba",
+    "https://www.southampton.ac.uk/courses/fashion-marketing-with-management-degree-ba",
+    "https://www.southampton.ac.uk/courses/film-studies-degree-ba",
+    "https://www.southampton.ac.uk/courses/film-studies-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/film-english-degree-ba",
+    "https://www.southampton.ac.uk/courses/film-english-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/film-history-degree-ba",
+    "https://www.southampton.ac.uk/courses/film-history-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/film-tv-digital-media-degree-ba",
+    "https://www.southampton.ac.uk/courses/finance-financial-technology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/finance-financial-technology-with-placement-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/finance-financial-technology-with-study-abroad-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/fine-art-degree-ba",
+    "https://www.southampton.ac.uk/courses/games-design-art-degree-ba",
+    "https://www.southampton.ac.uk/courses/geography-degree-bsc",
+    "https://www.southampton.ac.uk/courses/geography-degree-ba",
+    "https://www.southampton.ac.uk/courses/geology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/geology-degree-msci",
+    "https://www.southampton.ac.uk/courses/graphic-communication-degree-ba",
+    "https://www.southampton.ac.uk/courses/history-degree-ba",
+    "https://www.southampton.ac.uk/courses/one-modern-language-history-degree-ba",
+    "https://www.southampton.ac.uk/courses/history-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/human-geography-degree-ba",
+    "https://www.southampton.ac.uk/courses/illustration-ba",
+    "https://www.southampton.ac.uk/courses/international-business-degree-bsc",
+    "https://www.southampton.ac.uk/courses/international-legal-studies-degree-llb",
+    "https://www.southampton.ac.uk/courses/international-relations-degree-bsc",
+    "https://www.southampton.ac.uk/courses/language-culture-communication-degree-ba",
+    "https://www.southampton.ac.uk/courses/law-degree-llb",
+    "https://www.southampton.ac.uk/courses/law-accelerated-programme-degree-llb",
+    "https://www.southampton.ac.uk/courses/law-accelerated-programme-jd-pathway-degree-llb",
+    "https://www.southampton.ac.uk/courses/law-with-psychology-degree-llb",
+    "https://www.southampton.ac.uk/courses/liberal-arts-degree-ba",
+    "https://www.southampton.ac.uk/courses/luxury-brand-management-degree-ba",
+    "https://www.southampton.ac.uk/courses/marine-biology-degree-msci",
+    "https://www.southampton.ac.uk/courses/marine-biology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/marine-biology-with-oceanography-degree-msci",
+    "https://www.southampton.ac.uk/courses/marine-biology-with-oceanography-degree-bsc",
+    "https://www.southampton.ac.uk/courses/maritime-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/maritime-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/marketing-degree-bsc",
+    "https://www.southampton.ac.uk/courses/marketing-with-placement-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/marketing-with-study-abroad-year-degree-bsc",
+    "https://www.southampton.ac.uk/courses/mathematical-physics-degree-mmath",
+    "https://www.southampton.ac.uk/courses/mathematical-sciences-degree-bsc",
+    "https://www.southampton.ac.uk/courses/mathematics-degree-bsc",
+    "https://www.southampton.ac.uk/courses/mathematics-degree-mmath",
+    "https://www.southampton.ac.uk/courses/mathematics-with-actuarial-science-degree-bsc",
+    "https://www.southampton.ac.uk/courses/mathematics-with-computer-science-degree-bsc",
+    "https://www.southampton.ac.uk/courses/maths-with-data-science-degree-bsc",
+    "https://www.southampton.ac.uk/courses/mathematics-with-finance-degree-bsc",
+    "https://www.southampton.ac.uk/courses/mathematics-with-statistics-degree-bsc",
+    "https://www.southampton.ac.uk/courses/mathematics-operational-research-statistics-economics-degree-bsc",
+    "https://www.southampton.ac.uk/courses/mathematics-operational-research-statistics-economics-degree-mmorse",
+    "https://www.southampton.ac.uk/courses/mechanical-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/mechanical-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/mechanical-engineering-aerospace-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/mechanical-engineering-automotive-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/mechanical-engineering-biomedical-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/mechanical-engineering-manufacturing-degree-meng",
+    "https://www.southampton.ac.uk/courses/mechanical-engineering-mechatronics-degree-meng",
+    "https://www.southampton.ac.uk/courses/mechanical-engineering-sustainable-energy-systems-degree-meng",
+    "https://www.southampton.ac.uk/courses/mechatronic-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/mechatronic-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/medical-engineering-with-industrial-placement-year-degree-beng",
+    "https://www.southampton.ac.uk/courses/medicine-bm4-graduate-entry-degree-bmbs",
+    "https://www.southampton.ac.uk/courses/medicine-bm5-degree-bmbs",
+    "https://www.southampton.ac.uk/courses/medicine-bm6-widening-participation-degree-bmbs",
+    "https://www.southampton.ac.uk/courses/microbiology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/microbiology-masters-msci",
+    "https://www.southampton.ac.uk/courses/midwifery-degree-bsc",
+    "https://www.southampton.ac.uk/courses/modern-history-politics-degree-ba",
+    "https://www.southampton.ac.uk/courses/modern-history-politics-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/one-modern-language-french-german-spanish-degree-ba",
+    "https://www.southampton.ac.uk/courses/two-modern-languages-french-german-spanish-portuguese-degree-ba",
+    "https://www.southampton.ac.uk/courses/three-modern-languages-degree-ba",
+    "https://www.southampton.ac.uk/courses/french-and-german-linguistic-studies-degree-mlang",
+    "https://www.southampton.ac.uk/courses/french-and-spanish-linguistic-studies-degree-ba",
+    "https://www.southampton.ac.uk/courses/french-and-philosophy-degree-ba",
+    "https://www.southampton.ac.uk/courses/one-modern-language-business-management-degree-bsc",
+    "https://www.southampton.ac.uk/courses/one-modern-language-linguistics-french-german-spanish-degree-ba",
+    "https://www.southampton.ac.uk/courses/two-modern-languages-linguistics-french-german-spanish-degree-ba",
+    "https://www.southampton.ac.uk/courses/one-modern-language-philosophy-french-german-degree-ba",
+    "https://www.southampton.ac.uk/courses/one-modern-language-politics-french-german-spanish-degree-ba",
+    "https://www.southampton.ac.uk/courses/music-degree-ba",
+    "https://www.southampton.ac.uk/courses/music-business-management-degree-ba",
+    "https://www.southampton.ac.uk/courses/music-business-management-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/music-with-year-abroad-degree-ba",
+    "https://www.southampton.ac.uk/courses/neuroscience-degree-bsc",
+    "https://www.southampton.ac.uk/courses/neuroscience-degree-msci",
+    "https://www.southampton.ac.uk/courses/nursing-adult-child-degree-mnurs",
+    "https://www.southampton.ac.uk/courses/nursing-adult-degree-bsc",
+    "https://www.southampton.ac.uk/courses/nursing-child-mental-health-degree-mnurs",
+    "https://www.southampton.ac.uk/courses/nursing-child-degree-bsc",
+    "https://www.southampton.ac.uk/courses/nursing-adult-mental-health-degree-mnurs",
+    "https://www.southampton.ac.uk/courses/nursing-mental-health-degree-bsc",
+    "https://www.southampton.ac.uk/courses/occupational-therapy-degree-bsc",
+    "https://www.southampton.ac.uk/courses/oceanography-degree-msci",
+    "https://www.southampton.ac.uk/courses/oceanography-degree-bsc",
+    "https://www.southampton.ac.uk/courses/particle-physics-with-research-year-abroad-degree-mphys",
+    "https://www.southampton.ac.uk/courses/pharmacology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/pharmacology-drug-discovery-degree-msci",
+    "https://www.southampton.ac.uk/courses/philosophy-degree-ba",
+    "https://www.southampton.ac.uk/courses/economics-philosophy-degree-ba",
+    "https://www.southampton.ac.uk/courses/philosophy-english-degree-ba",
+    "https://www.southampton.ac.uk/courses/philosophy-history-degree-ba",
+    "https://www.southampton.ac.uk/courses/philosophy-politics-degree-ba",
+    "https://www.southampton.ac.uk/courses/philosophy-ethics-religion-degree-ba",
+    "https://www.southampton.ac.uk/courses/philosophy-politics-economics-degree-ba",
+    "https://www.southampton.ac.uk/courses/physical-geography-degree-bsc",
+    "https://www.southampton.ac.uk/courses/physics-degree-bsc",
+    "https://www.southampton.ac.uk/courses/physics-degree-mphys",
+    "https://www.southampton.ac.uk/courses/physics-with-artificial-intelligence-masters-mphys",
+    "https://www.southampton.ac.uk/courses/physics-with-astronomy-degree-mphys",
+    "https://www.southampton.ac.uk/courses/physics-with-industrial-placement-degree-mphys",
+    "https://www.southampton.ac.uk/courses/physics-with-mathematics-degree-mphys",
+    "https://www.southampton.ac.uk/courses/physics-with-quantum-science-technologies-degree-mphys",
+    "https://www.southampton.ac.uk/courses/physics-with-space-science-degree-mphys",
+    "https://www.southampton.ac.uk/courses/physics-with-year-of-experimental-research-degree-mphys",
+    "https://www.southampton.ac.uk/courses/physiotherapy-degree-bsc",
+    "https://www.southampton.ac.uk/courses/politics-degree-bsc",
+    "https://www.southampton.ac.uk/courses/politics-economics-degree-bsc",
+    "https://www.southampton.ac.uk/courses/politics-international-relations-degree-bsc",
+    "https://www.southampton.ac.uk/courses/product-design-degree-ba",
+    "https://www.southampton.ac.uk/courses/psychology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/robotics-engineering-masters-meng",
+    "https://www.southampton.ac.uk/courses/robotics-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/robotics-engineering-with-industrial-placement-degree-beng",
+    "https://www.southampton.ac.uk/courses/robotics-engineering-with-industrial-placement-masters-meng",
+    "https://www.southampton.ac.uk/courses/sociology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/sociology-criminology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/software-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/software-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/sustainable-luxury-textiles-degree-ba",
+    "https://www.southampton.ac.uk/courses/zoology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/zoology-degree-msci"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting and Finance (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/accounting-finance-degree-bsc"
+    },
+    {
+      "officialName": "Accounting and Finance with Placement Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/accounting-finance-with-placement-year-degree-bsc"
+    },
+    {
+      "officialName": "Accounting and Finance with Study Abroad Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/accounting-finance-with-study-abroad-year-degree-bsc"
+    },
+    {
+      "officialName": "Accounting and Taxation (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/accounting-taxation-degree-bsc"
+    },
+    {
+      "officialName": "Accounting and Taxation with Placement Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/accounting-taxation-with-placement-year-degree-bsc"
+    },
+    {
+      "officialName": "Acoustical Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/acoustical-engineering-degree-beng"
+    },
+    {
+      "officialName": "Acoustical Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/acoustical-engineering-degree-meng"
+    },
+    {
+      "officialName": "Aeronautics and Astronautics (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/aeronautics-astronautics-degree-beng"
+    },
+    {
+      "officialName": "Aeronautics and Astronautics (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/aeronautics-astronautics-degree-meng"
+    },
+    {
+      "officialName": "Aeronautics and Astronautics / Aerodynamics (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/aeronautics-astronautics-aerodynamics-degree-meng"
+    },
+    {
+      "officialName": "Aeronautics and Astronautics / Spacecraft Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/aeronautics-astronautics-spacecraft-engineering-degree-meng"
+    },
+    {
+      "officialName": "Aerospace Electronic Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/aerospace-electronic-engineering-degree-meng"
+    },
+    {
+      "officialName": "Aerospace Electronic Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/aerospace-electronic-engineering-degree-beng"
+    },
+    {
+      "officialName": "Ancient History (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/ancient-history-degree-ba"
+    },
+    {
+      "officialName": "Ancient History and History (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/ancient-history-history-degree-ba"
+    },
+    {
+      "officialName": "Ancient History and History with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/ancient-history-history-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Ancient History with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/ancient-history-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Archaeology (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/archaeology-degree-ba"
+    },
+    {
+      "officialName": "Archaeology and Ancient History (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/ancient-history-archaeology-degree-ba"
+    },
+    {
+      "officialName": "Archaeology and Ancient History with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/ancient-history-archaeology-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Archaeology and Anthropology (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/archaeology-anthropology-degree-ba"
+    },
+    {
+      "officialName": "Archaeology and Anthropology with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/archaeology-anthropology-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Archaeology with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/archaeology-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Artificial Intelligence (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/artificial-intelligence-degree-beng"
+    },
+    {
+      "officialName": "Artificial Intelligence (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/artificial-intelligence-degree-meng"
+    },
+    {
+      "officialName": "Astrophysics with Year Abroad (MPhys)",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.southampton.ac.uk/courses/astrophysics-with-year-abroad-degree-mphys"
+    },
+    {
+      "officialName": "Audiology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/audiology-degree-bsc"
+    },
+    {
+      "officialName": "Audiology (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/audiology-degree-msci"
+    },
+    {
+      "officialName": "Biochemistry (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/biochemistry-degree-msci"
+    },
+    {
+      "officialName": "Biochemistry (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/biochemistry-degree-bsc"
+    },
+    {
+      "officialName": "Biology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/biology-degree-bsc"
+    },
+    {
+      "officialName": "Biology (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/biology-degree-msci"
+    },
+    {
+      "officialName": "Biology and Marine Biology (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/biology-marine-biology-degree-msci"
+    },
+    {
+      "officialName": "Biology and Marine Biology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/biology-marine-biology-degree-bsc"
+    },
+    {
+      "officialName": "Biomedical Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/biomedical-engineering-degree-meng"
+    },
+    {
+      "officialName": "Biomedical Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/biomedical-engineering-degree-beng"
+    },
+    {
+      "officialName": "Biomedical Engineering (Mechanics and Materials) (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/biomedical-engineering-mechanics-degree-beng"
+    },
+    {
+      "officialName": "Biomedical Engineering (Mechanics and Materials) (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/biomedical-engineering-mechanics-degree-meng"
+    },
+    {
+      "officialName": "Biomedical Engineering (Mechanics and Materials) with Industrial Placement Year (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/medical-engineering-with-industrial-placement-year-degree-meng"
+    },
+    {
+      "officialName": "Biomedical Engineering with Industrial Studies (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/biomedical-engineering-with-industrial-studies-degree-meng"
+    },
+    {
+      "officialName": "Biomedical Sciences (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/biomedical-sciences-degree-msci"
+    },
+    {
+      "officialName": "Biomedical Sciences (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/biomedical-sciences-degree-bsc"
+    },
+    {
+      "officialName": "Business Analytics (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-analytics-degree-bsc"
+    },
+    {
+      "officialName": "Business Analytics with Placement Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-analytics-with-placement-year-degree-bsc"
+    },
+    {
+      "officialName": "Business Analytics with Study Abroad Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-analytics-with-study-abroad-year-degree-bsc"
+    },
+    {
+      "officialName": "Business Entrepreneurship (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-entrepreneurship-degree-bsc"
+    },
+    {
+      "officialName": "Business Entrepreneurship with Placement Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-entrepreneurship-with-placement-year-degree-bsc"
+    },
+    {
+      "officialName": "Business Entrepreneurship with Study Abroad Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-entrepreneurship-with-study-abroad-year-degree-bsc"
+    },
+    {
+      "officialName": "Business Management (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-management-degree-bsc"
+    },
+    {
+      "officialName": "Business Management and Accounting (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-management-accounting-degree-bsc"
+    },
+    {
+      "officialName": "Business Management and Accounting with Placement Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-management-accounting-with-placement-year-degree-bsc"
+    },
+    {
+      "officialName": "Business Management and Human Resource Management (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-management-human-resource-management-degree-bsc"
+    },
+    {
+      "officialName": "Business Management and Human Resource Management with Placement Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-management-human-resource-management-with-placement-year-degree-bsc"
+    },
+    {
+      "officialName": "Business Management with Placement Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-management-with-placement-year-degree-bsc"
+    },
+    {
+      "officialName": "Business Management with Study Abroad Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-management-with-study-abroad-year-degree-bsc"
+    },
+    {
+      "officialName": "Business and Artificial Intelligence (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/business-artificial-intelligence-degree-bsc"
+    },
+    {
+      "officialName": "Cardiac Physiology (Healthcare Science) (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/cardiac-physiology-healthcare-science-degree-bsc"
+    },
+    {
+      "officialName": "Chemical Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/chemical-engineering-degree-beng"
+    },
+    {
+      "officialName": "Chemical Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/chemical-engineering-degree-meng"
+    },
+    {
+      "officialName": "Chemistry (MChem)",
+      "degreeType": "MChem",
+      "programUrl": "https://www.southampton.ac.uk/courses/chemistry-degree-mchem"
+    },
+    {
+      "officialName": "Chemistry (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/chemistry-degree-bsc"
+    },
+    {
+      "officialName": "Chemistry (Digital Methods and Computational Modelling) (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/chemistry-digital-methods-computational-modelling-degree-bsc"
+    },
+    {
+      "officialName": "Chemistry (Digital Methods and Computational Modelling) (MChem)",
+      "degreeType": "MChem",
+      "programUrl": "https://www.southampton.ac.uk/courses/chemistry-digital-methods-computational-modelling-degree-mchem"
+    },
+    {
+      "officialName": "Chemistry with External Placement (MChem)",
+      "degreeType": "MChem",
+      "programUrl": "https://www.southampton.ac.uk/courses/chemistry-with-external-placement-degree-mchem"
+    },
+    {
+      "officialName": "Chemistry with Medicinal Chemistry (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/chemistry-with-medicinal-chemistry-degree-bsc"
+    },
+    {
+      "officialName": "Chemistry with Medicinal Chemistry (MChem)",
+      "degreeType": "MChem",
+      "programUrl": "https://www.southampton.ac.uk/courses/chemistry-with-medicinal-chemistry-degree-mchem"
+    },
+    {
+      "officialName": "Chemistry with Year-Long Industry Experience (MChem)",
+      "degreeType": "MChem",
+      "programUrl": "https://www.southampton.ac.uk/courses/chemistry-with-year-long-industry-experience-degree-mchem"
+    },
+    {
+      "officialName": "Civil Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/civil-engineering-degree-beng"
+    },
+    {
+      "officialName": "Civil Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/civil-engineering-degree-meng"
+    },
+    {
+      "officialName": "Civil Engineering with Architectural Design (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/civil-engineering-architectural-design-degree-meng"
+    },
+    {
+      "officialName": "Computer Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/computer-engineering-degree-beng"
+    },
+    {
+      "officialName": "Computer Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/computer-engineering-degree-meng"
+    },
+    {
+      "officialName": "Computer Science (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/computer-science-degree-meng"
+    },
+    {
+      "officialName": "Computer Science (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/computer-science-degree-bsc"
+    },
+    {
+      "officialName": "Computer Science with Artificial Intelligence (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/computer-science-with-artificial-intelligence-degree-meng"
+    },
+    {
+      "officialName": "Computer Science with Cyber Security (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/computer-science-with-cyber-security-degree-meng"
+    },
+    {
+      "officialName": "Creative Computing (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/creative-computing-degree-bsc"
+    },
+    {
+      "officialName": "Criminology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/criminology-degree-bsc"
+    },
+    {
+      "officialName": "Criminology and Psychology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/criminology-psychology-degree-bsc"
+    },
+    {
+      "officialName": "Earth Sciences (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/earth-sciences-degree-bsc"
+    },
+    {
+      "officialName": "Earth Sciences (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/earth-sciences-degree-msci"
+    },
+    {
+      "officialName": "Economics (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/economics-degree-ba"
+    },
+    {
+      "officialName": "Economics (MEcon)",
+      "degreeType": "MEcon",
+      "programUrl": "https://www.southampton.ac.uk/courses/economics-degree-mecon"
+    },
+    {
+      "officialName": "Economics (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/economics-degree-bsc"
+    },
+    {
+      "officialName": "Economics and Accounting (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/economics-accounting-degree-bsc"
+    },
+    {
+      "officialName": "Economics and Actuarial Science (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/economics-actuarial-science-degree-bsc"
+    },
+    {
+      "officialName": "Economics and Business Management (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/economics-business-management-degree-bsc"
+    },
+    {
+      "officialName": "Economics and Finance (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/economics-finance-degree-bsc"
+    },
+    {
+      "officialName": "Economics with Data Science (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/economics-with-data-science-degree-bsc"
+    },
+    {
+      "officialName": "Education (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/education-degree-bsc"
+    },
+    {
+      "officialName": "Education and Psychology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/education-psychology-degree-bsc"
+    },
+    {
+      "officialName": "Electrical Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/electrical-engineering-degree-meng"
+    },
+    {
+      "officialName": "Electrical Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/electrical-engineering-degree-beng"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/electrical-electronic-engineering-degree-beng"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/electrical-electronic-engineering-degree-meng"
+    },
+    {
+      "officialName": "Electronic Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/electronic-engineering-degree-meng"
+    },
+    {
+      "officialName": "Electronic Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/electronic-engineering-degree-beng"
+    },
+    {
+      "officialName": "Electronic Engineering with Artificial Intelligence (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/electronic-engineering-with-artificial-intelligence-degree-meng"
+    },
+    {
+      "officialName": "Electronic Engineering with Computer Systems (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/electronic-engineering-with-computer-systems-degree-meng"
+    },
+    {
+      "officialName": "Electronic Engineering with Nanotechnology (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/electronic-engineering-with-nanotechnology-degree-meng"
+    },
+    {
+      "officialName": "Electronic Engineering with Photonics (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/electronic-engineering-with-photonics-degree-meng"
+    },
+    {
+      "officialName": "Electronic Engineering with Wireless Communications (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/electronic-engineering-with-wireless-communications-degree-meng"
+    },
+    {
+      "officialName": "English (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/english-degree-ba"
+    },
+    {
+      "officialName": "English Language and Linguistics (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/english-language-linguistics-degree-ba"
+    },
+    {
+      "officialName": "English Language and Linguistics with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/english-language-linguistics-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "English Language and Literature (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/english-language-literature-degree-ba"
+    },
+    {
+      "officialName": "English and History (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/english-history-degree-ba"
+    },
+    {
+      "officialName": "English and History with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/english-history-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "English and Modern Languages (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/one-modern-language-english-degree-ba"
+    },
+    {
+      "officialName": "English with Creative Writing (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/english-with-creative-writing-degree-ba"
+    },
+    {
+      "officialName": "Environmental Geoscience (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/environmental-geoscience-degree-bsc"
+    },
+    {
+      "officialName": "Environmental Geoscience (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/environmental-geoscience-degree-msci"
+    },
+    {
+      "officialName": "Environmental Science (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/environmental-science-degree-bsc"
+    },
+    {
+      "officialName": "European Legal Studies (LLB)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.southampton.ac.uk/courses/european-legal-studies-degree-llb"
+    },
+    {
+      "officialName": "Fashion Design (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/fashion-design-degree-ba"
+    },
+    {
+      "officialName": "Fashion Marketing with Management (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/fashion-marketing-with-management-degree-ba"
+    },
+    {
+      "officialName": "Film Studies (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/film-studies-degree-ba"
+    },
+    {
+      "officialName": "Film Studies with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/film-studies-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Film and English (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/film-english-degree-ba"
+    },
+    {
+      "officialName": "Film and English with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/film-english-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Film and History (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/film-history-degree-ba"
+    },
+    {
+      "officialName": "Film and History with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/film-history-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Film, TV and Digital Media (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/film-tv-digital-media-degree-ba"
+    },
+    {
+      "officialName": "Finance and Financial Technology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/finance-financial-technology-degree-bsc"
+    },
+    {
+      "officialName": "Finance and Financial Technology with Placement Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/finance-financial-technology-with-placement-year-degree-bsc"
+    },
+    {
+      "officialName": "Finance and Financial Technology with Study Abroad Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/finance-financial-technology-with-study-abroad-year-degree-bsc"
+    },
+    {
+      "officialName": "Fine Art (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/fine-art-degree-ba"
+    },
+    {
+      "officialName": "Games Design and Art (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/games-design-art-degree-ba"
+    },
+    {
+      "officialName": "Geography (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/geography-degree-bsc"
+    },
+    {
+      "officialName": "Geography (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/geography-degree-ba"
+    },
+    {
+      "officialName": "Geology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/geology-degree-bsc"
+    },
+    {
+      "officialName": "Geology (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/geology-degree-msci"
+    },
+    {
+      "officialName": "Graphic Communication (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/graphic-communication-degree-ba"
+    },
+    {
+      "officialName": "History (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/history-degree-ba"
+    },
+    {
+      "officialName": "History and Modern Languages (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/one-modern-language-history-degree-ba"
+    },
+    {
+      "officialName": "History with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/history-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Human Geography (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/human-geography-degree-ba"
+    },
+    {
+      "officialName": "International Business (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/international-business-degree-bsc"
+    },
+    {
+      "officialName": "International Legal Studies (LLB)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.southampton.ac.uk/courses/international-legal-studies-degree-llb"
+    },
+    {
+      "officialName": "International Relations (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/international-relations-degree-bsc"
+    },
+    {
+      "officialName": "Language, Culture and Communication (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/language-culture-communication-degree-ba"
+    },
+    {
+      "officialName": "Law (LLB)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.southampton.ac.uk/courses/law-degree-llb"
+    },
+    {
+      "officialName": "Law Accelerated Programme (LLB)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.southampton.ac.uk/courses/law-accelerated-programme-degree-llb"
+    },
+    {
+      "officialName": "Law Accelerated Programme JD Pathway (LLB)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.southampton.ac.uk/courses/law-accelerated-programme-jd-pathway-degree-llb"
+    },
+    {
+      "officialName": "Law with Psychology (LLB)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.southampton.ac.uk/courses/law-with-psychology-degree-llb"
+    },
+    {
+      "officialName": "Liberal Arts (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/liberal-arts-degree-ba"
+    },
+    {
+      "officialName": "Luxury Brand Management (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/luxury-brand-management-degree-ba"
+    },
+    {
+      "officialName": "Marine Biology (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/marine-biology-degree-msci"
+    },
+    {
+      "officialName": "Marine Biology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/marine-biology-degree-bsc"
+    },
+    {
+      "officialName": "Marine Biology with Oceanography (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/marine-biology-with-oceanography-degree-msci"
+    },
+    {
+      "officialName": "Marine Biology with Oceanography (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/marine-biology-with-oceanography-degree-bsc"
+    },
+    {
+      "officialName": "Maritime Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/maritime-engineering-degree-meng"
+    },
+    {
+      "officialName": "Maritime Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/maritime-engineering-degree-beng"
+    },
+    {
+      "officialName": "Marketing (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/marketing-degree-bsc"
+    },
+    {
+      "officialName": "Marketing with Placement Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/marketing-with-placement-year-degree-bsc"
+    },
+    {
+      "officialName": "Marketing with Study Abroad Year (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/marketing-with-study-abroad-year-degree-bsc"
+    },
+    {
+      "officialName": "Mathematical Physics (MMath)",
+      "degreeType": "MMath",
+      "programUrl": "https://www.southampton.ac.uk/courses/mathematical-physics-degree-mmath"
+    },
+    {
+      "officialName": "Mathematical Sciences (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/mathematical-sciences-degree-bsc"
+    },
+    {
+      "officialName": "Mathematics (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/mathematics-degree-bsc"
+    },
+    {
+      "officialName": "Mathematics (MMath)",
+      "degreeType": "MMath",
+      "programUrl": "https://www.southampton.ac.uk/courses/mathematics-degree-mmath"
+    },
+    {
+      "officialName": "Mathematics with Actuarial Science (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/mathematics-with-actuarial-science-degree-bsc"
+    },
+    {
+      "officialName": "Mathematics with Computer Science (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/mathematics-with-computer-science-degree-bsc"
+    },
+    {
+      "officialName": "Mathematics with Data Science (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/maths-with-data-science-degree-bsc"
+    },
+    {
+      "officialName": "Mathematics with Finance (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/mathematics-with-finance-degree-bsc"
+    },
+    {
+      "officialName": "Mathematics with Statistics (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/mathematics-with-statistics-degree-bsc"
+    },
+    {
+      "officialName": "Mathematics, Operational Research, Statistics and Economics (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/mathematics-operational-research-statistics-economics-degree-bsc"
+    },
+    {
+      "officialName": "Mathematics, Operational Research, Statistics and Economics (MMORSE)",
+      "degreeType": "MMORSE",
+      "programUrl": "https://www.southampton.ac.uk/courses/mathematics-operational-research-statistics-economics-degree-mmorse"
+    },
+    {
+      "officialName": "Mechanical Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/mechanical-engineering-degree-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/mechanical-engineering-degree-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering / Aerospace Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/mechanical-engineering-aerospace-engineering-degree-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering / Automotive Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/mechanical-engineering-automotive-engineering-degree-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering / Biomedical Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/mechanical-engineering-biomedical-engineering-degree-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering / Manufacturing (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/mechanical-engineering-manufacturing-degree-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering / Mechatronics (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/mechanical-engineering-mechatronics-degree-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering / Sustainable Energy Systems (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/mechanical-engineering-sustainable-energy-systems-degree-meng"
+    },
+    {
+      "officialName": "Mechatronic Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/mechatronic-engineering-degree-beng"
+    },
+    {
+      "officialName": "Mechatronic Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/mechatronic-engineering-degree-meng"
+    },
+    {
+      "officialName": "Medical Engineering with Industrial Placement Year (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/medical-engineering-with-industrial-placement-year-degree-beng"
+    },
+    {
+      "officialName": "Medicine BM4 Graduate Entry (BMBS)",
+      "degreeType": "BMBS",
+      "programUrl": "https://www.southampton.ac.uk/courses/medicine-bm4-graduate-entry-degree-bmbs"
+    },
+    {
+      "officialName": "Medicine BM5 (BMBS)",
+      "degreeType": "BMBS",
+      "programUrl": "https://www.southampton.ac.uk/courses/medicine-bm5-degree-bmbs"
+    },
+    {
+      "officialName": "Medicine BM6 Widening Participation (BMBS)",
+      "degreeType": "BMBS",
+      "programUrl": "https://www.southampton.ac.uk/courses/medicine-bm6-widening-participation-degree-bmbs"
+    },
+    {
+      "officialName": "Microbiology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/microbiology-degree-bsc"
+    },
+    {
+      "officialName": "Microbiology (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/microbiology-masters-msci"
+    },
+    {
+      "officialName": "Midwifery (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/midwifery-degree-bsc"
+    },
+    {
+      "officialName": "Modern History and Politics (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/modern-history-politics-degree-ba"
+    },
+    {
+      "officialName": "Modern History and Politics with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/modern-history-politics-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Modern Languages (1 language: French, German or Spanish) (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/one-modern-language-french-german-spanish-degree-ba"
+    },
+    {
+      "officialName": "Modern Languages (2 languages: French, German, Portuguese or Spanish) (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/two-modern-languages-french-german-spanish-portuguese-degree-ba"
+    },
+    {
+      "officialName": "Modern Languages (3 languages: Chinese, French, German, Portuguese or Spanish) (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/three-modern-languages-degree-ba"
+    },
+    {
+      "officialName": "Modern Languages (French and German) and Linguistics (MLang)",
+      "degreeType": "MLang",
+      "programUrl": "https://www.southampton.ac.uk/courses/french-and-german-linguistic-studies-degree-mlang"
+    },
+    {
+      "officialName": "Modern Languages and Linguistics (2 languages: French, German or Spanish) (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/french-and-spanish-linguistic-studies-degree-ba"
+    },
+    {
+      "officialName": "Modern Languages and Philosophy (1 language: French or German) (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/french-and-philosophy-degree-ba"
+    },
+    {
+      "officialName": "Modern Languages and Business Management (1 language: French, German or Spanish) (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/one-modern-language-business-management-degree-bsc"
+    },
+    {
+      "officialName": "Modern Languages and Linguistics (1 Language: French, German or Spanish) (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/one-modern-language-linguistics-french-german-spanish-degree-ba"
+    },
+    {
+      "officialName": "Modern Languages and Linguistics (2 languages: French, German or Spanish) (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/two-modern-languages-linguistics-french-german-spanish-degree-ba"
+    },
+    {
+      "officialName": "Modern Languages and Philosophy (1 language: French or German) (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/one-modern-language-philosophy-french-german-degree-ba"
+    },
+    {
+      "officialName": "Modern Languages and Politics (1 language: French, German or Spanish) (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/one-modern-language-politics-french-german-spanish-degree-ba"
+    },
+    {
+      "officialName": "Music (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/music-degree-ba"
+    },
+    {
+      "officialName": "Music and Business Management (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/music-business-management-degree-ba"
+    },
+    {
+      "officialName": "Music and Business Management with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/music-business-management-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Music with Year Abroad (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/music-with-year-abroad-degree-ba"
+    },
+    {
+      "officialName": "Neuroscience (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/neuroscience-degree-bsc"
+    },
+    {
+      "officialName": "Neuroscience (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/neuroscience-degree-msci"
+    },
+    {
+      "officialName": "Nursing (Adult and Child) (MNurs)",
+      "degreeType": "MNurs",
+      "programUrl": "https://www.southampton.ac.uk/courses/nursing-adult-child-degree-mnurs"
+    },
+    {
+      "officialName": "Nursing (Adult) (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/nursing-adult-degree-bsc"
+    },
+    {
+      "officialName": "Nursing (Child and Mental Health) (MNurs)",
+      "degreeType": "MNurs",
+      "programUrl": "https://www.southampton.ac.uk/courses/nursing-child-mental-health-degree-mnurs"
+    },
+    {
+      "officialName": "Nursing (Child) (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/nursing-child-degree-bsc"
+    },
+    {
+      "officialName": "Nursing (Mental Health and Adult) (MNurs)",
+      "degreeType": "MNurs",
+      "programUrl": "https://www.southampton.ac.uk/courses/nursing-adult-mental-health-degree-mnurs"
+    },
+    {
+      "officialName": "Nursing (Mental Health) (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/nursing-mental-health-degree-bsc"
+    },
+    {
+      "officialName": "Occupational Therapy (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/occupational-therapy-degree-bsc"
+    },
+    {
+      "officialName": "Oceanography (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/oceanography-degree-msci"
+    },
+    {
+      "officialName": "Oceanography (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/oceanography-degree-bsc"
+    },
+    {
+      "officialName": "Particle Physics with Research Year Abroad (MPhys)",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.southampton.ac.uk/courses/particle-physics-with-research-year-abroad-degree-mphys"
+    },
+    {
+      "officialName": "Pharmacology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/pharmacology-degree-bsc"
+    },
+    {
+      "officialName": "Pharmacology and Drug Discovery (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/pharmacology-drug-discovery-degree-msci"
+    },
+    {
+      "officialName": "Philosophy (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/philosophy-degree-ba"
+    },
+    {
+      "officialName": "Philosophy and Economics (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/economics-philosophy-degree-ba"
+    },
+    {
+      "officialName": "Philosophy and English (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/philosophy-english-degree-ba"
+    },
+    {
+      "officialName": "Philosophy and History (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/philosophy-history-degree-ba"
+    },
+    {
+      "officialName": "Philosophy and Politics (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/philosophy-politics-degree-ba"
+    },
+    {
+      "officialName": "Philosophy, Ethics and Religion (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/philosophy-ethics-religion-degree-ba"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/philosophy-politics-economics-degree-ba"
+    },
+    {
+      "officialName": "Physical Geography (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/physical-geography-degree-bsc"
+    },
+    {
+      "officialName": "Physics (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/physics-degree-bsc"
+    },
+    {
+      "officialName": "Physics (MPhys)",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.southampton.ac.uk/courses/physics-degree-mphys"
+    },
+    {
+      "officialName": "Physics with Artificial Intelligence (MPhys)",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.southampton.ac.uk/courses/physics-with-artificial-intelligence-masters-mphys"
+    },
+    {
+      "officialName": "Physics with Astronomy (MPhys)",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.southampton.ac.uk/courses/physics-with-astronomy-degree-mphys"
+    },
+    {
+      "officialName": "Physics with Industrial Placement (MPhys)",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.southampton.ac.uk/courses/physics-with-industrial-placement-degree-mphys"
+    },
+    {
+      "officialName": "Physics with Mathematics (MPhys)",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.southampton.ac.uk/courses/physics-with-mathematics-degree-mphys"
+    },
+    {
+      "officialName": "Physics with Quantum Science and Technologies (MPhys)",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.southampton.ac.uk/courses/physics-with-quantum-science-technologies-degree-mphys"
+    },
+    {
+      "officialName": "Physics with Space Science (MPhys)",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.southampton.ac.uk/courses/physics-with-space-science-degree-mphys"
+    },
+    {
+      "officialName": "Physics with Year of Experimental Research (MPhys)",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.southampton.ac.uk/courses/physics-with-year-of-experimental-research-degree-mphys"
+    },
+    {
+      "officialName": "Physiotherapy (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/physiotherapy-degree-bsc"
+    },
+    {
+      "officialName": "Politics (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/politics-degree-bsc"
+    },
+    {
+      "officialName": "Politics and Economics (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/politics-economics-degree-bsc"
+    },
+    {
+      "officialName": "Politics and International Relations (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/politics-international-relations-degree-bsc"
+    },
+    {
+      "officialName": "Psychology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/psychology-degree-bsc"
+    },
+    {
+      "officialName": "Robotics (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/robotics-engineering-masters-meng"
+    },
+    {
+      "officialName": "Robotics (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/robotics-engineering-degree-beng"
+    },
+    {
+      "officialName": "Robotics with Industrial Placement Year (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/robotics-engineering-with-industrial-placement-degree-beng"
+    },
+    {
+      "officialName": "Robotics with Industrial Placement Year (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/robotics-engineering-with-industrial-placement-masters-meng"
+    },
+    {
+      "officialName": "Sociology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/sociology-degree-bsc"
+    },
+    {
+      "officialName": "Sociology and Criminology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/sociology-criminology-degree-bsc"
+    },
+    {
+      "officialName": "Software Engineering (MEng)",
+      "degreeType": "MEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/software-engineering-degree-meng"
+    },
+    {
+      "officialName": "Software Engineering (BEng)",
+      "degreeType": "BEng",
+      "programUrl": "https://www.southampton.ac.uk/courses/software-engineering-degree-beng"
+    },
+    {
+      "officialName": "Sustainable Luxury Textiles (BA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.southampton.ac.uk/courses/sustainable-luxury-textiles-degree-ba"
+    },
+    {
+      "officialName": "Zoology (BSc)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.southampton.ac.uk/courses/zoology-degree-bsc"
+    },
+    {
+      "officialName": "Zoology (MSci)",
+      "degreeType": "MSci",
+      "programUrl": "https://www.southampton.ac.uk/courses/zoology-degree-msci"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Archaeology and History (BA)",
+      "url": "https://www.southampton.ac.uk/courses/archaeology-history-degree-ba",
+      "reason": "The official undergraduate CourseFinder card remains in the directory, but its exact URL currently redirects to the general CourseFinder and no longer publishes an awarded qualification page."
+    },
+    {
+      "officialName": "Illustration (BA)",
+      "url": "https://www.southampton.ac.uk/courses/illustration-ba",
+      "reason": "The official undergraduate CourseFinder card remains in the directory, but its exact URL currently redirects to the general CourseFinder and no longer publishes an awarded qualification page."
+    },
+    {
+      "officialName": "Product Design (BA)",
+      "url": "https://www.southampton.ac.uk/courses/product-design-degree-ba",
+      "reason": "The official undergraduate CourseFinder card remains in the directory, but its exact URL currently redirects to the general CourseFinder and no longer publishes an awarded qualification page."
+    }
+  ],
+  "unresolved": []
+}

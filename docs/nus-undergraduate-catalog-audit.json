@@ -1,0 +1,445 @@
+{
+  "schoolId": "nus",
+  "schoolName": "National University of Singapore",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+  "expectedDomains": [
+    "nus.edu.sg",
+    "comp.nus.edu.sg",
+    "cde.nus.edu.sg",
+    "chs.nus.edu.sg",
+    "bba.nus.edu.sg",
+    "dentistry.nus.edu.sg",
+    "law.nus.edu.sg",
+    "medicine.nus.edu.sg",
+    "ystmusic.nus.edu.sg",
+    "pharmacy.nus.edu.sg",
+    "stat.nus.edu.sg",
+    "fass.nus.edu.sg",
+    "fst.nus.edu.sg",
+    "duke-nus.edu.sg",
+    "sps.nus.edu.sg",
+    "nuscollege.nus.edu.sg",
+    "nus.edu"
+  ],
+  "catalogAcademicYear": "Live official directories checked 2026-07-31",
+  "platform": "NUS OAM complete A-Z plus official college leaf directories",
+  "discoveredCount": 65,
+  "verifiedCount": 59,
+  "excludedCount": 6,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official enrichment/scholar programme layered onto an NUS degree, not a separate degree identity.": 1,
+    "Official second-major/enrichment pathway, not a standalone primary undergraduate degree identity.": 1,
+    "Official Honours College curriculum accompanies a degree-bearing faculty programme and awards a certificate rather than a separate degree.": 1,
+    "Official conditional pre-MD pathway layered onto Engineering, not a separately awarded undergraduate degree.": 1,
+    "Official enrichment programme within a primary science degree, not a standalone degree identity.": 1,
+    "Official undergraduate research opportunity, not a degree programme.": 1
+  },
+  "methodology": "Reconciled all 28 unique rows in the official OAM Undergraduate Programmes A-Z (rendered twice responsively). Expanded its three aggregate entries through NUS official college directories: CDE published 15 bachelor programmes, CHS published 30 primary bachelor identities, and Computing published exact AI/CS identities. Removed only overlaps already represented as direct OAM entries. Classified six explicitly non-degree enrichment/research pathways instead of silently dropping them.",
+  "note": "65 reconciled leaf rows = 59 verified degree/primary-major identities + 6 explicit non-degree exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.nus.edu.sg/oam/undergraduate-programmes",
+    "https://cde.nus.edu.sg/undergraduate/programmes/",
+    "https://cde.nus.edu.sg/wp-json/wp/v2/pages?slug=programmes",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://www.comp.nus.edu.sg/programmes/#ug",
+    "https://cde.nus.edu.sg/arch/programmes/bachelor-of-arts-in-architecture/",
+    "https://bba.nus.edu.sg/academic-programmes/bba-programme/introduction/",
+    "https://www.comp.nus.edu.sg/programmes/ug/ba/",
+    "https://www.comp.nus.edu.sg/programmes/ug/bais/",
+    "https://ceg.nus.edu.sg/",
+    "https://www.stat.nus.edu.sg/prospective-students/undergraduate-programme/data-science-and-economics/",
+    "https://www.dentistry.nus.edu.sg/",
+    "https://cde.nus.edu.sg/escholars",
+    "https://chs.nus.edu.sg/programmes/bes/",
+    "https://www.fst.nus.edu.sg/",
+    "https://cde.nus.edu.sg/did/",
+    "https://www.comp.nus.edu.sg/programmes/ug/isc/",
+    "https://cde.nus.edu.sg/idp",
+    "https://cde.nus.edu.sg/arch/programmes/bachelor-of-landscape-architecture/",
+    "https://law.nus.edu.sg/",
+    "https://medicine.nus.edu.sg/prospective-students/bachelor-of-medicine-and-bachelor-of-surgery-mbbs/",
+    "https://www.ystmusic.nus.edu.sg/",
+    "https://medicine.nus.edu.sg/nursing/",
+    "https://nuscollege.nus.edu.sg/",
+    "https://duke-nus.edu.sg/admissions/pre-md-pathways/nus-engineering-and-medicine",
+    "https://pharmacy.nus.edu.sg/study/undergraduate/bachelor-of-science-pharmaceutical-science/",
+    "https://pharmacy.nus.edu.sg/study/undergraduate/bachelor-of-pharmacy/",
+    "https://fass.nus.edu.sg/ppe/",
+    "https://sps.nus.edu.sg/",
+    "https://nus.edu/urop",
+    "https://cde.nus.edu.sg/bme/undergraduate/",
+    "https://cde.nus.edu.sg/chbe/undergraduate/beng-che/overview-of-the-bachelor-of-engineering-chemical-engineering-programme/",
+    "https://cde.nus.edu.sg/cee/undergraduate/beng-civil/",
+    "https://cde.nus.edu.sg/ece/undergraduate/electrical-engineering/ee-curriculum/",
+    "https://cde.nus.edu.sg/esp/",
+    "https://cde.nus.edu.sg/cee/undergraduate/beng-env/",
+    "https://cde.nus.edu.sg/isem/undergraduate/beng/overview/",
+    "https://cde.nus.edu.sg/dbe/introduction-1-1/",
+    "https://cde.nus.edu.sg/mse/undergraduates/admissions/",
+    "https://cde.nus.edu.sg/me/undergraduate/beng-me/overview/",
+    "https://cde.nus.edu.sg/me/undergraduate/beng-rmi/overview/",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://chs.nus.edu.sg/programmes/#prog-majors",
+    "https://www.comp.nus.edu.sg/programmes/ug/ai/",
+    "https://www.comp.nus.edu.sg/programmes/ug/cs/"
+  ],
+  "records": [
+    {
+      "officialName": "Architecture",
+      "degreeType": "Bachelor degree in design or architecture",
+      "programUrl": "https://cde.nus.edu.sg/arch/programmes/bachelor-of-arts-in-architecture/"
+    },
+    {
+      "officialName": "Business Administration",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bba.nus.edu.sg/academic-programmes/bba-programme/introduction/"
+    },
+    {
+      "officialName": "Business Analytics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.comp.nus.edu.sg/programmes/ug/ba/"
+    },
+    {
+      "officialName": "Business Artificial Intelligence Systems (formerly known as ‘Information Systems')",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.comp.nus.edu.sg/programmes/ug/bais/"
+    },
+    {
+      "officialName": "Computer Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://ceg.nus.edu.sg/"
+    },
+    {
+      "officialName": "Data Science & Economics",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://www.stat.nus.edu.sg/prospective-students/undergraduate-programme/data-science-and-economics/"
+    },
+    {
+      "officialName": "Dentistry",
+      "degreeType": "Bachelor of Dental Surgery",
+      "programUrl": "https://www.dentistry.nus.edu.sg/"
+    },
+    {
+      "officialName": "Environmental Studies",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/bes/"
+    },
+    {
+      "officialName": "Food Science & Technology",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.fst.nus.edu.sg/"
+    },
+    {
+      "officialName": "Industrial Design",
+      "degreeType": "Bachelor degree in design or architecture",
+      "programUrl": "https://cde.nus.edu.sg/did/"
+    },
+    {
+      "officialName": "Information Security",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.comp.nus.edu.sg/programmes/ug/isc/"
+    },
+    {
+      "officialName": "Landscape Architecture",
+      "degreeType": "Bachelor degree in design or architecture",
+      "programUrl": "https://cde.nus.edu.sg/arch/programmes/bachelor-of-landscape-architecture/"
+    },
+    {
+      "officialName": "Law",
+      "degreeType": "Bachelor of Laws",
+      "programUrl": "https://law.nus.edu.sg/"
+    },
+    {
+      "officialName": "Medicine",
+      "degreeType": "Bachelor of Medicine and Bachelor of Surgery",
+      "programUrl": "https://medicine.nus.edu.sg/prospective-students/bachelor-of-medicine-and-bachelor-of-surgery-mbbs/"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://www.ystmusic.nus.edu.sg/"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Bachelor of Science (Nursing)",
+      "programUrl": "https://medicine.nus.edu.sg/nursing/"
+    },
+    {
+      "officialName": "Pharmaceutical Science",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://pharmacy.nus.edu.sg/study/undergraduate/bachelor-of-science-pharmaceutical-science/"
+    },
+    {
+      "officialName": "Pharmacy",
+      "degreeType": "Bachelor of Pharmacy",
+      "programUrl": "https://pharmacy.nus.edu.sg/study/undergraduate/bachelor-of-pharmacy/"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics (PPE)",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://fass.nus.edu.sg/ppe/"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://cde.nus.edu.sg/bme/undergraduate/"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://cde.nus.edu.sg/chbe/undergraduate/beng-che/overview-of-the-bachelor-of-engineering-chemical-engineering-programme/"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://cde.nus.edu.sg/cee/undergraduate/beng-civil/"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://cde.nus.edu.sg/ece/undergraduate/electrical-engineering/ee-curriculum/"
+    },
+    {
+      "officialName": "Engineering Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://cde.nus.edu.sg/esp/"
+    },
+    {
+      "officialName": "Environmental and Sustainability Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://cde.nus.edu.sg/cee/undergraduate/beng-env/"
+    },
+    {
+      "officialName": "Industrial and Systems Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://cde.nus.edu.sg/isem/undergraduate/beng/overview/"
+    },
+    {
+      "officialName": "Infrastructure and Project Management",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://cde.nus.edu.sg/dbe/introduction-1-1/"
+    },
+    {
+      "officialName": "Materials Science and Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://cde.nus.edu.sg/mse/undergraduates/admissions/"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://cde.nus.edu.sg/me/undergraduate/beng-me/overview/"
+    },
+    {
+      "officialName": "Robotics and Machine Intelligence",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://cde.nus.edu.sg/me/undergraduate/beng-rmi/overview/"
+    },
+    {
+      "officialName": "Chinese Languages and Cultures",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Communications and New Media",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "English Language and Linguistics",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Malay Studies",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Southeast Asian Studies",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Chinese Studies (Bilingual)",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Data Science and Analytics",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "English Literature",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Japanese Studies",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Global Studies",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Life Sciences",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Quantitative Finance",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "South Asian Studies",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Theatre and Performance Studies",
+      "degreeType": "Bachelor of Arts, Social Sciences, or Science (Honours)",
+      "programUrl": "https://chs.nus.edu.sg/programmes/#prog-majors"
+    },
+    {
+      "officialName": "Artificial Intelligence",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.comp.nus.edu.sg/programmes/ug/ai/"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.comp.nus.edu.sg/programmes/ug/cs/"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Engineering Scholars Programme (E-Scholars)",
+      "url": "https://cde.nus.edu.sg/escholars",
+      "reason": "Official enrichment/scholar programme layered onto an NUS degree, not a separate degree identity."
+    },
+    {
+      "officialName": "Innovation and Design Programme (iDP)",
+      "url": "https://cde.nus.edu.sg/idp",
+      "reason": "Official second-major/enrichment pathway, not a standalone primary undergraduate degree identity."
+    },
+    {
+      "officialName": "NUS College",
+      "url": "https://nuscollege.nus.edu.sg/",
+      "reason": "Official Honours College curriculum accompanies a degree-bearing faculty programme and awards a certificate rather than a separate degree."
+    },
+    {
+      "officialName": "NUS Engineering and Medicine Track",
+      "url": "https://duke-nus.edu.sg/admissions/pre-md-pathways/nus-engineering-and-medicine",
+      "reason": "Official conditional pre-MD pathway layered onto Engineering, not a separately awarded undergraduate degree."
+    },
+    {
+      "officialName": "Special Programme in Science (SPS)",
+      "url": "https://sps.nus.edu.sg/",
+      "reason": "Official enrichment programme within a primary science degree, not a standalone degree identity."
+    },
+    {
+      "officialName": "Undergraduate Research Opportunities Programme (UROP)",
+      "url": "https://nus.edu/urop",
+      "reason": "Official undergraduate research opportunity, not a degree programme."
+    }
+  ],
+  "unresolved": []
+}

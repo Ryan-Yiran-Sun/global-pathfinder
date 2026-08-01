@@ -1,0 +1,645 @@
+{
+  "schoolId": "catalog-united-states-21",
+  "schoolName": "University of Maryland",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://academiccatalog.umd.edu/undergraduate/programs/",
+  "expectedDomains": [
+    "academiccatalog.umd.edu"
+  ],
+  "catalogAcademicYear": "2026-27",
+  "platform": "CourseLeaf majors-section",
+  "discoveredCount": 123,
+  "verifiedCount": 122,
+  "excludedCount": 1,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official current undergraduate catalog explicitly labels this route Discontinued.": 1
+  },
+  "methodology": "Parsed the complete official CourseLeaf majors-section result set, asserted the named HTML boundary/filter classes, canonicalized every exact program URL and retained every current row. Discontinued rows are explicit exclusions; duplicate canonical URLs or a missing boundary fail the import instead of silently shrinking the denominator.",
+  "note": "123 official undergraduate rows reconciled as 122 current exact identities plus 1 explicit exclusions, with 0 unresolved.",
+  "sourceUrls": [
+    "https://academiccatalog.umd.edu/undergraduate/programs/"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/business/accounting/accounting-major"
+    },
+    {
+      "officialName": "Accounting Major at Shady Grove",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/business/accounting"
+    },
+    {
+      "officialName": "Aerospace Engineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/aerospace-engineering/aerospace-engineering-major"
+    },
+    {
+      "officialName": "African American and Africana Studies Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/african-american-africana-studies/african-american-africana-studies-major"
+    },
+    {
+      "officialName": "Agricultural and Resource Economics Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/agricultural-resource-economics/agricultural-resource-economics-major"
+    },
+    {
+      "officialName": "Agricultural Science and Technology Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/plant-sciences-landscape-architecture/agricultural-science-technology-major"
+    },
+    {
+      "officialName": "American Studies Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/american-studies/american-studies-major"
+    },
+    {
+      "officialName": "Animal Sciences Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/animal-sciences/animal-sciences-major"
+    },
+    {
+      "officialName": "Anthropology Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/anthropology/anthropology-major"
+    },
+    {
+      "officialName": "Arabic Studies Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/arabic-studies/arabic-studies-major"
+    },
+    {
+      "officialName": "Architecture Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/architecture-planning-preservation/architecture-major"
+    },
+    {
+      "officialName": "Art History Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/art-history-archaeology/art-history-major"
+    },
+    {
+      "officialName": "Artificial Intelligence: Computational Structures for AI Systems Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/artificial-intelligence-computational-structures-ai-systems-major"
+    },
+    {
+      "officialName": "Astronomy Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/astronomy/astronomy-major"
+    },
+    {
+      "officialName": "Atmospheric and Oceanic Science Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/atmospheric-oceanic-science/atmospheric-oceanic-science-major"
+    },
+    {
+      "officialName": "Biochemistry Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/chemistry-biochemistry/biochemistry-major"
+    },
+    {
+      "officialName": "Biocomputational Engineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/bioengineering/biocomputational-engineering-major"
+    },
+    {
+      "officialName": "Biocomputational Engineering Major at Shady Grove",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/engineering/biocomputational-engineering"
+    },
+    {
+      "officialName": "Bioengineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/bioengineering/bioengineering-major"
+    },
+    {
+      "officialName": "Biological Sciences Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/biological-sciences"
+    },
+    {
+      "officialName": "Biological Sciences Major at Shady Grove",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/biological-sciences"
+    },
+    {
+      "officialName": "Chemical Engineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/chemical-biomolecular-engineering/chemical-biomolecular-engineering-major"
+    },
+    {
+      "officialName": "Chemistry Major (B.A., B.S.)",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/chemistry-biochemistry/chemistry-major"
+    },
+    {
+      "officialName": "Chinese Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/chinese/chinese-major"
+    },
+    {
+      "officialName": "Cinema and Media Studies Major (ENGL)",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/english-language-literature/cinema-media-studies-major"
+    },
+    {
+      "officialName": "Cinema and Media Studies Major (SLLC)",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/cinema-media-studies-major"
+    },
+    {
+      "officialName": "Civil Engineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/civil-environmental-engineering/civil-environmental-engineering-major"
+    },
+    {
+      "officialName": "Classical Languages and Literatures Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/classical-languages-literature/classics-major"
+    },
+    {
+      "officialName": "Communication Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/communication/communication-major"
+    },
+    {
+      "officialName": "Communication Major at Shady Grove",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/communication"
+    },
+    {
+      "officialName": "Computer Engineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/electrical-and-computer/computer-engineering-major"
+    },
+    {
+      "officialName": "Computer Science Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major"
+    },
+    {
+      "officialName": "Criminology and Criminal Justice Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/criminology-criminal-justice/criminology-criminal-justice-major"
+    },
+    {
+      "officialName": "Criminology and Criminal Justice Major at Shady Grove",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/behavioral-social-sciences/criminology-criminal-justice-major"
+    },
+    {
+      "officialName": "Cyber-Physical Systems Engineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/electrical-and-computer/cyber-physical-systems-engineering-major"
+    },
+    {
+      "officialName": "Cyber-Physical Systems Engineering Major at Shady Grove",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/engineering/cyber-physical-systems-engineering"
+    },
+    {
+      "officialName": "Dance Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/theatre-dance-performance-studies/dance-major"
+    },
+    {
+      "officialName": "Early Childhood/Early Childhood Special Education Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/human-development-quantitative-methodology/early-childhood-special-education-major"
+    },
+    {
+      "officialName": "Economics Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/economics/economics-major"
+    },
+    {
+      "officialName": "Electrical Engineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/electrical-and-computer/electrical-engineering-major"
+    },
+    {
+      "officialName": "Electrical Engineering Major at USMSM",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/college-of-southern-maryland/electrical-engineering-usmsm"
+    },
+    {
+      "officialName": "Elementary Education Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/elementary-education-major"
+    },
+    {
+      "officialName": "Elementary/Middle Special Education Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/counseling-higher-special-education/elementary-middle-special-education-major"
+    },
+    {
+      "officialName": "English Language and Literature Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/english-language-literature/english-major"
+    },
+    {
+      "officialName": "Environmental Science and Policy Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/environmental-science-policy/environmental-science-policy-major"
+    },
+    {
+      "officialName": "Environmental Science and Technology Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/environmental-science-technology/environmental-science-technology-major"
+    },
+    {
+      "officialName": "Family Health Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-health/family-science/family-health-major"
+    },
+    {
+      "officialName": "Fermentation Science Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/nutrition-food-science/fermentation-science-major"
+    },
+    {
+      "officialName": "Fermentation Science Major at Shady Grove",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/fermentation-science"
+    },
+    {
+      "officialName": "Finance Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/business/finance/finance-major"
+    },
+    {
+      "officialName": "Fire Protection Engineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/fire-protection-engineering/fire-protection-engineering-major"
+    },
+    {
+      "officialName": "French Language and Literature Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/french-language-literature/french-major"
+    },
+    {
+      "officialName": "Geographical Sciences Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/geographical-sciences/geographical-sciences-major"
+    },
+    {
+      "officialName": "Geology Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/geological-environmental-planetary-sciences/geology-major"
+    },
+    {
+      "officialName": "German Studies Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/germanic-studies/german-studies-major"
+    },
+    {
+      "officialName": "Global and Foreign Policy Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-policy/global-and-foreign-policy-major"
+    },
+    {
+      "officialName": "Global Culture and Thought Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/global-culture-thought-major"
+    },
+    {
+      "officialName": "Global Health Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-health/global-environmental-occupational-health/global-health-major"
+    },
+    {
+      "officialName": "Government and Politics Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/government-politics/government-politics-major"
+    },
+    {
+      "officialName": "Hearing and Speech Sciences Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/hearing-speech-sciences/hearing-speech-sciences-major"
+    },
+    {
+      "officialName": "History Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/history/history-major"
+    },
+    {
+      "officialName": "Human Development Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/human-development-quantitative-methodology/human-development-major"
+    },
+    {
+      "officialName": "Human-Centered Artificial Intelligence Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/philosophy/human-centered-artificial-intelligence-major"
+    },
+    {
+      "officialName": "Immersive Media Design Major (ARTT)",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/art/immersive-media-design-major"
+    },
+    {
+      "officialName": "Immersive Media Design Major (CMSC)",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/immersive-media-design-major"
+    },
+    {
+      "officialName": "Individual Studies Program",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/undergraduate-studies/individual-studies"
+    },
+    {
+      "officialName": "Information Science Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/information/information-science-major"
+    },
+    {
+      "officialName": "Information Science Major at Shady Grove",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/information/information-science"
+    },
+    {
+      "officialName": "Information Systems Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/business/decision-operations-information-technologies/information-systems-major"
+    },
+    {
+      "officialName": "International Business Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/business/logistics-business-public-policy/international-business-major"
+    },
+    {
+      "officialName": "International Relations Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/government-politics/international-relations-major"
+    },
+    {
+      "officialName": "Italian Studies Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/italian-studies/italian-studies-major"
+    },
+    {
+      "officialName": "Japanese Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/japanese/japanese-major"
+    },
+    {
+      "officialName": "Jewish Studies Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/jewish-studies/jewish-studies-major"
+    },
+    {
+      "officialName": "Journalism Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/journalism/journalism-major"
+    },
+    {
+      "officialName": "Kinesiology Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-health/kinesiology/kinesiology-major"
+    },
+    {
+      "officialName": "Landscape Architecture Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/plant-sciences-landscape-architecture/landscape-architecture-major"
+    },
+    {
+      "officialName": "Linguistics Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/linguistics/linguistics-major"
+    },
+    {
+      "officialName": "Management Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/business/management/management-major"
+    },
+    {
+      "officialName": "Management Major at Shady Grove",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/business/management"
+    },
+    {
+      "officialName": "Marketing Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/business/marketing/marketing-major"
+    },
+    {
+      "officialName": "Marketing Major at Shady Grove",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/business/marketing"
+    },
+    {
+      "officialName": "Materials Science and Engineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/materials-science-engineering/materials-science-engineering-major"
+    },
+    {
+      "officialName": "Mathematics Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major"
+    },
+    {
+      "officialName": "Mechanical Engineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/mechanical-engineering/mechanical-engineering-major"
+    },
+    {
+      "officialName": "Mechanical Engineering Major at USMSM",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/college-of-southern-maryland/mechanical-engineering-usmsm"
+    },
+    {
+      "officialName": "Mechatronics Engineering Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/aerospace-engineering/mechatronics-engineering-major"
+    },
+    {
+      "officialName": "Mechatronics Engineering Major at Shady Grove",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/engineering/mechatronics-engineering"
+    },
+    {
+      "officialName": "Middle School Education Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/middle-school-education-major"
+    },
+    {
+      "officialName": "Music Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/music/music-major"
+    },
+    {
+      "officialName": "Neuroscience Major (BSOS)",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/psychology/neuroscience-major"
+    },
+    {
+      "officialName": "Neuroscience Major (CMNS)",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/biology/neuroscience-major"
+    },
+    {
+      "officialName": "Nutrition and Food Science Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/nutrition-food-science/nutrition-food-science-major"
+    },
+    {
+      "officialName": "Operations Management & Business Analytics Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/business/decision-operations-information-technologies/operations-management-business-analytics-major"
+    },
+    {
+      "officialName": "Persian Studies Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/persian-studies/persian-studies-major"
+    },
+    {
+      "officialName": "Philosophy Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/philosophy/philosophy-major"
+    },
+    {
+      "officialName": "Philosophy, Politics, and Economics Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/philosophy/philosophy-politics-economics-major"
+    },
+    {
+      "officialName": "Physics Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/physics/physics-major"
+    },
+    {
+      "officialName": "Plant Sciences Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/plant-sciences-landscape-architecture/plant-sciences-major"
+    },
+    {
+      "officialName": "Psychology Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/psychology/psychology-major"
+    },
+    {
+      "officialName": "Public Health Practice Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-health/behavioral-community-health/public-health-practice-major"
+    },
+    {
+      "officialName": "Public Health Science Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-health/public-health-science/public-health-science-major"
+    },
+    {
+      "officialName": "Public Policy Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-policy/public-policy-major"
+    },
+    {
+      "officialName": "Real Estate and the Built Environment Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/architecture-planning-preservation/real-estate-built-environment-major"
+    },
+    {
+      "officialName": "Religions of the Ancient Middle East Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/jewish-studies/religions-ancient-middle-east-major"
+    },
+    {
+      "officialName": "Romance Languages Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/romance-languages/romance-languages-major"
+    },
+    {
+      "officialName": "Russian Language and Literature Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/russian-language-literature/russian-language-literature-major"
+    },
+    {
+      "officialName": "Secondary Education Major - Art",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/art-education-major"
+    },
+    {
+      "officialName": "Secondary Education Major - English",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/english-education-major"
+    },
+    {
+      "officialName": "Secondary Education Major - Mathematics",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/mathematics-education-major"
+    },
+    {
+      "officialName": "Secondary Education Major - Science",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/science-education-major"
+    },
+    {
+      "officialName": "Secondary Education Major - Social Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/social-studies-education-major"
+    },
+    {
+      "officialName": "Secondary Education Major - World Language",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/world-language-education-major"
+    },
+    {
+      "officialName": "Social Data Science Major (BSOS)",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/social-data-science-major"
+    },
+    {
+      "officialName": "Social Data Science Major (INFO)",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/information/social-data-science-major"
+    },
+    {
+      "officialName": "Sociology Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/sociology/sociology-major"
+    },
+    {
+      "officialName": "Spanish Language, Literatures, and Culture Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/spanish-language-literatures-culture/spanish-language-literatures-culture-major"
+    },
+    {
+      "officialName": "Studio Art Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/art/art-major"
+    },
+    {
+      "officialName": "Supply Chain Management Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/business/logistics-business-public-policy/supply-chain-management-major"
+    },
+    {
+      "officialName": "Technology and Information Design Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/information/technology-info-design-major"
+    },
+    {
+      "officialName": "Theatre Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/theatre-dance-performance-studies/theatre-major"
+    },
+    {
+      "officialName": "Women, Gender, and Sexuality Studies Major",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/women-gender-sexuality-studies/womens-gender-sexuality-studies-major"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Public Health Science Major at Shady Grove (Discontinued)",
+      "url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/universities-shady-grove/public-health-science",
+      "reason": "Official current undergraduate catalog explicitly labels this route Discontinued."
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,996 @@
+{
+  "schoolId": "catalog-united-states-53",
+  "schoolName": "Drexel University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://drexel.edu/academics/undergrad-programs",
+  "expectedDomains": [
+    "drexel.edu",
+    "catalog.drexel.edu"
+  ],
+  "catalogAcademicYear": "Live official directory checked 2026-07-31",
+  "platform": "Drexel official paginated undergraduate program API",
+  "discoveredCount": 192,
+  "verifiedCount": 110,
+  "excludedCount": 82,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official API row lists only minor or certificate availability and no bachelor award code": 78,
+    "Official API row is an undeclared exploratory entry, not an awarded bachelor program": 4
+  },
+  "methodology": "Fetched and reconciled all four pages exposed by the official undergraduate-program API. The API reported 192 total results and returned 192 unique Sitecore IDs. Rows with an explicit bachelor award code are retained; rows containing only minor/certificate availability or undeclared exploration are explicit exclusions.",
+  "note": "192 unique official API identities = 110 bachelor-bearing identities + 82 non-bachelor exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://drexel.edu/academics/undergrad-programs",
+    "https://drexel.edu/api/du/search?pageId=%7B0D72043A-4302-411D-94F1-605178A129E0%7D&page=1&perPage=50&sortBy=relevance&sortOrder=asc",
+    "https://drexel.edu/api/du/search?pageId=%7B0D72043A-4302-411D-94F1-605178A129E0%7D&page=2&perPage=50&sortBy=relevance&sortOrder=asc",
+    "https://drexel.edu/api/du/search?pageId=%7B0D72043A-4302-411D-94F1-605178A129E0%7D&page=3&perPage=50&sortBy=relevance&sortOrder=asc",
+    "https://drexel.edu/api/du/search?pageId=%7B0D72043A-4302-411D-94F1-605178A129E0%7D&page=4&perPage=50&sortBy=relevance&sortOrder=asc"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting",
+      "degreeType": "Bachelor-bearing program (BSBA, Minor, MBA, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/accounting"
+    },
+    {
+      "officialName": "Animation & Visual Effects",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/animationandvisualeffects"
+    },
+    {
+      "officialName": "Architectural Engineering",
+      "degreeType": "Bachelor-bearing program (BSAE, Minor, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofengineering/architecturalengineering"
+    },
+    {
+      "officialName": "Architectural Studies",
+      "degreeType": "Bachelor-bearing program (BS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/architecturalstudiesbs"
+    },
+    {
+      "officialName": "Architectural Studies (BS/MS)",
+      "degreeType": "Bachelor-bearing program (BS, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/archstudies-design"
+    },
+    {
+      "officialName": "Architecture",
+      "degreeType": "Bachelor-bearing program (BArch, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/architecture"
+    },
+    {
+      "officialName": "Art History",
+      "degreeType": "Bachelor-bearing program (BA, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/arthistory"
+    },
+    {
+      "officialName": "Artificial Intelligence and Machine Learning",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofcomputingandinformatics/artificialintellicenceandlearningminor"
+    },
+    {
+      "officialName": "Behavioral Economics, Business, and Organizations",
+      "degreeType": "Bachelor-bearing program (BS, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/schoolofeconomics/behavioraleconomicsbusinessandorganizations/?_gl=1*zxafou*_ga*MTA5NTY3MDk3OS4xNjMyMjM3NDA5*_ga_6KJ1PNLE19*MTYzOTY1ODAzNy45My4xLjE2Mzk2NTg1MjEuNjA."
+    },
+    {
+      "officialName": "Biological Sciences",
+      "degreeType": "Bachelor-bearing program (BS, Minor, MD, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/biologicalsciences"
+    },
+    {
+      "officialName": "Biological Sciences (BS) / Advanced Therapeutics (MS)",
+      "degreeType": "Bachelor-bearing program (BS, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/biologicalsciencesbsadvancedtherapeuticsms"
+    },
+    {
+      "officialName": "Biological Sciences (BS) / Doctor of Medicine (MD)",
+      "degreeType": "Bachelor-bearing program (BS, MD)",
+      "programUrl": "https://drexel.edu/academics/undergrad-programs"
+    },
+    {
+      "officialName": "Biological Sciences (BS) / Doctor of Optometry (OD)",
+      "degreeType": "Bachelor-bearing program (BS, OD)",
+      "programUrl": "https://drexel.edu/academics/undergrad-programs"
+    },
+    {
+      "officialName": "Biological Sciences (BS/MS)",
+      "degreeType": "Bachelor-bearing program (BS, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/biologicalsciencesbsms"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "Bachelor-bearing program (BS, MS, MHA, MD)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/schoolofbioengscienceandhealthsystems/biomedicalengineering"
+    },
+    {
+      "officialName": "Business Analytics",
+      "degreeType": "Bachelor-bearing program (BSBA, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/businessanalytics"
+    },
+    {
+      "officialName": "Business and Engineering",
+      "degreeType": "Bachelor-bearing program (BSBAE, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/businessandengineering"
+    },
+    {
+      "officialName": "Business Applications & Practice",
+      "degreeType": "Bachelor-bearing program (BS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofprofessionalstudies/appliedbusinessstrategy"
+    },
+    {
+      "officialName": "Business Law",
+      "degreeType": "Bachelor-bearing program (Minor, MBA, BSBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/businesslaw"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor-bearing program (BSCHE, Minor, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofengineering/chemicalengineering"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor-bearing program (BA, BS, Minor, MS, MD)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/chemistry"
+    },
+    {
+      "officialName": "Chemistry (BA) / Doctor of Medicine (MD)",
+      "degreeType": "Bachelor-bearing program (BS)",
+      "programUrl": "https://drexel.edu/academics/undergrad-programs"
+    },
+    {
+      "officialName": "Chemistry (BS/MS)",
+      "degreeType": "Bachelor-bearing program (BS, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/chemistrybs-chemistryms"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor-bearing program (BSCIV, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofengineering/civilengineering"
+    },
+    {
+      "officialName": "Communication",
+      "degreeType": "Bachelor-bearing program (BA, Minor, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/communication"
+    },
+    {
+      "officialName": "Communication (BA) / Strategic and Digital Communication (MS)",
+      "degreeType": "Bachelor-bearing program (BA, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/communicationba-strategicdigitalcommunicationms"
+    },
+    {
+      "officialName": "Computer Engineering",
+      "degreeType": "Bachelor-bearing program (BSCE, Minor, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofengineering/computerengineering"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor-bearing program (BSCS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofcomputingandinformatics/computerscienceba"
+    },
+    {
+      "officialName": "Computer Science (BS/MS)",
+      "degreeType": "Bachelor-bearing program (BS, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofcomputingandinformatics/computersciencebs-ms"
+    },
+    {
+      "officialName": "Computing Security and Technology",
+      "degreeType": "Bachelor-bearing program (BSCST, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofcomputingandinformatics/computingandsecuritytechnology/?_gl=1*bw56vb*_ga*MTA5NTY3MDk3OS4xNjMyMjM3NDA5*_ga_6KJ1PNLE19*MTYzOTY3NDM3OC45NS4xLjE2Mzk2ODEwNzIuNjA."
+    },
+    {
+      "officialName": "Construction Management",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://drexel.edu/academics/undergrad-programs"
+    },
+    {
+      "officialName": "Criminology and Justice Studies",
+      "degreeType": "Bachelor-bearing program (BS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/criminologyandjusticestudies"
+    },
+    {
+      "officialName": "Culinary Arts and Science",
+      "degreeType": "Bachelor-bearing program (BS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofnursingandhealthprofessions/culinaryartsandscience"
+    },
+    {
+      "officialName": "Custom-Designed Major",
+      "degreeType": "Bachelor-bearing program (BS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/honorscollege/custom-designedmajor"
+    },
+    {
+      "officialName": "Dance",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/dance"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "Bachelor-bearing program (BSDS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofcomputingandinformatics/datascience/?_gl=1*1374ks8*_ga*MTA5NTY3MDk3OS4xNjMyMjM3NDA5*_ga_6KJ1PNLE19*MTYzOTY3NDM3OC45NS4xLjE2Mzk2ODExOTUuNjA."
+    },
+    {
+      "officialName": "Digital Media (BS/MS)",
+      "degreeType": "Bachelor-bearing program (BS, MS)",
+      "programUrl": "https://drexel.edu/academics/undergrad-programs"
+    },
+    {
+      "officialName": "Economics (BA)",
+      "degreeType": "Bachelor-bearing program (BA, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/schoolofeconomics/economics"
+    },
+    {
+      "officialName": "Economics (BS)",
+      "degreeType": "Bachelor-bearing program (BS, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/schoolofeconomics/economics/?_gl=1*1o3ed4c*_ga*MTA5NTY3MDk3OS4xNjMyMjM3NDA5*_ga_6KJ1PNLE19*MTYzOTY1ODAzNy45My4xLjE2Mzk2NTk4NTUuNjA."
+    },
+    {
+      "officialName": "Economics and Business",
+      "degreeType": "Bachelor-bearing program (BS, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/schoolofeconomics/economicsandbusiness/?_gl=1*1d3dofj*_ga*MTA5NTY3MDk3OS4xNjMyMjM3NDA5*_ga_6KJ1PNLE19*MTYzOTY2MzM4MC45NC4xLjE2Mzk2NjQ1NDkuNjA."
+    },
+    {
+      "officialName": "Economics and Data Science",
+      "degreeType": "Bachelor-bearing program (BS, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/schoolofeconomics/economicsanddatascience/?_gl=1*vovqsu*_ga*MTA5NTY3MDk3OS4xNjMyMjM3NDA5*_ga_6KJ1PNLE19*MTYzOTY1ODAzNy45My4xLjE2Mzk2NTk5OTkuNjA."
+    },
+    {
+      "officialName": "Economics and Math",
+      "degreeType": "Bachelor-bearing program (BS, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/schoolofeconomics/economicsandmathematics/?_gl=1*1wxhx03*_ga*MTA5NTY3MDk3OS4xNjMyMjM3NDA5*_ga_6KJ1PNLE19*MTYzOTY2MzM4MC45NC4wLjE2Mzk2NjMzODAuNjA."
+    },
+    {
+      "officialName": "Economics and Public Health",
+      "degreeType": "Bachelor-bearing program (BS, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/schoolofeconomics/economicsandpublichealth/?_gl=1*iwc3m9*_ga*MTA5NTY3MDk3OS4xNjMyMjM3NDA5*_ga_6KJ1PNLE19*MTYzOTY2MzM4MC45NC4xLjE2Mzk2NjUwNjcuNjA."
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "Bachelor-bearing program (BSEE, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofengineering/electricalengineering"
+    },
+    {
+      "officialName": "Engineering Technology",
+      "degreeType": "Bachelor-bearing program (BSET)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofengineering/engineeringtechnology"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor-bearing program (BA, Minor, MS, JD)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/english"
+    },
+    {
+      "officialName": "English (BA) / Juris Doctor (JD)",
+      "degreeType": "Bachelor-bearing program (BA, JD)",
+      "programUrl": "https://drexel.edu/academics/undergrad-programs"
+    },
+    {
+      "officialName": "English (BA) / Strategic & Digital Communication (MS)",
+      "degreeType": "Bachelor-bearing program (BA, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/englishba-strategicdigitalcommunicationms"
+    },
+    {
+      "officialName": "Entertainment & Arts Management",
+      "degreeType": "Bachelor-bearing program (BS, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/entertainmentartmgmt"
+    },
+    {
+      "officialName": "Entrepreneurship and Innovation",
+      "degreeType": "Bachelor-bearing program (BA, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/schoolofentrepreneurship/entrepreneurshipandinnovation/index.html"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Bachelor-bearing program (BSENE, Minor, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofengineering/environmentalengineering"
+    },
+    {
+      "officialName": "Environmental Science & Sustainability",
+      "degreeType": "Bachelor-bearing program (BS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/environmentalscience"
+    },
+    {
+      "officialName": "Environmental Science & Sustainability (BS) / Ecology, Evolution and Earth Systems (MS)",
+      "degreeType": "Bachelor-bearing program (BS, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/environmentalsciencebs-ms"
+    },
+    {
+      "officialName": "Environmental Science & Sustainability (BS) / Environmental Policy (MSEP)",
+      "degreeType": "Bachelor-bearing program (BS, MSEP)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/environmentalsciencebs-ecologyevolutionandearthsystems"
+    },
+    {
+      "officialName": "Exercise Science",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofnursingandhealthprofessions/exercisescience"
+    },
+    {
+      "officialName": "Fashion Design",
+      "degreeType": "Bachelor-bearing program (BS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/fashiondesign"
+    },
+    {
+      "officialName": "Fashion Industry & Merchandising",
+      "degreeType": "Bachelor-bearing program (BS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/fashionindustrymerchandising"
+    },
+    {
+      "officialName": "Film and Television",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/filmandtvproduction/index.html"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "Bachelor-bearing program (BSBA, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/finance"
+    },
+    {
+      "officialName": "Game Design & Production",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/gamedesignandproduction/index.html"
+    },
+    {
+      "officialName": "General Business",
+      "degreeType": "Bachelor-bearing program (BSBA, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/generalbusiness"
+    },
+    {
+      "officialName": "Global Studies",
+      "degreeType": "Bachelor-bearing program (BA, Minor, MS, MPH, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/globalstudies"
+    },
+    {
+      "officialName": "Global Studies (BA) / Business Administration (MBA)",
+      "degreeType": "Bachelor-bearing program (BA, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/globalstudiesba-mba"
+    },
+    {
+      "officialName": "Global Studies (BA) / Public Health (MPH)",
+      "degreeType": "Bachelor-bearing program (BA, MPH)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/globalstudiesba-mph"
+    },
+    {
+      "officialName": "Global Studies (BA) / Strategic and Digital Communication (MS)",
+      "degreeType": "Bachelor-bearing program (BA, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/globalstudiesba-strategicdigitalcommunicationsms"
+    },
+    {
+      "officialName": "Graphic Design",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/graphicdesign"
+    },
+    {
+      "officialName": "Health Sciences",
+      "degreeType": "Bachelor-bearing program (BS, MHS, DPT)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofnursingandhealthprofessions/healthsciences"
+    },
+    {
+      "officialName": "Health Services Administration",
+      "degreeType": "Bachelor-bearing program (BS, Minor, MHA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofnursingandhealthprofessions/healthservicesadministration"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor-bearing program (BA, Minor, JD)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/history"
+    },
+    {
+      "officialName": "History (BA) / Juris Doctor (JD)",
+      "degreeType": "Bachelor-bearing program (BA, JD)",
+      "programUrl": "https://drexel.edu/academics/undergrad-programs"
+    },
+    {
+      "officialName": "Human Development and Counseling",
+      "degreeType": "Bachelor-bearing program (BA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofnursingandhealthprofessions/humandevelopingandcounseling/index.html"
+    },
+    {
+      "officialName": "Information",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://drexel.edu/academics/undergrad-programs"
+    },
+    {
+      "officialName": "Interdisciplinary Professional Studies",
+      "degreeType": "Bachelor-bearing program (BS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofprofessionalstudies/interdisciplinarystudies"
+    },
+    {
+      "officialName": "Interior Design",
+      "degreeType": "Bachelor-bearing program (BS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/interiordesign"
+    },
+    {
+      "officialName": "Interior Design (BS) / Interior Architecture (MS)",
+      "degreeType": "Bachelor-bearing program (BS, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/interiordesignbs-interiorarchitecturems"
+    },
+    {
+      "officialName": "International Business",
+      "degreeType": "Bachelor-bearing program (BSBA, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/schoolofeconomics/internationalbusiness"
+    },
+    {
+      "officialName": "Law",
+      "degreeType": "Bachelor-bearing program (BA, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/schooloflaw/law"
+    },
+    {
+      "officialName": "Management",
+      "degreeType": "Bachelor-bearing program (BSBA, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/management"
+    },
+    {
+      "officialName": "Management Information Systems",
+      "degreeType": "Bachelor-bearing program (BSBA, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/managementinformationsystems"
+    },
+    {
+      "officialName": "Marketing",
+      "degreeType": "Bachelor-bearing program (BSBA, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/marketing"
+    },
+    {
+      "officialName": "Materials Science and Engineering",
+      "degreeType": "Bachelor-bearing program (BSMSE, Minor, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofengineering/materialsscienceandengineering"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor-bearing program (BS, MS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/mathematics"
+    },
+    {
+      "officialName": "Mathematics (BS) / Biostatistics (MS)",
+      "degreeType": "Bachelor-bearing program (BS, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/mathematicsba-biostatisticsms"
+    },
+    {
+      "officialName": "Mathematics (BS/MS)",
+      "degreeType": "Bachelor-bearing program (BS, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/mathematicsbs-ms"
+    },
+    {
+      "officialName": "Mechanical Engineering & Mechanics",
+      "degreeType": "Bachelor-bearing program (Minor, BSME, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofengineering/mechanicalengineering"
+    },
+    {
+      "officialName": "Music Industry",
+      "degreeType": "Bachelor-bearing program (BS, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/musicindustry"
+    },
+    {
+      "officialName": "Neuroscience",
+      "degreeType": "Bachelor-bearing program (Minor, BS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/neuroscience"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Bachelor-bearing program (BSN)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofnursingandhealthprofessions/nursing"
+    },
+    {
+      "officialName": "Nursing - Accelerated RN/BSN/MSN",
+      "degreeType": "Bachelor-bearing program (BSN, MSN)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofnursingandhealthprofessions/nursingrnbsnmsn"
+    },
+    {
+      "officialName": "Nursing Accelerated Career Entry (ACE) 11-month program",
+      "degreeType": "Bachelor-bearing program (BSN)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofnursingandhealthprofessions/nursing_accelerated-career-entry"
+    },
+    {
+      "officialName": "Nursing RN to BSN",
+      "degreeType": "Bachelor-bearing program (BSN)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofnursingandhealthprofessions/rn-bsn_completionprogram/index.html"
+    },
+    {
+      "officialName": "Operations and Supply Chain Management",
+      "degreeType": "Bachelor-bearing program (BSBA, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/operationandsupplychainmanagement"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor-bearing program (Minor, BA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/philosophy"
+    },
+    {
+      "officialName": "Philosophy, Politics & Economics",
+      "degreeType": "Bachelor-bearing program (BA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/philosophypoliticseconomics"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor-bearing program (Minor, BS, BA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/physics"
+    },
+    {
+      "officialName": "Politics",
+      "degreeType": "Bachelor-bearing program (BA, Minor, MPP, JD)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/politics"
+    },
+    {
+      "officialName": "Politics (BA) / Juris Doctor (JD)",
+      "degreeType": "Bachelor-bearing program (BA, JD)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/politicalscienceba-lawjd"
+    },
+    {
+      "officialName": "Politics (BA) / Public Policy (MPP)",
+      "degreeType": "Bachelor-bearing program (BA, MPP)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/politicalscienceba-publicpolicyms"
+    },
+    {
+      "officialName": "Product Design",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/productdesign"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor-bearing program (BS, Minor, MS, JD)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/psychology"
+    },
+    {
+      "officialName": "Psychology (BS) / Juris Doctor (JD)",
+      "degreeType": "Bachelor-bearing program (BS, JD)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/psychologybs-lawjd"
+    },
+    {
+      "officialName": "Psychology (BS) / Psychological and Brain Sciences (MS)",
+      "degreeType": "Bachelor-bearing program (BS, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/psychologybsms"
+    },
+    {
+      "officialName": "Real Estate Management and Development",
+      "degreeType": "Bachelor-bearing program (BSBA, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/realestatemanagementanddevelopment"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor-bearing program (BA, Minor, MS, JD)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/sociology"
+    },
+    {
+      "officialName": "Sociology (BA) / Juris Doctor (JD)",
+      "degreeType": "Bachelor-bearing program (BS, JD)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/sociologyba-lawjd"
+    },
+    {
+      "officialName": "Sociology (BA) / Urban Strategy (MS)",
+      "degreeType": "Bachelor-bearing program (BA, MS)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/sociologyba-urbanstrategyms"
+    },
+    {
+      "officialName": "Software Engineering",
+      "degreeType": "Bachelor-bearing program (BSEE, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofcomputingandinformatics/softwareengineering/?_gl=1*sv6e7a*_ga*MTA5NTY3MDk3OS4xNjMyMjM3NDA5*_ga_6KJ1PNLE19*MTYzOTY3NDM3OC45NS4xLjE2Mzk2ODIwNzUuNTc."
+    },
+    {
+      "officialName": "Sport Business",
+      "degreeType": "Bachelor-bearing program (BSBA, Minor, MBA)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofbusiness/sportbusiness/index.html"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofartsandsciences/mathstatistics"
+    },
+    {
+      "officialName": "User Experience and Interaction Design",
+      "degreeType": "Bachelor-bearing program (BS, Minor)",
+      "programUrl": "https://catalog.drexel.edu/undergraduate/collegeofmediaartsanddesign/userexperienceandinteractiondesign"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Actuarial Science",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Africana Studies",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Applied Sustainability",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Arabic",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Asian Studies",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Astrophysics",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Biochemistry",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Bioinformatics",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Biophysics",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Bioscience and Society",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Business Administration",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Business Consulting",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Cell and Gene Therapy",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Chinese",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Climate Change",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Computing Technology",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Corporate Entrepreneurship",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Creative Writing",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Creativity and Innovation",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Crime Analysis and Digital Investigations",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Criminal Justice",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Culinary Arts",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Customer Experience and Professional Relationship Management",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Digital Media & Virtual Production",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "DragonsTeach Certification",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Ecology",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Econometrics and Data Analytics",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Environmental Sociology",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Ethics",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "European Studies",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Food Science",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Food Studies",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "French",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Gender and Sexuality Studies",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Geoscience",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "German",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Global Public Health",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Green Energy and Sustainability",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Health and Medical Humanities",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Health Data Analytics",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "History of Capitalism",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Immune Engineering",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Interfaith and Religious Studies",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Japanese",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Jewish Studies",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Journalism and Media Studies",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Justice and Social Impact",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Korean",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Medical Sociology",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Merchandising",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Middle East and North Africa Studies",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Music Performance",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Music Studies",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Nutrition",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Photography",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Playwriting",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Psychiatric Rehabilitation",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Public Relations",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Robotics and Automation",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Science, Technology and Society",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Screenwriting",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Security Technology",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Social Entrepreneurship",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Somatics",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Spanish",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Spanish for Health Professionals",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Sport Coaching Leadership",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Student Teaching Experience",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Studio Arts",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Sustainability in the Built Environment",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Theatre",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Trial Skills",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Undeclared - Business",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row is an undeclared exploratory entry, not an awarded bachelor program"
+    },
+    {
+      "officialName": "Undeclared - Design & Media",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row is an undeclared exploratory entry, not an awarded bachelor program"
+    },
+    {
+      "officialName": "Undeclared - Engineering",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row is an undeclared exploratory entry, not an awarded bachelor program"
+    },
+    {
+      "officialName": "Undeclared – First-Year Exploratory Studies",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row is an undeclared exploratory entry, not an awarded bachelor program"
+    },
+    {
+      "officialName": "VR and Immersive Media",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "War and Society",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Writing",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Writing and AI",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Writing and Publishing",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    },
+    {
+      "officialName": "Writing Science Stories",
+      "url": "https://drexel.edu/academics/undergrad-programs",
+      "reason": "Official API row lists only minor or certificate availability and no bachelor award code"
+    }
+  ],
+  "unresolved": []
+}

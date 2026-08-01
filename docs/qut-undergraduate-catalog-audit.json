@@ -1,0 +1,1303 @@
+{
+  "schoolId": "qut",
+  "schoolName": "Queensland University of Technology",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://www.qut.edu.au/study/undergraduate",
+  "expectedDomains": [
+    "qut.edu.au"
+  ],
+  "catalogAcademicYear": "2026-27 current catalog",
+  "platform": "QUT official undergraduate study areas plus fixed-point exact-course graph",
+  "discoveredCount": 251,
+  "verifiedCount": 244,
+  "excludedCount": 7,
+  "unresolvedCount": 0,
+  "exclusionReasons": {
+    "Exact official URL is an alternate/legacy route for the same named QUT course; canonical identity retained at https://www.qut.edu.au/courses/bachelor-of-architectural-design-bachelor-of-engineering-honours-civil.": 1,
+    "Exact official URL does not resolve to a current bachelor page (title: https://match.adsrvr.org/track/cmf/google).": 2,
+    "Exact official URL is an alternate/legacy route for the same named QUT course; canonical identity retained at https://www.qut.edu.au/courses/bachelor-of-design-interaction-design-bachelor-of-information-technology.": 1,
+    "Exact official QUT URL returns Page not found / HTTP 404.": 1,
+    "Exact official URL is an alternate/legacy route for the same named QUT course; canonical identity retained at https://www.qut.edu.au/courses/bachelor-of-design-industrial-design-bachelor-of-engineering-honours.": 1,
+    "Exact official URL does not resolve to a current bachelor page (title: https://match.adsrvr.org/track/cmf/rubicon).": 1
+  },
+  "methodology": "Started from every QUT undergraduate study area and every previously verified exact bachelor page, recursively followed exact QUT bachelor course links until a fixed point, and validated each resulting URL against its own official page. Cached successes are reused and only unseen or explicitly retried failures are fetched. 404/non-bachelor pages are explicit exclusions; network failures remain unresolved.",
+  "note": "251 unique exact bachelor URLs currently reconciled: 244 current official pages, 7 explicit exclusions and 0 unresolved. This replaces the earlier shallow study-area-card count; no parent course page stands in for linked named majors or combined awards.",
+  "sourceUrls": [
+    "https://www.qut.edu.au/study/undergraduate",
+    "https://www.qut.edu.au/study/undergraduate/architecture-and-built-environment",
+    "https://www.qut.edu.au/study/undergraduate/arts",
+    "https://www.qut.edu.au/study/undergraduate/business",
+    "https://www.qut.edu.au/study/undergraduate/communication",
+    "https://www.qut.edu.au/study/undergraduate/creative-arts",
+    "https://www.qut.edu.au/study/undergraduate/design",
+    "https://www.qut.edu.au/study/undergraduate/engineering",
+    "https://www.qut.edu.au/study/undergraduate/health",
+    "https://www.qut.edu.au/study/undergraduate/information-technology-and-games",
+    "https://www.qut.edu.au/study/undergraduate/justice",
+    "https://www.qut.edu.au/study/undergraduate/law",
+    "https://www.qut.edu.au/study/undergraduate/mathematics-and-data-science",
+    "https://www.qut.edu.au/study/undergraduate/science",
+    "https://www.qut.edu.au/study/undergraduate/teaching"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Architectural Design",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-architectural-design"
+    },
+    {
+      "officialName": "Bachelor of Architectural Design/Bachelor of Built Environment (Honours) (Construction Management and Quantity Surveying)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-architectural-design-bachelor-of-built-environment-honours-construction-management-and-quantity-surveying"
+    },
+    {
+      "officialName": "Bachelor of Architectural Design/Bachelor of Built Environment (Honours) (Interior Design)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-architectural-design-bachelor-of-built-environment-honours-interior-design"
+    },
+    {
+      "officialName": "Bachelor of Architectural Design/Bachelor of Built Environment (Honours) (Landscape Architecture)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-architectural-design-bachelor-of-built-environment-honours-landscape-architecture"
+    },
+    {
+      "officialName": "Bachelor of Architectural Design/Bachelor of Built Environment (Honours) (Urban and Regional Planning)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-architectural-design-bachelor-of-built-environment-honours-urban-and-regional-planning"
+    },
+    {
+      "officialName": "Bachelor of Architectural Design/Bachelor of Business",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-architectural-design-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Architectural Design/Bachelor of Engineering (Honours) (Civil)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-architectural-design-bachelor-of-engineering-honours-civil"
+    },
+    {
+      "officialName": "Bachelor of Architectural Design/Bachelor of Property Economics",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-architectural-design-bachelor-of-property-economics"
+    },
+    {
+      "officialName": "Bachelor of Architectural Design/Master of Architecture",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-architectural-design-master-of-architecture"
+    },
+    {
+      "officialName": "Bachelor of Arts",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Arts/Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Arts (Community Education)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts-community-education"
+    },
+    {
+      "officialName": "Bachelor of Arts (Creative Industries)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts-creative-industries"
+    },
+    {
+      "officialName": "Bachelor of Arts (Crime and the Media)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts-crime-and-the-media"
+    },
+    {
+      "officialName": "Bachelor of Arts (Digital Storytelling for Social Impact)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts-digital-storytelling-for-social-impact"
+    },
+    {
+      "officialName": "Bachelor of Arts (Disaster, Justice and Community Recovery)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts-disaster-justice-and-community-recovery"
+    },
+    {
+      "officialName": "Bachelor of Arts (Open)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts-open"
+    },
+    {
+      "officialName": "Bachelor of Arts (Public and Social Policy)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts-public-and-social-policy"
+    },
+    {
+      "officialName": "Bachelor of Arts (Storytelling, Digital Culture and Games)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts-storytelling-digital-culture-and-games"
+    },
+    {
+      "officialName": "Bachelor of Arts (Technology for Social Good)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts-technology-for-social-good"
+    },
+    {
+      "officialName": "Bachelor of Arts (Writing in a Digital World)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-arts-writing-in-a-digital-world"
+    },
+    {
+      "officialName": "Bachelor of Behavioural Science (Honours Psychology)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-behavioural-science-honours-psychology"
+    },
+    {
+      "officialName": "Bachelor of Behavioural Science (Psychology)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-behavioural-science-psychology"
+    },
+    {
+      "officialName": "Bachelor of Behavioural Science (Psychology)/Bachelor of Business",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-behavioural-science-psychology-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Behavioural Science (Psychology) / Bachelor of Design (Visual Communication)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-behavioural-science-psychology-bachelor-of-design-visual-communication"
+    },
+    {
+      "officialName": "Bachelor of Behavioural Science (Psychology)/Bachelor of Justice",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-behavioural-science-psychology-bachelor-of-justice"
+    },
+    {
+      "officialName": "Bachelor of Behavioural Science (Psychology) / Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-behavioural-science-psychology-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Behavioural Science (Psychology)/Bachelor of Social Work",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-behavioural-science-psychology-bachelor-of-social-work"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-biomedical-science"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science/Bachelor of Business",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-biomedical-science-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science / Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-biomedical-science-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science/Bachelor of Mathematics",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-biomedical-science-bachelor-of-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science/Master of Data Science",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-biomedical-science-master-of-data-science"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours) (Construction Management and Quantity Surveying)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours-construction-management-and-quantity-surveying"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours) (Construction Management and Quantity Surveying)/Bachelor of Property Economics",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours-construction-management-and-quantity-surveying-bachelor-of-property-economics"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours) (Interior Design)",
+      "degreeType": "Bachelor of Built Environment ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours-interior-design"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours) (Interior Design)/Bachelor of Business",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours-interior-design-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours) (Interior Design)/Bachelor of Property Economics",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours-interior-design-bachelor-of-property-economics"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours) (Landscape Architecture)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours-landscape-architecture"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours) (Landscape Architecture) / Bachelor of Science",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours-landscape-architecture-bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours) / Master of Project Management",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours-master-of-project-management"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours) (Urban and Regional Planning)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours-urban-and-regional-planning"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours) (Urban and Regional Planning)/Bachelor of Property Economics",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours-urban-and-regional-planning-bachelor-of-property-economics"
+    },
+    {
+      "officialName": "Bachelor of Built Environment (Honours) (Urban and Regional Planning) / Bachelor of Science",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-built-environment-honours-urban-and-regional-planning-bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Business",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Business (Accounting)",
+      "degreeType": "Bachelor of Business ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-accounting"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Communication",
+      "degreeType": "Double bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-communication"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Communication (Journalism)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-communication-journalism"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Communication (Screen Industries)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-communication-screen-industries"
+    },
+    {
+      "officialName": "Bachelor of Business / Bachelor of Creative Arts",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-creative-arts"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Creative Industries",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-creative-industries"
+    },
+    {
+      "officialName": "Bachelor of Business / Bachelor of Data Science",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-data-science"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Design",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-design"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Design (Experience Design)",
+      "degreeType": "Double bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-design-experience-design"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Design (Fashion Design)",
+      "degreeType": "Double bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-design-fashion-design"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Design (Industrial Design)",
+      "degreeType": "Double bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-design-industrial-design"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Design (Interaction Design)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-design-interaction-design"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Design (Visual Communication)",
+      "degreeType": "Double bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-design-visual-communication"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Engineering (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-engineering-honours"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Games and Interactive Environments",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-games-and-interactive-environments"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Information Technology",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-information-technology"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Justice",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-justice"
+    },
+    {
+      "officialName": "Bachelor of Business / Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Mathematics",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-bachelor-of-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Business (Economics)",
+      "degreeType": "Bachelor of Business ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-economics"
+    },
+    {
+      "officialName": "Bachelor of Business (Entrepreneurship and Innovation)",
+      "degreeType": "Bachelor of Business ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-entrepreneurship-and-innovation"
+    },
+    {
+      "officialName": "Bachelor of Business (Finance)",
+      "degreeType": "Bachelor of Business ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-finance"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-honours"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours) (Accountancy)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-honours-accounting"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours) (Economics)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-honours-economics"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours)  (Entrepreneurship and Innovation)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-honours-entrepreneurship-and-innovation"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours) (Finance)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-honours-finance"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours) (Human Resource Management)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-honours-human-resource-management"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours) (International Business)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-honours-international-business"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours) (Management)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-honours-management"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours) (Marketing)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-honours-marketing"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours)  (Strategic Advertising and Public Relations)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-honours-strategic-advertising-and-public-relations"
+    },
+    {
+      "officialName": "Bachelor of Business (Human Resource Management)",
+      "degreeType": "Bachelor of Business ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-human-resource-management"
+    },
+    {
+      "officialName": "Bachelor of Business - International",
+      "degreeType": "Bachelor of Business ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-international"
+    },
+    {
+      "officialName": "Bachelor of Business (International Business)",
+      "degreeType": "Bachelor of Business ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-international-business"
+    },
+    {
+      "officialName": "Bachelor of Business (Management)",
+      "degreeType": "Bachelor of Business ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-management"
+    },
+    {
+      "officialName": "Bachelor of Business (Marketing)",
+      "degreeType": "Bachelor of Business ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-marketing"
+    },
+    {
+      "officialName": "Bachelor of Business/Master of Data Science",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-master-of-data-science"
+    },
+    {
+      "officialName": "Bachelor of Business/Master of Design (Strategic Design)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-master-of-design-strategic-design"
+    },
+    {
+      "officialName": "Bachelor of Business (Strategic Advertising and Public Relations)",
+      "degreeType": "Bachelor of Business ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-strategic-advertising-and-public-relations"
+    },
+    {
+      "officialName": "Bachelor of Business (Strategic Business Analytics)",
+      "degreeType": "Bachelor of Business ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-business-strategic-business-analytics"
+    },
+    {
+      "officialName": "Bachelor of Clinical Exercise Physiology",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-clinical-exercise-physiology"
+    },
+    {
+      "officialName": "Bachelor of Communication",
+      "degreeType": "Bachelor of Communication",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-communication"
+    },
+    {
+      "officialName": "Bachelor of Communication / Bachelor of Laws (Honours)",
+      "degreeType": "Double bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-communication-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Communication (Journalism)",
+      "degreeType": "Bachelor of Communication ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-communication-journalism"
+    },
+    {
+      "officialName": "Bachelor of Communication (Journalism)/Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-communication-journalism-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Communication (Media and Communication Industries)",
+      "degreeType": "Bachelor of Communication ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-communication-media-and-communication-industries"
+    },
+    {
+      "officialName": "Bachelor of Communication (Media and Communication Industries)/Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-communication-media-and-communication-industries-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Communication (Promotional Communication)",
+      "degreeType": "Bachelor of Communication ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-communication-promotional-communication"
+    },
+    {
+      "officialName": "Bachelor of Communication (Promotional Communication)/Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-communication-promotional-communication-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Communication (Screen Industries)",
+      "degreeType": "Bachelor of Communication ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-communication-screen-industries"
+    },
+    {
+      "officialName": "Bachelor of Communication (Screen Industries)/Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-communication-screen-industries-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts",
+      "degreeType": "Bachelor of Creative Arts",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-arts"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Acting)",
+      "degreeType": "Bachelor of Creative Arts ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-arts-acting"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Animation)",
+      "degreeType": "Bachelor of Creative Arts ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-arts-animation"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts / Bachelor of Behavioural Science (Psychology)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-arts-bachelor-of-behavioural-science-psychology"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts / Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-arts-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Creative Writing)",
+      "degreeType": "Bachelor of Creative Arts ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-arts-creative-writing"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Drama)",
+      "degreeType": "Bachelor of Creative Arts ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-arts-drama"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Film and Screen)",
+      "degreeType": "Bachelor of Creative Arts ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-arts-film-and-screen"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Music)",
+      "degreeType": "Bachelor of Creative Arts ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-arts-music"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Visual Arts)",
+      "degreeType": "Bachelor of Creative Arts ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-arts-visual-arts"
+    },
+    {
+      "officialName": "Bachelor of Creative Industries",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-industries"
+    },
+    {
+      "officialName": "Bachelor of Creative Industries/Bachelor of Information Technology",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-creative-industries-bachelor-of-information-technology"
+    },
+    {
+      "officialName": "Bachelor of Data Science",
+      "degreeType": "Bachelor of Data Science",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-data-science"
+    },
+    {
+      "officialName": "Bachelor of Data Science (Artificial Intelligence and Machine Learning)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-data-science-artificial-intelligence-and-machine-learning"
+    },
+    {
+      "officialName": "Bachelor of Data Science (Business Data Science)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-data-science-business-data-science"
+    },
+    {
+      "officialName": "Bachelor of Data Science (Data and Decision Analytics)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-data-science-data-and-decision-analytics"
+    },
+    {
+      "officialName": "Bachelor of Design",
+      "degreeType": "Bachelor of Design",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Experience Design)",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-experience-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Experience Design)/Bachelor of Information Technology",
+      "degreeType": "Double bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-experience-design-bachelor-of-information-technology"
+    },
+    {
+      "officialName": "Bachelor of Design (Experience Design)/Master of Design (Strategic Design)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-experience-design-master-of-design-strategic-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Fashion Design)",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-fashion-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Fashion Design)/Master of Design (Strategic Design)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-fashion-design-master-of-design-strategic-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Industrial Design)",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-industrial-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Industrial Design)/Bachelor of Engineering (Honours)",
+      "degreeType": "Double bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-industrial-design-bachelor-of-engineering-honours"
+    },
+    {
+      "officialName": "Bachelor of Design (Industrial Design)/Master of Design (Strategic Design)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-industrial-design-master-of-design-strategic-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Interaction Design)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-interaction-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Interaction Design)/Bachelor of Information Technology",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-interaction-design-bachelor-of-information-technology"
+    },
+    {
+      "officialName": "Bachelor of Design - International",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-international"
+    },
+    {
+      "officialName": "Bachelor of Design - International (Experience Design)",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-international-experience-design"
+    },
+    {
+      "officialName": "Bachelor of Design - International (Fashion Design)",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-international-fashion-design"
+    },
+    {
+      "officialName": "Bachelor of Design - International (Industrial Design)",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-international-industrial-design"
+    },
+    {
+      "officialName": "Bachelor of Design - International (Interaction Design)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-international-interaction-design"
+    },
+    {
+      "officialName": "Bachelor of Design - International (Strategic Design)",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-international-strategic-design"
+    },
+    {
+      "officialName": "Bachelor of Design - International (Visual Communication)",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-international-visual-communication"
+    },
+    {
+      "officialName": "Bachelor of Design (Strategic Design)",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-strategic-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Strategic Design)/Master of Design (Strategic Design)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-strategic-design-master-of-design-strategic-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Visual Communication)",
+      "degreeType": "Bachelor of Design ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-visual-communication"
+    },
+    {
+      "officialName": "Bachelor of Design (Visual Communication)/Master of Design (Strategic Design)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-design-visual-communication-master-of-design-strategic-design"
+    },
+    {
+      "officialName": "Bachelor of Early Childhood Education (Birth to Five)",
+      "degreeType": "Bachelor of Early Childhood Education ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-early-childhood-education-birth-to-five"
+    },
+    {
+      "officialName": "Bachelor of Early Childhood Education (Birth to Five) - Diploma Entry",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-early-childhood-education-birth-to-five-diploma-entry"
+    },
+    {
+      "officialName": "Bachelor of Education (Early Childhood)",
+      "degreeType": "Bachelor of Education ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-education-early-childhood"
+    },
+    {
+      "officialName": "Bachelor of Education (Early Childhood) - Diploma Entry",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-education-early-childhood-diploma-entry"
+    },
+    {
+      "officialName": "Bachelor of Education (Primary)",
+      "degreeType": "Bachelor of Education ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-education-primary"
+    },
+    {
+      "officialName": "Bachelor of Education (Secondary)",
+      "degreeType": "Bachelor of Education ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-education-secondary"
+    },
+    {
+      "officialName": "Bachelor of Education (Secondary) / Bachelor of Creative Arts",
+      "degreeType": "Double bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-education-secondary-bachelor-of-creative-arts"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)/Bachelor of Information Technology",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-bachelor-of-information-technology"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)/Bachelor of Mathematics",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-bachelor-of-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)/Bachelor of Science",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Chemical and Sustainable Process)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-chemical-and-sustainable-process"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Civil)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-civil"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Computer and Software Systems)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-computer-and-software-systems"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Electrical)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-electrical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Electrical and Aerospace)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-electrical-and-aerospace"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Electrical and Renewable Power)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-electrical-and-renewable-power"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Machine Learning Systems)",
+      "degreeType": "Bachelor of Engineering ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-machine-learning-systems"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Master of Advanced Manufacturing",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-master-of-advanced-manufacturing"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)/Master of Biomedical Systems and Technology",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-master-of-biomedical-systems-and-technology"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)/Master of Data Science",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-master-of-data-science"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)/Master of Engineering Management",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-master-of-engineering-management"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Master of Project Management",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-master-of-project-management"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Master of Renewable Energy",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-master-of-renewable-energy"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)/Master of Robotics and Artificial Intelligence",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-master-of-robotics-and-artificial-intelligence"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) / Master of Sustainable Infrastructure",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-master-of-sustainable-infrastructure"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Mechanical)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-mechanical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Mechatronics)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-mechatronics"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Medical)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-engineering-honours-medical"
+    },
+    {
+      "officialName": "Bachelor of Games and Interactive Environments",
+      "degreeType": "Bachelor of Games and Interactive Environments",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-games-and-interactive-environments"
+    },
+    {
+      "officialName": "Bachelor of Games and Interactive Environments (Animation)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-games-and-interactive-environments-animation"
+    },
+    {
+      "officialName": "Bachelor of Games and Interactive Environments/Bachelor of Mathematics",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-games-and-interactive-environments-bachelor-of-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Games and Interactive Environments (Game Design)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-games-and-interactive-environments-game-design"
+    },
+    {
+      "officialName": "Bachelor of Games and Interactive Environments (Software Technologies)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-games-and-interactive-environments-software-technologies"
+    },
+    {
+      "officialName": "Bachelor of Human Services",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-human-services"
+    },
+    {
+      "officialName": "Bachelor of Human Services/Bachelor of Justice",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-human-services-bachelor-of-justice"
+    },
+    {
+      "officialName": "Bachelor of Information Technology",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Artificial Intelligence)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology-artificial-intelligence"
+    },
+    {
+      "officialName": "Bachelor of Information Technology/Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Information Technology/Bachelor of Mathematics",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology-bachelor-of-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Business Analysis and IT Management)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology-business-analysis-and-it-management"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Computer Science)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Cyber Security)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology-cyber-security"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Enterprise Computing)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology-enterprise-computing"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Honours)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology-honours"
+    },
+    {
+      "officialName": "Bachelor of Information Technology/Master of Data Science",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology-master-of-data-science"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Process Analytics and Automation)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology-process-analytics-and-automation"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Software Development)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-information-technology-software-development"
+    },
+    {
+      "officialName": "Bachelor of Justice",
+      "degreeType": "Bachelor of Justice",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-justice"
+    },
+    {
+      "officialName": "Bachelor of Justice / Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-justice-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Justice (Criminology and Violence Prevention)",
+      "degreeType": "Bachelor of Justice ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-justice-criminology-and-violence-prevention"
+    },
+    {
+      "officialName": "Bachelor of Justice (Investigations and Intelligence)",
+      "degreeType": "Bachelor of Justice ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-justice-investigations-and-intelligence"
+    },
+    {
+      "officialName": "Bachelor of Justice (Policy, Politics and Social Reform)",
+      "degreeType": "Bachelor of Justice ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-justice-policy-politics-and-social-reform"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours)",
+      "degreeType": "Bachelor of Laws ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours) (Graduate Entry)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-laws-honours-graduate-entry"
+    },
+    {
+      "officialName": "Bachelor of Mathematics",
+      "degreeType": "Bachelor of Mathematics",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Mathematics (Applied and Computational Mathematics)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-mathematics-applied-and-computational-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Mathematics (Honours)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-mathematics-honours"
+    },
+    {
+      "officialName": "Bachelor of Mathematics/Master of Data Science",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-mathematics-master-of-data-science"
+    },
+    {
+      "officialName": "Bachelor of Mathematics / Master of Teaching (Secondary)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-mathematics-master-of-teaching-secondary"
+    },
+    {
+      "officialName": "Bachelor of Mathematics (Operations Research)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-mathematics-operations-research"
+    },
+    {
+      "officialName": "Bachelor of Mathematics (Statistics)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-mathematics-statistics"
+    },
+    {
+      "officialName": "Bachelor of Medical Imaging (Honours)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-medical-imaging-honours"
+    },
+    {
+      "officialName": "Bachelor of Medical Laboratory Science",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-medical-laboratory-science"
+    },
+    {
+      "officialName": "Bachelor of Nursing",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-nursing"
+    },
+    {
+      "officialName": "Bachelor of Nursing/Bachelor of Behavioural Science (Psychology)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-nursing-bachelor-of-behavioural-science-psychology"
+    },
+    {
+      "officialName": "Bachelor of Nursing - Enrolled Nurse Entry",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-nursing-enrolled-nurse-entry"
+    },
+    {
+      "officialName": "Bachelor of Nutrition Science",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-nutrition-science"
+    },
+    {
+      "officialName": "Bachelor of Nutrition Science/Master of Nutrition and Dietetics",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-nutrition-science-master-of-nutrition-and-dietetics"
+    },
+    {
+      "officialName": "Bachelor of Paramedic Science",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-paramedic-science"
+    },
+    {
+      "officialName": "Bachelor of Paramedic Science - Graduate Entry",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-paramedic-science-graduate-entry"
+    },
+    {
+      "officialName": "Bachelor of Pharmacy (Honours)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-pharmacy-honours"
+    },
+    {
+      "officialName": "Bachelor of Podiatry",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-podiatry"
+    },
+    {
+      "officialName": "Bachelor of Podiatry - Graduate Entry",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-podiatry-graduate-entry"
+    },
+    {
+      "officialName": "Bachelor of Property Economics",
+      "degreeType": "Bachelor of Property Economics",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-property-economics"
+    },
+    {
+      "officialName": "Bachelor of Property Economics/Bachelor of Business",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-property-economics-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Property Economics / Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-property-economics-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Radiation Therapy",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-radiation-therapy"
+    },
+    {
+      "officialName": "Bachelor of Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Science Advanced (Honours)",
+      "degreeType": "Bachelor of Science Advanced ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-advanced-honours"
+    },
+    {
+      "officialName": "Bachelor of Science Advanced (Honours) (Biological Sciences)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-advanced-honours-biological-sciences"
+    },
+    {
+      "officialName": "Bachelor of Science Advanced (Honours) (Chemistry)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-advanced-honours-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Science Advanced (Honours) (Earth Science)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-advanced-honours-earth-science"
+    },
+    {
+      "officialName": "Bachelor of Science Advanced (Honours) (Environmental Science)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-advanced-honours-environmental-science"
+    },
+    {
+      "officialName": "Bachelor of Science Advanced (Honours) (Physics)",
+      "degreeType": "Undergraduate bachelor honours degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-advanced-honours-physics"
+    },
+    {
+      "officialName": "Bachelor of Science/Bachelor of Business",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Science/Bachelor of Data Science",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-bachelor-of-data-science"
+    },
+    {
+      "officialName": "Bachelor of Science/Bachelor of Games and Interactive Environments",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-bachelor-of-games-and-interactive-environments"
+    },
+    {
+      "officialName": "Bachelor of Science/Bachelor of Information Technology",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-bachelor-of-information-technology"
+    },
+    {
+      "officialName": "Bachelor of Science / Bachelor of Laws (Honours)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Science/Bachelor of Mathematics",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-bachelor-of-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Science (Biological Sciences)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-biological-sciences"
+    },
+    {
+      "officialName": "Bachelor of Science (Biological Sciences) / Master of Teaching (Secondary)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-biological-sciences-master-of-teaching-secondary"
+    },
+    {
+      "officialName": "Bachelor of Science (Chemistry)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-chemistry"
+    },
+    {
+      "officialName": "Bachelor of Science (Chemistry) / Master of Teaching (Secondary)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-chemistry-master-of-teaching-secondary"
+    },
+    {
+      "officialName": "Bachelor of Science (Climate Science)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-climate-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Earth Science)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-earth-science"
+    },
+    {
+      "officialName": "Bachelor of Science ( Earth Science) / Master of Teaching (Secondary)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-earth-science-master-of-teaching-secondary"
+    },
+    {
+      "officialName": "Bachelor of Science (Environmental Science)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-environmental-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Environmental Science / Master of Teaching (Secondary)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-environmental-science-master-of-teaching-secondary"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Science/Master of Data Science",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-master-of-data-science"
+    },
+    {
+      "officialName": "Bachelor of Science / Master of Teaching (Secondary)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-master-of-teaching-secondary"
+    },
+    {
+      "officialName": "Bachelor of Science (Physics)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-physics"
+    },
+    {
+      "officialName": "Bachelor of Science (Physics) / Master of Teaching (Secondary)",
+      "degreeType": "Combined undergraduate degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-science-physics-master-of-teaching-secondary"
+    },
+    {
+      "officialName": "Bachelor of Social Work",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-social-work"
+    },
+    {
+      "officialName": "Bachelor of Sport and Exercise Science",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-sport-and-exercise-science"
+    },
+    {
+      "officialName": "Bachelor of Vision Science",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.qut.edu.au/courses/bachelor-of-vision-science"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Bachelor of Architectural Design/Bachelor of Engineering (Honours) (Civil)",
+      "url": "https://www.qut.edu.au/courses/bachelor-of-architectural-design-bachelor-of-engineering-honours",
+      "reason": "Exact official URL is an alternate/legacy route for the same named QUT course; canonical identity retained at https://www.qut.edu.au/courses/bachelor-of-architectural-design-bachelor-of-engineering-honours-civil."
+    },
+    {
+      "officialName": "Retired or invalid QUT course URL",
+      "url": "https://www.qut.edu.au/courses/bachelor-of-communication-bachelor-of-science",
+      "reason": "Exact official URL does not resolve to a current bachelor page (title: https://match.adsrvr.org/track/cmf/google)."
+    },
+    {
+      "officialName": "Bachelor of Design (Interaction Design)/Bachelor of Information Technology",
+      "url": "https://www.qut.edu.au/courses/bachelor-of-design-bachelor-of-information-technology",
+      "reason": "Exact official URL is an alternate/legacy route for the same named QUT course; canonical identity retained at https://www.qut.edu.au/courses/bachelor-of-design-interaction-design-bachelor-of-information-technology."
+    },
+    {
+      "officialName": "Retired or invalid QUT course URL",
+      "url": "https://www.qut.edu.au/courses/bachelor-of-design-industrial-design-bachelor-of-laws-honours",
+      "reason": "Exact official QUT URL returns Page not found / HTTP 404."
+    },
+    {
+      "officialName": "Bachelor of Design (Industrial Design)/Bachelor of Engineering (Honours)",
+      "url": "https://www.qut.edu.au/courses/bachelor-of-design-industrial-designbachelor-of-engineering-honours",
+      "reason": "Exact official URL is an alternate/legacy route for the same named QUT course; canonical identity retained at https://www.qut.edu.au/courses/bachelor-of-design-industrial-design-bachelor-of-engineering-honours."
+    },
+    {
+      "officialName": "Retired or invalid QUT course URL",
+      "url": "https://www.qut.edu.au/courses/bachelor-of-design-international-fashion",
+      "reason": "Exact official URL does not resolve to a current bachelor page (title: https://match.adsrvr.org/track/cmf/google)."
+    },
+    {
+      "officialName": "Retired or invalid QUT course URL",
+      "url": "https://www.qut.edu.au/courses/bachelor-of-nutrition-and-dietetics-honours",
+      "reason": "Exact official URL does not resolve to a current bachelor page (title: https://match.adsrvr.org/track/cmf/rubicon)."
+    }
+  ],
+  "unresolved": []
+}

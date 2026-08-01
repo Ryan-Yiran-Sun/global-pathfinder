@@ -1,0 +1,1103 @@
+{
+  "schoolId": "catalog-ireland-5",
+  "schoolName": "Technological University Dublin",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.tudublin.ie/study/a-z-courses/",
+  "expectedDomains": [
+    "tudublin.ie"
+  ],
+  "catalogAcademicYear": "2026 live undergraduate directory",
+  "platform": "TU Dublin Terminalfour exact-course directory",
+  "discoveredCount": 214,
+  "verifiedCount": 202,
+  "excludedCount": 12,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Foundation or special-purpose award, not a bachelor degree identity. Official qualification: Access Foundation Programme; NFQ Level 6.": 1,
+    "NFQ Level 6 higher certificate, not a bachelor degree identity. Official qualification: Higher Certificate; NFQ Level 6.": 8,
+    "Foundation or special-purpose award, not a bachelor degree identity. Official qualification: Special Purpose Award; NFQ Level 6.": 2,
+    "NFQ Level 6 higher certificate, not a bachelor degree identity. Official qualification: Higher Certificate in Science; NFQ Level 6.": 1
+  },
+  "methodology": "Parsed all 214 official Undergraduate A-Z rows, then required each exact official course page to expose canonical URL, qualification and NFQ level before classification. NFQ Level 6 and special-purpose/foundation/higher-certificate routes are explicit exclusions; Level 7 ordinary bachelor, Level 8 honours bachelor and exact advanced-entry/add-on degree identities are retained with their printed award type. No degree level is inferred from URL or course-name token.",
+  "note": "214 official rows = 202 verified bachelor/degree identities + 12 explicit non-bachelor exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.tudublin.ie/study/a-z-courses/"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting & Finance (TU785)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/accounting--finance-tu785"
+    },
+    {
+      "officialName": "Accounting & Finance (TU788)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/accounting---finance-(tu788)"
+    },
+    {
+      "officialName": "Accounting & Finance (TU933)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/accounting---finance-(tu933)"
+    },
+    {
+      "officialName": "Accounting and Finance (TU934)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/accounting-and-finance-tu934"
+    },
+    {
+      "officialName": "Advertising & Marketing Communications (TU919)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/advertising-and-marketing-communications-tu919"
+    },
+    {
+      "officialName": "Analytical Chemistry (TU851)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/analytical-chemistry-tu851"
+    },
+    {
+      "officialName": "Applied Social Care (TU997)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/applied-social-care-tu997"
+    },
+    {
+      "officialName": "Applied Social Studies - Social Care (TU791)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/applied-social-studies-social-care-tu791"
+    },
+    {
+      "officialName": "Applied Social Studies in Social Care (TU991)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/applied-social-studies-social-care-tu991"
+    },
+    {
+      "officialName": "Architectural Technology (TU831)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/architectural-technology-tu831"
+    },
+    {
+      "officialName": "Architecture (TU832)",
+      "degreeType": "Bachelor of Architecture (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/architecture-tu832"
+    },
+    {
+      "officialName": "Arts (TU980)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/arts-tu980"
+    },
+    {
+      "officialName": "Auctioneering, Valuation & Estate Agency (TU731)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/auctioneering-valuation-and-estate-agency-tu731"
+    },
+    {
+      "officialName": "Automation Engineering (TU813)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/automation-engineering-tu813"
+    },
+    {
+      "officialName": "Automation Engineering and Robotics (TU701)",
+      "degreeType": "Bachelor of Engineering Technology - BEng Tech",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/automation-engineering-tu701"
+    },
+    {
+      "officialName": "Automotive Management & Technology (TU720)",
+      "degreeType": "Bachelor of Engineering Technology",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/automotive-management-and-technology-tu720"
+    },
+    {
+      "officialName": "Aviation Technology (TU721)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/aviation-technology-tu721"
+    },
+    {
+      "officialName": "Baking & Pastry Arts Management (TU741)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/baking-and-pastry-arts-management-tu741"
+    },
+    {
+      "officialName": "Baking and Pastry Arts Management (TU945)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/baking-and-pastry-arts-management-tu945"
+    },
+    {
+      "officialName": "Bioanalysis (TU760)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/bioanalysis-tu760"
+    },
+    {
+      "officialName": "Bioanalytical Science Year 4 add on (TU887)",
+      "degreeType": "Bachelor of Sciences (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/bioanalytical-science-year-4-add-on-tu887"
+    },
+    {
+      "officialName": "Biomedical & Molecular Diagnostics (TU866)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/biomedical-and-molecular-diagnostics-tu866"
+    },
+    {
+      "officialName": "Biomedical Design (TU841)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/biomedical-design-(tu841)"
+    },
+    {
+      "officialName": "Biomolecular Science (TU886)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/biomolecular-science-tu886"
+    },
+    {
+      "officialName": "Biosciences (TU751)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/biosciences-tu751"
+    },
+    {
+      "officialName": "Biotechnology (TU889)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/biotechnology-tu889"
+    },
+    {
+      "officialName": "Building Engineering (TU703)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/building-engineering-tu703"
+    },
+    {
+      "officialName": "Building Engineering (TU825)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/building-engineering-tu825"
+    },
+    {
+      "officialName": "Business & Law (TU904)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-and-law-tu904"
+    },
+    {
+      "officialName": "Business & Management (TU903)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-and-management-tu903"
+    },
+    {
+      "officialName": "Business (General Entry) (TU772)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-(general-entry)---(tu772)"
+    },
+    {
+      "officialName": "Business (General Entry) (TU787)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-tu787"
+    },
+    {
+      "officialName": "Business (General Entry) (TU902)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-tu902"
+    },
+    {
+      "officialName": "Business (General Entry) (TU932)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-tallaght"
+    },
+    {
+      "officialName": "Business (General Entry): Business (TU772 - BUS)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-(general-entry)--business-(tu772---bus)"
+    },
+    {
+      "officialName": "Business (General Entry): Business (TU902 - BUS)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-business-tu902---bus"
+    },
+    {
+      "officialName": "Business (General Entry): General Entry (TU772 - GEN)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-(general-entry)--(tu772---gen)"
+    },
+    {
+      "officialName": "Business (General Entry): General Entry (TU787 - GEN)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-general-entry-tu787---gen"
+    },
+    {
+      "officialName": "Business (General Entry): General Entry (TU902 - GEN)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-general-entry-tu902---gen"
+    },
+    {
+      "officialName": "Business (General Entry): General Entry (TU932 - GEN)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-general-entry-tu932---gen"
+    },
+    {
+      "officialName": "Business (General Entry): International Business (TU772 - INB)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/international-business-(tu772---inb)"
+    },
+    {
+      "officialName": "Business (General Entry): International Business (TU787 - INB)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-international-business-tu787---inb"
+    },
+    {
+      "officialName": "Business (General Entry): International Business (TU902 - INB)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-international-business-tu902---inb"
+    },
+    {
+      "officialName": "Business (General Entry): International Business (TU932 - INB)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-international-business-tu932---inb"
+    },
+    {
+      "officialName": "Business (General Entry): Management (TU787 - MGT)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-management-tu787---mgt"
+    },
+    {
+      "officialName": "Business (General Entry): Management (TU932 - MGT)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-management-tu932---mgt"
+    },
+    {
+      "officialName": "Business (General Entry): Marketing - (TU787 - MKT)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-marketing----tu787---mkt"
+    },
+    {
+      "officialName": "Business (General Entry): Marketing Management (TU932 - MKT)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-general-entry-marketing-management-tu932---mkt"
+    },
+    {
+      "officialName": "Business (TU771)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-tu771"
+    },
+    {
+      "officialName": "Business (TU784)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-tu784"
+    },
+    {
+      "officialName": "Business (TU901)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-tu901"
+    },
+    {
+      "officialName": "Business (TU926)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-tu926"
+    },
+    {
+      "officialName": "Business Analytics (TU912)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-analytics-tu912"
+    },
+    {
+      "officialName": "Business and Information Technology (TU927)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-and-information-technology-tu927"
+    },
+    {
+      "officialName": "Business Computing (TU914)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-computing-tu914"
+    },
+    {
+      "officialName": "Business Information Systems (TU913)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-information-systems-(tu913)"
+    },
+    {
+      "officialName": "Business Marketing (TU783)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-marketing-tu783"
+    },
+    {
+      "officialName": "Business Studies (TU931)",
+      "degreeType": "Bachelor of Business Studies (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/business-studies-tu931"
+    },
+    {
+      "officialName": "Chemical Sciences with Medicinal Chemistry (TU852)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/chemical-sciences-with-medicinal-chemistry-tu852"
+    },
+    {
+      "officialName": "Civil Engineering (TU704)",
+      "degreeType": "Bachelor of Engineering Technology",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/civil-engineering-tu704"
+    },
+    {
+      "officialName": "Civil Engineering (TU826)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/civil-engineering-tu826"
+    },
+    {
+      "officialName": "Clinical Measurement Physiology (TU868)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/clinical-measurement-physiology-tu868"
+    },
+    {
+      "officialName": "Cloud Computing (TU865)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computing-with-it-management-tu865"
+    },
+    {
+      "officialName": "Commercial Modern Music (TU961)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/commercial-modern-music-tu961"
+    },
+    {
+      "officialName": "Community and Youth Development (TU792)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/community-and-youth-development-tu792"
+    },
+    {
+      "officialName": "Community Development & Youth Work (TU992)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/community-development---youth-work-tu992"
+    },
+    {
+      "officialName": "Computer Engineering (TU713)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computer-engineering-tu713"
+    },
+    {
+      "officialName": "Computer Engineering in Mobile Systems (TU807)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computer-engineering-in-mobile-systems-tu807"
+    },
+    {
+      "officialName": "Computer Science (Infrastructure) (TU857)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computer-science-infrastructure-tu857"
+    },
+    {
+      "officialName": "Computer Science (International) (TU858)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computer-science-international-tu858"
+    },
+    {
+      "officialName": "Computer Science (TU856)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computer-science-tu856"
+    },
+    {
+      "officialName": "Computing (General Entry) (TU756)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computing-tu756"
+    },
+    {
+      "officialName": "Computing (General Entry) (TU859)",
+      "degreeType": "Bachelor in Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computing-general-entrytu859"
+    },
+    {
+      "officialName": "Computing (Information Technology) (TU757)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computing-information-technology-tu757"
+    },
+    {
+      "officialName": "Computing (Information Technology) (TU860)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computing-tu860"
+    },
+    {
+      "officialName": "Computing with Machine Learning & Artificial Intelligence (TU862)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computing-with-machine-learning---ai-tu862"
+    },
+    {
+      "officialName": "Computing with Software Development (TU099)",
+      "degreeType": "Bachelor in Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computing-with-software-development"
+    },
+    {
+      "officialName": "Construction Management (TU833)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/construction-management-tu833"
+    },
+    {
+      "officialName": "Creative Digital Media (TU796)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/creative-digital-media-tu796"
+    },
+    {
+      "officialName": "Creative Digital Media (TU981)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/creative-digital-media-tu981"
+    },
+    {
+      "officialName": "Creative Industries & Visual Culture (TU978)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/creative-industries--visual-culture-tu978"
+    },
+    {
+      "officialName": "Culinary Arts (TU742)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/culinary-arts-tu742"
+    },
+    {
+      "officialName": "Culinary Arts (TU942)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/culinary-arts--tu942"
+    },
+    {
+      "officialName": "Culinary Entrepreneurship (TU943)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/culinary-entrepreneurship-tu943"
+    },
+    {
+      "officialName": "Culinary Science (TU944)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/culinary-science-tu944"
+    },
+    {
+      "officialName": "Data Science and Artificial Intelligence (TU850)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/data-science-and-ai"
+    },
+    {
+      "officialName": "Design-Visual Communication (TU973)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/design-visual-communication-tu973"
+    },
+    {
+      "officialName": "Digital Forensics and Cyber Security (TU758)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/digital-forensics-and-cyber-security-tu758"
+    },
+    {
+      "officialName": "Digital Forensics and Cyber Security (TU863)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/computing-dig-forensics-and-cyber-sec-tu863"
+    },
+    {
+      "officialName": "Digital Marketing (TU782)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/digital-marketing-tu782"
+    },
+    {
+      "officialName": "Digital Marketing (TU920)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/digital-marketing-tu920"
+    },
+    {
+      "officialName": "Dispensing Optician (TU761)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/dispensing-optician-tu761"
+    },
+    {
+      "officialName": "DNA and Forensic Analysis (TU752)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/dna-and-forensic-analysis-tu752"
+    },
+    {
+      "officialName": "DNA and Forensic Analysis (TU864)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/dna-and-forensic-analysis-tu864"
+    },
+    {
+      "officialName": "Drama (Performance) (TU962)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/drama-performance-tu962"
+    },
+    {
+      "officialName": "E-Commerce in Retailing (TU924)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/e-commerce-in-retailing-tu924"
+    },
+    {
+      "officialName": "Early Childhood Care & Education (TU790)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/early-childhood-care---education-(tu790)"
+    },
+    {
+      "officialName": "Early Childhood Education & Care (TU989)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/early-childhood-education---care-(tu989)"
+    },
+    {
+      "officialName": "Early Childhood Education (TU995)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/early-childhood-education-tu995"
+    },
+    {
+      "officialName": "Economics & Finance (TU905)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/economics-and-finance-tu905"
+    },
+    {
+      "officialName": "Electrical & Control Engineering (TU705)",
+      "degreeType": "Bachelor of Engineering Technology",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/electrical-and-control-engineering-tu705"
+    },
+    {
+      "officialName": "Electrical & Electronic / Comp & Comm Eng (TU821)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/electrical-and-electronic-comp-and-comm-eng-tu821"
+    },
+    {
+      "officialName": "Electrical Services & Energy Management (TU802)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/electrical-services---energy-management-(tu802)"
+    },
+    {
+      "officialName": "Electrical Services and Energy Management (TU820)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/electrical-services-and-energy-management-tu820"
+    },
+    {
+      "officialName": "Electrical Services Engineering (TU706)",
+      "degreeType": "Bachelor of Engineering Technology",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/electrical-services-engineering-tu706"
+    },
+    {
+      "officialName": "Electronic Engineering (TU707)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/electronic-engineering-tu707"
+    },
+    {
+      "officialName": "Electronic Engineering (TU803)",
+      "degreeType": "Bachelor of Engineering (Hons)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/electronic-engineering-tu803"
+    },
+    {
+      "officialName": "Electronic Engineering and Engineering Software (General Entry) (TU726)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/electronic---software-engineering-general-tu726"
+    },
+    {
+      "officialName": "Electronic Engineering and Engineering Software (General Entry)(TU829)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/electronic-engineering-general-entry-tu829"
+    },
+    {
+      "officialName": "Electronics & Communications Engineering (TU714)",
+      "degreeType": "Bachelor of Engineering Technology",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/electronics-and-communications-engineering-tu714"
+    },
+    {
+      "officialName": "Engineering (General Entry) (TU708)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/engineering-general-entry-tu708"
+    },
+    {
+      "officialName": "Engineering (General Entry) (TU709)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/engineering-general-entry-tu709"
+    },
+    {
+      "officialName": "Engineering (General Entry) (TU804)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/engineering-general-entry-tu804"
+    },
+    {
+      "officialName": "Engineering (General Entry) (TU805)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/engineering-general-entry-tu805"
+    },
+    {
+      "officialName": "Engineering Software (TU715)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/engineering-software-advanced-entry-ordinary"
+    },
+    {
+      "officialName": "Engineering Software (TU808)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/engineering-software-tu808"
+    },
+    {
+      "officialName": "Environmental Health (TU869)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/environmental-health-tu869"
+    },
+    {
+      "officialName": "Event Management (TU954)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/event-management-tu954"
+    },
+    {
+      "officialName": "Fashion and Retail Business (TU925)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/fashion-and-retail-business-tu925"
+    },
+    {
+      "officialName": "Film & Broadcasting (TU983)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/film-and-broadcasting-tu983"
+    },
+    {
+      "officialName": "Fine Art (TU974)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/fine-art-tu974"
+    },
+    {
+      "officialName": "Food Science (TU881)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/food-science-tu881"
+    },
+    {
+      "officialName": "Food Sustainability and Botanical Cuisine (TU941)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/botanical-cuisine-tu941"
+    },
+    {
+      "officialName": "Game Design (TU984)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/game-design-tu984"
+    },
+    {
+      "officialName": "Health Informatics (TU848)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/health-informatics-tu848"
+    },
+    {
+      "officialName": "Hospitality Management (TU745)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/hospitality-management-tu745"
+    },
+    {
+      "officialName": "Hospitality Management (TU957)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/hospitality-management-tu957"
+    },
+    {
+      "officialName": "Human Nutrition & Dietetics (TU870)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/human-nutrition-and-dietetics-tu870"
+    },
+    {
+      "officialName": "Human Resource Management (TU906)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/human-resource-management-tu906"
+    },
+    {
+      "officialName": "Industrial & Environmental Physics (TU754)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/industrial-and-environmental-physics-tu754"
+    },
+    {
+      "officialName": "Information Systems with Digital Transformation (TU842)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/information-systems-with-digital-transformation-tu842"
+    },
+    {
+      "officialName": "Int Hospitality & Tourism Management (TU746)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/int-hospitality---tourism-management-tu746"
+    },
+    {
+      "officialName": "Int Hospitality & Tourism Management (TU951)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/int-hospitality-and-tourism-management-tu951"
+    },
+    {
+      "officialName": "Interior Design (TU975)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/interior-design-tu975"
+    },
+    {
+      "officialName": "International Business & Languages (TU965)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/international-business-and-languages-tu965"
+    },
+    {
+      "officialName": "International Business (TU778)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/international-business-tu778"
+    },
+    {
+      "officialName": "International Business (TU786)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/international-business-tu786"
+    },
+    {
+      "officialName": "International Business (TU915)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/international-business-(tu915)"
+    },
+    {
+      "officialName": "International Business (TU916)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/international-business-tu916"
+    },
+    {
+      "officialName": "International Hospitality Management (TU952)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/international-hospitality-management-tu952"
+    },
+    {
+      "officialName": "Journalism (TU985)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/journalism-tu985"
+    },
+    {
+      "officialName": "Law (LLB) (TU918)",
+      "degreeType": "Bachelor of Laws (Hons)(LLB)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/law-tu918"
+    },
+    {
+      "officialName": "Law (LLB) with a Language (TU917)",
+      "degreeType": "Bachelor of Laws (LLB)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/law-llb-with-a-language-tu917"
+    },
+    {
+      "officialName": "Logistics & Supply Chain Management (TU907)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/logistics-and-supply-chain-management-tu907"
+    },
+    {
+      "officialName": "Management (TU774)",
+      "degreeType": "Bachelor of Business",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/management-tu774"
+    },
+    {
+      "officialName": "Management (TU908)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/management-tu908"
+    },
+    {
+      "officialName": "Manufacturing & Design Engineering (TU823)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/manufacturing-and-design-engineering-tu823"
+    },
+    {
+      "officialName": "Marketing (TU922)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/marketing-tu922"
+    },
+    {
+      "officialName": "Marketing Management (TU923)",
+      "degreeType": "Bachelor of Business (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/marketing-management-tu923"
+    },
+    {
+      "officialName": "Mathematics and Statistics (TU874)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/mathematics-statistics-tu874"
+    },
+    {
+      "officialName": "Mechanical Engineering (TU717)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/mechanical-engineering-tu717"
+    },
+    {
+      "officialName": "Mechanical Engineering (TU725)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/mechanical-engineering-tu725"
+    },
+    {
+      "officialName": "Mechanical Engineering (TU809)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/mechanical-engineering-tu809"
+    },
+    {
+      "officialName": "Mechanical Engineering (TU822)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/mechanical-engineering-tu822"
+    },
+    {
+      "officialName": "Mechanical Engineering (TU828)",
+      "degreeType": "Bachelor Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/engineering-tu828"
+    },
+    {
+      "officialName": "Mechatronic Engineering (TU711)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/mechatronic-engineering-tu711"
+    },
+    {
+      "officialName": "Mechatronic Engineering (TU810)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/mechatronic-engineering-tu810"
+    },
+    {
+      "officialName": "Media Production & Digital Arts (TU982)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/media-production-digital-arts-tu982"
+    },
+    {
+      "officialName": "Medical Science (TU867)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/medical-science-tu867"
+    },
+    {
+      "officialName": "Medicinal Chemistry & Pharma Sciences (TU762)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/medicinal-chemistry-and-pharma-sciences-tu762"
+    },
+    {
+      "officialName": "Music (TU963)",
+      "degreeType": "Bachelor of Music (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/music-tu963"
+    },
+    {
+      "officialName": "Networking Applications & Services (TU819)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/networking-applications---services-tu819"
+    },
+    {
+      "officialName": "Networking Technologies (TU716)",
+      "degreeType": "BTech",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/networking-technologies-tu716"
+    },
+    {
+      "officialName": "Nutraceuticals in Health & Nutrition (TU882)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/nutraceuticals-in-health-and-nutrition-tu882"
+    },
+    {
+      "officialName": "Optometry (TU871)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/optometry-tu871"
+    },
+    {
+      "officialName": "Pharmaceutical Healthcare (TU875)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/pharmaceutical-healthcare-tu875"
+    },
+    {
+      "officialName": "Pharmaceutical Science (TU763)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/pharmaceutical-science-tu763"
+    },
+    {
+      "officialName": "Pharmaceutical Science (TU876)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/pharmaceutical-science-tu876"
+    },
+    {
+      "officialName": "Pharmacy Technician Studies (TU769)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/pharmacy-technician-studies-level-7"
+    },
+    {
+      "officialName": "Photography (TU976)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/photography-tu976"
+    },
+    {
+      "officialName": "Physics Technology (TU877)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/physics-technology-tu877"
+    },
+    {
+      "officialName": "Physics with Data Science (TU880)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/physics-with-data-science-tu880"
+    },
+    {
+      "officialName": "Physics with Energy & Environment (TU878)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/physics-with-energy-and-environment-tu878"
+    },
+    {
+      "officialName": "Physics with Med Physics & Bioengineering (TU879)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/physics-with-med-physics-and-bioengineering-tu879"
+    },
+    {
+      "officialName": "Politics, Society and Media (TU480)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/politics-society-and-media"
+    },
+    {
+      "officialName": "Process Instru and Auto (Learn and Work) (TU722)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/process-instru-and-auto-learn-and-work-tu722"
+    },
+    {
+      "officialName": "Product Design (TU811)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/product-design-tu811"
+    },
+    {
+      "officialName": "Property Economics (Valuation Surveying) (TU836)",
+      "degreeType": "Bachelors of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/property-economics-tu836"
+    },
+    {
+      "officialName": "Public Health Nutrition (TU872)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/public-health-nutrition-tu872"
+    },
+    {
+      "officialName": "Quantity Surveying & Construction Econ (TU837)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/quantity-surveying-and-construction-econ-tu837"
+    },
+    {
+      "officialName": "Science (General Entry) (TU755)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/science-general-entry-tu755"
+    },
+    {
+      "officialName": "Science (General Entry) (TU854)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/science-general-entry-tu854"
+    },
+    {
+      "officialName": "Science with Nanotechnology (TU855)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/science-with-nanotechnology-tu855"
+    },
+    {
+      "officialName": "Secure Networking and Cloud Technologies (Learn and Work) (TU767)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/secure-networking-and-cloud-technologies-tu767"
+    },
+    {
+      "officialName": "Social Care (TU996)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/social-care-tu996"
+    },
+    {
+      "officialName": "Social Care and Social Studies (TU998) (Advanced Entry)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/social-care-and-social-studies-tu998-advanced-entry"
+    },
+    {
+      "officialName": "Spatial Planning & Environmental Management (TU835)",
+      "degreeType": "Bachelors of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/planning-and-environmental-management-tu835"
+    },
+    {
+      "officialName": "Sports and Leisure Management (TU955)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/sports-and-leisure-management-tu955"
+    },
+    {
+      "officialName": "Sports Management and Coaching (TU735)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/sports-management-and-coaching-tu735"
+    },
+    {
+      "officialName": "Sports Management and Coaching (TU935)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/sports-management-and-coaching-tu935"
+    },
+    {
+      "officialName": "Sports Management and Coaching (TU937)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/sports-management-and-coaching-tu937"
+    },
+    {
+      "officialName": "Sports Science and Health (TU736)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/sports-science-and-health-tu736"
+    },
+    {
+      "officialName": "Sports Science and Health (TU936)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/sports-science-and-health-tu936"
+    },
+    {
+      "officialName": "Sports Studies (TU141)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/sports-studies"
+    },
+    {
+      "officialName": "Sports Studies (TU737)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/bachelor-of-science-in-sports-studies-tu737"
+    },
+    {
+      "officialName": "Structural Engineering (TU824)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/structural-engineering-tu824"
+    },
+    {
+      "officialName": "Sustainable Energy Engineering (TU801)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/sustainable-energy-engineering-tu801"
+    },
+    {
+      "officialName": "Sustainable Timber Technology (TU838)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/sustainable-timber-technology-tu838"
+    },
+    {
+      "officialName": "Tourism Management (TU747)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/tourism-management-tu747"
+    },
+    {
+      "officialName": "Tourism Management (TU956)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/tourism-management-tu956"
+    },
+    {
+      "officialName": "Visual Art (Sherkin Island) (TU977)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/visual-art-(sherkin-island)-tu977"
+    },
+    {
+      "officialName": "Visual Merchandising & Display (TU795)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tudublin.ie/study/undergraduate/courses/visual-merchandising-and-display-tu795"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Access Foundation Programme (TU699)",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/access-foundation-programme-tu699",
+      "reason": "Foundation or special-purpose award, not a bachelor degree identity. Official qualification: Access Foundation Programme; NFQ Level 6."
+    },
+    {
+      "officialName": "Applied Biology (TU651)",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/applied-biology-tu651",
+      "reason": "NFQ Level 6 higher certificate, not a bachelor degree identity. Official qualification: Higher Certificate; NFQ Level 6."
+    },
+    {
+      "officialName": "Business (TU670)",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/business-(tu670)",
+      "reason": "NFQ Level 6 higher certificate, not a bachelor degree identity. Official qualification: Higher Certificate; NFQ Level 6."
+    },
+    {
+      "officialName": "Business (TU672)",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/business-tu672",
+      "reason": "NFQ Level 6 higher certificate, not a bachelor degree identity. Official qualification: Higher Certificate; NFQ Level 6."
+    },
+    {
+      "officialName": "Business and Finance (TU674)",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/business-and-finance-tu674",
+      "reason": "NFQ Level 6 higher certificate, not a bachelor degree identity. Official qualification: Higher Certificate; NFQ Level 6."
+    },
+    {
+      "officialName": "Business Management (TU673)",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/business-management-tu673",
+      "reason": "NFQ Level 6 higher certificate, not a bachelor degree identity. Official qualification: Higher Certificate; NFQ Level 6."
+    },
+    {
+      "officialName": "Computing (TU652)",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/computing-tu652",
+      "reason": "NFQ Level 6 higher certificate, not a bachelor degree identity. Official qualification: Higher Certificate; NFQ Level 6."
+    },
+    {
+      "officialName": "Computing - Networking Technologies (Learn & work) (TU655)",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/computing-networking-technologies-tu655",
+      "reason": "NFQ Level 6 higher certificate, not a bachelor degree identity. Official qualification: Higher Certificate; NFQ Level 6."
+    },
+    {
+      "officialName": "Extended International Foundation (TU695)",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/extended-international-foundation-tu695",
+      "reason": "Foundation or special-purpose award, not a bachelor degree identity. Official qualification: Special Purpose Award; NFQ Level 6."
+    },
+    {
+      "officialName": "International Foundation Year Programme (TU697)",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/international-foundation-year-programme-tu697",
+      "reason": "Foundation or special-purpose award, not a bachelor degree identity. Official qualification: Special Purpose Award; NFQ Level 6."
+    },
+    {
+      "officialName": "Marketing - TU675",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/tu675",
+      "reason": "NFQ Level 6 higher certificate, not a bachelor degree identity. Official qualification: Higher Certificate; NFQ Level 6."
+    },
+    {
+      "officialName": "Pharmacy Technician Studies (TU654)",
+      "url": "https://www.tudublin.ie/study/undergraduate/courses/pharmacy-technician-studies-tu654",
+      "reason": "NFQ Level 6 higher certificate, not a bachelor degree identity. Official qualification: Higher Certificate in Science; NFQ Level 6."
+    }
+  ],
+  "unresolved": []
+}

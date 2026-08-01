@@ -1,0 +1,447 @@
+{
+  "schoolId": "catalog-canada-11",
+  "schoolName": "Toronto Metropolitan University",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.torontomu.ca/programs/undergraduate/",
+  "expectedDomains": [
+    "torontomu.ca"
+  ],
+  "catalogAcademicYear": "2026 live undergraduate directory",
+  "platform": "AEM responsive page stack official JSON",
+  "discoveredCount": 70,
+  "verifiedCount": 66,
+  "excludedCount": 4,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official undergraduate directory row does not carry a Bachelor degree tag; it is a certificate or other non-bachelor route.": 4
+  },
+  "methodology": "Used the same public AEM JSON endpoint called by the official undergraduate directory component. Asserted the published totalMatches denominator, unique program paths, and retained only rows with an explicit structured Bachelor degree tag; all remaining rows carry an explicit non-bachelor exclusion.",
+  "note": "70 official directory rows = 66 bachelor identities + 4 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.torontomu.ca/programs/undergraduate/",
+    "https://www.torontomu.ca/content/ryerson/programs/undergraduate/jcr:content/content/respagestack_copy.data.1.json",
+    "https://www.torontomu.ca/programs/undergraduate/accounting-finance/",
+    "https://www.torontomu.ca/programs/undergraduate/aerospace-engineering/",
+    "https://www.torontomu.ca/programs/undergraduate/architectural-science/",
+    "https://www.torontomu.ca/programs/undergraduate/arts-contemporary-studies/",
+    "https://www.torontomu.ca/programs/undergraduate/biology/",
+    "https://www.torontomu.ca/programs/undergraduate/biomedical-engineering/",
+    "https://www.torontomu.ca/programs/undergraduate/biomedical-sciences/",
+    "https://www.torontomu.ca/programs/undergraduate/business-management/",
+    "https://www.torontomu.ca/programs/undergraduate/business-technology-management/",
+    "https://www.torontomu.ca/programs/undergraduate/chemical-engineering-co-op/",
+    "https://www.torontomu.ca/programs/undergraduate/chemistry/",
+    "https://www.torontomu.ca/programs/undergraduate/child-youth-care/",
+    "https://www.torontomu.ca/programs/undergraduate/civil-engineering/",
+    "https://www.torontomu.ca/programs/undergraduate/computer-engineering/",
+    "https://www.torontomu.ca/programs/undergraduate/computer-science/",
+    "https://www.torontomu.ca/programs/undergraduate/creative-industries/",
+    "https://www.torontomu.ca/programs/undergraduate/criminology/",
+    "https://www.torontomu.ca/programs/undergraduate/cyber-science/",
+    "https://www.torontomu.ca/programs/undergraduate/disability-studies/",
+    "https://www.torontomu.ca/programs/undergraduate/early-childhood-studies/",
+    "https://www.torontomu.ca/programs/undergraduate/economics-finance/",
+    "https://www.torontomu.ca/programs/undergraduate/electrical-engineering/",
+    "https://www.torontomu.ca/programs/undergraduate/english/",
+    "https://www.torontomu.ca/programs/undergraduate/environment-urban-sustainability/",
+    "https://www.torontomu.ca/programs/undergraduate/fashion/",
+    "https://www.torontomu.ca/programs/undergraduate/financial-mathematics/",
+    "https://www.torontomu.ca/programs/undergraduate/geographic-analysis/",
+    "https://www.torontomu.ca/programs/undergraduate/graphic-communications/",
+    "https://www.torontomu.ca/programs/undergraduate/health-administration/",
+    "https://www.torontomu.ca/programs/undergraduate/history/",
+    "https://www.torontomu.ca/programs/undergraduate/hospitality-tourism-management/",
+    "https://www.torontomu.ca/programs/undergraduate/film/",
+    "https://www.torontomu.ca/programs/undergraduate/photography-media-arts/",
+    "https://www.torontomu.ca/programs/undergraduate/industrial-engineering/",
+    "https://www.torontomu.ca/programs/undergraduate/interior-design/",
+    "https://www.torontomu.ca/programs/undergraduate/journalism/",
+    "https://www.torontomu.ca/programs/undergraduate/language-intercultural-relations/",
+    "https://www.torontomu.ca/programs/undergraduate/mathematics-applications/",
+    "https://www.torontomu.ca/programs/undergraduate/mechanical-engineering/",
+    "https://www.torontomu.ca/programs/undergraduate/mechatronics-engineering/",
+    "https://www.torontomu.ca/programs/undergraduate/media-production/",
+    "https://www.torontomu.ca/programs/undergraduate/medical-physics/",
+    "https://www.torontomu.ca/programs/undergraduate/midwifery/",
+    "https://www.torontomu.ca/programs/undergraduate/new-media/",
+    "https://www.torontomu.ca/programs/undergraduate/nursing-collaborative/",
+    "https://www.torontomu.ca/programs/undergraduate/nursing-post-diploma/",
+    "https://www.torontomu.ca/programs/undergraduate/nursing-advanced-entry/",
+    "https://www.torontomu.ca/programs/undergraduate/nutrition-food/",
+    "https://www.torontomu.ca/programs/undergraduate/occupational-health-safety/",
+    "https://www.torontomu.ca/programs/undergraduate/acting/",
+    "https://www.torontomu.ca/programs/undergraduate/dance/",
+    "https://www.torontomu.ca/programs/undergraduate/design-production/",
+    "https://www.torontomu.ca/programs/undergraduate/philosophy/",
+    "https://www.torontomu.ca/programs/undergraduate/politics-governance/",
+    "https://www.torontomu.ca/programs/undergraduate/professional-communication/",
+    "https://www.torontomu.ca/programs/undergraduate/professional-music/",
+    "https://www.torontomu.ca/programs/undergraduate/psychology/",
+    "https://www.torontomu.ca/programs/undergraduate/public-administration-governance/",
+    "https://www.torontomu.ca/programs/undergraduate/public-health/",
+    "https://www.torontomu.ca/programs/undergraduate/retail-management/",
+    "https://www.torontomu.ca/programs/undergraduate/social-work/",
+    "https://www.torontomu.ca/programs/undergraduate/sociology/",
+    "https://www.torontomu.ca/programs/undergraduate/sport-media/",
+    "https://www.torontomu.ca/programs/undergraduate/undeclared-arts/",
+    "https://www.torontomu.ca/programs/undergraduate/undeclared-engineering/",
+    "https://www.torontomu.ca/programs/undergraduate/urban-regional-planning/"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting & Finance - BComm (Hons)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/accounting-finance/"
+    },
+    {
+      "officialName": "Aerospace Engineering - BEng (Hons)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/aerospace-engineering/"
+    },
+    {
+      "officialName": "Architectural Science - BArchSc (Hons)",
+      "degreeType": "Bachelor of Architectural Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/architectural-science/"
+    },
+    {
+      "officialName": "Arts and Contemporary Studies - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/arts-contemporary-studies/"
+    },
+    {
+      "officialName": "Biology - BSc (Hons)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/biology/"
+    },
+    {
+      "officialName": "Biomedical Engineering - BEng (Hons)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/biomedical-engineering/"
+    },
+    {
+      "officialName": "Biomedical Sciences - BSc (Hons)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/biomedical-sciences/"
+    },
+    {
+      "officialName": "Business Management - BComm (Hons)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/business-management/"
+    },
+    {
+      "officialName": "Business Technology Management - BComm (Hons)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/business-technology-management/"
+    },
+    {
+      "officialName": "Chemical Engineering Co-op - BEng (Hons)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/chemical-engineering-co-op/"
+    },
+    {
+      "officialName": "Chemistry - BSc (Hons)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/chemistry/"
+    },
+    {
+      "officialName": "Child and Youth Care - BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/child-youth-care/"
+    },
+    {
+      "officialName": "Civil Engineering - BEng (Hons)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/civil-engineering/"
+    },
+    {
+      "officialName": "Computer Engineering - BEng (Hons)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/computer-engineering/"
+    },
+    {
+      "officialName": "Computer Science - BSc (Hons)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/computer-science/"
+    },
+    {
+      "officialName": "Creative Industries - BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/creative-industries/"
+    },
+    {
+      "officialName": "Criminology - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/criminology/"
+    },
+    {
+      "officialName": "Cyber Science - BSc (Hons)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/cyber-science/"
+    },
+    {
+      "officialName": "Disability Studies - BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/disability-studies/"
+    },
+    {
+      "officialName": "Early Childhood Studies - BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/early-childhood-studies/"
+    },
+    {
+      "officialName": "Economics and Finance - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/economics-finance/"
+    },
+    {
+      "officialName": "Electrical Engineering - BEng (Hons)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/electrical-engineering/"
+    },
+    {
+      "officialName": "English - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/english/"
+    },
+    {
+      "officialName": "Environmental and Urban Sustainability - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/environment-urban-sustainability/"
+    },
+    {
+      "officialName": "Fashion - BDes",
+      "degreeType": "Bachelor of Design",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/fashion/"
+    },
+    {
+      "officialName": "Financial Mathematics - BSc (Hons)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/financial-mathematics/"
+    },
+    {
+      "officialName": "Geographic Analysis - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/geographic-analysis/"
+    },
+    {
+      "officialName": "Graphic Communications Management - BTech",
+      "degreeType": "Bachelor of Technology",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/graphic-communications/"
+    },
+    {
+      "officialName": "Health Administration - BHA",
+      "degreeType": "Bachelor of Health Administration",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/health-administration/"
+    },
+    {
+      "officialName": "History - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/history/"
+    },
+    {
+      "officialName": "Hospitality and Tourism Management - BComm (Hons)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/hospitality-tourism-management/"
+    },
+    {
+      "officialName": "Image Arts: Film - BFA",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/film/"
+    },
+    {
+      "officialName": "Image Arts: Photography Media Arts - BFA",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/photography-media-arts/"
+    },
+    {
+      "officialName": "Industrial Engineering - BEng (Hons)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/industrial-engineering/"
+    },
+    {
+      "officialName": "Interior Design - BFA",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/interior-design/"
+    },
+    {
+      "officialName": "Journalism - BJourn",
+      "degreeType": "Bachelor of Journalism",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/journalism/"
+    },
+    {
+      "officialName": "Language and Intercultural Relations - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/language-intercultural-relations/"
+    },
+    {
+      "officialName": "Mathematics and Its Applications - BSc (Hons)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/mathematics-applications/"
+    },
+    {
+      "officialName": "Mechanical Engineering - BEng (Hons)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/mechanical-engineering/"
+    },
+    {
+      "officialName": "Mechatronics Engineering - BEng (Hons)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/mechatronics-engineering/"
+    },
+    {
+      "officialName": "Media Production - BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/media-production/"
+    },
+    {
+      "officialName": "Medical Physics - BSc (Hons)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/medical-physics/"
+    },
+    {
+      "officialName": "Midwifery - BHSc",
+      "degreeType": "Bachelor of Health Sciences",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/midwifery/"
+    },
+    {
+      "officialName": "New Media - BFA",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/new-media/"
+    },
+    {
+      "officialName": "Nursing - Collaborative Program - BScN",
+      "degreeType": "Bachelor of Science in Nursing",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/nursing-collaborative/"
+    },
+    {
+      "officialName": "Nursing - Post Diploma - BScN",
+      "degreeType": "Bachelor of Science in Nursing",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/nursing-post-diploma/"
+    },
+    {
+      "officialName": "Nursing Advanced Entry Program - BScN",
+      "degreeType": "Bachelor of Science in Nursing",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/nursing-advanced-entry/"
+    },
+    {
+      "officialName": "Nutrition and Food - BASc",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/nutrition-food/"
+    },
+    {
+      "officialName": "Occupational Health and Safety - BASc",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/occupational-health-safety/"
+    },
+    {
+      "officialName": "Performance: Acting - BFA",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/acting/"
+    },
+    {
+      "officialName": "Performance: Dance - BFA",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/dance/"
+    },
+    {
+      "officialName": "Performance: Design and Production - BFA",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/design-production/"
+    },
+    {
+      "officialName": "Philosophy - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/philosophy/"
+    },
+    {
+      "officialName": "Politics and Governance - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/politics-governance/"
+    },
+    {
+      "officialName": "Professional Communication - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/professional-communication/"
+    },
+    {
+      "officialName": "Professional Music - BFA (Hons)",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/professional-music/"
+    },
+    {
+      "officialName": "Psychology - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/psychology/"
+    },
+    {
+      "officialName": "Public Administration and Governance - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/public-administration-governance/"
+    },
+    {
+      "officialName": "Public Health - BASc",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/public-health/"
+    },
+    {
+      "officialName": "Retail Management - BComm (Hons)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/retail-management/"
+    },
+    {
+      "officialName": "Social Work - BSW",
+      "degreeType": "Bachelor of Social Work",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/social-work/"
+    },
+    {
+      "officialName": "Sociology - BA (Hons)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/sociology/"
+    },
+    {
+      "officialName": "Sport Media - BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/sport-media/"
+    },
+    {
+      "officialName": "Undeclared Arts (First-Year Studies Only)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/undeclared-arts/"
+    },
+    {
+      "officialName": "Undeclared Engineering (First Semester Studies Only)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/undeclared-engineering/"
+    },
+    {
+      "officialName": "Urban and Regional Planning - BURPI",
+      "degreeType": "Bachelor of Urban and Regional Planning",
+      "programUrl": "https://www.torontomu.ca/programs/undergraduate/urban-regional-planning/"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "English Language Pathway Programs",
+      "url": "https://www.torontomu.ca/programs/undergraduate/english-language-pathway-programs/",
+      "reason": "Official undergraduate directory row does not carry a Bachelor degree tag; it is a certificate or other non-bachelor route."
+    },
+    {
+      "officialName": "Law - JD (Lincoln Alexander School of Law)",
+      "url": "https://www.torontomu.ca/programs/undergraduate/juris-doctor/",
+      "reason": "Official undergraduate directory row does not carry a Bachelor degree tag; it is a certificate or other non-bachelor route."
+    },
+    {
+      "officialName": "Medicine - MD (TMU School of Medicine)",
+      "url": "https://www.torontomu.ca/programs/undergraduate/school-of-medicine/",
+      "reason": "Official undergraduate directory row does not carry a Bachelor degree tag; it is a certificate or other non-bachelor route."
+    },
+    {
+      "officialName": "Nursing - Primary Health Care Nurse Practitioner Certificate - PHCNP",
+      "url": "https://www.torontomu.ca/programs/undergraduate/primary-health-care-nurse-practitioner/",
+      "reason": "Official undergraduate directory row does not carry a Bachelor degree tag; it is a certificate or other non-bachelor route."
+    }
+  ],
+  "unresolved": []
+}

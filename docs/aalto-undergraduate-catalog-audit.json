@@ -1,0 +1,608 @@
+{
+  "schoolId": "aalto",
+  "schoolName": "Aalto University",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.aalto.fi/en/study-options",
+  "expectedDomains": [
+    "aalto.fi"
+  ],
+  "catalogAcademicYear": "2026-2027 live Study options directory",
+  "platform": "Aalto official same-domain Study options JSON API",
+  "discoveredCount": 113,
+  "verifiedCount": 11,
+  "excludedCount": 102,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official structured degreeType is masters, not bachelors.": 96,
+    "Official structured degreeType is doctoral, not bachelors.": 6
+  },
+  "methodology": "Used the same official same-domain JSON endpoint consumed by Aalto’s Study options UI. Asserted all 113 unique IDs, retained exactly the 11 rows whose structured degreeType equals bachelors, and explicitly excluded all 102 master’s and doctoral rows.",
+  "note": "113 official study options = 11 exact bachelor routes + 102 explicit non-bachelor exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.aalto.fi/en/study-options",
+    "https://www.aalto.fi/en/aalto_api/studies/list",
+    "https://www.aalto.fi/en/study-options/international-business-bachelor-of-science-and-master-of-science-economics-and-business",
+    "https://www.aalto.fi/en/study-options/digital-systems-and-design-bachelor-of-science-and-master-of-science-technology",
+    "https://www.aalto.fi/en/study-options/data-science-bachelor-of-science-and-master-of-science-technology",
+    "https://www.aalto.fi/en/study-options/computational-engineering-bachelor-of-science-technology-master-of-science-technology",
+    "https://www.aalto.fi/en/study-options/chemical-engineering-bachelor-of-science-and-master-of-science-technology",
+    "https://www.aalto.fi/en/study-options/bachelors-programme-in-economics",
+    "https://www.aalto.fi/en/study-options/quantum-technology-bachelor-of-science-technology-master-of-science-technology",
+    "https://www.aalto.fi/en/study-options/design-and-media-bachelor-of-arts-and-master-of-arts-art-and-design",
+    "https://www.aalto.fi/en/study-options/computer-engineering-bachelor-of-science-and-master-of-science-technology",
+    "https://www.aalto.fi/en/study-options/technology-business-and-design-bachelor-and-master",
+    "https://www.aalto.fi/en/study-options/finance-bachelor-of-science-and-master-of-science-economics-and-business-administration"
+  ],
+  "records": [
+    {
+      "officialName": "International Business, Bachelor of Science and Master of Science (Economics and Business Administration)",
+      "degreeType": "Bachelor of Science (Economics and Business Administration) + Master of Science (Economics and Business Administration)",
+      "programUrl": "https://www.aalto.fi/en/study-options/international-business-bachelor-of-science-and-master-of-science-economics-and-business"
+    },
+    {
+      "officialName": "Digital Systems and Design, Bachelor of Science and Master of Science (Technology)",
+      "degreeType": "Bachelor of Science (Technology) + Master of Science (Technology)",
+      "programUrl": "https://www.aalto.fi/en/study-options/digital-systems-and-design-bachelor-of-science-and-master-of-science-technology"
+    },
+    {
+      "officialName": "Data Science, Bachelor of Science and Master of Science (Technology)",
+      "degreeType": "Bachelor of Science (Technology) + Master of Science (Technology)",
+      "programUrl": "https://www.aalto.fi/en/study-options/data-science-bachelor-of-science-and-master-of-science-technology"
+    },
+    {
+      "officialName": "Computational Engineering, Bachelor of Science and Master of Science (Technology)",
+      "degreeType": "Bachelor of Science (Technology) + Master of Science (Technology)",
+      "programUrl": "https://www.aalto.fi/en/study-options/computational-engineering-bachelor-of-science-technology-master-of-science-technology"
+    },
+    {
+      "officialName": "Chemical Engineering, Bachelor of Science and Master of Science (Technology)",
+      "degreeType": "Bachelor of Science (Technology) + Master of Science (Technology)",
+      "programUrl": "https://www.aalto.fi/en/study-options/chemical-engineering-bachelor-of-science-and-master-of-science-technology"
+    },
+    {
+      "officialName": "Economics, Bachelor of Science and Master of Science (Economics and Business Administration)",
+      "degreeType": "Bachelor of Science (Economics and Business Administration) + Master of Science (Economics and Business Administration)",
+      "programUrl": "https://www.aalto.fi/en/study-options/bachelors-programme-in-economics"
+    },
+    {
+      "officialName": "Quantum Technology, Bachelor of Science and Master of Science (Technology)",
+      "degreeType": "Bachelor of Science (Technology) + Master of Science (Technology)",
+      "programUrl": "https://www.aalto.fi/en/study-options/quantum-technology-bachelor-of-science-technology-master-of-science-technology"
+    },
+    {
+      "officialName": "Design and Media, Bachelor of Arts and Master of Arts (Art and Design)",
+      "degreeType": "Bachelor of Arts (Art and Design) + Master of Arts (Art and Design)",
+      "programUrl": "https://www.aalto.fi/en/study-options/design-and-media-bachelor-of-arts-and-master-of-arts-art-and-design"
+    },
+    {
+      "officialName": "Computer Engineering, Bachelor of Science and Master of Science (Technology)",
+      "degreeType": "Bachelor of Science (Technology) + Master of Science (Technology)",
+      "programUrl": "https://www.aalto.fi/en/study-options/computer-engineering-bachelor-of-science-and-master-of-science-technology"
+    },
+    {
+      "officialName": "Technology, Business and Design, Bachelor and Master",
+      "degreeType": "Bachelor of Science + Master of Science (Economics and Business Administration), Bachelor of Science + Master of Science (Technology)",
+      "programUrl": "https://www.aalto.fi/en/study-options/technology-business-and-design-bachelor-and-master"
+    },
+    {
+      "officialName": "Finance, Bachelor of Science and Master of Science (Economics and Business Administration)",
+      "degreeType": "Bachelor of Science (Economics and Business Administration) + Master of Science (Economics and Business Administration)",
+      "programUrl": "https://www.aalto.fi/en/study-options/finance-bachelor-of-science-and-master-of-science-economics-and-business-administration"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Yritysjuridiikan maisteriohjelma ",
+      "url": "https://www.aalto.fi/en/study-options/yritysjuridiikan-maisteriohjelma",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Life Science Technologies, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/life-science-technologies-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Cold Climate Engineering (Nordic Master), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/cold-climate-engineering-nordic-master-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Environmental Engineering (Nordic Master), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/environmental-engineering-nordic-master-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Game Design and Development, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/game-design-and-development-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Innovative Sustainable Energy Engineering (Nordic Master), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/innovative-sustainable-energy-engineering-nordic-master-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Visual Cultures, Curating and Contemporary Art, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/visual-cultures-curating-and-contemporary-art-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Industrial Engineering and Management, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/industrial-engineering-and-management-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Maritime Engineering (Nordic Master), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/maritime-engineering-nordic-master-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Computer Science, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/computer-science-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Data Science - ICT Innovation (EIT Digital Master School), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/data-science-ict-innovation-eit-digital-master-school-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Human-Computer Interaction and Design - ICT Innovation (EIT Digital Master School), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/human-computer-interaction-and-design-ict-innovation-eit-digital-master-school-master-of-science",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Engineering Physics, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/masters-programme-in-engineering-physics",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Information Networks, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/information-networks-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Accounting, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/accounting-master-of-science-economics-and-business-administration",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Finance, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/finance-master-of-science-economics-and-business-administration",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "International Design Business Management, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/international-design-business-management-master-of-science-economics-and-business-administration",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Creative Sustainability, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/creative-sustainability-master-of-science-economics-and-business-administration",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Economics, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/economics-master-of-science-economics-and-business-administration",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Mathematics and Operations Research, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/masters-programme-in-mathematics-and-operations-research",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Human-Computer Interaction, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/human-computer-interaction-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Acoustics and Audio Technology, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/acoustics-and-audio-technology-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Communications Engineering, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/communications-engineering-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Electronics and Nanotechnology, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/electronics-and-nanotechnology-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Real Estate Economics, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/real-estate-economics-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Information and Service Management, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/information-and-service-management-master-of-science-economics-and-business-administration",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Spatial Planning and Transportation Engineering, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/spatial-planning-and-transportation-engineering-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Civil Engineering, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/civil-engineering-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Machine Learning, Data Science and Artificial Intelligence, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/machine-learning-data-science-and-artificial-intelligence-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Collaborative and Industrial Design, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/collaborative-and-industrial-design-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Water and Environmental Engineering, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/water-and-environmental-engineering-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Photography, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/photography-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Geoengineering, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/geoengineering-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Mechanical Engineering, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/mechanical-engineering-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Automation and Electrical Engineering, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/automation-and-electrical-engineering-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Geoinformatics, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/masters-programme-in-geoinformatics",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Software and Service Engineering, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/software-and-service-engineering-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Architecture, Master of Science in Architecture",
+      "url": "https://www.aalto.fi/en/study-options/architecture-master-of-science-in-architecture",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Contemporary Design, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/contemporary-design-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Creative Sustainability, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/creative-sustainability-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Animation, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/animation-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Game Design and Development, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/game-design-and-development-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "New Media, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/new-media-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Sound in New Media, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/sound-in-new-media-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Visual Communication Design, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/visual-communication-design-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Documentary Film, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/documentary-film-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Screenwriting, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/screenwriting-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Film and Television Producing, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/film-and-television-producing-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Film Editing, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/film-editing-master-of-arts",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Film Sound Design, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/film-sound-design-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Film Directing, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/film-directing-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Cinematography, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/cinematography-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Urban Studies and Planning in Real Estate Economics, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/urban-studies-and-planning-in-real-estate-economics-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Energy Conversion Processes, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/energy-conversion-processes-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Energy in Buildings and Built Environment, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/energy-in-buildings-and-built-environment-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "International Design Business Management, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/international-design-business-management-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Fashion and Textile Design, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/fashion-and-textile-design-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Urban Studies and Planning, Master of Science in Architecture",
+      "url": "https://www.aalto.fi/en/study-options/masters-programme-in-urban-studies-and-planning-msc-in-architecture",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Energy Systems and Markets, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/energy-systems-and-markets-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Interior Architecture, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/interior-architecture-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Production Design, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/production-design-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Costume Design: Performing Arts and Film, Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/costume-design-performing-arts-and-film-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "International Design Business Management, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/international-design-business-management-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Marketing, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/marketing-master-of-science-economics-and-business-administration",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Environomical Pathways for Sustainable Energy Systems (SELECT), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/environomical-pathways-for-sustainable-energy-systems-select-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Industrial Energy Processes, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/industrial-energy-processes-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Nordic Master in Visual Studies and Art Education (NoVA), Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/nordic-master-in-visual-studies-and-art-education-nova-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Creative Sustainability, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/creative-sustainability-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Sustainable Urban Mobility Transitions (EIT), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/sustainable-urban-mobility-transitions-eit-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Aalto Doctoral Programme in Business, Economics and Finance",
+      "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
+      "reason": "Official structured degreeType is doctoral, not bachelors."
+    },
+    {
+      "officialName": "Doctoral Programme in Chemical Engineering",
+      "url": "https://www.aalto.fi/en/study-options/doctoral-programme-in-chemical-engineering",
+      "reason": "Official structured degreeType is doctoral, not bachelors."
+    },
+    {
+      "officialName": "Aalto Doctoral Programme in Engineering",
+      "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-engineering",
+      "reason": "Official structured degreeType is doctoral, not bachelors."
+    },
+    {
+      "officialName": "Aalto Doctoral Programme in Science",
+      "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-science-0",
+      "reason": "Official structured degreeType is doctoral, not bachelors."
+    },
+    {
+      "officialName": "Aalto Doctoral Programme in Arts, Design and Architecture",
+      "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-arts-design-and-architecture",
+      "reason": "Official structured degreeType is doctoral, not bachelors."
+    },
+    {
+      "officialName": "Re:Anima (Erasmus Mundus), Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/reanima-erasmus-mundus-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "European Master in Biological and Chemical Engineering for a Sustainable Bioeconomy (Bioceb), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/european-master-in-biological-and-chemical-engineering-for-a-sustainable-bioeconomy-bioceb-master-of",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Space Science and Technology, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/space-science-and-technology-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Smart Systems Integrated Solutions SSIs, (Erasmus Mundus), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/smart-systems-integrated-solutions-ssis-erasmus-mundus-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Additive Manufacturing for Full Flexibility (EIT), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/additive-manufacturing-for-full-flexibility-eit-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Zero Defect Manufacture for a Circular Economy (EIT), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/zero-defect-manufacture-for-a-circular-economy-eit-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Communications and Data Science, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/communications-and-data-science-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Business Analytics, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/business-analytics-master-of-science-economics-and-business-administration",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "People Management and Organizational Development, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/people-management-and-organizational-development-master-of-science-economics-and-business",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Strategic management in a changing world, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/strategic-management-in-a-changing-world-master-of-science-economics-and-business-administration",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "International Management, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/international-management",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Signal Processing and Data Science, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/signal-processing-and-data-science-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Speech and Language Technology, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/speech-and-language-technology-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "European Mining Course, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/european-mining-course-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Hydrogen and Electric Systems, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/hydrogen-and-electric-systems-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Sustainable entrepreneurship, Master of Science (Economics and Business Administration)",
+      "url": "https://www.aalto.fi/en/study-options/sustainable-entrepreneurship-master-of-science-economics-and-business-administration",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Chemistry and Materials Science, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/chemistry-and-materials-science-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Biotechnology, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/biotechnology-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Bioproducts Engineering, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/bioproducts-engineering-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Chemical and Metallurgical Engineering​, Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/chemical-and-metallurgical-engineering-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "International Design Business Management, Master of Science (Technology) (School of Science)",
+      "url": "https://www.aalto.fi/en/study-options/international-design-business-management-master-of-science-technology-school-of-science",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Autonomous Systems and Intelligent Robots - ICT Innovation (EIT Digital Master School), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/autonomous-systems-and-intelligent-robots-ict-innovation-eit-digital-master-school-master-of-science",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "REPLAY - The European Game Design Masters (Erasmus Mundus), Master of Arts (Art and Design)",
+      "url": "https://www.aalto.fi/en/study-options/replay-the-european-game-design-masters-erasmus-mundus-master-of-arts-art-and-design",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Aalto Doctoral Programme in Electrical Engineering",
+      "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-electrical-engineering",
+      "reason": "Official structured degreeType is doctoral, not bachelors."
+    },
+    {
+      "officialName": "Health Technology Engineering, Master of Science (Technology) ",
+      "url": "https://www.aalto.fi/en/study-options/health-technology-engineering-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Cloud and Network Infrastructures and High-Performance Computing - ICT Innovation (EIT Digital Master School), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/cloud-and-network-infrastructures-and-high-performance-computing-ict-innovation-eit-digital-master",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Human-Computer Interaction and Design with Extended Reality - ICT Innovation (EIT Digital Master School), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/human-computer-interaction-and-design-with-extended-reality-ict-innovation-eit-digital-master-school",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    },
+    {
+      "officialName": "Cybersecurity and Assurance (CYBERSURE, Erasmus Mundus), Master of Science (Technology)",
+      "url": "https://www.aalto.fi/en/study-options/cybersecurity-and-assurance-cybersure-erasmus-mundus-master-of-science-technology",
+      "reason": "Official structured degreeType is masters, not bachelors."
+    }
+  ],
+  "unresolved": []
+}

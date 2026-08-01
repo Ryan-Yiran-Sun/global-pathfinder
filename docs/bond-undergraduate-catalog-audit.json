@@ -1,0 +1,411 @@
+{
+  "schoolId": "catalog-australia-21",
+  "schoolName": "Bond University",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://bond.edu.au/study/program-finder",
+  "expectedDomains": [
+    "bond.edu.au"
+  ],
+  "catalogAcademicYear": "2026 live Program Finder",
+  "platform": "Bond first-party Elasticsearch Program Finder",
+  "discoveredCount": 76,
+  "verifiedCount": 70,
+  "excludedCount": 6,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Diploma pathway without a bachelor award": 6
+  },
+  "methodology": "Reproduced the request schema published by Bond University's own Program Finder component, requested every record with its explicit program_category=Undergraduate filter in one deterministic response, retained every row whose official title awards a Bachelor degree (including combined and integrated routes), and assigned an explicit exclusion reason to each diploma-only pathway.",
+  "note": "76 official Undergraduate-filtered Program Finder rows reconciled as 70 exact bachelor or integrated bachelor identities plus 6 diploma-only exclusions and zero unresolved. The raw first-party API response is cached for offline replay.",
+  "sourceUrls": [
+    "https://bond.edu.au/study/program-finder",
+    "https://bond.edu.au/api/v1/elasticsearch/bond_prod_default/_search"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Exercise and Sports Science / Doctor of Physiotherapy",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-exercise-and-sports-science-doctor-of-physiotherapy"
+    },
+    {
+      "officialName": "Medical Program* Bachelor of Medical Studies, Doctor of Medicine",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://bond.edu.au/program/medical-program-bachelor-of-medical-studies-doctor-of-medicine"
+    },
+    {
+      "officialName": "Bachelor of Business (3 Year Program)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-business-3-year-program"
+    },
+    {
+      "officialName": "Bachelor of Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Policy, Philosophy and Economics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-policy-philosophy-and-economics"
+    },
+    {
+      "officialName": "Bachelor of Exercise and Sports Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-exercise-and-sports-science"
+    },
+    {
+      "officialName": "Bachelor of Project Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-project-management"
+    },
+    {
+      "officialName": "Bachelor of Sport Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-sport-management"
+    },
+    {
+      "officialName": "Bachelor of Communication (Business)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-communication-business"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-creative-arts"
+    },
+    {
+      "officialName": "Bachelor of Journalism",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-journalism"
+    },
+    {
+      "officialName": "Bachelor of Property",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-property"
+    },
+    {
+      "officialName": "Bachelor of Business Data Analytics (3 Year Program)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-business-data-analytics-3-year-program"
+    },
+    {
+      "officialName": "Bachelor of Enterprise Artificial Intelligence",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-enterprise-artificial-intelligence"
+    },
+    {
+      "officialName": "Bachelor of Clinical Exercise Physiology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-clinical-exercise-physiology"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-actuarial-science"
+    },
+    {
+      "officialName": "Bachelor of Social Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-social-science"
+    },
+    {
+      "officialName": "Bachelor of Exercise and Sports Performance",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-exercise-and-sports-performance"
+    },
+    {
+      "officialName": "Bachelor of Digital Transformation",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-digital-transformation"
+    },
+    {
+      "officialName": "Bachelor of Climate Change and Sustainable Action",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-climate-change-and-sustainable-action"
+    },
+    {
+      "officialName": "Bachelor of Psychological Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-psychological-science"
+    },
+    {
+      "officialName": "Bachelor of Film and Television",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-film-and-television"
+    },
+    {
+      "officialName": "Bachelor of Film and Television (3 Year Program)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-film-and-television-3-year-program"
+    },
+    {
+      "officialName": "Bachelor of Communication",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-communication"
+    },
+    {
+      "officialName": "Bachelor of Business",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Commerce (3 Year Program)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-commerce-3-year-program"
+    },
+    {
+      "officialName": "Bachelor of Global Studies (Sustainability)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-global-studies-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-biomedical-science"
+    },
+    {
+      "officialName": "Bachelor of International Relations",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-international-relations"
+    },
+    {
+      "officialName": "Bachelor of Entrepreneurial Transformation",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-entrepreneurial-transformation"
+    },
+    {
+      "officialName": "Bachelor of Entrepreneurial Transformation / Bachelor of Global Studies (Sustainability)",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-entrepreneurial-transformation-bachelor-of-global-studies-sustainability"
+    },
+    {
+      "officialName": "Bachelor of Data Analytics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Data Analytics (3 Year Program)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-data-analytics-3-year-program"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Science (3 Year Program)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-actuarial-science-3-year-program"
+    },
+    {
+      "officialName": "Bachelor of International Hotel and Tourism Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-international-hotel-and-tourism-management"
+    },
+    {
+      "officialName": "Bachelor of Laws",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Criminal Justice and Criminology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-criminal-justice-and-criminology"
+    },
+    {
+      "officialName": "Bachelor of Business Law",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-business-law"
+    },
+    {
+      "officialName": "Bachelor of Jurisprudence",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-jurisprudence"
+    },
+    {
+      "officialName": "Bachelor of Business Data Analytics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-business-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Health Sciences / Master of Occupational Therapy",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-health-sciences-master-of-occupational-therapy"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science / Master of Nutrition and Dietetic Practice",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-biomedical-science-master-of-nutrition-and-dietetic-practice"
+    },
+    {
+      "officialName": "Bachelor of Health Science and Master of Nutrition and Dietetic Practice",
+      "degreeType": "Integrated bachelor and postgraduate pathway",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-health-science-and-master-of-nutrition-and-dietetic-practice"
+    },
+    {
+      "officialName": "Bachelor of Commerce",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-commerce"
+    },
+    {
+      "officialName": "Bachelor of Health Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-health-sciences"
+    },
+    {
+      "officialName": "Bachelor of Health Transformation",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-health-transformation"
+    },
+    {
+      "officialName": "Bachelor of Entrepreneurial Transformation/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-entrepreneurial-transformationbachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Design in Architecture",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-design-architecture"
+    },
+    {
+      "officialName": "Bachelor of International Relations (3 Year Program)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-international-relations-3-year-program"
+    },
+    {
+      "officialName": "Bachelor of Construction Management and Quantity Surveying",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-construction-management-and-quantity-surveying"
+    },
+    {
+      "officialName": "Bachelor of Psychological Science/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-psychological-sciencebachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-biomedical-sciencebachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Journalism/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-journalismbachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Arts/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-artsbachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Commerce/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-commercebachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-businessbachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Social Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-businessbachelor-of-social-science"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Science/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-actuarial-sciencebachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of International Relations/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-international-relationsbachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Commerce",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-businessbachelor-of-commerce"
+    },
+    {
+      "officialName": "Bachelor of Health Transformation/Bachelor of Health Sciences",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-health-transformationbachelor-of-health-sciences"
+    },
+    {
+      "officialName": "Bachelor of Communication / Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-communicationbachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of International Relations/Bachelor of Business",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-international-relationsbachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Digital Transformation/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-digital-transformationbachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Policy, Philosophy and Economics/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-policy-philosophy-and-economicsbachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Communication (Business)/Bachelor of Laws",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-communication-businessbachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-actuarial-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Health Sciences (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-health-sciences-honours"
+    },
+    {
+      "officialName": "Bachelor of Health Sciences (Honours, Intensive)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-health-sciences-honours-intensive"
+    },
+    {
+      "officialName": "Bachelor of Psychological Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://bond.edu.au/program/bachelor-of-psychological-science-honours"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Diploma of Health Sciences",
+      "url": "https://bond.edu.au/program/diploma-of-health-sciences",
+      "reason": "Diploma pathway without a bachelor award"
+    },
+    {
+      "officialName": "Diploma of Built Environment",
+      "url": "https://bond.edu.au/program/diploma-of-built-environment",
+      "reason": "Diploma pathway without a bachelor award"
+    },
+    {
+      "officialName": "Diploma of Creative Design",
+      "url": "https://bond.edu.au/program/diploma-of-creative-design",
+      "reason": "Diploma pathway without a bachelor award"
+    },
+    {
+      "officialName": "Diploma of Business",
+      "url": "https://bond.edu.au/program/diploma-of-business",
+      "reason": "Diploma pathway without a bachelor award"
+    },
+    {
+      "officialName": "Diploma of Legal Studies",
+      "url": "https://bond.edu.au/program/diploma-of-legal-studies",
+      "reason": "Diploma pathway without a bachelor award"
+    },
+    {
+      "officialName": "Diploma of Arts",
+      "url": "https://bond.edu.au/program/diploma-of-arts",
+      "reason": "Diploma pathway without a bachelor award"
+    }
+  ],
+  "unresolved": []
+}

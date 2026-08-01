@@ -1,0 +1,1542 @@
+{
+  "schoolId": "catalog-canada-2",
+  "schoolName": "Western University",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://welcome.uwo.ca/what-can-i-study/undergraduate-programs/index.html",
+  "expectedDomains": [
+    "welcome.uwo.ca",
+    "westerncalendar.uwo.ca",
+    "uwo.ca"
+  ],
+  "catalogAcademicYear": "2026 live program finder / SelectedCalendar=Live",
+  "platform": "Western official JSON program finder plus Academic Calendar modules",
+  "discoveredCount": 262,
+  "verifiedCount": 199,
+  "excludedCount": 63,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity.": 63
+  },
+  "methodology": "Loaded all 52 official undergraduate finder subjects, enumerated every linked Academic Calendar module, normalized the official Calendar’s HTTP/HTTPS mirrors, deduplicated repeated ModuleID routes, retained all non-minor plans and explicitly excluded every Minor.",
+  "note": "269 displayed module occurrences reconcile to 262 canonical exact module URLs = 199 degree-plan identities + 63 minor exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://welcome.uwo.ca/what-can-i-study/undergraduate-programs/index.html",
+    "https://welcome.uwo.ca/data/program-finder.json",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20994&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20995&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20990&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20989&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21678&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21135&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21133&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21134&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21136&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21137&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21637&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21138&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21128&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21129&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21130&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21607&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21608&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21609&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21610&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21260&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21262&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21076&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21077&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21078&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21073&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21264&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21269&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21268&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21266&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21267&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21123&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21124&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21121&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21125&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21112&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21668&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21670&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21669&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21638&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20729&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21640&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21085&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21643&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21639&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20727&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21089&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21641&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21642&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20726&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21079&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21661&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21002&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21004&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21003&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21005&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20999&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21000&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21271&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21273&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20911&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20912&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20913&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20899&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21144&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21546&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20915&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20914&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20901&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21634&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20841&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20843&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20844&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20837&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21256&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20937&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20940&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20928&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20942&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20944&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21143&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21142&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21149&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21145&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21144&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21036&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21037&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21034&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21035&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21039&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21038&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21040&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21041&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21662&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21032&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21030&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21029&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21031&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21655&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21317&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21318&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21016&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21018&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21007&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21017&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20998&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20996&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21451&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21284&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21636&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21535&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21536&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21537&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21538&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21539&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21540&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21541&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21542&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21679&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20960&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20977&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20962&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20963&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20964&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20978&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20979&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20980&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20981&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20982&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20983&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20984&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20985&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20760&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20761&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21070&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21060&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21071&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21062&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21064&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21058&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21291&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21290&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21288&SelectedCalendar=Live&ArchiveID",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21453&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21454&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20764&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20921&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20926&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20922&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21547&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20927&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21102&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21104&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21105&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21108&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21109&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21107&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21092&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21093&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21091&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21066&SelectedCalendar=Live&ArchiveID",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21021&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21596&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21019&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21595&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21022&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21484&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21026&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21027&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21598&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21024&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21321&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20811&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21047&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21049&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21042&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21279&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21280&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21053&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21056&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21054&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21055&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21050&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21052&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21057&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21051&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21658&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20900&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20917&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20954&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20952&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20953&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20957&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20946&SelectedCalendar=Live&ArchiveID=",
+    "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21737&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20912&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20918&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20916&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20920&SelectedCalendar=Live&ArchiveID=",
+    "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20919&SelectedCalendar=Live&ArchiveID="
+  ],
+  "records": [
+    {
+      "officialName": "Honours Specialization in Anthropology — Anthropology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20994&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in Anthropology — Anthropology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20995&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Anthropology — Anthropology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20990&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Archaeology and Biological Anthropology — Anthropology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20989&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Artificial Intelligence Systems Engineering — Artificial Intelligence Systems Engineering",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21678&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Biology — Biology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21135&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Animal Behaviour — Biology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21133&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Biodiversity and Conservation — Biology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21134&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Genetics — Biology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21136&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Genetics and Biochemistry — Biology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21137&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Synthetic Biology — Biology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21637&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in Biology — Biology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21138&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Biology — Biology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21128&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Ecosystem Health — Biology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21129&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Genetics — Biology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21130&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Bachelor of Engineering Science (BESc) — Biomedical Engineering",
+      "degreeType": "Bachelor of Engineering Science",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21607&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Bachelor of Engineering Science (BESc) — Biomedical Engineering",
+      "degreeType": "Bachelor of Engineering Science",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21608&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Bachelor of Engineering Science (BESc) — Biomedical Engineering",
+      "degreeType": "Bachelor of Engineering Science",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21609&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "BESc/BESc-BME — Mechatronic Systems Engineering",
+      "degreeType": "BESc",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21610&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "HBA/BESc — Chemical Engineering",
+      "degreeType": "HBA",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21260&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "JD/BESc — Chemical Engineering",
+      "degreeType": "BESc",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21262&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Biochemistry and Chemistry — Chemistry",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21076&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Chemistry — Chemistry",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21077&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Chemistry — Chemistry",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21078&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in Chemistry — Chemistry",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21073&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Bachelor of Engineering Science (BESc) — Civil Engineering",
+      "degreeType": "Bachelor of Engineering Science",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21264&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Bachelor of Engineering Science (BESc) — Civil Engineering",
+      "degreeType": "Bachelor of Engineering Science",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21269&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Bachelor of Engineering Science (BESc) — Civil Engineering",
+      "degreeType": "Bachelor of Engineering Science",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21268&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "HBA/BESc — Civil Engineering",
+      "degreeType": "HBA",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21266&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "JD/BESc — Civil Engineering",
+      "degreeType": "BESc",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21267&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Computer Science — Computer Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21123&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Information Systems — Computer Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21124&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Bioinformatics — Computer Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21121&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in Computer Science — Computer Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21125&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Computer Science — Computer Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21112&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Creative Arts & Production (Arts & Humanities) — Creative Arts and Production",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21668&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Creative Arts & Production (Information and Media Studies) — Creative Arts and Production",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21670&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Creative Arts & Production (Music) — Creative Arts and Production",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21669&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Environmental Geoscience* — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21638&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Environmental Science — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20729&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Geology* — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21640&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Geology and Biology — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21085&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Geophysics* — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21643&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Environmental Geoscience* — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21639&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Environmental Science — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20727&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Geology and Biology — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21089&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Geology* — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21641&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Geophysics* — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21642&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in Environmental Science — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20726&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in Geology — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21079&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in Geophysics — Earth & Environmental Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21661&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Economics — Economics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21002&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Global Economics — Economics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21004&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Politics, Philosophy, and Economics — Economics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21003&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in Economics — Economics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21005&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Economics — Economics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20999&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Financial Economics — Economics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21000&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "BESc/HBA — Electrical Engineering",
+      "degreeType": "BESc",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21271&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "BESc/JD — Electrical Engineering",
+      "degreeType": "BESc",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21273&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in English Language and Literature — English Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20911&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Creative Writing and English Language and Literature — English Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20912&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in English Language and Literature — English Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20913&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in English Language and Literature — English Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20899&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Sexuality Studies — English Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21144&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "English Language and Literature + Ivey HBA — English Studies",
+      "degreeType": "HBA",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21546&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Film Studies — Film",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20915&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Film Studies — Film",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20914&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in Film Studies — Film",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20901&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Foods and Nutrition — Foods & Nutrition",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21634&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Nutrition and Dietetics — Foods & Nutrition",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20841&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Foods and Nutrition — Foods & Nutrition",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20843&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Diploma in Dietetic Education and Practical Training — Foods & Nutrition",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20844&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Diploma in Nutrition — Foods & Nutrition",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20837&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Combined HBA/Honours Specialization in Nutrition and Dietetics — Foods & Nutrition",
+      "degreeType": "HBA",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21256&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in French Studies — French Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20937&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in French Studies — French Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20940&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in French Studies — French Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20928&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Certificate in Practical French — French Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20942&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Diploma in Practical French — French Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20944&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Gender and Women’s Studies — Gender, Sexuality and Women's Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21143&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Global Gender Studies — Gender, Sexuality and Women's Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21142&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in Gender and Women’s Studies — Gender, Sexuality and Women's Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21149&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Gender and Women’s Studies — Gender, Sexuality and Women's Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21145&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Sexuality Studies — Gender, Sexuality and Women's Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21144&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Geographic Information Science (BA) — Geography and Environment",
+      "degreeType": "BA",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21036&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Geographic Information Science (BSc) — Geography and Environment",
+      "degreeType": "BSc",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21037&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Geography and Environment (BA) — Geography and Environment",
+      "degreeType": "BA",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21034&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Geography and Environment (BSc) — Geography and Environment",
+      "degreeType": "BSc",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21035&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Geography and Environment and Commercial Aviation Management (BA) — Geography and Environment",
+      "degreeType": "BA",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21039&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Urban Development (BA) — Geography and Environment",
+      "degreeType": "BA",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21038&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in Geography and Environment — Geography and Environment",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21040&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in Geography and Environment and Commercial Aviation Management — Geography and Environment",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21041&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Climate Change and Society — Geography and Environment",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21662&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Environment and Health — Geography and Environment",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21032&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Geographic Information Science — Geography and Environment",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21030&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Geography and Environment — Geography and Environment",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21029&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Physical Geography and Environment — Geography and Environment",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21031&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Geographic Information Science — Geography and Environment",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21655&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Geography and Environment/HBA — Geography and Environment",
+      "degreeType": "HBA",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21317&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Urban Development/HBA — Geography and Environment",
+      "degreeType": "HBA",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21318&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in History — History",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21016&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in History — History",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21018&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in History — History",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21007&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in International Relations — Political Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21017&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Indigenous Studies — Indigenous Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20998&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Indigenous Studies — Indigenous Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20996&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "HBA/BESc — Integrated Engineering",
+      "degreeType": "HBA",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21451&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "JD/BESc — Integrated Engineering",
+      "degreeType": "BESc",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21284&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Integrated Science with Astrophysics — Integrated Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21636&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Integrated Science with Biology — Integrated Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21535&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Integrated Science with Chemistry — Integrated Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21536&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Integrated Science with Computer Science — Integrated Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21537&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Integrated Science with Earth Sciences — Integrated Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21538&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Integrated Science with Environmental Science — Integrated Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21539&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Integrated Science with Genetics — Integrated Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21540&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Integrated Science with Mathematical and Statistical Sciences — Integrated Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21541&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Integrated Science with Physics — Integrated Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21542&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Integrated Science with Synthetic Biology — Integrated Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21679&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Spanish — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20960&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in Spanish — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20977&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in German Language and Culture — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20962&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Italian Language and Culture — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20963&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Spanish — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20964&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Intercultural Communication for Arabic — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20978&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Intercultural Communication for German — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20979&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Intercultural Communication for Italian — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20980&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Intercultural Communication for Japanese — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20981&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Intercultural Communication for Spanish — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20982&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in German Studies — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20983&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Italian — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20984&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Spanish — Languages and Cultures",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20985&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Linguistics — Linguistics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20760&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Linguistics — Linguistics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20761&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Applied Mathematics — Mathematics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21070&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Mathematics — Mathematics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21060&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Mathematical and Statistical Sciences — Mathematics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21071&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Mathematics — Mathematics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21062&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in Applied Mathematics — Mathematics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21064&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in Mathematics — Mathematics",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21058&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "HBA/BESc — Mechanical Engineering",
+      "degreeType": "HBA",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21291&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "JD/BESc) — Mechanical Engineering",
+      "degreeType": "BESc",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21290&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Bachelor of Engineering Science (BESc) — Mechatronic Systems Engineering",
+      "degreeType": "Bachelor of Engineering Science",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21288&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "HBA/BESc — Mechatronic Systems Engineering",
+      "degreeType": "HBA",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21453&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "JD/BESc — Mechatronic Systems Engineering",
+      "degreeType": "BESc",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21454&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Medieval Studies — Medieval Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20764&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Philosophy — Philosophy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20921&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in Philosophy — Philosophy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20926&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Philosophy — Philosophy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20922&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Ethics — Philosophy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21547&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": " — Visual Arts",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20927&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Astrophysics — Physics & Astronomy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21102&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Medical Physics — Physics & Astronomy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21104&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Physics — Physics & Astronomy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21105&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Astrophysics — Physics & Astronomy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21108&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Medical Physics — Physics & Astronomy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21109&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Specialization in Physics — Physics & Astronomy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21107&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in Astrophysics — Physics & Astronomy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21092&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in Medical Physics — Physics & Astronomy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21093&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in Physics — Physics & Astronomy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21091&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Major in Scientific Computing and Numerical Methods — Physics & Astronomy",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21066&SelectedCalendar=Live&ArchiveID"
+    },
+    {
+      "officialName": "Honours Specialization in Political Science — Political Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21021&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Global Justice — Political Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21596&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Political Science — Political Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21019&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Global Justice — Political Science",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21595&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": " — Sociology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21022&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "HBA/Honours Specialization in Political Science — Political Science",
+      "degreeType": "HBA",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21484&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Psychology (BA) — Psychology",
+      "degreeType": "BA",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21026&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Psychology (BSc) — Psychology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21027&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Developmental Cognitive Neuroscience (BSc) — Psychology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21598&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Psychology — Psychology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21024&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Ivey HBA + BA Honours Specialization in Psychology — Psychology",
+      "degreeType": "HBA",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21321&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in SASAH — School for Advanced Studies in the Arts & Humanities",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20811&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Sociology — Sociology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21047&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Specialization in Sociology — Sociology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21049&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Sociology — Sociology",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21042&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "HBA/BESc — Software Engineering",
+      "degreeType": "HBA",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21279&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "JD/BESc — Software Engineering",
+      "degreeType": "BESc",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21280&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Actuarial Science — Statistical & Actuarial Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21053&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Data Science — Statistical & Actuarial Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21056&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Financial Modelling — Statistical & Actuarial Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21054&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Statistics — Statistical & Actuarial Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21055&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Actuarial Science — Statistical & Actuarial Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21050&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Applied Statistics — Statistical & Actuarial Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21052&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Data Science — Statistical & Actuarial Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21057&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Financial Modelling — Statistical & Actuarial Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21051&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Data Science — Statistical & Actuarial Sciences",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21658&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Theatre Studies — Theatre Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20900&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Theatre Studies — Theatre Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20917&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Bachelor of Fine Arts (BFA), Honours Specialization in Studio Art — Visual Arts",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20954&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Bachelor of Arts (BA), Honours Specialization in Art History and Museum and Curatorial Studies — Visual Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20952&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "BA, Honours Specialization in Art History and Studio Art — Visual Arts",
+      "degreeType": "BA",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20953&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "BA, Specialization in Visual Arts — Visual Arts",
+      "degreeType": "BA",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20957&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Art History and Studio Art — Visual Arts",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20946&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Major in Art History and Museum and Curatorial Studies — Visual Arts",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21737&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Honours Specialization in Creative Writing and English Language and Literature — Writing Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20912&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Writing — Writing Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20918&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Certificate in Professional Communication — Writing Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20916&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Diploma in Writing — Writing Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20920&SelectedCalendar=Live&ArchiveID="
+    },
+    {
+      "officialName": "Diploma in Professional Communication — Writing Studies",
+      "degreeType": "Undergraduate bachelor pathway",
+      "programUrl": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20919&SelectedCalendar=Live&ArchiveID="
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Minor in Anthropology",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20991&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Environment and Culture",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20992&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Refugee and Migrant Studies",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20993&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Biology",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21131&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Genetics",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21132&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Advanced Chemistry",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21075&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Chemistry",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21074&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Computer Science",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21113&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Game Development",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21118&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Software Engineering",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21114&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Digital Humanities",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20967&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Environmental Science",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20728&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Geology",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21081&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Geophysics",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21080&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Planetary Science and Space Exploration",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21082&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Economics",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21001&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in English Language and Literature",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20902&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in English for Teachers",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20904&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in General English",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20903&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Popular Literature and Cultural Studies",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20905&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Page, Stage and Screen",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21680&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Film Studies",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20909&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in General Cinema Studies",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20910&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Foods and Nutrition",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20839&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in French Studies",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20933&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Feminist, Queer, and Critical Race Theory",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21146&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Gender and Women’s Studies",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21148&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Sexuality Studies",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21147&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Geography and Environment",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21033&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in History",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21011&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Public History",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=21012&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Indigenous Studies",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20997&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Comparative Literature and Culture",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20966&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Digital Humanities",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20967&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in German Studies",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20968&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Intercultural Communication for Arabic",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20969&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Intercultural Communication for Japanese",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20970&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Italian",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20971&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Spanish",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20972&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Linguistics",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20762&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Mathematics",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21059&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Medieval Studies",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20765&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Philosophy",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20923&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Ethics",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20925&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Philosophy of Science",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=20924&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Advanced Physics",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21100&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Conceptual Astronomy",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21097&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Physics",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21096&SelectedCalendar=Live&ArchiveID",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Astrophysics",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21665&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Political Science",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21020&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Psychology",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21025&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Sociology",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21045&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Criminology",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21046&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Applied Financial Modelling",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21606&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Applied Statistics",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21605&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Data Science",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21604&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Theatre Studies",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20906&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Art History",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21618&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Museum and Curatorial Studies",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21620&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Studio Art",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21623&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Social and Environmental Justice in the Visual Arts",
+      "url": "https://www.westerncalendar.uwo.ca/Modules.cfm?ModuleID=21696&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Creative Writing",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20907&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    },
+    {
+      "officialName": "Minor in Writing Studies",
+      "url": "https://westerncalendar.uwo.ca/Modules.cfm?ModuleID=20908&SelectedCalendar=Live&ArchiveID=",
+      "reason": "Official Western module is explicitly a Minor and does not constitute a standalone undergraduate degree-plan identity."
+    }
+  ],
+  "unresolved": []
+}

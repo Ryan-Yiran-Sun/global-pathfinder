@@ -1,0 +1,1234 @@
+{
+  "schoolId": "catalog-united-kingdom-8",
+  "schoolName": "University of Nottingham",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/See_all_courses.html",
+  "expectedDomains": [
+    "nottingham.ac.uk"
+  ],
+  "catalogAcademicYear": "2027 entry",
+  "platform": "University of Nottingham official AEM course directory JSON service",
+  "discoveredCount": 201,
+  "verifiedCount": 201,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Read the same official JSON service used by the public Browse all courses page. Included every non-hidden row whose official start date is in 2027, asserted unique official course IDs and exact URLs, and retained each award/UCAS variant as its own identity.",
+  "note": "201 visible official 2027 course rows = 201 verified exact undergraduate identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/See_all_courses.html",
+    "https://www.nottingham.ac.uk/bin/uon/coursepages.json",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Pharmaceutical-Sciences-with-a-Year-in-Industry-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Pharmacy-MPharm.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Natural-Sciences-with-International-Study-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Criminology-and-Sociology-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Economics-and-Econometrics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/physics-with-theoretical-physics-bsc.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-and-Economics-BSc-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-Language-and-Literature-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-including-an-Industrial-Year-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Economics-and-International-Economics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Science-with-Foundation-Year-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Ancient-History-and-History-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-with-Manufacturing-including-Industrial-Year-4-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biomedical-Sciences-including-Integrated-Placement-Year-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-including-an-Integrated-Study-Abroad-Year-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Criminology-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Ancient-History-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Art-History-and-Visual-Culture-and-English-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Natural-Sciences-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Nutrition-and-Dietetics-MNutr.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Medicine-with-a-Foundation-Year-BMBS.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biotechnology-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/physics-with-theoretical-physics-msci.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Nursing-Adult-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Classical-Civilisation-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/History-and-Politics-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Archaeology-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Geography-with-Business-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Neuroscience-with-Integrated-Placement-Year-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Civil-Engineering-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Philosophy-Politics-and-Economics-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-with-Manufacturing-including-an-Industrial-Year.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-including-an-Integrated-Study-Abroad-Year-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architectural-Environment-Engineering-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-with-a-Year-in-Industry-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Engineering-including-an-Industrial-Year-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Sport-Rehabilitation-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-with-Creative-Writing-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Politics-and-International-Relations-Quantitative-Methods-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-including-an-Industrial-Year-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Pharmaceutical-Sciences-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-with-Environmental-Engineering-including-an-Industrial-Year-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Classical-Civilisation-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Archaeology-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-including-an-Industrial-Year-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Engineering-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architectural-Environment-Engineering-including-an-industrial-year-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/film-and-screen-studies-ba-hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-with-Environmental-Engineering-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Biology-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-including-an-Integrated-Study-Abroad-Year-3-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemistry-with-Industrial-Placement-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physiotherapy-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Liberal-Arts-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-with-Artificial-Intelligence-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Industrial-Economics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-including-an-Industrial-Year-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Archaeology-and-History-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Geography-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Science-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Economics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Aerospace-Engineering-including-an-Industrial-Year-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-MMath-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architecture-and-Environmental-Design-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Medicine-BMBS.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-with-a-Year-in-Industry-MMath-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Philosophy-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Manufacturing-Engineering-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Cultural-and-Creative-Industries-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Religion-Philosophy-and-Ethics-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Film-and-Screen-Studies-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-with-Manufacturing-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-with-Artificial-Intelligence-including-International-Year-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Science-with-Foundation-Year-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-with-a-Year-Abroad-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Civil-Engineering-including-an-Industrial-Year-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-and-Artificial-Intelligence-with-Year-in-Industry-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Animal-and-Bio-veterinary-Science-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-including-International-Year-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biochemistry-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-with-a-Year-in-Industry-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-and-Classical-Civilisation-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-with-Artificial-Intelligence-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Politics-and-Economics-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Social-Work-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biomedical-Sciences-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/art-history-and-visual-culture-ba-hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Midwifery-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Natural-Sciences-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Aerospace-Engineering-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-including-an-Industrial-Year-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-with-Year-in-Industry-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Geography-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architectural-Environment-Engineering-including-an-Industrial-Year-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Medicinal-and-Biological-Chemistry-with-Industrial-Placement-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biology-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Engineering-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biochemistry-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-including-an-Industrial-Year-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-International-Study-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-with-Environmental-Engineering-including-an-Industrial-Year-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/History-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Health-Sciences-with-Foundation-Year-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Pharmacology-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-including-an-Integrated-Study-Abroad-Year-2-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Civil-Engineering-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Engineering-including-an-Industrial-Year-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architectural-Environment-Engineering-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Financial-Mathematics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Cancer-Sciences-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-with-a-Year-Abroad-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Animal-and-Bio-veterinary-Science-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architecture-BArch-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-including-an-Integrated-Study-Abroad-Year-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Statistics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Politics-and-International-Relations-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Finance-Accounting-and-Management-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Philosophy-and-Theology-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-including-a-Gateway-Year-BVM-BVS-with-BVMedSci-BVMBVS.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Art-History-and-Visual-Culture-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Philosophy-and-Psychology-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-and-History-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Engineering-and-Physical-Sciences-Foundation-integrated-honours-programme-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-with-Astrophysics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/cultural-and-creative-industries-ba-hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/History-and-Philosophy-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemistry-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Cancer-Sciences-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/History-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Biology-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/politics-and-philosophy-ba-jt-hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Sport-and-Exercise-Science-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-and-Philosophy-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Archaeology-and-Geography-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Aerospace-Engineering-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Law-LLB-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Classical-Civilisation-and-Philosophy-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Neuroscience-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Psychology-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Ancient-History-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-with-Astrophysics-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-Language-and-Literature-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Civil-Engineering-including-an-Industrial-Year-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biology-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-Including-an-Industrial-Year-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Graduate-Entry-Medicine-BMBS.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Sociology-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Science-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/International-Media-and-Communications-Studies-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Industrial-Economics-with-Insurance-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Medicinal-and-Biological-Chemistry-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Ancient-History-and-Archaeology-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/international-security-studies-ba.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Classics-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Psychology-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Nutrition-Bsc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/International-Media-and-Communications-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Business-and-Management-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Aerospace-Engineering-including-an-Industrial-Year-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Philosophy-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Zoology-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biotechnology-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Religion-Philosophy-and-Ethics-BA-Jt-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-including-a-Preliminary-Year-BVM-BVS-with-BVMedSci-BVMBVS.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemistry-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-including-an-Industrial-Year-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Medicinal-and-Biological-Chemistry-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Natural-Sciences-with-International-Study-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Psychology-and-Cognitive-Neuroscience-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-with-Environmental-Engineering-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Liberal-Arts-with-Foundation-Year-BA-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Industrial-Economics-with-Placement-Year-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Industrial-Economics-with-Insurance-with-Placement-Year-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Zoology-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Finance-Accounting-and-Management-with-Placement-Year-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematical-Physics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-with-a-Year-Abroad-BEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-with-a-Year-Abroad-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-with-a-Year-in-Industry-MEng-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-with-Medical-Imaging-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-with-Medical-Imaging-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemistry-with-International-Study-MSci-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2026/Veterinary-Medicine-and-Surgery-April-BVM-BVS-with-BVMedSci-BVMBVS1.html"
+  ],
+  "records": [
+    {
+      "officialName": "Pharmaceutical Sciences (with a Year in Industry) MSci Hons — B23B",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Pharmaceutical-Sciences-with-a-Year-in-Industry-MSci-Hons.html"
+    },
+    {
+      "officialName": "Pharmacy MPharm — B230",
+      "degreeType": "MPharm Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Pharmacy-MPharm.html"
+    },
+    {
+      "officialName": "Natural Sciences with International Study BSc Hons — FGY0",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Natural-Sciences-with-International-Study-BSc-Hons.html"
+    },
+    {
+      "officialName": "Criminology and Sociology BA Jt Hons — 1L22",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Criminology-and-Sociology-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Economics and Econometrics BSc Hons — L140",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Economics-and-Econometrics-BSc-Hons.html"
+    },
+    {
+      "officialName": "Physics with Theoretical Physics BSc Hons — F344",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/physics-with-theoretical-physics-bsc.html"
+    },
+    {
+      "officialName": "Mathematics and Economics BSc Jt Hons — GL11",
+      "degreeType": "BSc Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-and-Economics-BSc-Jt-Hons.html"
+    },
+    {
+      "officialName": "English Language and Literature BA Hons — Q392",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-Language-and-Literature-BA-Hons.html"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering including an Industrial Year (Year 4) MEng Hons — H60C",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-including-an-Industrial-Year-MEng-Hons.html"
+    },
+    {
+      "officialName": "Economics and International Economics BSc Hons — L160",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Economics-and-International-Economics-BSc-Hons.html"
+    },
+    {
+      "officialName": "Science with Foundation Year MSci Hons — CFG0",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Science-with-Foundation-Year-MSci-Hons.html"
+    },
+    {
+      "officialName": "Ancient History and History BA Hons — V117",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Ancient-History-and-History-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Mechanical Engineering with Manufacturing including Industrial Year (Year 4) MEng Hons — H70B",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-with-Manufacturing-including-Industrial-Year-4-MEng-Hons.html"
+    },
+    {
+      "officialName": "Biomedical Sciences including Integrated Placement Year MSci Hons — B931",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biomedical-Sciences-including-Integrated-Placement-Year-MSci-Hons.html"
+    },
+    {
+      "officialName": "Product Design and Manufacture including an Integrated Study Abroad Year MEng Hons — H71Y",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-including-an-Integrated-Study-Abroad-Year-MEng-Hons.html"
+    },
+    {
+      "officialName": "Mechanical Engineering BEng Hons — H302",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-BEng-Hons.html"
+    },
+    {
+      "officialName": "Criminology BA Hons — L316",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Criminology-BA-Hons.html"
+    },
+    {
+      "officialName": "Ancient History (with Foundation Year) BA Hons — V11F",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Ancient-History-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Art History and Visual Culture and English BA Jt Hons — QV33",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Art-History-and-Visual-Culture-and-English-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Natural Sciences MSci Hons — GFC0",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Natural-Sciences-MSci-Hons.html"
+    },
+    {
+      "officialName": "Nutrition and Dietetics MNutr — B401",
+      "degreeType": "MNutr",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Nutrition-and-Dietetics-MNutr.html"
+    },
+    {
+      "officialName": "Medicine with a Foundation Year BMBS — A108",
+      "degreeType": "BMBS Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Medicine-with-a-Foundation-Year-BMBS.html"
+    },
+    {
+      "officialName": "Biotechnology MSci Hons — J703",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biotechnology-MSci-Hons.html"
+    },
+    {
+      "officialName": "Physics with Theoretical Physics MSci Hons — F340",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/physics-with-theoretical-physics-msci.html"
+    },
+    {
+      "officialName": "Nursing (Adult) BSc Hons — B740",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Nursing-Adult-BSc-Hons.html"
+    },
+    {
+      "officialName": "English BA Hons — Q300",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-BA-Hons.html"
+    },
+    {
+      "officialName": "Classical Civilisation (with Foundation Year) BA Hons — Q82F",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Classical-Civilisation-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "History and Politics BA Jt Hons — VL12",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/History-and-Politics-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Archaeology BA Hons — V400",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Archaeology-BA-Hons.html"
+    },
+    {
+      "officialName": "Geography with Business BA Hons — L7N1",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Geography-with-Business-BA-Hons.html"
+    },
+    {
+      "officialName": "Neuroscience with Integrated Placement Year MSci Hons — B141",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Neuroscience-with-Integrated-Placement-Year-MSci-Hons.html"
+    },
+    {
+      "officialName": "Civil Engineering MEng Hons — H200",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Civil-Engineering-MEng-Hons.html"
+    },
+    {
+      "officialName": "Philosophy Politics and Economics BA Hons — VLL5",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Philosophy-Politics-and-Economics-BA-Hons.html"
+    },
+    {
+      "officialName": "Mechanical Engineering with Manufacturing including an Industrial Year BEng Hons — H70A",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-with-Manufacturing-including-an-Industrial-Year.html"
+    },
+    {
+      "officialName": "Mechanical Engineering including an Integrated Study Abroad Year BEng Hons — H30W",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-including-an-Integrated-Study-Abroad-Year-BEng-Hons.html"
+    },
+    {
+      "officialName": "Architectural Environment Engineering BEng Hons — K240",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architectural-Environment-Engineering-BEng-Hons.html"
+    },
+    {
+      "officialName": "Mathematics with a Year in Industry BSc Hons — G105",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-with-a-Year-in-Industry-BSc-Hons.html"
+    },
+    {
+      "officialName": "Environmental Engineering including an Industrial Year BEng Hons — H808",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Engineering-including-an-Industrial-Year-BEng-Hons.html"
+    },
+    {
+      "officialName": "Sport Rehabilitation BSc Hons — C630",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Sport-Rehabilitation-BSc-Hons.html"
+    },
+    {
+      "officialName": "English with Creative Writing BA Hons — Q3W8",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-with-Creative-Writing-BA-Hons.html"
+    },
+    {
+      "officialName": "Politics and International Relations - Quantitative Methods BSc Hons — LX29",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Politics-and-International-Relations-Quantitative-Methods-BSc-Hons.html"
+    },
+    {
+      "officialName": "Chemical Engineering including an Industrial Year MEng Hons — H81D",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-including-an-Industrial-Year-MEng-Hons.html"
+    },
+    {
+      "officialName": "Pharmaceutical Sciences BSc Hons — B313",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Pharmaceutical-Sciences-BSc-Hons.html"
+    },
+    {
+      "officialName": "Chemical Engineering with Environmental Engineering including an Industrial Year BEng Hons — HVH2",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-with-Environmental-Engineering-including-an-Industrial-Year-BEng-Hons.html"
+    },
+    {
+      "officialName": "Classical Civilisation BA Hons — Q820",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Classical-Civilisation-BA-Hons.html"
+    },
+    {
+      "officialName": "Archaeology (with Foundation Year) BA Hons — V40F",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Archaeology-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Product Design and Manufacture including an Industrial Year BEng Hons — H71A",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-including-an-Industrial-Year-BEng-Hons.html"
+    },
+    {
+      "officialName": "Environmental Engineering BEng Hons — H806",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Engineering-BEng-Hons.html"
+    },
+    {
+      "officialName": "Architectural Environment Engineering including an Industrial Year BEng Hons — K24B",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architectural-Environment-Engineering-including-an-industrial-year-BEng-Hons.html"
+    },
+    {
+      "officialName": "Film and Screen Studies BA Hons — W630",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/film-and-screen-studies-ba-hons.html"
+    },
+    {
+      "officialName": "Chemical Engineering with Environmental Engineering MEng Hons — H8H2",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-with-Environmental-Engineering-MEng-Hons.html"
+    },
+    {
+      "officialName": "Environmental Biology MSci Hons — C152",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Biology-MSci-Hons.html"
+    },
+    {
+      "officialName": "Physics MSci Hons — F303",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-MSci-Hons.html"
+    },
+    {
+      "officialName": "Mechanical Engineering including an Integrated Study Abroad Year (Year 3 abroad) MEng — H30V",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-including-an-Integrated-Study-Abroad-Year-3-MEng-Hons.html"
+    },
+    {
+      "officialName": "Chemistry with Industrial Placement MSci Hons — F105",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemistry-with-Industrial-Placement-MSci-Hons.html"
+    },
+    {
+      "officialName": "Physiotherapy BSc Hons — B160",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physiotherapy-BSc-Hons.html"
+    },
+    {
+      "officialName": "Liberal Arts BA Hons — Y002",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Liberal-Arts-BA-Hons.html"
+    },
+    {
+      "officialName": "Computer Science with Artificial Intelligence BSc Hons — G4G7",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-with-Artificial-Intelligence-BSc-Hons.html"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering BEng Hons — H603",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-BEng-Hons.html"
+    },
+    {
+      "officialName": "Chemical Engineering MEng Hons — H800",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-MEng-Hons.html"
+    },
+    {
+      "officialName": "Industrial Economics BSc Hons — L1N2",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Industrial-Economics-BSc-Hons.html"
+    },
+    {
+      "officialName": "Mechanical Engineering including an Industrial Year BEng Hons — H30A",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-including-an-Industrial-Year-BEng-Hons.html"
+    },
+    {
+      "officialName": "Archaeology and History BA Jt Hons — VV14",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Archaeology-and-History-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Computer Science BSc Hons — G400",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-BSc-Hons.html"
+    },
+    {
+      "officialName": "Geography BSc Hons — F800",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Geography-BSc-Hons.html"
+    },
+    {
+      "officialName": "Environmental Science MSci Hons — F750",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Science-MSci-Hons.html"
+    },
+    {
+      "officialName": "Economics BSc Hons — L100",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Economics-BSc-Hons.html"
+    },
+    {
+      "officialName": "Aerospace Engineering including an Industrial Year BEng Hons — H40A",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Aerospace-Engineering-including-an-Industrial-Year-BEng-Hons.html"
+    },
+    {
+      "officialName": "Mathematics MMath Hons — G103",
+      "degreeType": "MMath Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-MMath-Hons.html"
+    },
+    {
+      "officialName": "Architecture and Environmental Design MEng Hons — K230",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architecture-and-Environmental-Design-MEng-Hons.html"
+    },
+    {
+      "officialName": "English (with Foundation Year) BA Hons — Q30F",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Medicine BMBS — A100",
+      "degreeType": "BMBS Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Medicine-BMBS.html"
+    },
+    {
+      "officialName": "Mathematics with a Year in Industry MMath Hons — G106",
+      "degreeType": "MMath Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-with-a-Year-in-Industry-MMath-Hons.html"
+    },
+    {
+      "officialName": "Philosophy (with Foundation Year) BA Hons — V50F",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Philosophy-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Mechanical Engineering with Manufacturing MEng Hons — H707",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Manufacturing-Engineering-MEng-Hons.html"
+    },
+    {
+      "officialName": "Cultural and Creative Industries (with Foundation Year) BA Hons — W90F",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Cultural-and-Creative-Industries-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Religion Philosophy and Ethics (with Foundation Year) BA — 86VF",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Religion-Philosophy-and-Ethics-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Film and Screen Studies (with Foundation Year) BA Hons — W63F",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Film-and-Screen-Studies-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Mechanical Engineering with Manufacturing BEng — H708",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-with-Manufacturing-BEng-Hons.html"
+    },
+    {
+      "officialName": "Computer Science with Artificial Intelligence including International Year MSci Hons — G4GA",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-with-Artificial-Intelligence-including-International-Year-MSci-Hons.html"
+    },
+    {
+      "officialName": "Science with Foundation Year BSc Hons — CGF0",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Science-with-Foundation-Year-BSc-Hons.html"
+    },
+    {
+      "officialName": "Electronic and Computer Engineering with a Year Abroad BEng Hons — H61Z",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-with-a-Year-Abroad-BEng-Hons.html"
+    },
+    {
+      "officialName": "Civil Engineering including an Industrial Year MEng Hons — H20B",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Civil-Engineering-including-an-Industrial-Year-MEng-Hons.html"
+    },
+    {
+      "officialName": "Computer Science and Artificial Intelligence with Year in Industry BSc Hons — G4GB",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-and-Artificial-Intelligence-with-Year-in-Industry-BSc-Hons.html"
+    },
+    {
+      "officialName": "Animal and Bio-veterinary Science BSc Hons — D320",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Animal-and-Bio-veterinary-Science-BSc-Hons.html"
+    },
+    {
+      "officialName": "Veterinary Medicine and Surgery BVMBVS with BVMedSci — D100",
+      "degreeType": "BVM BVS with BVMedSci",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html"
+    },
+    {
+      "officialName": "Computer Science including International Year MSci Hons — G406",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-including-International-Year-MSci-Hons.html"
+    },
+    {
+      "officialName": "Biochemistry BSc Hons — C700",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biochemistry-BSc-Hons.html"
+    },
+    {
+      "officialName": "Product Design and Manufacture BEng Hons — H700",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-BEng-Hons.html"
+    },
+    {
+      "officialName": "Electronic and Computer Engineering with a Year in Industry BEng Hons — H61G",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-with-a-Year-in-Industry-BEng-Hons.html"
+    },
+    {
+      "officialName": "English and Classical Civilisation BA Jt Hons — QQ38",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-and-Classical-Civilisation-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Computer Science with Artificial Intelligence MSci Hons — G4G1",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-with-Artificial-Intelligence-MSci-Hons.html"
+    },
+    {
+      "officialName": "Physics BSc Hons — F300",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-BSc-Hons.html"
+    },
+    {
+      "officialName": "Politics and Economics BA Jt Hons — LL21",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Politics-and-Economics-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Social Work BA Hons — L509",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Social-Work-BA-Hons.html"
+    },
+    {
+      "officialName": "Biomedical Sciences BSc Hons — B930",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biomedical-Sciences-BSc-Hons.html"
+    },
+    {
+      "officialName": "Art History and Visual Culture BA Hons — V352",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/art-history-and-visual-culture-ba-hons.html"
+    },
+    {
+      "officialName": "Midwifery BSc Hons — B723",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Midwifery-BSc-Hons.html"
+    },
+    {
+      "officialName": "Natural Sciences BSc Hons — FGC0",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Natural-Sciences-BSc-Hons.html"
+    },
+    {
+      "officialName": "Aerospace Engineering BEng Hons — H402",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Aerospace-Engineering-BEng-Hons.html"
+    },
+    {
+      "officialName": "Electronic and Computer Engineering BEng Hons — H613",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-BEng-Hons.html"
+    },
+    {
+      "officialName": "Mathematics BSc Hons — G100",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-BSc-Hons.html"
+    },
+    {
+      "officialName": "Product Design and Manufacture including an Industrial Year MEng Hons — H71B",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-including-an-Industrial-Year-MEng-Hons.html"
+    },
+    {
+      "officialName": "Computer Science with Year in Industry BSc Hons — G407",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-with-Year-in-Industry-BSc-Hons.html"
+    },
+    {
+      "officialName": "Geography BA Hons — L700",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Geography-BA-Hons.html"
+    },
+    {
+      "officialName": "Architectural Environment Engineering including an Industrial Year MEng Hons — K24A",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architectural-Environment-Engineering-including-an-Industrial-Year-MEng-Hons.html"
+    },
+    {
+      "officialName": "Medicinal and Biological Chemistry with Industrial Placement MSci Hons — CF71",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Medicinal-and-Biological-Chemistry-with-Industrial-Placement-MSci-Hons.html"
+    },
+    {
+      "officialName": "Biology BSc Hons — C100",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biology-BSc-Hons.html"
+    },
+    {
+      "officialName": "Environmental Engineering MEng Hons — H805",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Engineering-MEng-Hons.html"
+    },
+    {
+      "officialName": "Biochemistry MSci Hons — C703",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biochemistry-MSci-Hons.html"
+    },
+    {
+      "officialName": "Chemical Engineering including an Industrial Year BEng Hons — H81B",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-including-an-Industrial-Year-BEng-Hons.html"
+    },
+    {
+      "officialName": "Mathematics (International Study) BSc Hons — G104",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematics-International-Study-BSc-Hons.html"
+    },
+    {
+      "officialName": "Chemical Engineering with Environmental Engineering including an Industrial Year MEng Hons — H8HD",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-with-Environmental-Engineering-including-an-Industrial-Year-MEng-Hons.html"
+    },
+    {
+      "officialName": "History BA Hons — V100",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/History-BA-Hons.html"
+    },
+    {
+      "officialName": "Health Sciences with Foundation Year BSc Hons — A30A",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Health-Sciences-with-Foundation-Year-BSc-Hons.html"
+    },
+    {
+      "officialName": "Pharmacology BSc Hons — B211",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Pharmacology-BSc-Hons.html"
+    },
+    {
+      "officialName": "Mechanical Engineering including an Integrated Study Abroad Year (Year 2 abroad) MEng — H30U",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-including-an-Integrated-Study-Abroad-Year-2-MEng-Hons.html"
+    },
+    {
+      "officialName": "Civil Engineering BEng Hons — H201",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Civil-Engineering-BEng-Hons.html"
+    },
+    {
+      "officialName": "Environmental Engineering including an Industrial Year MEng Hons — H80X",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Engineering-including-an-Industrial-Year-MEng-Hons.html"
+    },
+    {
+      "officialName": "Architectural Environment Engineering MEng Hons — K241",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architectural-Environment-Engineering-MEng-Hons.html"
+    },
+    {
+      "officialName": "Financial Mathematics BSc Hons — G120",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Financial-Mathematics-BSc-Hons.html"
+    },
+    {
+      "officialName": "Cancer Sciences BSc Hons — B131",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Cancer-Sciences-BSc-Hons.html"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering with a Year Abroad MEng Hons — H605",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-with-a-Year-Abroad-MEng-Hons.html"
+    },
+    {
+      "officialName": "Animal and Bio-veterinary Science MSci Hons — D322",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Animal-and-Bio-veterinary-Science-MSci-Hons.html"
+    },
+    {
+      "officialName": "Architecture BArch Hons — K100",
+      "degreeType": "BArch Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Architecture-BArch-Hons.html"
+    },
+    {
+      "officialName": "Mechanical Engineering MEng Hons — H300",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-MEng-Hons.html"
+    },
+    {
+      "officialName": "Product Design and Manufacture including an Integrated Study Abroad Year BEng Hons — H71X",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-including-an-Integrated-Study-Abroad-Year-BEng-Hons.html"
+    },
+    {
+      "officialName": "Statistics BSc Hons — G300",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Statistics-BSc-Hons.html"
+    },
+    {
+      "officialName": "Politics and International Relations BA Hons — L290",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Politics-and-International-Relations-BA-Hons.html"
+    },
+    {
+      "officialName": "Finance Accounting and Management BSc Hons — NN34",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Finance-Accounting-and-Management-BSc-Hons.html"
+    },
+    {
+      "officialName": "Philosophy and Theology BA Jt Hons — VV56",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Philosophy-and-Theology-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Veterinary Medicine and Surgery including a Gateway Year BVM BVS with BVMedSci BVMBVS — D190",
+      "degreeType": "BVM BVS with BVMedSci",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-including-a-Gateway-Year-BVM-BVS-with-BVMedSci-BVMBVS.html"
+    },
+    {
+      "officialName": "Art History and Visual Culture with Foundation Year BA Hons — V3FF",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Art-History-and-Visual-Culture-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Philosophy and Psychology BA Jt Hons — V505",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Philosophy-and-Psychology-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "English and History BA Jt Hons — QV31",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-and-History-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Engineering and Physical Sciences Foundation (integrated honours programme) MEng Hons — H100",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Engineering-and-Physical-Sciences-Foundation-integrated-honours-programme-MEng-Hons.html"
+    },
+    {
+      "officialName": "Physics with Astrophysics BSc Hons — F3F5",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-with-Astrophysics-BSc-Hons.html"
+    },
+    {
+      "officialName": "Cultural and Creative Industries BA Hons — W900",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/cultural-and-creative-industries-ba-hons.html"
+    },
+    {
+      "officialName": "History and Philosophy BA Jt Hons — VV51",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/History-and-Philosophy-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Chemistry MSci Hons — F101",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemistry-MSci-Hons.html"
+    },
+    {
+      "officialName": "Cancer Sciences MSci Hons — B130",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Cancer-Sciences-MSci-Hons.html"
+    },
+    {
+      "officialName": "History (with Foundation Year) BA Hons — V10F",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/History-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Environmental Biology BSc Hons — C150",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Biology-BSc-Hons.html"
+    },
+    {
+      "officialName": "Politics and Philosophy BA Jt Hons — VL52",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/politics-and-philosophy-ba-jt-hons.html"
+    },
+    {
+      "officialName": "Sport and Exercise Science BSc Hons — C600",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Sport-and-Exercise-Science-BSc-Hons.html"
+    },
+    {
+      "officialName": "English and Philosophy BA Jt Hons — QV35",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-and-Philosophy-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Archaeology and Geography BA Jt Hons — LV74",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Archaeology-and-Geography-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Aerospace Engineering MEng Hons — H400",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Aerospace-Engineering-MEng-Hons.html"
+    },
+    {
+      "officialName": "Electronic and Computer Engineering MEng Hons — H611",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-MEng-Hons.html"
+    },
+    {
+      "officialName": "Law LLB Hons — M100",
+      "degreeType": "LLB Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Law-LLB-Hons.html"
+    },
+    {
+      "officialName": "Classical Civilisation and Philosophy BA Jt Hons — QV85",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Classical-Civilisation-and-Philosophy-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Neuroscience BSc Hons — B140",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Neuroscience-BSc-Hons.html"
+    },
+    {
+      "officialName": "Psychology MSci Hons — C803",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Psychology-MSci-Hons.html"
+    },
+    {
+      "officialName": "Ancient History BA Hons — V110",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Ancient-History-BA-Hons.html"
+    },
+    {
+      "officialName": "Physics with Astrophysics MSci Hons — F3FM",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-with-Astrophysics-MSci-Hons.html"
+    },
+    {
+      "officialName": "English Language and Literature with Foundation Year BA Hons — Q39F",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/English-Language-and-Literature-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Product Design and Manufacture MEng Hons — H715",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Product-Design-and-Manufacture-MEng-Hons.html"
+    },
+    {
+      "officialName": "Civil Engineering including an Industrial Year BEng Hons — H20A",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Civil-Engineering-including-an-Industrial-Year-BEng-Hons.html"
+    },
+    {
+      "officialName": "Biology MSci Hons — C101",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biology-MSci-Hons.html"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering including an Industrial Year BEng Hons — H60A",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-Including-an-Industrial-Year-BSc-Hons.html"
+    },
+    {
+      "officialName": "Graduate Entry Medicine BMBS — A101",
+      "degreeType": "BMBS Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Graduate-Entry-Medicine-BMBS.html"
+    },
+    {
+      "officialName": "Sociology BA Hons — L300",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Sociology-BA-Hons.html"
+    },
+    {
+      "officialName": "Environmental Science BSc Hons — F900",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Environmental-Science-BSc-Hons.html"
+    },
+    {
+      "officialName": "International Media and Communications Studies BA Hons — P900",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/International-Media-and-Communications-Studies-BA-Hons.html"
+    },
+    {
+      "officialName": "Industrial Economics with Insurance BSc Hons — L1N3",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Industrial-Economics-with-Insurance-BSc-Hons.html"
+    },
+    {
+      "officialName": "Medicinal and Biological Chemistry MSci Hons — FC1R",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Medicinal-and-Biological-Chemistry-MSci-Hons.html"
+    },
+    {
+      "officialName": "Ancient History and Archaeology BA Jt Hons — VVC4",
+      "degreeType": "BA Jt Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Ancient-History-and-Archaeology-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "International Security Studies BA Hons — L245",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/international-security-studies-ba.html"
+    },
+    {
+      "officialName": "Classics BA Hons — Q800",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Classics-BA-Hons.html"
+    },
+    {
+      "officialName": "Psychology BSc Hons — C800",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Psychology-BSc-Hons.html"
+    },
+    {
+      "officialName": "Nutrition BSc Hons — B400",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Nutrition-Bsc-Hons.html"
+    },
+    {
+      "officialName": "International Media and Communications (with Foundation Year) BA Hons — P90F",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/International-Media-and-Communications-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Business and Management BSc Hons — N200",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Business-and-Management-BSc-Hons.html"
+    },
+    {
+      "officialName": "Aerospace Engineering including an Industrial Year MEng Hons — H40B",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Aerospace-Engineering-including-an-Industrial-Year-MEng-Hons.html"
+    },
+    {
+      "officialName": "Philosophy BA Hons — V500",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Philosophy-BA-Hons.html"
+    },
+    {
+      "officialName": "Zoology BSc Hons — C300",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Zoology-BSc-Hons.html"
+    },
+    {
+      "officialName": "Biotechnology BSc Hons — J700",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biotechnology-BSc-Hons.html"
+    },
+    {
+      "officialName": "Religion Philosophy and Ethics BA — 86V4",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Religion-Philosophy-and-Ethics-BA-Jt-Hons.html"
+    },
+    {
+      "officialName": "Veterinary Medicine and Surgery including a Preliminary Year BVM BVS with BVMedSci BVMBVS — D104",
+      "degreeType": "BVM BVS with BVMedSci",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-including-a-Preliminary-Year-BVM-BVS-with-BVMedSci-BVMBVS.html"
+    },
+    {
+      "officialName": "Chemistry BSc Hons — F100",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemistry-BSc-Hons.html"
+    },
+    {
+      "officialName": "Mechanical Engineering including an Industrial Year MEng Hons — H30C",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mechanical-Engineering-including-an-Industrial-Year-MEng-Hons.html"
+    },
+    {
+      "officialName": "Medicinal and Biological Chemistry BSc Hons — FC17",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Medicinal-and-Biological-Chemistry-BSc-Hons.html"
+    },
+    {
+      "officialName": "Natural Sciences with International Study MSci Hons — GFY0",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Natural-Sciences-with-International-Study-MSci-Hons.html"
+    },
+    {
+      "officialName": "Psychology and Cognitive Neuroscience BSc Hons — C850",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Psychology-and-Cognitive-Neuroscience-BSc-Hons.html"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering MEng Hons — H600",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-MEng-Hons.html"
+    },
+    {
+      "officialName": "Chemical Engineering BEng Hons — H810",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-BEng-Hons.html"
+    },
+    {
+      "officialName": "Chemical Engineering with Environmental Engineering BEng Hons — H8HF",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemical-Engineering-with-Environmental-Engineering-BEng-Hons.html"
+    },
+    {
+      "officialName": "Liberal Arts (with Foundation Year) BA Hons — Y02F",
+      "degreeType": "BA Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Liberal-Arts-with-Foundation-Year-BA-Hons.html"
+    },
+    {
+      "officialName": "Computer Science MSci Hons — G404",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-MSci-Hons.html"
+    },
+    {
+      "officialName": "Industrial Economics with Placement Year BSc Hons — L1ND",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Industrial-Economics-with-Placement-Year-BSc-Hons.html"
+    },
+    {
+      "officialName": "Industrial Economics with Insurance with Placement Year BSc Hons — L1NF",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Industrial-Economics-with-Insurance-with-Placement-Year-BSc-Hons.html"
+    },
+    {
+      "officialName": "Zoology MSci Hons — C301",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Zoology-MSci-Hons.html"
+    },
+    {
+      "officialName": "Finance Accounting and Management with Placement Year BSc — NN3D",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Finance-Accounting-and-Management-with-Placement-Year-BSc-Hons.html"
+    },
+    {
+      "officialName": "Mathematical Physics BSc Hons — F326",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Mathematical-Physics-BSc-Hons.html"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering with a Year Abroad BEng Hons — H606",
+      "degreeType": "BEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electrical-and-Electronic-Engineering-with-a-Year-Abroad-BEng-Hons.html"
+    },
+    {
+      "officialName": "Electronic and Computer Engineering with a Year Abroad MEng Hons — H61X",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-with-a-Year-Abroad-MEng-Hons.html"
+    },
+    {
+      "officialName": "Electronic and Computer Engineering with a Year in Industry MEng Hons — H61I",
+      "degreeType": "MEng Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Electronic-and-Computer-Engineering-with-a-Year-in-Industry-MEng-Hons.html"
+    },
+    {
+      "officialName": "Physics with Medical Imaging BSc Hons — F350",
+      "degreeType": "BSc Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-with-Medical-Imaging-BSc-Hons.html"
+    },
+    {
+      "officialName": "Physics with Medical Imaging MSci Hons — F371",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Physics-with-Medical-Imaging-MSci-Hons.html"
+    },
+    {
+      "officialName": "Chemistry with International Study MSci Hons — F103",
+      "degreeType": "MSci Hons",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Chemistry-with-International-Study-MSci-Hons.html"
+    },
+    {
+      "officialName": "Veterinary Medicine and Surgery April BVMBVS with BVMedSci — D100",
+      "degreeType": "BVM BVS with BVMedSci",
+      "programUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2026/Veterinary-Medicine-and-Surgery-April-BVM-BVS-with-BVMedSci-BVMBVS1.html"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

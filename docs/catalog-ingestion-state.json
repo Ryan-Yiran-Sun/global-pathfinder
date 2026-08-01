@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-07-30T23:51:07.333Z",
+  "methodology": "Resumable institution catalog ingestion. Complete is allowed only when officialTotal equals verifiedCount plus explicitExclusionCount.",
+  "institutions": {
+    "unsw": {
+      "adapter": "unsw-aem-funnelback-degree-search",
+      "platform": "UNSW AEM degree search backed by Funnelback",
+      "catalogUrl": "https://www.unsw.edu.au/study/find-a-degree-or-course/degree-search-results?international=false&undergraduate=true&postgraduate=false&delivery-mode-campus=false&delivery-mode-online=false&study-mode-full-time=false&study-part-time=false&double=false&single=false&commonwealth=false&sort=title",
+      "status": "complete",
+      "officialTotal": 203,
+      "verifiedCount": 195,
+      "explicitExclusionCount": 8,
+      "pageSize": 10,
+      "lastCompletedPage": 21,
+      "failedUrls": [],
+      "checkedAt": "2026-07-29"
+    }
+  }
+}

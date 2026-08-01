@@ -1,0 +1,3 @@
+import assert from 'node:assert/strict';import test from 'node:test';import { parseHeidelbergExact,parseHeidelbergFinder } from '../scripts/adapters/heidelberg-official-undergraduate-catalog'
+test('Heidelberg finder parser reads embedded exact variants',()=>{const h='rowCellData":"[{\\"furtherProperties\\":[],\\"id\\":\\"27\\",\\"path\\":\\"/en/study/test/bachelor\\",\\"name\\":\\"Bachelor 100%\\",\\"iconName\\":\\"bachelor-100\\",\\"winterSemester\\":\\"1\\",\\"summerSemester\\":\\"0\\"}]"';assert.equal(parseHeidelbergFinder(h).length,1)})
+test('Heidelberg exact parser uses official meta title',()=>{assert.equal(parseHeidelbergExact('<meta name="title" content="Physics – Bachelor 100% - Heidelberg University"/>'),'Physics – Bachelor 100%')})

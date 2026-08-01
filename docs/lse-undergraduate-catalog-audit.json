@@ -1,0 +1,287 @@
+{
+  "schoolId": "catalog-united-kingdom-1",
+  "schoolName": "London School of Economics",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.lse.ac.uk/programmes/search-courses",
+  "expectedDomains": [
+    "lse.ac.uk",
+    "cloud.contensis.com"
+  ],
+  "catalogAcademicYear": "Current published catalogue",
+  "platform": "LSE Contensis public delivery API",
+  "discoveredCount": 43,
+  "verifiedCount": 43,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Queried LSE’s official programmeSearchData delivery collection, selected the Undergraduate study-type entity, accepted only published records, paired/deduplicated the API’s published and latest representations by official programme entity, and asserted exact programme IDs and URIs.",
+  "note": "43 official published undergraduate programme entities = 43 exact identities + 0 exclusions + 0 unresolved. The API also returns 43 matching latest-version representations; they are version duplicates, not additional programmes.",
+  "sourceUrls": [
+    "https://www.lse.ac.uk/programmes/search-courses",
+    "https://api-lse.cloud.contensis.com/api/delivery/projects/website/entries/search?accessToken=BA8L4mz1j3YcQ3D37nW3fHiTdaid7cXw4GTlG3l3Nr3J455jJ&pageSize=1000&pageIndex=0&language=en-GB&versionStatus=published",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-anthropology-and-law",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-geography",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-history",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-social-anthropology",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-accounting-and-finance",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-actuarial-science",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-actuarial-science-with-a-placement-year",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-data-science",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-econometrics-and-mathematical-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economic-history",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economic-history-and-geography",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-data-science",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-economic-history",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-environment-and-sustainable-development",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-environment-and-sustainable-development-with-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-finance",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-financial-mathematics-and-statistics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-geography-with-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-history-and-politics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations-and-chinese",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations-and-history",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-social-and-public-policy",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-social-and-public-policy-with-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-social-and-public-policy-with-politics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-language-culture-and-society",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-management",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-and-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-with-data-science",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-with-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-statistics-and-business",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-philosophy-and-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-philosophy-logic-and-scientific-method",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-philosophy-politics-and-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics-and-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics-and-international-relations",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics-and-philosophy",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-psychological-and-behavioural-science",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-social-anthropology",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-sociology",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/llb-bachelor-of-laws"
+  ],
+  "records": [
+    {
+      "officialName": "BA Anthropology and Law",
+      "degreeType": "BA",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-anthropology-and-law"
+    },
+    {
+      "officialName": "BA Geography",
+      "degreeType": "BA",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-geography"
+    },
+    {
+      "officialName": "BA History",
+      "degreeType": "BA",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-history"
+    },
+    {
+      "officialName": "BA Social Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-social-anthropology"
+    },
+    {
+      "officialName": "BSc Accounting and Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-accounting-and-finance"
+    },
+    {
+      "officialName": "BSc Actuarial Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-actuarial-science"
+    },
+    {
+      "officialName": "BSc Actuarial Science (with a Placement Year)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-actuarial-science-with-a-placement-year"
+    },
+    {
+      "officialName": "BSc Data Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-data-science"
+    },
+    {
+      "officialName": "BSc Econometrics and Mathematical Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-econometrics-and-mathematical-economics"
+    },
+    {
+      "officialName": "BSc Economic History",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economic-history"
+    },
+    {
+      "officialName": "BSc Economic History and Geography",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economic-history-and-geography"
+    },
+    {
+      "officialName": "BSc Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics"
+    },
+    {
+      "officialName": "BSc Economics and Data Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-data-science"
+    },
+    {
+      "officialName": "BSc Economics and Economic History",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-economic-history"
+    },
+    {
+      "officialName": "BSc Environment and Sustainable Development",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-environment-and-sustainable-development"
+    },
+    {
+      "officialName": "BSc Environment and Sustainable Development with Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-environment-and-sustainable-development-with-economics"
+    },
+    {
+      "officialName": "BSc Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-finance"
+    },
+    {
+      "officialName": "BSc Financial Mathematics and Statistics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-financial-mathematics-and-statistics"
+    },
+    {
+      "officialName": "BSc Geography with Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-geography-with-economics"
+    },
+    {
+      "officialName": "BSc History and Politics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-history-and-politics"
+    },
+    {
+      "officialName": "BSc International Relations",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations"
+    },
+    {
+      "officialName": "BSc International Relations and Chinese",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations-and-chinese"
+    },
+    {
+      "officialName": "BSc International Relations and History",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations-and-history"
+    },
+    {
+      "officialName": "BSc International Social and Public Policy",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-social-and-public-policy"
+    },
+    {
+      "officialName": "BSc International Social and Public Policy with Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-social-and-public-policy-with-economics"
+    },
+    {
+      "officialName": "BSc International Social and Public Policy with Politics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-social-and-public-policy-with-politics"
+    },
+    {
+      "officialName": "BSc Language, Culture and Society",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-language-culture-and-society"
+    },
+    {
+      "officialName": "BSc Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-management"
+    },
+    {
+      "officialName": "BSc Mathematics and Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-and-economics"
+    },
+    {
+      "officialName": "BSc Mathematics with Data Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-with-data-science"
+    },
+    {
+      "officialName": "BSc Mathematics with Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-with-economics"
+    },
+    {
+      "officialName": "BSc Mathematics, Statistics and Business",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-statistics-and-business"
+    },
+    {
+      "officialName": "BSc Philosophy and Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-philosophy-and-economics"
+    },
+    {
+      "officialName": "BSc Philosophy, Logic and Scientific Method",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-philosophy-logic-and-scientific-method"
+    },
+    {
+      "officialName": "BSc Philosophy, Politics and Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-philosophy-politics-and-economics"
+    },
+    {
+      "officialName": "BSc Politics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics"
+    },
+    {
+      "officialName": "BSc Politics and Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics-and-economics"
+    },
+    {
+      "officialName": "BSc Politics and International Relations",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics-and-international-relations"
+    },
+    {
+      "officialName": "BSc Politics and Philosophy",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics-and-philosophy"
+    },
+    {
+      "officialName": "BSc Psychological and Behavioural Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-psychological-and-behavioural-science"
+    },
+    {
+      "officialName": "BSc Social Anthropology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-social-anthropology"
+    },
+    {
+      "officialName": "BSc Sociology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-sociology"
+    },
+    {
+      "officialName": "LLB Bachelor of Laws",
+      "degreeType": "LLB",
+      "programUrl": "https://www.lse.ac.uk/study-at-lse/undergraduate/llb-bachelor-of-laws"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

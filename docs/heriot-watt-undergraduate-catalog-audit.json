@@ -1,0 +1,494 @@
+{
+  "schoolId": "catalog-united-kingdom-27",
+  "schoolName": "Heriot-Watt University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.hw.ac.uk/search/programmes?gscope1=uk&f.Level=Undergraduate",
+  "expectedDomains": [
+    "hw.ac.uk",
+    "api-heriotwatt.cloud.contensis.com"
+  ],
+  "catalogAcademicYear": "Current published undergraduate collection checked 2026",
+  "platform": "Heriot-Watt public Contensis Delivery API",
+  "discoveredCount": 93,
+  "verifiedCount": 93,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Queried the official website public Delivery API for every programme entry whose canonical URI starts /study/undergraduate. The API returned one published and one latest version per immutable entry ID; these version duplicates were reconciled, leaving every published undergraduate URI exactly once.",
+  "note": "186 API version rows = 93 published exact undergraduate identities + 93 duplicate latest-version rows reconciled by ID; 0 unresolved.",
+  "sourceUrls": [
+    "https://www.hw.ac.uk/search/programmes?gscope1=uk&f.Level=Undergraduate",
+    "https://api-heriotwatt.cloud.contensis.com/api/delivery/projects/website/entries/search"
+  ],
+  "records": [
+    {
+      "officialName": "Accountancy and Finance MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/accountancy-and-finance"
+    },
+    {
+      "officialName": "Actuarial Science and Diploma in Industrial Training BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/actuarial-science-and-diploma-in-industrial-training"
+    },
+    {
+      "officialName": "Actuarial Science BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/actuarial-science"
+    },
+    {
+      "officialName": "Aerospace Engineering BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/aerospace-engineering"
+    },
+    {
+      "officialName": "Aerospace Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/aerospace-engineering-meng"
+    },
+    {
+      "officialName": "Applied Modern Languages and Translating MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/applied-modern-languages-and-translating"
+    },
+    {
+      "officialName": "Architectural Engineering BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/architectural-engineering-beng"
+    },
+    {
+      "officialName": "Architectural Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/architectural-engineering-meng"
+    },
+    {
+      "officialName": "Bachelor of Business Administration BBA (Hons)",
+      "degreeType": "BBA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/bachelor-of-business-administration"
+    },
+    {
+      "officialName": "Biological Sciences (Associate Student route) BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/biological-sciences-associate-student-route"
+    },
+    {
+      "officialName": "Biological Sciences BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/biological-sciences"
+    },
+    {
+      "officialName": "Brewing and Distilling (Associate Student route) BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/brewing-and-distilling-associate-student-route"
+    },
+    {
+      "officialName": "Brewing and Distilling and Diploma in Industrial Training BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/brewing-distilling-dip-industrial-training"
+    },
+    {
+      "officialName": "Brewing and Distilling BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/brewing-and-distilling"
+    },
+    {
+      "officialName": "British Sign Language (Interpreting, Translating and Applied Language Studies) MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/british-sign-language-interpreting-translating-and-applied-language"
+    },
+    {
+      "officialName": "Business and Finance MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/business-and-finance"
+    },
+    {
+      "officialName": "Chemical Engineering (Associate Student Route) BEng (Hons) / MEng",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/chemical-engineering-associate-student-route"
+    },
+    {
+      "officialName": "Chemical Engineering BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/chemical-engineering-beng"
+    },
+    {
+      "officialName": "Chemical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/chemical-engineering-meng"
+    },
+    {
+      "officialName": "Chemistry BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/chemistry-bsc"
+    },
+    {
+      "officialName": "Chemistry MChem",
+      "degreeType": "MChem",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/chemistry-mchem"
+    },
+    {
+      "officialName": "Chemistry with Placement MChem",
+      "degreeType": "MChem",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/chemistry-with-placement"
+    },
+    {
+      "officialName": "Civil Engineering BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/civil-engineering"
+    },
+    {
+      "officialName": "Civil Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/civil-engineering-meng"
+    },
+    {
+      "officialName": "Civil or Structural Engineering (Associate Student College route) BEng (Hons) / MEng",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/civil-or-structural-engineering-associate-student-route"
+    },
+    {
+      "officialName": "Combined Studies BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/combined-studies-bsc"
+    },
+    {
+      "officialName": "Communication Design BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/communication-design"
+    },
+    {
+      "officialName": "Computer Science (Artificial Intelligence) BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/computer-science-artificial-intelligence"
+    },
+    {
+      "officialName": "Computer Science (Associate Student route) BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/computer-science-associate-student-route"
+    },
+    {
+      "officialName": "Computer Science (Cyber Security) BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/computer-science-cyber-security"
+    },
+    {
+      "officialName": "Computer Science (Data Science)  BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/computer-science-data-science"
+    },
+    {
+      "officialName": "Computer Science (Software Engineering) BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/computer-science-software-engineering"
+    },
+    {
+      "officialName": "Computer Science and Diploma in Industrial Training BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/computer-science-dip-industrial-training"
+    },
+    {
+      "officialName": "Computer Science BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/computer-science-bsc"
+    },
+    {
+      "officialName": "Computer Systems BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/computer-systems"
+    },
+    {
+      "officialName": "Construction Project Management BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/construction-project-management"
+    },
+    {
+      "officialName": "Data Science BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/data-sciences"
+    },
+    {
+      "officialName": "Design for Textiles (Fashion, Interior, Art) BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/design-for-textiles-fashion-interior-art"
+    },
+    {
+      "officialName": "Economics and Business Management MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/economics-and-business-management"
+    },
+    {
+      "officialName": "Economics and Finance MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/economics-and-finance"
+    },
+    {
+      "officialName": "Economics MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/economics"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/electrical-and-electronic-engineering"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/electrical-and-electronic-engineering-meng"
+    },
+    {
+      "officialName": "Electrical Engineering (Associate Student route)  BEng (Hons) / MEng",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/electrical-engineering-associate-student-route"
+    },
+    {
+      "officialName": "Engineering BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/engineering"
+    },
+    {
+      "officialName": "Fashion BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/fashion"
+    },
+    {
+      "officialName": "Fashion Branding and Promotion BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/fashion-branding-and-promotion"
+    },
+    {
+      "officialName": "Finance MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/finance"
+    },
+    {
+      "officialName": "Games Development and Production BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/games-development-and-production"
+    },
+    {
+      "officialName": "Geography BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/geography-bsc"
+    },
+    {
+      "officialName": "Geography, Society and Environment MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/geography-society-and-environment"
+    },
+    {
+      "officialName": "Interior Architecture and Design BA (Hons)",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/interior-architecture-design"
+    },
+    {
+      "officialName": "International Business Management MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/international-business-management"
+    },
+    {
+      "officialName": "International Business Management with a Modern Language",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/international-business-management-with-a-modern-language"
+    },
+    {
+      "officialName": "International Business Management with Year Abroad MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/international-business-management-year-abroad"
+    },
+    {
+      "officialName": "Marine Biology BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/marine-biology"
+    },
+    {
+      "officialName": "Marketing MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/marketing"
+    },
+    {
+      "officialName": "Mathematical Physics BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mathematical-physics"
+    },
+    {
+      "officialName": "Mathematical, Statistical and Actuarial Sciences and Diploma in Industrial Training BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mathematical-statistical-and-actuarial-sciences-and-diploma-in"
+    },
+    {
+      "officialName": "Mathematical, Statistical and Actuarial Sciences BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mathematical-statistical-and-actuarial-sciences"
+    },
+    {
+      "officialName": "Mathematics BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mathematics-bsc"
+    },
+    {
+      "officialName": "Mathematics MMath",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mathematics-mmath"
+    },
+    {
+      "officialName": "Mathematics with Computer Science BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mathematics-with-computer-science"
+    },
+    {
+      "officialName": "Mathematics with Finance and Diploma in Industrial Training BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mathematics-with-finance-and-diploma-in-industrial-training"
+    },
+    {
+      "officialName": "Mathematics with Finance BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mathematics-with-finance"
+    },
+    {
+      "officialName": "Mathematics with French BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mathematics-with-french"
+    },
+    {
+      "officialName": "Mathematics with Spanish BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mathematics-with-spanish"
+    },
+    {
+      "officialName": "Mathematics with Statistics BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mathematics-with-statistics"
+    },
+    {
+      "officialName": "Mechanical Engineering (Associate Student route)  BEng (Hons) / MEng",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mechanical-engineering-associate-student-route"
+    },
+    {
+      "officialName": "Mechanical Engineering and Energy Engineering BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mechanical-engineering-energy-engineering-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering and Energy Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mechanical-engineering-energy-engineering-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mechanical-engineering-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/mechanical-engineering-meng"
+    },
+    {
+      "officialName": "Medicinal Chemistry BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/medicinal-chemistry-bsc"
+    },
+    {
+      "officialName": "Medicinal Chemistry MChem",
+      "degreeType": "MChem",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/medicinal-chemistry-mchem"
+    },
+    {
+      "officialName": "Medicinal Chemistry with Industrial Placement MChem",
+      "degreeType": "MChem",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/medicinal-chemistry-with-industrial-placement-mchem"
+    },
+    {
+      "officialName": "Modern Languages (Interpreting and Translating) MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/modern-languages-interpreting-and-translating"
+    },
+    {
+      "officialName": "Modern Languages, Communication and Cultures MA (Hons)",
+      "degreeType": "MA (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/modern-languages-communication-culture"
+    },
+    {
+      "officialName": "Physics BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/physics-bsc"
+    },
+    {
+      "officialName": "Physics MPhys",
+      "degreeType": "MPhys",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/physics-mphys"
+    },
+    {
+      "officialName": "Physics with Industrial Placement",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/physics-with-industrial-placement"
+    },
+    {
+      "officialName": "Professional Accountancy",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/professional-accountancy"
+    },
+    {
+      "officialName": "Psychology BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/psychology-bsc"
+    },
+    {
+      "officialName": "Psychology with Management BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/psychology-with-management"
+    },
+    {
+      "officialName": "Psychology with Marketing BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/psychology-with-marketing"
+    },
+    {
+      "officialName": "Quantity Surveying BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/quantity-surveying"
+    },
+    {
+      "officialName": "Robotics, Autonomous and Interactive Systems BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/robotics-autonomous-and-interactive-systems"
+    },
+    {
+      "officialName": "Robotics, Autonomous and Interactive Systems MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/robotics-autonomous-and-interactive-systems-meng"
+    },
+    {
+      "officialName": "Software Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/software-engineering"
+    },
+    {
+      "officialName": "Sport and Exercise Science BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/sport-and-exercise-science"
+    },
+    {
+      "officialName": "Statistical Data Science BSc (Hons)",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/statistical-data-science"
+    },
+    {
+      "officialName": "Structural Engineering BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/structural-engineering"
+    },
+    {
+      "officialName": "Structural Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.hw.ac.uk/study/undergraduate/structural-engineering-meng"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

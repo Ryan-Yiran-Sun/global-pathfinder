@@ -1,0 +1,496 @@
+{
+  "schoolId": "catalog-nordic-europe-0",
+  "schoolName": "University of Copenhagen",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.ku.dk/studier/bachelor",
+  "expectedDomains": [
+    "ku.dk"
+  ],
+  "catalogAcademicYear": "Live official finder checked 2026-07-31",
+  "platform": "Official TYPO3 Bachelor study-filter API",
+  "discoveredCount": 78,
+  "verifiedCount": 78,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Called the same public JSON endpoint used by the official Bachelor finder with studyProgrammeType=10 and limit=100, asserted the published totalCount of 78 against the page statement “78 bacheloruddannelser”, parsed all 78 returned exact cards, and retained every row because the endpoint is already scoped to Bachelor programmes.",
+  "note": "78 official Bachelor cards = 78 verified exact identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.ku.dk/studier/bachelor",
+    "https://www.ku.dk/studier/study-filter-api/study-filter",
+    "https://www.ku.dk/studier/bachelor/antropologi",
+    "https://www.ku.dk/studier/bachelor/indien-og-sydasienstudier",
+    "https://www.ku.dk/studier/bachelor/japanstudier",
+    "https://www.ku.dk/studier/bachelor/kinastudier",
+    "https://www.ku.dk/studier/bachelor/koreastudier",
+    "https://www.ku.dk/studier/bachelor/audiologopaedi",
+    "https://www.ku.dk/studier/bachelor/bioinformatik",
+    "https://www.ku.dk/studier/bachelor/biokemi",
+    "https://www.ku.dk/studier/bachelor/biologi",
+    "https://www.ku.dk/studier/bachelor/bioteknologi",
+    "https://www.ku.dk/studier/bachelor/dansk",
+    "https://www.ku.dk/studier/bachelor/datalogi",
+    "https://www.ku.dk/studier/bachelor/datalogi-oekonomi",
+    "https://www.ku.dk/studier/bachelor/engelsk",
+    "https://www.ku.dk/studier/bachelor/europaeisk-etnologi",
+    "https://www.ku.dk/studier/bachelor/farmaci",
+    "https://www.ku.dk/studier/bachelor/film-og-medievidenskab",
+    "https://www.ku.dk/studier/bachelor/filosofi",
+    "https://www.ku.dk/studier/bachelor/folkesundhedsvidenskab",
+    "https://www.ku.dk/studier/bachelor/forhistorisk-arkaeologi",
+    "https://www.ku.dk/studier/bachelor/forsikringsmatematik",
+    "https://www.ku.dk/studier/bachelor/fransk-sprog-og-kultur",
+    "https://www.ku.dk/studier/bachelor/fysik",
+    "https://www.ku.dk/studier/bachelor/foedevarer-og-ernaering",
+    "https://www.ku.dk/studier/bachelor/geografi-og-geoinformatik",
+    "https://www.ku.dk/studier/bachelor/geologi-geoscience",
+    "https://www.ku.dk/studier/bachelor/groenlandske-og-arktiske-studier",
+    "https://www.ku.dk/studier/bachelor/historie",
+    "https://www.ku.dk/studier/bachelor/idraet-og-fysisk-aktivitet",
+    "https://www.ku.dk/studier/bachelor/informationsstudier",
+    "https://www.ku.dk/studier/bachelor/italiensk-sprog-og-kultur",
+    "https://www.ku.dk/studier/bachelor/jura",
+    "https://www.ku.dk/studier/bachelor/kemi",
+    "https://www.ku.dk/studier/bachelor/klassisk-arkaeologi",
+    "https://www.ku.dk/studier/bachelor/klassisk-graesk",
+    "https://www.ku.dk/studier/bachelor/kognitions-og-datavidenskab",
+    "https://www.ku.dk/studier/bachelor/kommunikation-og-it",
+    "https://www.ku.dk/studier/bachelor/kunsthistorie",
+    "https://www.ku.dk/studier/bachelor/landskabsarkitektur",
+    "https://www.ku.dk/studier/bachelor/latin",
+    "https://www.ku.dk/studier/bachelor/lingvistik",
+    "https://www.ku.dk/studier/bachelor/litteraturvidenskab",
+    "https://www.ku.dk/studier/bachelor/machine-learning-og-datavidenskab",
+    "https://www.ku.dk/studier/bachelor/matematik",
+    "https://www.ku.dk/studier/bachelor/matematik-oekonomi",
+    "https://www.ku.dk/studier/bachelor/medicin-koebenhavn",
+    "https://www.ku.dk/studier/bachelor/medicin-koege",
+    "https://www.ku.dk/studier/bachelor/medicin-og-teknologi",
+    "https://www.ku.dk/studier/bachelor/medicinalkemi",
+    "https://www.ku.dk/studier/bachelor/mellemoestens-sprog-og-samfund",
+    "https://www.ku.dk/studier/bachelor/assyriologi",
+    "https://www.ku.dk/studier/bachelor/mellemoestens-arkaeologi",
+    "https://www.ku.dk/studier/bachelor/aegyptologi",
+    "https://www.ku.dk/studier/bachelor/mesoamerikastudier",
+    "https://www.ku.dk/studier/bachelor/miljoe-og-foedevareoekonomi",
+    "https://www.ku.dk/studier/bachelor/molekylaer-biomedicin",
+    "https://www.ku.dk/studier/bachelor/musikvidenskab",
+    "https://www.ku.dk/studier/bachelor/nanoscience",
+    "https://www.ku.dk/studier/bachelor/naturressourcer",
+    "https://www.ku.dk/studier/bachelor/odontologi",
+    "https://www.ku.dk/studier/bachelor/psykologi",
+    "https://www.ku.dk/studier/bachelor/paedagogik",
+    "https://www.ku.dk/studier/bachelor/religionsvidenskab",
+    "https://www.ku.dk/studier/bachelor/retorik",
+    "https://www.ku.dk/studier/bachelor/samfundsfag",
+    "https://www.ku.dk/studier/bachelor/skov-og-landskabsingenioer",
+    "https://www.ku.dk/studier/bachelor/sociologi",
+    "https://www.ku.dk/studier/bachelor/spansk-og-latinamerikansk-sprog-og-kultur",
+    "https://www.ku.dk/studier/bachelor/statskundskab",
+    "https://www.ku.dk/studier/bachelor/sundhed-og-informatik",
+    "https://www.ku.dk/studier/bachelor/tandpleje",
+    "https://www.ku.dk/studier/bachelor/teater-og-performancestudier",
+    "https://www.ku.dk/studier/bachelor/teologi",
+    "https://www.ku.dk/studier/bachelor/tysk-sprog-og-kultur",
+    "https://www.ku.dk/studier/bachelor/urban-landskabsingenioer",
+    "https://www.ku.dk/studier/bachelor/veterinaermedicin",
+    "https://www.ku.dk/studier/bachelor/oekonomi",
+    "https://www.ku.dk/studier/bachelor/oesteuropastudier"
+  ],
+  "records": [
+    {
+      "officialName": "Antropologi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/antropologi"
+    },
+    {
+      "officialName": "Asienstudier (indien- og sydasienstudier)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/indien-og-sydasienstudier"
+    },
+    {
+      "officialName": "Asienstudier (japanstudier)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/japanstudier"
+    },
+    {
+      "officialName": "Asienstudier (kinastudier)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/kinastudier"
+    },
+    {
+      "officialName": "Asienstudier (koreastudier)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/koreastudier"
+    },
+    {
+      "officialName": "Audiologopædi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/audiologopaedi"
+    },
+    {
+      "officialName": "Bioinformatik",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/bioinformatik"
+    },
+    {
+      "officialName": "Biokemi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/biokemi"
+    },
+    {
+      "officialName": "Biologi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/biologi"
+    },
+    {
+      "officialName": "Bioteknologi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/bioteknologi"
+    },
+    {
+      "officialName": "Dansk",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/dansk"
+    },
+    {
+      "officialName": "Datalogi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/datalogi"
+    },
+    {
+      "officialName": "Datalogi-økonomi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/datalogi-oekonomi"
+    },
+    {
+      "officialName": "Engelsk",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/engelsk"
+    },
+    {
+      "officialName": "Europæisk etnologi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/europaeisk-etnologi"
+    },
+    {
+      "officialName": "Farmaci",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/farmaci"
+    },
+    {
+      "officialName": "Film- og medievidenskab",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/film-og-medievidenskab"
+    },
+    {
+      "officialName": "Filosofi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/filosofi"
+    },
+    {
+      "officialName": "Folkesundhedsvidenskab",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/folkesundhedsvidenskab"
+    },
+    {
+      "officialName": "Forhistorisk arkæologi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/forhistorisk-arkaeologi"
+    },
+    {
+      "officialName": "Forsikringsmatematik",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/forsikringsmatematik"
+    },
+    {
+      "officialName": "Fransk sprog og kultur",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/fransk-sprog-og-kultur"
+    },
+    {
+      "officialName": "Fysik",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/fysik"
+    },
+    {
+      "officialName": "Fødevarer og ernæring",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/foedevarer-og-ernaering"
+    },
+    {
+      "officialName": "Geografi og geoinformatik",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/geografi-og-geoinformatik"
+    },
+    {
+      "officialName": "Geologi-geoscience",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/geologi-geoscience"
+    },
+    {
+      "officialName": "Grønlandske og arktiske studier",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/groenlandske-og-arktiske-studier"
+    },
+    {
+      "officialName": "Historie",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/historie"
+    },
+    {
+      "officialName": "Idræt og fysisk aktivitet",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/idraet-og-fysisk-aktivitet"
+    },
+    {
+      "officialName": "Informationsstudier",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/informationsstudier"
+    },
+    {
+      "officialName": "Italiensk sprog og kultur",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/italiensk-sprog-og-kultur"
+    },
+    {
+      "officialName": "Jura",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/jura"
+    },
+    {
+      "officialName": "Kemi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/kemi"
+    },
+    {
+      "officialName": "Klassisk arkæologi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/klassisk-arkaeologi"
+    },
+    {
+      "officialName": "Klassisk græsk",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/klassisk-graesk"
+    },
+    {
+      "officialName": "Kognitions- og datavidenskab",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/kognitions-og-datavidenskab"
+    },
+    {
+      "officialName": "Kommunikation og it",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/kommunikation-og-it"
+    },
+    {
+      "officialName": "Kunsthistorie",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/kunsthistorie"
+    },
+    {
+      "officialName": "Landskabsarkitektur",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/landskabsarkitektur"
+    },
+    {
+      "officialName": "Latin",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/latin"
+    },
+    {
+      "officialName": "Lingvistik",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/lingvistik"
+    },
+    {
+      "officialName": "Litteraturvidenskab",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/litteraturvidenskab"
+    },
+    {
+      "officialName": "Machine learning og datavidenskab",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/machine-learning-og-datavidenskab"
+    },
+    {
+      "officialName": "Matematik",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/matematik"
+    },
+    {
+      "officialName": "Matematik-økonomi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/matematik-oekonomi"
+    },
+    {
+      "officialName": "Medicin (København)",
+      "degreeType": "Professional bachelor-entry degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/medicin-koebenhavn"
+    },
+    {
+      "officialName": "Medicin (Køge)",
+      "degreeType": "Professional bachelor-entry degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/medicin-koege"
+    },
+    {
+      "officialName": "Medicin og teknologi",
+      "degreeType": "Professional bachelor-entry degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/medicin-og-teknologi"
+    },
+    {
+      "officialName": "Medicinalkemi",
+      "degreeType": "Professional bachelor-entry degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/medicinalkemi"
+    },
+    {
+      "officialName": "Mellemøstens sprog og samfund (arabisk, hebraisk, persisk, tyrkisk)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/mellemoestens-sprog-og-samfund"
+    },
+    {
+      "officialName": "Mellemøstens sprog og samfund (assyriologi)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/assyriologi"
+    },
+    {
+      "officialName": "Mellemøstens sprog og samfund (Mellemøstens arkæologi)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/mellemoestens-arkaeologi"
+    },
+    {
+      "officialName": "Mellemøstens sprog og samfund (ægyptologi)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/aegyptologi"
+    },
+    {
+      "officialName": "Mesoamerikastudier",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/mesoamerikastudier"
+    },
+    {
+      "officialName": "Miljø- og fødevareøkonomi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/miljoe-og-foedevareoekonomi"
+    },
+    {
+      "officialName": "Molekylær biomedicin",
+      "degreeType": "Professional bachelor-entry degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/molekylaer-biomedicin"
+    },
+    {
+      "officialName": "Musikvidenskab",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/musikvidenskab"
+    },
+    {
+      "officialName": "Nanoscience",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/nanoscience"
+    },
+    {
+      "officialName": "Naturressourcer",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/naturressourcer"
+    },
+    {
+      "officialName": "Odontologi",
+      "degreeType": "Professional bachelor-entry degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/odontologi"
+    },
+    {
+      "officialName": "Psykologi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/psykologi"
+    },
+    {
+      "officialName": "Pædagogik",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/paedagogik"
+    },
+    {
+      "officialName": "Religionsvidenskab",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/religionsvidenskab"
+    },
+    {
+      "officialName": "Retorik",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/retorik"
+    },
+    {
+      "officialName": "Samfundsfag",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/samfundsfag"
+    },
+    {
+      "officialName": "Skov- og landskabsingeniør",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/skov-og-landskabsingenioer"
+    },
+    {
+      "officialName": "Sociologi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/sociologi"
+    },
+    {
+      "officialName": "Spansk og latinamerikansk sprog og kultur",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/spansk-og-latinamerikansk-sprog-og-kultur"
+    },
+    {
+      "officialName": "Statskundskab",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/statskundskab"
+    },
+    {
+      "officialName": "Sundhed og informatik",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/sundhed-og-informatik"
+    },
+    {
+      "officialName": "Tandpleje",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/tandpleje"
+    },
+    {
+      "officialName": "Teater- og performancestudier",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/teater-og-performancestudier"
+    },
+    {
+      "officialName": "Teologi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/teologi"
+    },
+    {
+      "officialName": "Tysk sprog og kultur",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/tysk-sprog-og-kultur"
+    },
+    {
+      "officialName": "Urban landskabsingeniør",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/urban-landskabsingenioer"
+    },
+    {
+      "officialName": "Veterinærmedicin",
+      "degreeType": "Professional bachelor-entry degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/veterinaermedicin"
+    },
+    {
+      "officialName": "Økonomi",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/oekonomi"
+    },
+    {
+      "officialName": "Østeuropastudier",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.ku.dk/studier/bachelor/oesteuropastudier"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

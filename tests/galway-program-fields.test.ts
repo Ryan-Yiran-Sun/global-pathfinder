@@ -1,0 +1,9 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import test from 'node:test'
+import type { UndergraduateProgramIdentity } from '../src/types'
+import { buildGalwayEvidence, parseGalwayPageFields } from '../scripts/adapters/galway-program-fields'
+const pages = JSON.parse(readFileSync('docs/requirement-evidence/galway/program-pages/all-program-pages.official.json', 'utf8')), identities = (JSON.parse(readFileSync('src/data/program-identities.verified.json', 'utf8')).records as UndergraduateProgramIdentity[]).filter((record) => record.schoolId === 'catalog-ireland-1'), page = (name: string) => pages.records.find((record: { name: string }) => record.name.startsWith(name))
+test('Galway parser retains exact 2026/27 Total Non-EU fees', () => { assert.deepEqual(parseGalwayPageFields(page('Bachelor of Science (Computer Science')).totals, [27640]); assert.deepEqual(parseGalwayPageFields(page('Bachelor of Medicine')).totals, [55000, 55000]) })
+test('Galway parser distinguishes required and explicitly unnecessary selection supplements', () => { assert.match(parseGalwayPageFields(page('Bachelor of Medicine')).selection, /HPAT/i); const drama = parseGalwayPageFields(page('Bachelor of Arts (Drama')); assert.equal(drama.selectionNotApplicable, true); assert.match(drama.selection, /not required to audition or submit portfolios/i) })
+test('Galway closes all fee and five-field slots', () => { const result = buildGalwayEvidence(identities, pages); assert.equal(result.costs.length, 68); assert.equal(result.requirements.length, 340); assert.equal(new Set(result.requirements.map((record) => `${record.canonicalProgramKey}::${record.field}`)).size, 340); const pharmacy = result.costs.find((record) => record.officialName.startsWith('Pharmacy')); assert.equal(pharmacy?.status, 'official-not-published') })

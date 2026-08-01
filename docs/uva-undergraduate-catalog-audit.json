@@ -1,0 +1,412 @@
+{
+  "schoolId": "catalog-netherlands-0",
+  "schoolName": "University of Amsterdam",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.uva.nl/en/education/bachelor-s/bachelor-s-programmes/bachelor-s-programmes.html",
+  "expectedDomains": [
+    "uva.nl"
+  ],
+  "catalogAcademicYear": "2026-2027",
+  "platform": "UvA official Hippo/Bloomreach list-json programme catalogue",
+  "discoveredCount": 64,
+  "verifiedCount": 64,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Read the official All Bachelor's programmes list-json endpoint used by the UvA page; required every returned item to declare bachelor study/programme type and reconciled unique programme UUIDs and exact canonical pages.",
+  "note": "64 official bachelor rows = 64 verified + 0 excluded + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.uva.nl/en/education/bachelor-s/bachelor-s-programmes/bachelor-s-programmes.html",
+    "https://www.uva.nl/_restapi/list-json?uuid=cfbf689a-a1ee-4679-ae9f-c47719b0cdb9&mount=68e8cf3b-f553-4c29-beb6-54aa36d13f73",
+    "https://www.uva.nl/en/programmes/bachelors/actuarial-science/actuarial-science.html",
+    "https://www.uva.nl/en/programmes/bachelors/ancient-studies/ancient-studies.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/arabische-taal-en-cultuur/arabische-taal-en-cultuur.html",
+    "https://www.uva.nl/en/programmes/bachelors/archaeology/index.html",
+    "https://www.uva.nl/en/programmes/bachelors/artificial-intelligence/artificial-intelligence.html",
+    "https://www.uva.nl/en/programmes/bachelors/biology/biology.html",
+    "https://www.uva.nl/en/programmes/bachelors/biomedical-sciences/biomedical-sciences.html",
+    "https://www.uva.nl/en/programmes/bachelors/business-administration/business-administration.html",
+    "https://www.uva.nl/en/programmes/bachelors/business-analytics/business-analytics.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/beta-gamma/beta-gamma.html",
+    "https://www.uva.nl/en/programmes/bachelors/chemistry/chemistry.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/cognition-language-and-communication/cognition-language-and-communication.html",
+    "https://www.uva.nl/en/programmes/bachelors/computational-social-science/computational-social-science.html",
+    "https://www.uva.nl/en/programmes/bachelors/computer-science/computer-science.html",
+    "https://www.uva.nl/en/programmes/bachelors/cultural-anthropology-and-development-sociology/cultural-anthropology-and-development-sociology.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/duitslandstudies/duitslandstudies.html",
+    "https://www.uva.nl/en/programmes/bachelors/econometrics-and-data-science/econometrics-and-data-science.html",
+    "https://www.uva.nl/en/programmes/bachelors/economics--business-economics/economics--business-economics.html",
+    "https://www.uva.nl/en/programmes/bachelors/english-language-and-culture/english-language-and-culture.html",
+    "https://www.uva.nl/en/programmes/bachelors/european-studies/european-studies.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/filosofie/filosofie.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/fiscaal-recht/fiscaal-recht.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/fiscale-economie/fiscale-economie.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/franse-taal-en-cultuur/franse-taal-en-cultuur.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/future-planet-studies/future-planet-studies.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/geneeskunde/geneeskunde.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/geschiedenis/geschiedenis.html",
+    "https://www.uva.nl/en/programmes/bachelors/global-arts-culture-and-politics/global-arts-culture-and-politics.html",
+    "https://www.uva.nl/en/programmes/bachelors/communication-science/communication-science.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/griekse-en-latijnse-taal-en-cultuur/griekse-en-latijnse-taal-en-cultuur.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/hebreeuwse-taal-en-cultuur/hebreeuwse-taal-en-cultuur.html",
+    "https://www.uva.nl/en/programmes/bachelors/human-geography-and-planning/human-geography-and-planning.html",
+    "https://www.uva.nl/en/programmes/bachelors/information-studies/information-studies.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/interdisciplinaire-sociale-wetenschap/interdisciplinaire-sociale-wetenschap.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/italiaanse-taal-en-cultuur/italie-studies.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/kunstgeschiedenis/kunstgeschiedenis.html",
+    "https://www.uva.nl/en/programmes/bachelors/amsterdam-university-college/amsterdam-university-college.html",
+    "https://www.uva.nl/en/programmes/bachelors/linguistics/linguistics.html",
+    "https://www.uva.nl/en/programmes/bachelors/literary-and-cultural-analysis-literary-studies/literary-studies-literary-and-cultural-analysis.html",
+    "https://www.uva.nl/en/programmes/bachelors/mathematics/mathematics.html",
+    "https://www.uva.nl/en/programmes/bachelors/media-and-culture/media-and-culture.html",
+    "https://www.uva.nl/en/programmes/bachelors/media-and-information/media-and-information.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/medische-informatiekunde/medische-informatiekunde.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/muziekwetenschap/muziekwetenschap.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/nederlandse-taal-en-cultuur/nederlandse-taal-en-cultuur.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/nieuwgriekse-taal-en-cultuur/nieuwgriekse-taal-en-cultuur.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/onderwijswetenschappen/onderwijswetenschappen.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/pedagogische-wetenschappen/pedagogische-wetenschappen.html",
+    "https://www.uva.nl/en/programmes/bachelors/physics-and-astronomy/physics-and-astronomy.html",
+    "https://www.uva.nl/en/programmes/bachelors/political-science/political-science.html",
+    "https://www.uva.nl/en/programmes/bachelors/politics-psychology-law-and-economics/politics-psychology-law-and-economics.html",
+    "https://www.uva.nl/en/programmes/bachelors/psychobiology/psychobiology.html",
+    "https://www.uva.nl/en/programmes/bachelors/psychology/psychology.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/rechtsgeleerdheid/rechtsgeleerdheid.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/religiewetenschappen/religiewetenschappen.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/scandinavische-talen-en-culturen/scandinavie-studies.html",
+    "https://www.uva.nl/en/programmes/bachelors/science-technology--innovation/science-technology-and-innovation.html",
+    "https://www.uva.nl/en/programmes/bachelors/sign-language-linguistics-linguistics/sign-language-linguistics.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/slavische-talen-en-culturen/russische-en-slavische-studies.html",
+    "https://www.uva.nl/en/programmes/bachelors/sociology/sociology.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/spaanse-en-latijns-amerikaanse-studies/spaanse-en-latijns-amerikaanse-studies.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/tandheelkunde/tandheelkunde.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/theaterwetenschap/theaterwetenschap.html",
+    "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/universitaire-pabo-van-amsterdam/universitaire-pabo-van-amsterdam.html"
+  ],
+  "records": [
+    {
+      "officialName": "Actuarial Science",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/actuarial-science/actuarial-science.html"
+    },
+    {
+      "officialName": "Ancient Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/ancient-studies/ancient-studies.html"
+    },
+    {
+      "officialName": "Arabische taal en cultuur",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/arabische-taal-en-cultuur/arabische-taal-en-cultuur.html"
+    },
+    {
+      "officialName": "Archaeology",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/archaeology/index.html"
+    },
+    {
+      "officialName": "Artificial Intelligence",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/artificial-intelligence/artificial-intelligence.html"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/biology/biology.html"
+    },
+    {
+      "officialName": "Biomedical Sciences",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/biomedical-sciences/biomedical-sciences.html"
+    },
+    {
+      "officialName": "Business Administration",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/business-administration/business-administration.html"
+    },
+    {
+      "officialName": "Business Analytics",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/business-analytics/business-analytics.html"
+    },
+    {
+      "officialName": "Bèta-gamma (Natural and Social Sciences)",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/beta-gamma/beta-gamma.html"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/chemistry/chemistry.html"
+    },
+    {
+      "officialName": "Cognition, Language and Communication",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/cognition-language-and-communication/cognition-language-and-communication.html"
+    },
+    {
+      "officialName": "Computational Social Science",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/computational-social-science/computational-social-science.html"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/computer-science/computer-science.html"
+    },
+    {
+      "officialName": "Cultural Anthropology and Development Sociology",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/cultural-anthropology-and-development-sociology/cultural-anthropology-and-development-sociology.html"
+    },
+    {
+      "officialName": "Duitslandstudies",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/duitslandstudies/duitslandstudies.html"
+    },
+    {
+      "officialName": "Econometrics and Data Science",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/econometrics-and-data-science/econometrics-and-data-science.html"
+    },
+    {
+      "officialName": "Economics and Business Economics",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/economics--business-economics/economics--business-economics.html"
+    },
+    {
+      "officialName": "English Language and Culture",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/english-language-and-culture/english-language-and-culture.html"
+    },
+    {
+      "officialName": "European Studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/european-studies/european-studies.html"
+    },
+    {
+      "officialName": "Filosofie",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/filosofie/filosofie.html"
+    },
+    {
+      "officialName": "Fiscaal Recht",
+      "degreeType": "LLB",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/fiscaal-recht/fiscaal-recht.html"
+    },
+    {
+      "officialName": "Fiscale Economie",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/fiscale-economie/fiscale-economie.html"
+    },
+    {
+      "officialName": "Franse taal en cultuur",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/franse-taal-en-cultuur/franse-taal-en-cultuur.html"
+    },
+    {
+      "officialName": "Future Planet Studies",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/future-planet-studies/future-planet-studies.html"
+    },
+    {
+      "officialName": "Geneeskunde",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/geneeskunde/geneeskunde.html"
+    },
+    {
+      "officialName": "Geschiedenis",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/geschiedenis/geschiedenis.html"
+    },
+    {
+      "officialName": "Global Arts, Culture and Politics",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/global-arts-culture-and-politics/global-arts-culture-and-politics.html"
+    },
+    {
+      "officialName": "Global Communication Science (Communication Science)",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/communication-science/communication-science.html"
+    },
+    {
+      "officialName": "Griekse en Latijnse taal en cultuur",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/griekse-en-latijnse-taal-en-cultuur/griekse-en-latijnse-taal-en-cultuur.html"
+    },
+    {
+      "officialName": "Hebreeuwse taal en cultuur",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/hebreeuwse-taal-en-cultuur/hebreeuwse-taal-en-cultuur.html"
+    },
+    {
+      "officialName": "Human Geography and Planning",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/human-geography-and-planning/human-geography-and-planning.html"
+    },
+    {
+      "officialName": "Information Studies",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/information-studies/information-studies.html"
+    },
+    {
+      "officialName": "Interdisciplinaire sociale wetenschap",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/interdisciplinaire-sociale-wetenschap/interdisciplinaire-sociale-wetenschap.html"
+    },
+    {
+      "officialName": "Italië studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/italiaanse-taal-en-cultuur/italie-studies.html"
+    },
+    {
+      "officialName": "Kunstgeschiedenis",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/kunstgeschiedenis/kunstgeschiedenis.html"
+    },
+    {
+      "officialName": "Liberal Arts and Sciences (Amsterdam University College)",
+      "degreeType": "BA-BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/amsterdam-university-college/amsterdam-university-college.html"
+    },
+    {
+      "officialName": "Linguistics",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/linguistics/linguistics.html"
+    },
+    {
+      "officialName": "Literary and Cultural Analysis (Literary Studies)",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/literary-and-cultural-analysis-literary-studies/literary-studies-literary-and-cultural-analysis.html"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/mathematics/mathematics.html"
+    },
+    {
+      "officialName": "Media and Culture",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/media-and-culture/media-and-culture.html"
+    },
+    {
+      "officialName": "Media and Information",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/media-and-information/media-and-information.html"
+    },
+    {
+      "officialName": "Medische informatiekunde",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/medische-informatiekunde/medische-informatiekunde.html"
+    },
+    {
+      "officialName": "Muziekwetenschap",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/muziekwetenschap/muziekwetenschap.html"
+    },
+    {
+      "officialName": "Nederlandse taal en cultuur",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/nederlandse-taal-en-cultuur/nederlandse-taal-en-cultuur.html"
+    },
+    {
+      "officialName": "Nieuwgriekse taal en cultuur",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/nieuwgriekse-taal-en-cultuur/nieuwgriekse-taal-en-cultuur.html"
+    },
+    {
+      "officialName": "Onderwijswetenschappen",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/onderwijswetenschappen/onderwijswetenschappen.html"
+    },
+    {
+      "officialName": "Pedagogische wetenschappen",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/pedagogische-wetenschappen/pedagogische-wetenschappen.html"
+    },
+    {
+      "officialName": "Physics and Astronomy",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/physics-and-astronomy/physics-and-astronomy.html"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/political-science/political-science.html"
+    },
+    {
+      "officialName": "Politics, Psychology, Law and Economics (PPLE)",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/politics-psychology-law-and-economics/politics-psychology-law-and-economics.html"
+    },
+    {
+      "officialName": "Psychobiology",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/psychobiology/psychobiology.html"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/psychology/psychology.html"
+    },
+    {
+      "officialName": "Rechtsgeleerdheid",
+      "degreeType": "LLB",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/rechtsgeleerdheid/rechtsgeleerdheid.html"
+    },
+    {
+      "officialName": "Religiewetenschappen",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/religiewetenschappen/religiewetenschappen.html"
+    },
+    {
+      "officialName": "Scandinavië studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/scandinavische-talen-en-culturen/scandinavie-studies.html"
+    },
+    {
+      "officialName": "Science, Technology & Innovation",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/science-technology--innovation/science-technology-and-innovation.html"
+    },
+    {
+      "officialName": "Sign Language Linguistics (Linguistics)",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/sign-language-linguistics-linguistics/sign-language-linguistics.html"
+    },
+    {
+      "officialName": "Slavische talen en culturen",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/slavische-talen-en-culturen/russische-en-slavische-studies.html"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/programmes/bachelors/sociology/sociology.html"
+    },
+    {
+      "officialName": "Spaanse en Latijns-Amerikaanse studies",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/spaanse-en-latijns-amerikaanse-studies/spaanse-en-latijns-amerikaanse-studies.html"
+    },
+    {
+      "officialName": "Tandheelkunde",
+      "degreeType": "BSC",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/tandheelkunde/tandheelkunde.html"
+    },
+    {
+      "officialName": "Theaterwetenschap",
+      "degreeType": "BA",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/theaterwetenschap/theaterwetenschap.html"
+    },
+    {
+      "officialName": "Universitaire Pabo van Amsterdam",
+      "degreeType": "",
+      "programUrl": "https://www.uva.nl/en/shared-content/programmas/nl/bachelors/universitaire-pabo-van-amsterdam/universitaire-pabo-van-amsterdam.html"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

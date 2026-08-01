@@ -1,0 +1,3488 @@
+{
+  "schoolId": "catalog-united-states-46",
+  "schoolName": "University of Arizona",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+  "expectedDomains": [
+    "api.prod.ds.trellis.arizona.edu",
+    "arizona.edu"
+  ],
+  "catalogAcademicYear": "Live official Degree Search API checked 2026-07-31",
+  "platform": "University of Arizona official Degree Search complete majors API",
+  "discoveredCount": 691,
+  "verifiedCount": 351,
+  "excludedCount": 340,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope.": 137,
+    "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope.": 108,
+    "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope.": 95
+  },
+  "methodology": "Consumed the complete public API used by the official University of Arizona Degree Search, asserted 691 unique composite academic-plan identities, retained every row explicitly classified degreeClass=bachelor and academicCareer=UGRD, and explicitly excluded every master, doctoral and certificate identity using the same official fields.",
+  "note": "691 official API program identities = 351 exact bachelor identities + 340 official non-bachelor exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://api.prod.ds.trellis.arizona.edu/api/v1/majors"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting",
+      "degreeType": "Bachelor of Science in Business Administration",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/business-majors/accounting"
+    },
+    {
+      "officialName": "Aerospace Engineering",
+      "degreeType": "Bachelor of Science in Aerospace Engineering",
+      "programUrl": "https://engineering.arizona.edu/majors/aerospace"
+    },
+    {
+      "officialName": "Africana Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://africana.arizona.edu"
+    },
+    {
+      "officialName": "Agricultural Systems Management",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://aed.cals.arizona.edu/content/asm-agricultural-systems-management"
+    },
+    {
+      "officialName": "Agricultural Technology Management and Education: Agricultural Technology Management Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://agriculturaltechnology.arizona.edu/"
+    },
+    {
+      "officialName": "Agricultural Technology Management and Education: Leadership and Communication Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://agriculturaltechnology.arizona.edu/"
+    },
+    {
+      "officialName": "Agricultural Technology Management and Education: Teaching Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://agriculturaltechnology.arizona.edu/"
+    },
+    {
+      "officialName": "Agricultural and Applied Economics: Agribusiness Economics and Management Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/AAEBS-AEM"
+    },
+    {
+      "officialName": "Agricultural and Applied Economics: Environmental Economics and Policy Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/AAEBS-ENVEP"
+    },
+    {
+      "officialName": "American Indian Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/american-indian-studies"
+    },
+    {
+      "officialName": "Animal Sciences: Animal Industry Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://animalsciences.arizona.edu/"
+    },
+    {
+      "officialName": "Animal Sciences: Equine Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://animalsciences.arizona.edu/"
+    },
+    {
+      "officialName": "Animal Sciences: Race Track Industry Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://animalsciences.arizona.edu/"
+    },
+    {
+      "officialName": "Animal Sciences: Science and Pre-Professional Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://animalsciences.arizona.edu/"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/anthropology"
+    },
+    {
+      "officialName": "Anthropology: Archaeological Sciences Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sbsmajors.arizona.edu/anthropology"
+    },
+    {
+      "officialName": "Anthropology: Human Biology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sbsmajors.arizona.edu/anthropology"
+    },
+    {
+      "officialName": "Applied Biotechnology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://biotech.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Biotechnology: Food and Beverage Fermentation Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://biotech.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Biotechnology: Industrial Plant and Microbial Biotechnology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://biotech.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Computing: Applied Artificial Intelligence Emphasis",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/ACBAPS-AAI"
+    },
+    {
+      "officialName": "Applied Computing: Cloud Computing Emphasis",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/ACBAPS-CCMPT"
+    },
+    {
+      "officialName": "Applied Computing: DevOps Emphasis",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/ACBAPS-DVOP"
+    },
+    {
+      "officialName": "Applied Computing: Information Management Emphasis",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/ACBAPS-IM"
+    },
+    {
+      "officialName": "Applied Computing: Network Operations Emphasis",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/ACBAPS-NETO"
+    },
+    {
+      "officialName": "Applied Computing: Software Development Emphasis",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/ACBAPS-SWDV"
+    },
+    {
+      "officialName": "Applied Humanities: Astrobiology Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/APHMBA-ASB"
+    },
+    {
+      "officialName": "Applied Humanities: Business Administration Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://pah.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Humanities: Consumer, Market and Retail Studies Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://pah.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Humanities: Engineering Approaches Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://pah.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Humanities: Entrepreneurship Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/APHMBA-ENT"
+    },
+    {
+      "officialName": "Applied Humanities: Environmental Systems Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://pah.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Humanities: Fashion Studies Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://pah.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Humanities: Game Studies Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://pah.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Humanities: Human-Animal Interaction Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/APHMBA-HAI"
+    },
+    {
+      "officialName": "Applied Humanities: Medicine Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://pah.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Humanities: Plant Studies Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://pah.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Humanities: Public Health Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://pah.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Humanities: Rural Leadership and Renewal Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://pah.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Humanities: Spatial Organization and Design Thinking Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://pah.arizona.edu/"
+    },
+    {
+      "officialName": "Applied Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.physics.arizona.edu/physics/"
+    },
+    {
+      "officialName": "Arabic",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/arabic"
+    },
+    {
+      "officialName": "Architectural Engineering",
+      "degreeType": "Bachelor of Science in Architectural Engineering",
+      "programUrl": "https://engineering.arizona.edu/majors/architectural"
+    },
+    {
+      "officialName": "Architecture",
+      "degreeType": "Bachelor of Architecture",
+      "programUrl": "https://www.capla.arizona.edu/"
+    },
+    {
+      "officialName": "Art History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://art.arizona.edu/prospective-students/degrees/b-a-art-history/"
+    },
+    {
+      "officialName": "Art and Visual Culture Education: Community Museums Emphasis",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://art.arizona.edu/students/programs-of-study/art-visual-culture-education/undergraduate-studies"
+    },
+    {
+      "officialName": "Art and Visual Culture Education: Teaching Emphasis",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://art.arizona.edu/students/programs-of-study/art-visual-culture-education/undergraduate-studies"
+    },
+    {
+      "officialName": "Artificial Intelligence",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/AIBS-"
+    },
+    {
+      "officialName": "Astronomy",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://cos.arizona.edu/content/astronomy-steward-observatory"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://cos.arizona.edu/content/chemistry-and-biochemistry"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://cos.arizona.edu/content/chemistry-and-biochemistry"
+    },
+    {
+      "officialName": "Bioinformatics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://eeb.arizona.edu/undergraduate/majors-minors/bs-bioinformatics"
+    },
+    {
+      "officialName": "Biology: Biomedical Sciences Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://eeb.arizona.edu/undergraduate/majors-minors/bs-biology-biomedical-sciences"
+    },
+    {
+      "officialName": "Biology: Organismal Biology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://eeb.arizona.edu/undergraduate/majors-minors/bs-biology-organismal-biology"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "Bachelor of Science in Biomedical Engineering",
+      "programUrl": "https://engineering.arizona.edu/majors/biomedical"
+    },
+    {
+      "officialName": "Biosystems Analytics & Technology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://bioanalyticstech.arizona.edu/"
+    },
+    {
+      "officialName": "Biosystems Engineering",
+      "degreeType": "Bachelor of Science in Biosystems Engineering",
+      "programUrl": "https://engineering.arizona.edu/majors/biosystems"
+    },
+    {
+      "officialName": "Business Administration",
+      "degreeType": "Bachelor of Science in Business Administration",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/business-majors/business-adminstration"
+    },
+    {
+      "officialName": "Business Analytics",
+      "degreeType": "Bachelor of Science in Business Administration",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/business-majors"
+    },
+    {
+      "officialName": "Business Economics",
+      "degreeType": "Bachelor of Science in Business Administration",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/business-majors/business-economics"
+    },
+    {
+      "officialName": "Business Management",
+      "degreeType": "Bachelor of Science in Business Administration",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/business-majors/business-adminstration"
+    },
+    {
+      "officialName": "Care, Health and Society",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sbsmajors.arizona.edu/care-health-society"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor of Science in Chemical Engineering",
+      "programUrl": "https://engineering.arizona.edu/majors/chemical"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://cos.arizona.edu/content/chemistry-and-biochemistry"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://cos.arizona.edu/content/chemistry-and-biochemistry"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Science in Civil Engineering",
+      "programUrl": "https://engineering.arizona.edu/majors/civil"
+    },
+    {
+      "officialName": "Classics: Classical Civilization Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://classics.arizona.edu/"
+    },
+    {
+      "officialName": "Classics: Classical Languages Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://classics.arizona.edu/"
+    },
+    {
+      "officialName": "Communication",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/communication"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.cs.arizona.edu"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.cs.arizona.edu/"
+    },
+    {
+      "officialName": "Computer Science and Engineering",
+      "degreeType": "Bachelor of Science in Computer Science and Engr",
+      "programUrl": "https://www.engr.arizona.edu/majors/computerscience"
+    },
+    {
+      "officialName": "Creative Intelligence and Innovation",
+      "degreeType": "Bachelor of Creative Intelligence and Innovation",
+      "programUrl": "https://frankehonors.arizona.edu/"
+    },
+    {
+      "officialName": "Creative Writing",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/creative-writing"
+    },
+    {
+      "officialName": "Criminal Justice Studies",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sbsmajors.arizona.edu/criminal-justice-studies"
+    },
+    {
+      "officialName": "Cyber Defense",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/CYBRBAPS-"
+    },
+    {
+      "officialName": "Cyber Operations: Artificial Intelligence Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://infosci.arizona.edu/bs-cyber-operations"
+    },
+    {
+      "officialName": "Cyber Operations: Security Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://infosci.arizona.edu/bs-cyber-operations"
+    },
+    {
+      "officialName": "Dance",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://dance.arizona.edu/students/apply/undergraduate/"
+    },
+    {
+      "officialName": "Data Science: Applied Statistics Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/DSCBS-APPST"
+    },
+    {
+      "officialName": "Data Science: Comprehensive Statistics Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/DSCBS-COMST"
+    },
+    {
+      "officialName": "Data Science: Computing Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/DSCBS-CMPT"
+    },
+    {
+      "officialName": "Data Science: Molecular and Cellular Biology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/DSCBS-MCBL"
+    },
+    {
+      "officialName": "Deaf Studies",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://www.coe.arizona.edu/"
+    },
+    {
+      "officialName": "Deaf Studies: Educational Interpreting Emphasis",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://www.coe.arizona.edu/"
+    },
+    {
+      "officialName": "Design Arts and Practice: Object Design Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://art.arizona.edu/prospective-students/degrees/b-a-design-arts-practices/"
+    },
+    {
+      "officialName": "Design Arts and Practice: Spatial Design Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://art.arizona.edu/prospective-students/degrees/b-a-design-arts-practices/"
+    },
+    {
+      "officialName": "Design Arts and Practice: Visual Design Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://art.arizona.edu/prospective-students/degrees/b-a-design-arts-practices/"
+    },
+    {
+      "officialName": "Early Childhood Education: Bilingual Emphasis",
+      "degreeType": "Bachelor of Arts in Education",
+      "programUrl": "https://www.coe.arizona.edu/"
+    },
+    {
+      "officialName": "Early Childhood Education: English as a Second Language Emphasis",
+      "degreeType": "Bachelor of Arts in Education",
+      "programUrl": "https://www.coe.arizona.edu/"
+    },
+    {
+      "officialName": "East Asian Studies: Chinese Culture  Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://eas.arizona.edu/"
+    },
+    {
+      "officialName": "East Asian Studies: Chinese Language Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://eas.arizona.edu/"
+    },
+    {
+      "officialName": "East Asian Studies: East Asian Cultural Studies Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://eas.arizona.edu/"
+    },
+    {
+      "officialName": "East Asian Studies: Japanese Culture Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://eas.arizona.edu/"
+    },
+    {
+      "officialName": "East Asian Studies: Japanese Language  Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://eas.arizona.edu/"
+    },
+    {
+      "officialName": "Ecology and Evolutionary Biology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://eeb.arizona.edu/undergraduate/majors-minors/ba-ecology-evolutionary-biology"
+    },
+    {
+      "officialName": "Ecology and Evolutionary Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://eeb.arizona.edu/undergraduate/majors-minors/bs-ecology-evolutionary-biology"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/economics-majors"
+    },
+    {
+      "officialName": "Electrical and Computer Engineering (Computer Engineering Track)",
+      "degreeType": "Bachelor of Science in Electrical & Computer Engr",
+      "programUrl": "https://www.ece.arizona.edu/"
+    },
+    {
+      "officialName": "Electrical and Computer Engineering (Electrical Engineering Track)",
+      "degreeType": "Bachelor of Science in Electrical & Computer Engr",
+      "programUrl": "https://www.ece.arizona.edu/"
+    },
+    {
+      "officialName": "Elementary Education: Bilingual Emphasis",
+      "degreeType": "Bachelor of Arts in Education",
+      "programUrl": "https://www.coe.arizona.edu/"
+    },
+    {
+      "officialName": "Elementary Education: English as a Second Language Emphasis",
+      "degreeType": "Bachelor of Arts in Education",
+      "programUrl": "https://www.coe.arizona.edu/"
+    },
+    {
+      "officialName": "Emergency Medical Services",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://emergencymed.arizona.edu/ems-degree"
+    },
+    {
+      "officialName": "Emerging Technologies in Society",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://infosci.arizona.edu/ba-emerging-technologies-society"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/english"
+    },
+    {
+      "officialName": "Entrepreneurship",
+      "degreeType": "Bachelor of Science in Business Administration",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/business-majors/entrepreneurship"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Bachelor of Science in Environmental Engineering",
+      "programUrl": "https://engineering.arizona.edu/majors/environmental"
+    },
+    {
+      "officialName": "Environmental Science: Leadership, Sustainability, and Communication Emphasis",
+      "degreeType": "Bachelor of Science in Environmental Science",
+      "programUrl": "https://environmentalscience.arizona.edu"
+    },
+    {
+      "officialName": "Environmental Science: Physical and Chemical Dynamics Emphasis",
+      "degreeType": "Bachelor of Science in Environmental Science",
+      "programUrl": "https://environmentalscience.arizona.edu"
+    },
+    {
+      "officialName": "Environmental Science: Soil, Air, and Water Emphasis",
+      "degreeType": "Bachelor of Science in Environmental Science",
+      "programUrl": "https://environmentalscience.arizona.edu"
+    },
+    {
+      "officialName": "Environmental Science: The Biosphere Emphasis",
+      "degreeType": "Bachelor of Science in Environmental Science",
+      "programUrl": "https://environmentalscience.arizona.edu"
+    },
+    {
+      "officialName": "Environmental Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/environmental-studies"
+    },
+    {
+      "officialName": "Fashion Industry's Science and Technology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://cales.arizona.edu/ba-fashion-industry-science-technology"
+    },
+    {
+      "officialName": "Film and Television",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://tftv.arizona.edu/prospective-students/film-television-producing-and-studies/"
+    },
+    {
+      "officialName": "Film and Television",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://tftv.arizona.edu/"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "Bachelor of Science in Business Administration",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/business-majors/finance"
+    },
+    {
+      "officialName": "Food Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/foodstudies"
+    },
+    {
+      "officialName": "French: French and Francophone Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://french.arizona.edu/"
+    },
+    {
+      "officialName": "French: Language, Literature and Cultures Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://french.arizona.edu/"
+    },
+    {
+      "officialName": "Game Design",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://ischool.arizona.edu/ba-games-behavior"
+    },
+    {
+      "officialName": "Game Development",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://ischool.arizona.edu/bs-game-design-development"
+    },
+    {
+      "officialName": "Genetics and Genomics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/GGBS-"
+    },
+    {
+      "officialName": "Geographic Information Systems Technology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://gis.arizona.edu/online-bachelor-science-gist"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/geography"
+    },
+    {
+      "officialName": "Geography: Geographic Information Science Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sbsmajors.arizona.edu/geography"
+    },
+    {
+      "officialName": "Geography: Physical Geography Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sbsmajors.arizona.edu/geography"
+    },
+    {
+      "officialName": "Geography: Water, Environment and Society Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sbsmajors.arizona.edu/geography"
+    },
+    {
+      "officialName": "Geosciences and Society: Law Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.geo.arizona.edu/content/geoscience-and-society"
+    },
+    {
+      "officialName": "Geosciences and Society: Public Policy Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.geo.arizona.edu/content/geoscience-and-society"
+    },
+    {
+      "officialName": "Geosciences and Society: Science Communication Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.geo.arizona.edu/content/geoscience-and-society"
+    },
+    {
+      "officialName": "Geosciences: Earth, Ocean, and Climate Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.geo.arizona.edu/"
+    },
+    {
+      "officialName": "Geosciences: Gem Science Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.geo.arizona.edu/UndergraduateStudents"
+    },
+    {
+      "officialName": "Geosciences: Geology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.geo.arizona.edu/"
+    },
+    {
+      "officialName": "Geosciences: Geophysics Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.geo.arizona.edu/"
+    },
+    {
+      "officialName": "German Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://german.arizona.edu/"
+    },
+    {
+      "officialName": "Global Studies: Gender, Difference, and Power Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/GLSTBA-GDP"
+    },
+    {
+      "officialName": "Global Studies: General Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/GLSTBA-GENGLST"
+    },
+    {
+      "officialName": "Global Studies: Global Cultures Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/GLSTBA-GLCL"
+    },
+    {
+      "officialName": "Global Studies: Global Human Rights and Social Movements Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/GLSTBA-GLHRMS"
+    },
+    {
+      "officialName": "Global Studies: Global Latin America Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/GLSTBA-GLA"
+    },
+    {
+      "officialName": "Global Studies: Global Political Economy and Institutions Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/GLSTBA-GLPEI"
+    },
+    {
+      "officialName": "Global Studies: Jewish and Israel Studies: Cultures and Communities Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/GLSTBA-JISCC"
+    },
+    {
+      "officialName": "Global Studies: Middle Eastern and North African Studies Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/GLSTBA-MENAS"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/history"
+    },
+    {
+      "officialName": "Human Development and Family Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://norton.arizona.edu/degrees/humandevelopmentandfamilyscience"
+    },
+    {
+      "officialName": "Hydrology and Atmospheric Sciences: Environmental Hydrology and Water Resources Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.hwr.arizona.edu/"
+    },
+    {
+      "officialName": "Hydrology and Atmospheric Sciences: Meteorology and Atmospheric Sciences Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.hwr.arizona.edu/"
+    },
+    {
+      "officialName": "Industrial Engineering",
+      "degreeType": "Bachelor of Science in Industrial Engineering",
+      "programUrl": "https://engineering.arizona.edu/majors/industrial"
+    },
+    {
+      "officialName": "Information Science and Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://ischool.arizona.edu/ba-information-science-and-arts"
+    },
+    {
+      "officialName": "Information Science: Artificial Intelligence Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/ISCBS-AI"
+    },
+    {
+      "officialName": "Information Science: Data Science Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://ischool.arizona.edu/bs-information-science"
+    },
+    {
+      "officialName": "Information Science: Interactive and Immersive Technologies Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://ischool.arizona.edu/bs-information-science"
+    },
+    {
+      "officialName": "Integrated Business and Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/ibe"
+    },
+    {
+      "officialName": "Intelligence and Information Operations: Information Warfare Emphasis",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/IISBAPS-IW"
+    },
+    {
+      "officialName": "Intelligence and Information Operations: Law Enforcement Intelligence Emphasis",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/IISBAPS-LEI"
+    },
+    {
+      "officialName": "Intelligence and Information Operations: Operational Intelligence Emphasis",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/IISBAPS-OI"
+    },
+    {
+      "officialName": "Intelligence and Information Operations: Signals Intelligence and Electronic Warfare Emphasis",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/IISBAPS-SIEW"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Arts, Media and Entertainment Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Arts, Media and Entertainment Emphasis",
+      "degreeType": "Bachelor of Interdisciplinary Studies",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Economy and Industry Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Economy and Industry Emphasis",
+      "degreeType": "Bachelor of Interdisciplinary Studies",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Global and Intercultural Understanding Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Global and Intercultural Understanding Emphasis",
+      "degreeType": "Bachelor of Interdisciplinary Studies",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Science, Technology, Health & Society Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Science, Technology, Health & Society Emphasis",
+      "degreeType": "Bachelor of Interdisciplinary Studies",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Social Behavior and Human Understanding Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Social Behavior and Human Understanding Emphasis",
+      "degreeType": "Bachelor of Interdisciplinary Studies",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Sports and Society Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies: Sports and Society Emphasis",
+      "degreeType": "Bachelor of Interdisciplinary Studies",
+      "programUrl": "https://ids.arizona.edu/"
+    },
+    {
+      "officialName": "Italian: Italian Studies Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://french.arizona.edu/undergraduate/italian-programs"
+    },
+    {
+      "officialName": "Italian: Language and Literature Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://french.arizona.edu/undergraduate/italian-programs"
+    },
+    {
+      "officialName": "Journalism",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://journalism.arizona.edu/"
+    },
+    {
+      "officialName": "Landscape Architecture",
+      "degreeType": "Bachelor of Landscape Architecture",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/LARBLA-"
+    },
+    {
+      "officialName": "Law",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/law"
+    },
+    {
+      "officialName": "Leadership and Learning Innovation: Community Education Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.coe.arizona.edu/"
+    },
+    {
+      "officialName": "Leadership and Learning Innovation: Leadership for Equity, Access and Success in Education Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.coe.arizona.edu/"
+    },
+    {
+      "officialName": "Linguistics: Academic/Professional Linguistics Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/linguistics"
+    },
+    {
+      "officialName": "Linguistics: General Linguistics Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/linguistics"
+    },
+    {
+      "officialName": "Linguistics: Linguistics and Languages Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/linguistics"
+    },
+    {
+      "officialName": "Live and Screened Performance: Design and Production Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/LSCPBA-DPRD"
+    },
+    {
+      "officialName": "Live and Screened Performance: Performance and Directing Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/LSCPBA-PDIR"
+    },
+    {
+      "officialName": "Management Information Systems",
+      "degreeType": "Bachelor of Science in Business Administration",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/business-majors/mis"
+    },
+    {
+      "officialName": "Marketing: Comprehensive Marketing Emphasis",
+      "degreeType": "Bachelor of Science in Business Administration",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/business-majors/marketing"
+    },
+    {
+      "officialName": "Marketing: Sales Emphasis",
+      "degreeType": "Bachelor of Science in Business Administration",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/business-majors/marketing"
+    },
+    {
+      "officialName": "Materials Science & Engineering",
+      "degreeType": "Bachelor of Science in Materials Science & Engr",
+      "programUrl": "https://engineering.arizona.edu/majors/materialscience"
+    },
+    {
+      "officialName": "Mathematics: Applied Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Applied Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Comprehensive Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Comprehensive Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Computer Science Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Computer Science Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Economics and Business Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Economics and Business Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Education Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Education Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Life Sciences Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Life Sciences Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Probability and Statistics Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mathematics: Probability and Statistics Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Science in Mechanical Engineering",
+      "programUrl": "https://engineering.arizona.edu/majors/mechanical"
+    },
+    {
+      "officialName": "Medical Device Development and Application: Biotech/Pharma Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://medicine.arizona.edu/education/degree-programs/comprehensive-education-center/bs-medical-device-design-applications-mdda"
+    },
+    {
+      "officialName": "Medical Device Development and Application: Business and Marketing/Media Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://medicine.arizona.edu/education/degree-programs/comprehensive-education-center/bs-medical-device-design-applications-mdda"
+    },
+    {
+      "officialName": "Medical Device Development and Application: Device Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://medicine.arizona.edu/education/degree-programs/comprehensive-education-center/bs-medical-device-design-applications-mdda"
+    },
+    {
+      "officialName": "Medical Device Development and Application: Regulatory-Law-Government Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://medicine.arizona.edu/education/degree-programs/comprehensive-education-center/bs-medical-device-design-applications-mdda"
+    },
+    {
+      "officialName": "Medical Pharmacology and Toxicology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/MPTBS-"
+    },
+    {
+      "officialName": "Medicine: Basic Medical Sciences Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://medicine.arizona.edu/education/undergraduate-education/bs-medicine"
+    },
+    {
+      "officialName": "Medicine: Integrative and Practice-Focused Medicine Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://medicine.arizona.edu/education/undergraduate-education/bs-medicine"
+    },
+    {
+      "officialName": "Medicine: Medical Technology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://medicine.arizona.edu/education/undergraduate-education/bs-medicine"
+    },
+    {
+      "officialName": "Medicine: Medicine and Society Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://medicine.arizona.edu/education/undergraduate-education/bs-medicine"
+    },
+    {
+      "officialName": "Mexican American Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/mexican-american-studies"
+    },
+    {
+      "officialName": "Microbiology: Emerging Infectious Disease and Medical Microbiology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/MICRBS-EIDMM"
+    },
+    {
+      "officialName": "Microbiology: Environmental Microbiology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/MICRBS-ENVMB"
+    },
+    {
+      "officialName": "Microbiology: Food Safety and Microbiology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/MICRBS-FSMB"
+    },
+    {
+      "officialName": "Microbiology: General Microbiology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/MICRBS-GMB"
+    },
+    {
+      "officialName": "Microbiology: Plant Pathology and Microbiology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/MICRBS-PPMB"
+    },
+    {
+      "officialName": "Mild to Moderate Disabilities: Teaching Emphasis",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://education.arizona.edu/majors/special-education-mild-moderate-disabilities-bse"
+    },
+    {
+      "officialName": "Mining Engineering (Geomechanics Track)",
+      "degreeType": "Bachelor of Science in Mining Engineering",
+      "programUrl": "https://engineering.arizona.edu/majors/mining"
+    },
+    {
+      "officialName": "Mining Engineering (Mine Operations Track)",
+      "degreeType": "Bachelor of Science in Mining Engineering",
+      "programUrl": "https://www.mge.arizona.edu/"
+    },
+    {
+      "officialName": "Mining Engineering (Mineral Processing Track)",
+      "degreeType": "Bachelor of Science in Mining Engineering",
+      "programUrl": "https://www.mge.arizona.edu/"
+    },
+    {
+      "officialName": "Mining Engineering (Sustainable Resource Dev Track)",
+      "degreeType": "Bachelor of Science in Mining Engineering",
+      "programUrl": "https://www.mge.arizona.edu/"
+    },
+    {
+      "officialName": "Molecular and Cellular Biology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/MCBBA-"
+    },
+    {
+      "officialName": "Molecular and Cellular Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.mcb.arizona.edu/"
+    },
+    {
+      "officialName": "Molecular and Cellular Biology: Education and Communication Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.mcb.arizona.edu/"
+    },
+    {
+      "officialName": "Molecular and Cellular Biology: Genetics and Human Health Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.mcb.arizona.edu/"
+    },
+    {
+      "officialName": "Molecular and Cellular Biology: Systems and Big Data Biology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.mcb.arizona.edu/"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Music Education",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Music Therapy",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/"
+    },
+    {
+      "officialName": "Natural Resources: Conservation Biology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://naturalresources.arizona.edu/"
+    },
+    {
+      "officialName": "Natural Resources: Ecology, Management and Restoration of Rangelands Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://naturalresources.arizona.edu/"
+    },
+    {
+      "officialName": "Natural Resources: Fisheries Conservation and Management Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://naturalresources.arizona.edu/"
+    },
+    {
+      "officialName": "Natural Resources: Global Change Ecology and Management Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://naturalresources.arizona.edu/"
+    },
+    {
+      "officialName": "Natural Resources: Watershed Management and Ecohydrology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://naturalresources.arizona.edu/"
+    },
+    {
+      "officialName": "Natural Resources: Wildlife Conservation and Management Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://naturalresources.arizona.edu/"
+    },
+    {
+      "officialName": "Neuroscience and Cognitive Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://neurosci.arizona.edu/undergraduate-studies/undergraduate-studies"
+    },
+    {
+      "officialName": "Neuroscience and Cognitive Science: Cognition Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://neurosci.arizona.edu/undergraduate-studies/undergraduate-studies"
+    },
+    {
+      "officialName": "Neuroscience and Cognitive Science: Computation Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://neurosci.arizona.edu/undergraduate-studies/undergraduate-studies"
+    },
+    {
+      "officialName": "Neuroscience and Cognitive Science: Language and Communication Science Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://neurosci.arizona.edu/undergraduate-studies/undergraduate-studies"
+    },
+    {
+      "officialName": "Neuroscience and Cognitive Science: Neurobiology Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://neurosci.arizona.edu/undergraduate-studies/undergraduate-studies"
+    },
+    {
+      "officialName": "Neuroscience: Integrated Neuroscience: Molecular, Cellular and Systems Neuroscience Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://neurosci.arizona.edu/undergraduate-studies/undergraduate-studies"
+    },
+    {
+      "officialName": "Neuroscience: Neuroscience and Human Health Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://neurosci.arizona.edu/undergraduate-studies/undergraduate-studies"
+    },
+    {
+      "officialName": "Neuroscience: Neuroscience, Communication and Public Health Policy Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://neurosci.arizona.edu/undergraduate-studies/undergraduate-studies"
+    },
+    {
+      "officialName": "Neuroscience: Thematic Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://neurosci.arizona.edu/undergraduate-studies/undergraduate-studies"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Bachelor of Science in Nursing",
+      "programUrl": "https://www.nursing.arizona.edu/bsn"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Bachelor of Science in Nursing",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/NURSCEBSN-"
+    },
+    {
+      "officialName": "Nursing: Integrative Health Emphasis",
+      "degreeType": "Bachelor of Science in Nursing",
+      "programUrl": "https://www.nursing.arizona.edu/bsn"
+    },
+    {
+      "officialName": "Nutrition and Dietetics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/NTDIBS-"
+    },
+    {
+      "officialName": "Nutrition and Human Performance",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://snsw.arizona.edu/undergraduate/bs-nutrition-human-performance"
+    },
+    {
+      "officialName": "Nutritional Sciences and Wellness",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/NTSWBS-"
+    },
+    {
+      "officialName": "Operations and Supply Chain Management",
+      "degreeType": "Bachelor of Science in Business Administration",
+      "programUrl": "https://eller.arizona.edu/programs/undergraduate/academics/business-majors/operations-and-supply-chain-management"
+    },
+    {
+      "officialName": "Optical Sciences & Engineering (Biomedical Optics Track)",
+      "degreeType": "Bachelor of Science in Optical Sciences & Engr",
+      "programUrl": "https://engineering.arizona.edu/majors/opticalscience"
+    },
+    {
+      "officialName": "Optical Sciences & Engineering (Optical Materials Track)",
+      "degreeType": "Bachelor of Science in Optical Sciences & Engr",
+      "programUrl": "https://www.optics.arizona.edu/"
+    },
+    {
+      "officialName": "Optical Sciences & Engineering (Optical Mechanics Track)",
+      "degreeType": "Bachelor of Science in Optical Sciences & Engr",
+      "programUrl": "https://www.optics.arizona.edu/"
+    },
+    {
+      "officialName": "Optical Sciences & Engineering (Optics Track)",
+      "degreeType": "Bachelor of Science in Optical Sciences & Engr",
+      "programUrl": "https://engineering.arizona.edu/majors/opticalscience"
+    },
+    {
+      "officialName": "Optical Sciences & Engineering (Opto-Electronics Track)",
+      "degreeType": "Bachelor of Science in Optical Sciences & Engr",
+      "programUrl": "https://www.optics.arizona.edu/"
+    },
+    {
+      "officialName": "Performance: Bassoon Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Cello Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Clarinet Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Composition Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Euphonium Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Flute Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: French Horn Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Guitar Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Harp Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Harpsichord Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Jazz Studies Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Oboe Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Organ Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Percussion Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Piano Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Saxophone Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: String Bass Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Trombone Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Trumpet Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Tuba Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Viola Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Violin Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Performance: Voice Emphasis",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://music.arizona.edu/students/degrees/undergraduate/"
+    },
+    {
+      "officialName": "Personal and Family Financial Planning",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://financialplanning.arizona.edu/"
+    },
+    {
+      "officialName": "Pharmaceutical Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.pharmacy.arizona.edu/academics/undergraduate-program"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/philosophy"
+    },
+    {
+      "officialName": "Philosophy, Politics, Economics and Law",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/philosophy-politics-economics-and-law"
+    },
+    {
+      "officialName": "Philosophy: Ethics Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/philosophy"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.physics.arizona.edu/physics/"
+    },
+    {
+      "officialName": "Physiology and Medical Sciences: Exercise and Extreme Physiology Emphasis",
+      "degreeType": "Bachelor of Science in Health Sciences",
+      "programUrl": "https://physiology.arizona.edu/students/prospective-students"
+    },
+    {
+      "officialName": "Physiology and Medical Sciences: Medical Sciences Emphasis",
+      "degreeType": "Bachelor of Science in Health Sciences",
+      "programUrl": "https://physiology.arizona.edu/students/prospective-students"
+    },
+    {
+      "officialName": "Physiology and Medical Sciences: Physiological Research and Innovation Emphasis",
+      "degreeType": "Bachelor of Science in Health Sciences",
+      "programUrl": "https://physiology.arizona.edu/students/prospective-students"
+    },
+    {
+      "officialName": "Physiology and Medical Sciences: Physiology Emphasis",
+      "degreeType": "Bachelor of Science in Health Sciences",
+      "programUrl": "https://physiology.arizona.edu/students/prospective-students"
+    },
+    {
+      "officialName": "Planetary Geoscience",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.geo.arizona.edu/content/PlanetaryGeoscience"
+    },
+    {
+      "officialName": "Plant Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/PLSCBS-GENPLSC"
+    },
+    {
+      "officialName": "Plant Sciences: Plant Health Sciences Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/PLSCBS-PHS"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/political-science"
+    },
+    {
+      "officialName": "Political Science: American Politics Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/political-science"
+    },
+    {
+      "officialName": "Political Science: International Affairs Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sgpp.arizona.edu/ba-political-science"
+    },
+    {
+      "officialName": "Political Science: Law and Public Policy Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/political-science"
+    },
+    {
+      "officialName": "Professional and Technical Writing",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/PTWBA-"
+    },
+    {
+      "officialName": "Psychological Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://psychology.arizona.edu/psych-science-major"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://psychology.arizona.edu/"
+    },
+    {
+      "officialName": "Public Affairs: Environmental Policy Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sgpp.arizona.edu/bs-public-affairs-formerly-public-management-policy"
+    },
+    {
+      "officialName": "Public Affairs: Public Administration and Management Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sgpp.arizona.edu/bs-public-affairs-formerly-public-management-policy"
+    },
+    {
+      "officialName": "Public Affairs: Public Policy Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sgpp.arizona.edu/bs-public-affairs-formerly-public-management-policy"
+    },
+    {
+      "officialName": "Public Health: Environmental and Occupational Health Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://publichealth.arizona.edu/undergraduate"
+    },
+    {
+      "officialName": "Public Health: Global Health Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://publichealth.arizona.edu/undergraduate"
+    },
+    {
+      "officialName": "Public Health: Health Promotion Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://publichealth.arizona.edu/undergraduate"
+    },
+    {
+      "officialName": "Public Health: Health Systems Theory and Practice Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://publichealth.arizona.edu/undergraduate"
+    },
+    {
+      "officialName": "Public Health: One Health Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://publichealth.arizona.edu/undergraduate"
+    },
+    {
+      "officialName": "Public Health: Quantitative Methods in Public Health Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://publichealth.arizona.edu/undergraduate"
+    },
+    {
+      "officialName": "Public Relations",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/PRBA-"
+    },
+    {
+      "officialName": "Real Estate",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://capla.arizona.edu/bachelor-science-real-estate"
+    },
+    {
+      "officialName": "Rehabilitation Studies and Services",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://education.arizona.edu/bachelor-science-education-rehabilitation-studies-services"
+    },
+    {
+      "officialName": "Religious Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://religion.arizona.edu/"
+    },
+    {
+      "officialName": "Religious Studies for Health Professionals",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://religion.arizona.edu/undergraduate/prospective-students/bs-religious-studies-health-professionals"
+    },
+    {
+      "officialName": "Retailing and Consumer Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://cals.arizona.edu/fcs/rcsc"
+    },
+    {
+      "officialName": "Russian: Culture Focused Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://russian.arizona.edu/"
+    },
+    {
+      "officialName": "Russian: Language Focused Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://russian.arizona.edu/"
+    },
+    {
+      "officialName": "Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/SCIBA-"
+    },
+    {
+      "officialName": "Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/SCIBS-"
+    },
+    {
+      "officialName": "Science Law",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/SCILBS-"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://sbsmajors.arizona.edu/sociology"
+    },
+    {
+      "officialName": "Software Engineering",
+      "degreeType": "Bachelor of Science in Software Engineering",
+      "programUrl": "https://engr.arizona.edu/majors/software"
+    },
+    {
+      "officialName": "Spanish",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://spanish.arizona.edu/"
+    },
+    {
+      "officialName": "Spanish: Hispanic Linguistics Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://spanish.arizona.edu"
+    },
+    {
+      "officialName": "Spanish: Hispanic Literature Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://spanish.arizona.edu/"
+    },
+    {
+      "officialName": "Spanish: Spanish and Portuguese Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://spanish.arizona.edu/"
+    },
+    {
+      "officialName": "Spanish: Translation and Interpretation Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://spanish.arizona.edu/"
+    },
+    {
+      "officialName": "Speech, Language and Hearing Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://slhs.arizona.edu/"
+    },
+    {
+      "officialName": "Statistics and Data Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://math.arizona.edu/ugprogram/"
+    },
+    {
+      "officialName": "Studies of Global Media",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.arizona.edu/degree-search/majors/GLOBA-"
+    },
+    {
+      "officialName": "Studio Art",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://art.arizona.edu/prospective-students/degrees/b-a-studio-art/"
+    },
+    {
+      "officialName": "Studio Art: 3D and Extended Media Emphasis",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://art.arizona.edu/prospective-students/degrees/b-f-a-studio-art/"
+    },
+    {
+      "officialName": "Studio Art: Illustration, Design and Animation Emphasis",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://art.arizona.edu/prospective-students/degrees/b-f-a-studio-art/"
+    },
+    {
+      "officialName": "Studio Art: Photography, Video and Imaging Emphasis",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://art.arizona.edu/prospective-students/degrees/b-f-a-studio-art/"
+    },
+    {
+      "officialName": "Studio Art: Two-dimensional Emphasis",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://art.arizona.edu/"
+    },
+    {
+      "officialName": "Sustainable Built Environments",
+      "degreeType": "Bachelor of Science in Sustainable Built Envir",
+      "programUrl": "https://sbe.arizona.edu/"
+    },
+    {
+      "officialName": "Sustainable Built Environments: Heritage Conservation Emphasis",
+      "degreeType": "Bachelor of Science in Sustainable Built Envir",
+      "programUrl": "https://sbe.arizona.edu/"
+    },
+    {
+      "officialName": "Sustainable Built Environments: Sustainable Buildings Emphasis",
+      "degreeType": "Bachelor of Science in Sustainable Built Envir",
+      "programUrl": "https://sbe.arizona.edu/"
+    },
+    {
+      "officialName": "Sustainable Built Environments: Sustainable Communities Emphasis",
+      "degreeType": "Bachelor of Science in Sustainable Built Envir",
+      "programUrl": "https://sbe.arizona.edu/"
+    },
+    {
+      "officialName": "Sustainable Built Environments: Sustainable Landscapes Emphasis",
+      "degreeType": "Bachelor of Science in Sustainable Built Envir",
+      "programUrl": "https://sbe.arizona.edu/"
+    },
+    {
+      "officialName": "Sustainable Built Environments: Sustainable Real Estate Development Emphasis",
+      "degreeType": "Bachelor of Science in Sustainable Built Envir",
+      "programUrl": "https://sbe.arizona.edu/"
+    },
+    {
+      "officialName": "Sustainable Plant Systems: Agronomy and Horticulture Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sustainableplantscience.arizona.edu/"
+    },
+    {
+      "officialName": "Sustainable Plant Systems: Controlled Environment Agriculture Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sustainableplantscience.arizona.edu/"
+    },
+    {
+      "officialName": "Sustainable Plant Systems: Fresh Produce Safety",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://environmentalscience.cals.arizona.edu/sustainable-plant-systems-major"
+    },
+    {
+      "officialName": "Sustainable Plant Systems: Urban Horticulture Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sustainableplantscience.arizona.edu/"
+    },
+    {
+      "officialName": "Systems Engineering",
+      "degreeType": "Bachelor of Science in Systems Engineering",
+      "programUrl": "https://engineering.arizona.edu/majors/systemsengineering"
+    },
+    {
+      "officialName": "Urban and Regional Development",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://sbsmajors.arizona.edu/urban-and-regional-development"
+    },
+    {
+      "officialName": "Veterinary Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://veterinaryscience.arizona.edu/"
+    },
+    {
+      "officialName": "Veterinary Science: Applied Animal Behavior Emphasis",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://veterinaryscience.arizona.edu/"
+    },
+    {
+      "officialName": "Wellness and Health Promotion Practice: Aging and Population Health Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://publichealth.arizona.edu/undergraduate/ba"
+    },
+    {
+      "officialName": "Wellness and Health Promotion Practice: Health Education Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://publichealth.arizona.edu/undergraduate/ba"
+    },
+    {
+      "officialName": "Wellness and Health Promotion Practice: Health and Wellness Emphasis",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://publichealth.arizona.edu/undergraduate/ba"
+    },
+    {
+      "officialName": "World Literature",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://worldlit.arizona.edu/"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "AI for Business (Master of Science)",
+      "url": "https://eller.arizona.edu/programs/masters/ai-for-business",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Accounting (Graduate Certificate)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Accounting (Master of Accounting)",
+      "url": "https://eller.arizona.edu/departments-research/schools-departments/accountancy",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Accounting (Master of Science)",
+      "url": "https://eller.arizona.edu/departments-research/schools-departments/accountancy",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Administration and Management of American Indian Natural Resources (Graduate Certificate)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Adult-Gerontology Acute Care Nurse Practitioner (Graduate Certificate)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Advanced Clinical Pharmacy Practice (Graduate Certificate)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Advanced Transportation Engineering (Graduate Certificate)",
+      "url": "https://caem.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Aerospace Engineering (Doctor of Philosophy)",
+      "url": "https://ame.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Aerospace Engineering (Master of Science)",
+      "url": "https://ame.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Aging Law and Policy (Graduate Certificate)",
+      "url": "https://law.arizona.edu/about/arizona-law-overview",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Agricultural and Resource Economics (Master of Science)",
+      "url": "https://economics.arizona.edu/graduate/overview",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "American Indian Higher Education (Graduate Certificate)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "American Indian Studies (Doctor of Philosophy)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "American Indian Studies (Master of Arts)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Animal and Comparative Biomedical Sciences (Doctor of Philosophy)",
+      "url": "https://acbs.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Animal and Comparative Biomedical Sciences (Master of Science)",
+      "url": "https://acbs.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Anthropology (Doctor of Philosophy)",
+      "url": "http://anthropology.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Anthropology (Master of Arts)",
+      "url": "http://anthropology.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Anthropology and Linguistics (Doctor of Philosophy)",
+      "url": "http://anthropology.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Applied Behavior Analysis (Graduate Certificate)",
+      "url": "https://coe.arizona.edu/dps/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Applied Biosciences (Professional Science Masters)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Applied Intercultural Arts Research (Doctor of Philosophy)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Applied Intercultural Arts Research (Master of Arts)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Applied Mathematics (Doctor of Philosophy)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Applied Mathematics (Graduate Certificate)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Applied Mathematics (Master of Science)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Applied Nutrition (Graduate Certificate)",
+      "url": "https://nutrition.cales.arizona.edu/graduate-overview",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Applied Nutrition (Professional Science Masters)",
+      "url": "https://nutrition.cales.arizona.edu/graduate-overview",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Aquaculture (Graduate Certificate)",
+      "url": "https://environmentalscience.cales.arizona.edu/phd-environmental-science",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Architecture (Master of Architecture)",
+      "url": "https://capla.arizona.edu/academics/school-of-architecture",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Architecture (Master of Science)",
+      "url": "https://capla.arizona.edu/academics/school-of-architecture",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Archival Studies (Graduate Certificate)",
+      "url": "https://infosci.arizona.edu/graduate-certificates/archival-studies",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Arid Lands Resource Sciences (Doctor of Philosophy)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Art History (Master of Arts)",
+      "url": "https://art.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Art History and Education (Doctor of Philosophy)",
+      "url": "https://art.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Art and Visual Culture Education (Master of Arts)",
+      "url": "https://art.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Astronomy and Astrophysics (Doctor of Philosophy)",
+      "url": "https://www.as.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Atmospheric Sciences (Doctor of Philosophy)",
+      "url": "https://has.arizona.edu/graduate-information",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Atmospheric Sciences (Master of Science)",
+      "url": "https://has.arizona.edu/graduate-information",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Bilingual Audiology (Graduate Certificate)",
+      "url": "http://slhs.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Bilingual Journalism (Master of Arts)",
+      "url": "http://journalism.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Biochemistry (Doctor of Philosophy)",
+      "url": "https://cbc.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Biochemistry (Master of Science)",
+      "url": "https://cbc.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Biomedical Engineering (Doctor of Philosophy)",
+      "url": "https://bme.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Biomedical Engineering (Master of Science)",
+      "url": "https://bme.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Biomedical Sciences (Graduate Certificate)",
+      "url": "http://www.cmm.arizona.edu",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Biostatistics (Doctor of Philosophy)",
+      "url": "http://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Biosystems Analytics and Technology (Doctor of Philosophy)",
+      "url": "https://be.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Biosystems Analytics and Technology (Master of Science)",
+      "url": "https://be.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Biosystems Engineering (Doctor of Philosophy)",
+      "url": "https://be.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Biosystems Engineering (Master of Science)",
+      "url": "https://be.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Business Administration (Master of Business Administration)",
+      "url": "http://ellermba.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Business Analytics (Master of Science)",
+      "url": "https://eller.arizona.edu/programs/masters/business-analytics",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Business Foundations (Graduate Certificate)",
+      "url": "http://www.eller.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Business Intelligence and Analytics (Graduate Certificate)",
+      "url": "https://eller.arizona.edu/programs/masters/business-analytics",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Cancer Biology (Doctor of Philosophy)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Career and Technical Education Administrator (Graduate Certificate)",
+      "url": "https://agriculture.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Cellular and Molecular Medicine (Master of Science)",
+      "url": "http://www.cmm.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Chemical Engineering (Doctor of Philosophy)",
+      "url": "https://chee.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Chemical Engineering (Master of Science)",
+      "url": "https://chee.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Chemistry (Doctor of Philosophy)",
+      "url": "http://cbc.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Chemistry (Master of Arts)",
+      "url": "http://cbc.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Chemistry (Master of Science)",
+      "url": "http://cbc.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Civil Engineering and Engineering Mechanics (Doctor of Philosophy)",
+      "url": "https://caem.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Civil Engineering and Engineering Mechanics (Master of Science)",
+      "url": "https://caem.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Classics (Master of Arts)",
+      "url": "http://classics.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Clinical Research (Master of Science)",
+      "url": "https://phoenixmed.arizona.edu/medicine",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Clinical Translational Sciences (Doctor of Philosophy)",
+      "url": "https://cts.uahs.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Clinical Translational Sciences (Master of Science)",
+      "url": "https://cts.uahs.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Clinical and Translational Research (Graduate Certificate)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Clinical and Translational Science (Graduate Certificate)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Collaborative Governance (Graduate Certificate)",
+      "url": "http://sgpp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "College Teaching (Graduate Certificate)",
+      "url": "http://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Communication (Doctor of Philosophy)",
+      "url": "http://comm.arizona.edu/graduate",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Communication (Master of Arts)",
+      "url": "http://comm.arizona.edu/graduate",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Computational Social Science (Graduate Certificate)",
+      "url": "https://css.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Computer Science (Doctor of Philosophy)",
+      "url": "https://www.cs.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Computer Science (Master of Science)",
+      "url": "https://www.cs.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Computer Science and Engineering (Doctor of Philosophy)",
+      "url": "https://ece.engineering.arizona.edu/computer-science-engineering-program",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Computer Science and Engineering (Master of Science)",
+      "url": "https://ece.engineering.arizona.edu/computer-science-engineering-program",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Counseling (Master of Arts)",
+      "url": "https://education.arizona.edu/counseling/master-arts-counseling",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Counselor Education and Supervision (Doctor of Philosophy)",
+      "url": "https://www.coe.arizona.edu/dps/degrees_and_programs",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Culturally Sustaining Pedagogies (Graduate Certificate)",
+      "url": "https://www.coe.arizona.edu/epsp",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Cyber Operations (Graduate Certificate)",
+      "url": "https://infosci.arizona.edu/graduate-certificates/cyber-operations",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Cyber Operations (Master of Science)",
+      "url": "https://infosci.arizona.edu/ms-cyber-information-operations",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Cybersecurity (Master of Science)",
+      "url": "https://cybersecurity.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Data Science (Master of Science)",
+      "url": "https://ischool.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Data Science and Applied Statistics (Professional Science Masters)",
+      "url": "https://dsas.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Data Science for Health Professionals (Graduate Certificate)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Dendrochronology (Graduate Certificate)",
+      "url": "http://cos.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Design for Health Innovation (Graduate Certificate)",
+      "url": "https://healthprofessions.publichealth.arizona.edu/academics/hs-design/education/graduate-certificate",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Digital Curation (Graduate Certificate)",
+      "url": "https://ischool.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Doctor of Audiology (Doctor of Audiology)",
+      "url": "http://slhs.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Doctor of Philosophy in Gender & Women's Studies (Doctor of Philosophy)",
+      "url": "https://gws.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Documentary Media and Human Rights (Graduate Certificate)",
+      "url": "https://humanrightspractice.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "East Asian Studies (Doctor of Philosophy)",
+      "url": "https://eas.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "East Asian Studies (Master of Arts)",
+      "url": "https://eas.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Ecology and Evolutionary Biology (Doctor of Philosophy)",
+      "url": "https://eeb.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Ecology and Evolutionary Biology (Master of Science)",
+      "url": "https://eeb.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Economic Geology (Professional Science Masters)",
+      "url": "https://www.geo.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Economics (Doctor of Philosophy)",
+      "url": "https://econ.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Economics (Master of Science)",
+      "url": "https://econ.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Ecosystem Genomics (Graduate Certificate)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Education Policy (Master of Arts)",
+      "url": "https://www.coe.arizona.edu/epsp",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Education in Educational Leadership (Master of Education)",
+      "url": "https://www.coe.arizona.edu/epsp",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Education in Secondary Education (Master of Education)",
+      "url": "https://www.coe.arizona.edu/tls",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Education in Teaching and Teacher Education (Master of Education)",
+      "url": "https://www.coe.arizona.edu/tls",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Educational Leadership (Doctor of Education)",
+      "url": "https://www.coe.arizona.edu/epsp",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Educational Leadership and Policy (Doctor of Philosophy)",
+      "url": "https://www.coe.arizona.edu/epsp",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Educational Psychology (Doctor of Philosophy)",
+      "url": "https://coe.arizona.edu/edp",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Educational Psychology (Master of Arts)",
+      "url": "https://coe.arizona.edu/edp",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Educational Research Methodology (Graduate Certificate)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Egyptian Archaeology (Graduate Certificate)",
+      "url": "https://cos.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Electrical and Computer Engineering (Doctor of Philosophy)",
+      "url": "https://ece.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Electrical and Computer Engineering (Master of Science)",
+      "url": "https://ece.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Emergency Medical Services (Graduate Certificate)",
+      "url": "https://emergencymed.arizona.edu/ems-degree/yearofservice",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Energy Efficient Building Design (Graduate Certificate)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Engineering (Master of Engineering)",
+      "url": "https://engr.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Engineering Management (Graduate Certificate)",
+      "url": "https://sie.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Engineering Management (Master of Science)",
+      "url": "https://sie.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "English (Doctor of Philosophy)",
+      "url": "https://english.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "English (Master of Arts)",
+      "url": "https://english.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Enterprise Information Security (Graduate Certificate)",
+      "url": "https://eller.arizona.edu/programs/non-degree",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Entomology and Insect Science (Doctor of Philosophy)",
+      "url": "https://insects.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Entomology and Insect Science (Master of Science)",
+      "url": "https://insects.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Entrepreneurship (Master of Science)",
+      "url": "https://www.eller.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Environmental Engineering (Doctor of Philosophy)",
+      "url": "https://chee.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Environmental Engineering (Master of Science)",
+      "url": "https://chee.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Environmental Health Sciences (Doctor of Philosophy)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Environmental Health Sciences (Master of Science)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Environmental Science (Doctor of Philosophy)",
+      "url": "https://environmentalscience.cales.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Environmental Science (Master of Science)",
+      "url": "https://environmentalscience.cales.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Epidemiology (Doctor of Philosophy)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Epidemiology (Master of Science)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Family Nurse Practitioner (Graduate Certificate)",
+      "url": "https://www.nursing.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Finance (Master of Science)",
+      "url": "https://eller.arizona.edu/programs/masters/finance",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Financial Therapy (Graduate Certificate)",
+      "url": "https://norton.arizona.edu/graduate/financial-therapy-certificate",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Fine Arts in Art (Master of Fine Arts)",
+      "url": "https://art.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Fine Arts in Creative Writing (Master of Fine Arts)",
+      "url": "http://english.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Fine Arts in Dance (Master of Fine Arts)",
+      "url": "http://dance.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Foundations for Biomedical Science PhDs Serving Indigenous Cultures (Graduate Certificate)",
+      "url": "http://medicine.arizona.edu",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Foundations of Data Science (Graduate Certificate)",
+      "url": "https://ischool.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "French (Master of Arts)",
+      "url": "https://french.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Gender & Women's Studies (Graduate Certificate)",
+      "url": "https://gws.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Gender-Based Violence (Graduate Certificate)",
+      "url": "https://humanrightspractice.arizona.edu/gender-based-violence-certificate",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Genetic Counseling (Master of Science)",
+      "url": "https://gcgp.uahs.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Genetics (Doctor of Philosophy)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Genetics (Master of Science)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Geoengineering (Graduate Certificate)",
+      "url": "https://engr.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Geographic Information Science (Graduate Certificate)",
+      "url": "https://nature.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Geographic Information Systems Technology (Master of Science)",
+      "url": "https://gis.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Geography (Doctor of Philosophy)",
+      "url": "https://geography.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Geography (Master of Arts)",
+      "url": "https://geography.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Geosciences (Doctor of Philosophy)",
+      "url": "https://www.geo.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Geosciences (Master of Science)",
+      "url": "https://www.geo.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "German Studies (Master of Arts)",
+      "url": "https://german.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Global Health & Development (Graduate Certificate)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Global Supply Chain Mgmt (Graduate Certificate)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Government and Public Policy (Doctor of Philosophy)",
+      "url": "https://sgpp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Government and Public Policy (Master of Arts)",
+      "url": "https://sgpp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Health Administration (Graduate Certificate)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Health Behavior Health Promotion (Doctor of Philosophy)",
+      "url": "https://publichealth.arizona.edu/departments/hps",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Health Information Privacy, Compliance, and Data Security (Graduate Certificate)",
+      "url": "https://law.arizona.edu/health-information-privacy-and-data-security-graduate-certificate",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Health Law for Health Professionals (Graduate Certificate)",
+      "url": "https://law.arizona.edu/academics/programs/health-law/graduate-certificates",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Healthcare Management (Masters in Healthcare Management)",
+      "url": "https://eller.arizona.edu/programs/masters/healthcare-management",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Heritage Conservation (Graduate Certificate)",
+      "url": "https://capla.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Higher Education (Doctor of Philosophy)",
+      "url": "https://www.coe.arizona.edu/epsp",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Higher Education (Master of Arts)",
+      "url": "https://www.coe.arizona.edu/epsp",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "History (Doctor of Philosophy)",
+      "url": "https://history.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "History (Master of Arts)",
+      "url": "https://history.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Human Development and Family Science (Doctor of Philosophy)",
+      "url": "https://norton.arizona.edu/degrees/humandevelopmentandfamilyscience",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Human Language Technology (Master of Science)",
+      "url": "https://linguistics.arizona.edu/ms-hlt",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Human Rights Practice (Graduate Certificate)",
+      "url": "https://humanrightspractice.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Human Rights Practice (Master of Arts)",
+      "url": "https://humanrightspractice.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Human Rights and Technology (Graduate Certificate)",
+      "url": "https://humanrightspractice.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Hydraulics and Water Resources Engineering (Graduate Certificate)",
+      "url": "https://caem.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Hydrogeology (Master of Science)",
+      "url": "https://has.arizona.edu/one-year-master-science-hydrogeology",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Hydrology (Doctor of Philosophy)",
+      "url": "https://has.arizona.edu/graduate-information",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Hydrology and Water Resources (Graduate Certificate)",
+      "url": "https://has.arizona.edu",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Hydrometeorology (Doctor of Philosophy)",
+      "url": "https://has.arizona.edu/graduate-information",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Hydrometeorology (Master of Science)",
+      "url": "https://has.arizona.edu/graduate-information",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Immunobiology (Master of Science)",
+      "url": "https://immunobiology.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Inclusive Leadership in Sport and Recreation (Graduate Certificate)",
+      "url": "https://education.arizona.edu/majors/inclusive-leadership-sport-and-recreation-graduate-certificate",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Indigenous Governance (Graduate Certificate)",
+      "url": "https://law.arizona.edu/academics/programs/indigenous-governance-program",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Indigenous Health (Graduate Certificate)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Indigenous Languages and Linguistics (Graduate Certificate)",
+      "url": "https://linguistics.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Industrial Engineering (Master of Science)",
+      "url": "https://sie.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Information (Doctor of Philosophy)",
+      "url": "https://ischool.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Information Science (Master of Science)",
+      "url": "https://ischool.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Innovations in Aging (Graduate Certificate)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Innovations in Aging (Master of Science)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "International Security Studies (Graduate Certificate)",
+      "url": "https://sgpp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "International Security Studies (Master of Arts)",
+      "url": "https://sgpp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Journalism (Master of Arts)",
+      "url": "https://journalism.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Judaic Studies (Graduate Certificate)",
+      "url": "https://judaic.arizona.edu",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Landscape Architecture (Master of Landscape Architecture)",
+      "url": "https://capla.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Language Program Administration (Graduate Certificate)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Latin American Studies (Master of Arts)",
+      "url": "https://las.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Legal Information (Graduate Certificate)",
+      "url": "https://ischool.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Legal Paraprofessional (Graduate Certificate)",
+      "url": "https://law.arizona.edu/about/arizona-law-overview",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Library and Information Science (Master of Arts)",
+      "url": "https://ischool.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Linguistics (Doctor of Philosophy)",
+      "url": "https://linguistics.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Linguistics (Master of Arts)",
+      "url": "https://linguistics.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Management (Doctor of Philosophy)",
+      "url": "https://eller.arizona.edu/programs/doctoral/management",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Management (Master of Science)",
+      "url": "https://eller.arizona.edu/programs/masters",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Management Information Systems (Master of Science)",
+      "url": "https://eller.arizona.edu/programs/masters",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Marketing (Master of Science)",
+      "url": "https://marketing.eller.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Marriage and Family Therapy (Master of Science)",
+      "url": "https://norton.arizona.edu/graduate/ms-marriage-family-therapy",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Master of Arts in Gender & Women's Studies (Master of Arts)",
+      "url": "https://gws.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Materials Science and Engineering (Doctor of Philosophy)",
+      "url": "https://mse.engineering.arizona.edu/grad-programs",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Materials Science and Engineering (Master of Science)",
+      "url": "https://mse.engineering.arizona.edu/grad-programs",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Materials Science and Engineering Fundamentals (Graduate Certificate)",
+      "url": "https://mse.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Maternal and Child Health Epidemiology (Graduate Certificate)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mathematics (Doctor of Philosophy)",
+      "url": "https://www.math.arizona.edu/academics/grads",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mathematics (Master of Arts)",
+      "url": "https://www.math.arizona.edu/academics/grads",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mathematics (Master of Science)",
+      "url": "https://www.math.arizona.edu/academics/grads",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mechanical Engineering (Doctor of Philosophy)",
+      "url": "https://ame.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mechanical Engineering (Master of Science)",
+      "url": "https://ame.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Medical Anthropology (Graduate Certificate)",
+      "url": "https://anthropology.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Medical Pharmacology (Doctor of Philosophy)",
+      "url": "https://pharmacology.arizona.edu/medical-pharmacology-graduate-program",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Medical Pharmacology (Master of Science)",
+      "url": "https://pharmacology.arizona.edu/medical-pharmacology-graduate-program",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Medical Studies (Master of Medical Studies)",
+      "url": "https://phoenixmed.arizona.edu/pathway",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mexican American Studies (Doctor of Philosophy)",
+      "url": "https://mas.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mexican American Studies (Master of Science)",
+      "url": "https://mas.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Microbiology (Doctor of Philosophy)",
+      "url": "https://acbs.arizona.edu/graduate/microbiology",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Microbiology (Master of Science)",
+      "url": "https://acbs.arizona.edu/graduate/microbiology",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Microbiology and Immunity (Graduate Certificate)",
+      "url": "https://immunobiology.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Microelectronics Packaging (Graduate Certificate)",
+      "url": "https://mse.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Middle Eastern Culture and Pedagogy (Graduate Certificate)",
+      "url": "https://menas.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Middle Eastern and North African Studies (Doctor of Philosophy)",
+      "url": "https://menas.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Middle Eastern and North African Studies (Master of Arts)",
+      "url": "https://menas.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mine Production and Information Technology (Graduate Certificate)",
+      "url": "https://www.mge.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mineral Processing and Extractive Metallurgy (Graduate Certificate)",
+      "url": "https://www.mge.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mineral Resource Geology (Graduate Certificate)",
+      "url": "https://lpeg.geo.arizona.edu/programs/graduate-certificate-mineral-resource-geology",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mining Occupational Safety and Health (Graduate Certificate)",
+      "url": "https://www.mge.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mining, Geological and Geophysical Engineering (Doctor of Philosophy)",
+      "url": "https://www.mge.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Mining, Geological and Geophysical Engineering (Master of Science)",
+      "url": "https://www.mge.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Molecular Medicine (Doctor of Philosophy)",
+      "url": "https://www.cmm.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Molecular and Cellular Biology (Doctor of Philosophy)",
+      "url": "https://mcb.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Molecular and Cellular Biology (Master of Science)",
+      "url": "https://mcb.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Motivating Learning Environments (Graduate Certificate)",
+      "url": "https://www.coe.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Multicultural and Bilingual Speech, Language, and Hearing Sciences (Graduate Certificate)",
+      "url": "https://slhs.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Museum Studies (Graduate Certificate)",
+      "url": "https://art.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Music (Doctor of Musical Arts)",
+      "url": "https://music.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Music (Doctor of Philosophy)",
+      "url": "https://music.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Music (Master of Music)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Native Nation Building (Graduate Certificate)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Natural Language Processing (Graduate Certificate)",
+      "url": "https://linguistics.arizona.edu/certificate-nlp",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Natural Resources (Doctor of Philosophy)",
+      "url": "https://nature.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Neuroimaging Methods (Graduate Certificate)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Neuroscience (Doctor of Philosophy)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Nurse-Midwifery (Graduate Certificate)",
+      "url": "https://www.nursing.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Nurse-Midwifery (Master of Science)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Nursing (Doctor of Nursing Practice)",
+      "url": "https://www.nursing.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Nursing (Doctor of Philosophy)",
+      "url": "https://www.nursing.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Nursing (Master of Science)",
+      "url": "https://www.nursing.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Nursing Rural Telehealth (Graduate Certificate)",
+      "url": "https://www.nursing.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Nutritional Sciences (Doctor of Philosophy)",
+      "url": "https://nutrition.cales.arizona.edu/graduate-overview",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Nutritional Sciences (Master of Science)",
+      "url": "https://nutrition.cales.arizona.edu/graduate-overview",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "One Health (Graduate Certificate)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Optical Sciences (Doctor of Philosophy)",
+      "url": "https://www.optics.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Optical Sciences (Graduate Certificate)",
+      "url": "https://www.optics.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Optical Sciences (Master of Science)",
+      "url": "https://www.optics.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "P-20 Higher Education and Educational Leadership (Graduate Certificate)",
+      "url": "https://www.coe.arizona.edu/epsp",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Pediatric Nurse Practitioner (Graduate Certificate)",
+      "url": "https://www.nursing.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Persian and Iranian Studies (Doctor of Philosophy)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Persian and Iranian Studies (Master of Arts)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Pharmaceutical Sciences (Doctor of Philosophy)",
+      "url": "https://www.pharmacy.arizona.edu/academics/academic-degrees-overview",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Pharmaceutical Sciences (Master of Science)",
+      "url": "https://www.pharmacy.arizona.edu/academics/academic-degrees-overview",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Pharmacology and Toxicology (Doctor of Philosophy)",
+      "url": "https://www.pharmacy.arizona.edu/academics/academic-degrees-overview",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Philosophy (Doctor of Philosophy)",
+      "url": "https://philosophy.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Philosophy (Master of Arts)",
+      "url": "https://philosophy.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Philosophy, Politics, and Economics (Master of Arts)",
+      "url": "https://moralscience.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Physical Therapy (Doctor of Physical Therapy)",
+      "url": "https://chs.arizona.edu/academics/physical-therapy-program",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Physician Assistant (Master of Physician Assistant Practice)",
+      "url": "https://chs.arizona.edu/academics/physician-assistant-program",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Physics (Doctor of Philosophy)",
+      "url": "https://w3.physics.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Physiological Sciences (Doctor of Philosophy)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Physiological Sciences (Master of Science)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Planetary Sciences (Doctor of Philosophy)",
+      "url": "https://lpl.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Plant Pathology (Doctor of Philosophy)",
+      "url": "https://cales.arizona.edu/spls/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Plant Pathology (Master of Science)",
+      "url": "https://cales.arizona.edu/spls/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Plant Science (Doctor of Philosophy)",
+      "url": "https://cales.arizona.edu/spls/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Plant Science (Master of Science)",
+      "url": "https://cales.arizona.edu/spls/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Professional Geographic Information Systems Technology (Graduate Certificate)",
+      "url": "https://geography.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Psychiatric Mental Health Nurse Practitioner (Graduate Certificate)",
+      "url": "https://www.nursing.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Psychology (Doctor of Philosophy)",
+      "url": "https://psychology.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Public Administration (Master of Public Administration)",
+      "url": "https://sgpp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Public Health (Doctor of Public Health)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Public Health (Graduate Certificate)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Public Health (Master of Public Health)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Public Health Emergency and Epidemic Preparedness (Graduate Certificate)",
+      "url": "https://publichealth.arizona.edu",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Public Policy (Master of Public Policy)",
+      "url": "https://sgpp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Quality and Reliability Engineering (Graduate Certificate)",
+      "url": "https://sie.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Real Estate Development (Master in Real Estate Development)",
+      "url": "https://capla.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Real Estate Development Analysis (Graduate Certificate)",
+      "url": "https://capla.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Real Estate Development Finance (Graduate Certificate)",
+      "url": "https://capla.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Real Estate Development Practice (Graduate Certificate)",
+      "url": "https://capla.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Real Estate Valuation (Graduate Certificate)",
+      "url": "https://eller.arizona.edu/programs/non-degree/certificates/realestate",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Regulatory Science (Graduate Certificate)",
+      "url": "https://law.arizona.edu/academics/programs",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Resilience Practice (Professional Science Masters)",
+      "url": "https://air.arizona.edu/education/resilience-masters",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Rhetoric, Composition and Teaching of English (Doctor of Philosophy)",
+      "url": "https://english.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Rhetoric, Composition and Teaching of English (Master of Arts)",
+      "url": "https://english.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Rock Mechanics (Graduate Certificate)",
+      "url": "https://www.mge.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Russian (Master of Arts)",
+      "url": "https://russian.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "School Psychology (Doctor of Philosophy)",
+      "url": "https://education.arizona.edu/school-psychology",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "School Psychology (Educational Specialist)",
+      "url": "https://education.arizona.edu/school-psychology",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Science Communication (Graduate Certificate)",
+      "url": "https://cos.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Second Language Acquisition and Teaching (Doctor of Philosophy)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Semiconductor Processing (Graduate Certificate)",
+      "url": "https://csm.arizona.edu/education-training/education-training-programs#graduate",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Social, Cultural, and Critical Theory (Graduate Certificate)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Sociology (Doctor of Philosophy)",
+      "url": "https://sociology.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Software Engineering (Master of Science)",
+      "url": "https://ece.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Spanish (Doctor of Philosophy)",
+      "url": "https://spanish.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Spanish (Master of Arts)",
+      "url": "https://spanish.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Special Education (Doctor of Philosophy)",
+      "url": "https://www.coe.arizona.edu/dps/degrees_and_programs",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Special Education (Master of Arts)",
+      "url": "https://www.coe.arizona.edu/dps/degrees_and_programs",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Speech, Language and Hearing Sciences (Doctor of Philosophy)",
+      "url": "https://slhs.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Speech, Language and Hearing Sciences (Master of Science)",
+      "url": "https://slhs.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Sport and Recreation Leadership (Master of Arts)",
+      "url": "https://education.arizona.edu/majors/sports-and-recreation-leadership-ma",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Sport and Recreation Management (Graduate Certificate)",
+      "url": "https://education.arizona.edu/majors/sports-and-recreation-management-graduate-certificate",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Stage and Screen Studies (Master of Arts)",
+      "url": "https://tftv.arizona.edu",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Statistics and Data Science (Doctor of Philosophy)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Statistics and Data Science (Graduate Certificate)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Statistics and Data Science (Master of Science)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Studies of Global Media (Master of Arts)",
+      "url": "https://journalism.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Systems Engineering (Graduate Certificate)",
+      "url": "https://sie.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Systems Engineering (Master of Science)",
+      "url": "https://sie.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Systems and Industrial Engineering (Doctor of Philosophy)",
+      "url": "https://sie.engineering.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Teaching English as a Second Language (Master of Arts)",
+      "url": "https://english.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Teaching English as a Second or Foreign Language (Graduate Certificate)",
+      "url": "https://english.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Teaching Persian as a Second Language (Graduate Certificate)",
+      "url": "https://persian.arizona.edu/teaching-persian-second-language-certificate",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Teaching and Learning (Master of Arts)",
+      "url": "https://www.coe.arizona.edu/tls",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Teaching, Learning, and Sociocultural Studies (Doctor of Philosophy)",
+      "url": "https://www.coe.arizona.edu/tls",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Technology in Second Language Teaching (Graduate Certificate)",
+      "url": "https://gidp.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Topics of Finance (Graduate Certificate)",
+      "url": "https://api.prod.ds.trellis.arizona.edu/api/v1/majors",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Transcultural German Studies (Doctor of Philosophy)",
+      "url": "https://german.arizona.edu/",
+      "reason": "Official API classifies degreeClass=doctoral and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Urban Planning (Master of Science)",
+      "url": "https://capla.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Water Policy (Graduate Certificate)",
+      "url": "https://geography.arizona.edu/",
+      "reason": "Official API classifies degreeClass=certificate and academicCareer=GRAD; outside bachelor scope."
+    },
+    {
+      "officialName": "Water, Society and Policy (Master of Science)",
+      "url": "https://nature.arizona.edu/",
+      "reason": "Official API classifies degreeClass=master and academicCareer=GRAD; outside bachelor scope."
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,30 @@
+import { readFile } from 'node:fs/promises'
+import { resolve } from 'node:path'
+import type { UndergraduateProgramIdentity } from '../../src/types'
+import { canonicalCatalogUrl, catalogSlug, catalogSubjectAreas, currentHongKongDate, importCatalogReconciliation, type CatalogExclusion, type CatalogReconciliation, writeCatalogAudit } from '../lib/catalog-reconciliation'
+
+type Row={name:string;url:string;campus:string;degree:string}
+const schoolId='catalog-canada-14',schoolName='Memorial University of Newfoundland',catalogUrl='https://www.mun.ca/undergrad/programs/',root=resolve(process.cwd(),'docs/catalog-evidence/memorial')
+const clean=(value:string)=>value.replace(/&amp;/g,'&').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim()
+const main=async()=>{
+  const mainHtml=await readFile(resolve(root,'undergraduate-programs.html'),'utf8'),grenfell=await readFile(resolve(root,'grenfell-programs.md'),'utf8'),labrador=await readFile(resolve(root,'labrador-undergraduate.md'),'utf8'),marine=await readFile(resolve(root,'marine-institute-undergraduate.md'),'utf8')
+  const start=mainHtml.indexOf('<h2>St. John'),end=mainHtml.indexOf('<h2>Grenfell'),section=mainHtml.slice(start,end),rows:Row[]=[],exclusions:CatalogExclusion[]=[]
+  for(const match of section.matchAll(/<li><a[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/gi)){
+    const name=clean(match[2]),url=canonicalCatalogUrl(new URL(match[1],'https://www.mun.ca').toString())
+    if(/^Certificates$|^Diplomas$/.test(name))continue
+    if(/^Diploma /.test(name)){exclusions.push({officialName:name,url,reason:'Non-bachelor undergraduate diploma.'});continue}
+    if(/^Doctor of /.test(name)){exclusions.push({officialName:name,url,reason:'Professional doctorate, not a bachelor award.'});continue}
+    if(!/Bachelor/i.test(name))continue
+    rows.push({name,url,campus:"St. John's Campus",degree:name.replace(/\s+as a (?:first|second) degree.*$/i,'').replace(/\s+\((?:four-year|three-year accelerated) option\)$/i,'')})
+  }
+  const grenfellHeading=/^##### (Bachelor[^\n]+)\n\n([\s\S]*?)(?=^##### |^\[Graduate Programs)/gm
+  for(const group of grenfell.matchAll(grenfellHeading))for(const match of group[2].matchAll(/^\*\s+\[([^\]]+)\]\((https:[^)]+)\)/gm)){if(/English as an additional language/i.test(match[1]))continue;rows.push({name:`${match[1]} — ${group[1]}`,url:canonicalCatalogUrl(match[2]),campus:'Grenfell Campus',degree:group[1]})}
+  const basis=labrador.match(/\[Bachelor of Arctic and Subarctic Interdisciplinary Studies \(BASIS\)\]\((https:[^)#]+)/);if(!basis)throw new Error(`${schoolName}: Labrador BASIS identity missing.`);rows.push({name:'Bachelor of Arctic and Subarctic Interdisciplinary Studies (BASIS)',url:canonicalCatalogUrl(basis[1]),campus:'Labrador Campus',degree:'Bachelor of Arctic and Subarctic Interdisciplinary Studies'})
+  for(const match of marine.matchAll(/^\[([^\]]+)\]\((https:\/\/www\.mi\.mun\.ca\/programs\/[^)]+)\).*?Bachelor Degree/gm)){const label=match[1],degree=label.startsWith('Maritime Studies')?`Bachelor of ${label}`:`Bachelor of ${label}`;rows.push({name:degree,url:canonicalCatalogUrl(match[2]),campus:'Marine Institute',degree})}
+  const unique=new Map<string,Row>();for(const row of rows){const key=row.url;if(!unique.has(key))unique.set(key,row)}
+  const values=[...unique.values()];if(values.length!==46||exclusions.length!==3)throw new Error(`${schoolName}: official multi-campus denominator changed (${values.length} bachelor identities, ${exclusions.length} exclusions).`)
+  const checkedAt=currentHongKongDate(),records:UndergraduateProgramIdentity[]=values.map((row,index)=>({id:`program-memorial-${catalogSlug(`${row.name}-${row.campus}`)}-${String(index+1).padStart(3,'0')}`,schoolId,officialName:row.name,degreeType:row.degree,subjectAreas:catalogSubjectAreas(row.name),programUrl:row.url,sourceUrl:catalogUrl,sourceName:'Memorial official undergraduate multi-campus directories',checkedAt,status:'verified-identity',discoveryMethod:'official-course-catalog',confidence:.999,note:`Exact official programme identity published under ${row.campus}. Distinct campus/route identities are retained; online delivery is a modality of these identities, not a separate programme denominator.`,canonicalProgramKey:`${row.campus.toLowerCase()}::${new URL(row.url).pathname.toLowerCase()}`,catalogAcademicYear:`Live official multi-campus directories checked ${checkedAt}`,catalogSourceUrl:catalogUrl,campus:row.campus,teachingLanguage:['English'],attendanceMode:'unknown',deliveryMode:'unknown',currentStatus:'current'}))
+  const discoveredCount=records.length+exclusions.length,result:CatalogReconciliation={schoolId,schoolName,catalogUrl,expectedDomains:['mun.ca','business.mun.ca','mi.mun.ca'],catalogAcademicYear:`Live official multi-campus directories checked ${checkedAt}`,platform:'Official TerminalFour/Markdown multi-campus directories',sourceUrls:[catalogUrl,'https://www.mun.ca/grenfellcampus/programs--schools/','https://www.mun.ca/labradorcampus/programs/undergraduate/','https://www.mi.mun.ca/programs/?type=Undergraduate+Programs&category=#program_table','https://www.mun.ca/undergrad/online-programs/'],checkedAt,discoveredCount,records,exclusions,unresolved:[],methodology:"Reconciled the complete official St. John's bachelor/professional listing with the official Grenfell degree/major matrix, Labrador undergraduate list, and Marine Institute credential-filtered table. Online listings were checked as a cross-campus modality index and deduplicated against their owning programme identities. Excluded only the official diploma and professional-doctorate rows from the St. John's bachelor scope.",note:`${discoveredCount} official degree-level rows = ${records.length} bachelor identities across all campuses + ${exclusions.length} explicit non-bachelor exclusions + 0 unresolved.`}
+  await writeCatalogAudit(resolve(process.cwd(),'docs/memorial-undergraduate-catalog-audit.json'),result);if(!process.argv.includes('--audit-only'))await importCatalogReconciliation(result);process.stdout.write(`${schoolName}: ${discoveredCount} = ${records.length} verified + ${exclusions.length} excluded + 0 unresolved.\n`)
+}
+await main()

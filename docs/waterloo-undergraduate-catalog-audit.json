@@ -1,0 +1,696 @@
+{
+  "schoolId": "waterloo",
+  "schoolName": "University of Waterloo",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://uwaterloo.ca/future-students/programs",
+  "expectedDomains": [
+    "uwaterloo.ca"
+  ],
+  "catalogAcademicYear": "2026 live undergraduate Programs A-Z directory",
+  "platform": "Waterloo Drupal server-rendered complete Programs A-Z plus exact-page canonical verification",
+  "discoveredCount": 113,
+  "verifiedCount": 101,
+  "excludedCount": 12,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity.": 12
+  },
+  "methodology": "Parsed only the dedicated official Programs A-Z section. Reconciled all 113 published display rows; exact-page review excluded degree explainers, navigation/collection routes, teaching and pre-law pathways, Optometry and Pharmacy professional doctorates, and one duplicate Teaching alias. Distinct broad-entry bachelor programs and named majors are retained, and every accepted exact page is canonical-verified with bounded concurrency.",
+  "note": "113 published A-Z display rows = 101 verified exact bachelor identities + 12 explicit exclusions + 0 unresolved. All 101 accepted pages were cached and canonical-verified.",
+  "sourceUrls": [
+    "https://uwaterloo.ca/future-students/programs",
+    "https://uwaterloo.ca/future-students/programs/accounting-and-financial-management",
+    "https://uwaterloo.ca/future-students/programs/actuarial-science",
+    "https://uwaterloo.ca/future-students/programs/anthropology",
+    "https://uwaterloo.ca/future-students/programs/applied-mathematics",
+    "https://uwaterloo.ca/future-students/programs/applied-mathematics-scientific-computing",
+    "https://uwaterloo.ca/future-students/programs/architectural-engineering",
+    "https://uwaterloo.ca/future-students/programs/architecture",
+    "https://uwaterloo.ca/future-students/programs/biochemistry",
+    "https://uwaterloo.ca/future-students/programs/biological-and-medical-physics",
+    "https://uwaterloo.ca/future-students/programs/biology",
+    "https://uwaterloo.ca/future-students/programs/biomedical-engineering",
+    "https://uwaterloo.ca/future-students/programs/biomedical-sciences",
+    "https://uwaterloo.ca/future-students/programs/biostatistics",
+    "https://uwaterloo.ca/future-students/programs/business-administration-computer-science-double-degree",
+    "https://uwaterloo.ca/future-students/programs/business-administration-mathematics-double-degree",
+    "https://uwaterloo.ca/future-students/programs/chemical-engineering",
+    "https://uwaterloo.ca/future-students/programs/chemistry",
+    "https://uwaterloo.ca/future-students/programs/civil-engineering",
+    "https://uwaterloo.ca/future-students/programs/classical-studies",
+    "https://uwaterloo.ca/future-students/programs/climate-environmental-change",
+    "https://uwaterloo.ca/future-students/programs/combinatorics-and-optimization",
+    "https://uwaterloo.ca/future-students/programs/communication-studies",
+    "https://uwaterloo.ca/future-students/programs/computational-mathematics",
+    "https://uwaterloo.ca/future-students/programs/computer-engineering",
+    "https://uwaterloo.ca/future-students/programs/computer-science",
+    "https://uwaterloo.ca/future-students/programs/computing-and-financial-management",
+    "https://uwaterloo.ca/future-students/programs/data-science",
+    "https://uwaterloo.ca/future-students/programs/earth-sciences",
+    "https://uwaterloo.ca/future-students/programs/economics",
+    "https://uwaterloo.ca/future-students/programs/electrical-engineering",
+    "https://uwaterloo.ca/future-students/programs/english",
+    "https://uwaterloo.ca/future-students/programs/environment-and-business",
+    "https://uwaterloo.ca/future-students/programs/environment-resources-and-sustainability",
+    "https://uwaterloo.ca/future-students/programs/environmental-engineering",
+    "https://uwaterloo.ca/future-students/programs/environmental-sciences",
+    "https://uwaterloo.ca/future-students/programs/fine-arts",
+    "https://uwaterloo.ca/future-students/programs/french",
+    "https://uwaterloo.ca/future-students/programs/gender-and-social-justice",
+    "https://uwaterloo.ca/future-students/programs/geography-and-aviation",
+    "https://uwaterloo.ca/future-students/programs/geography-and-environmental-management",
+    "https://uwaterloo.ca/future-students/programs/geological-engineering",
+    "https://uwaterloo.ca/future-students/programs/geospatial-data-science",
+    "https://uwaterloo.ca/future-students/programs/global-business-and-digital-arts",
+    "https://uwaterloo.ca/future-students/programs/health-sciences",
+    "https://uwaterloo.ca/future-students/programs/history",
+    "https://uwaterloo.ca/future-students/programs/honours-arts",
+    "https://uwaterloo.ca/future-students/programs/arts-and-business",
+    "https://uwaterloo.ca/future-students/programs/honours-science",
+    "https://uwaterloo.ca/future-students/programs/human-rights-law",
+    "https://uwaterloo.ca/future-students/programs/information-technology-management",
+    "https://uwaterloo.ca/future-students/programs/kinesiology",
+    "https://uwaterloo.ca/future-students/programs/legal-studies",
+    "https://uwaterloo.ca/future-students/programs/liberal-studies",
+    "https://uwaterloo.ca/future-students/programs/life-sciences",
+    "https://uwaterloo.ca/future-students/programs/management-engineering",
+    "https://uwaterloo.ca/future-students/programs/materials-and-nanosciences",
+    "https://uwaterloo.ca/future-students/programs/mathematical-economics",
+    "https://uwaterloo.ca/future-students/programs/mathematical-finance",
+    "https://uwaterloo.ca/future-students/programs/mathematical-optimization",
+    "https://uwaterloo.ca/future-students/programs/mathematical-physics",
+    "https://uwaterloo.ca/future-students/programs/mathematical-studies",
+    "https://uwaterloo.ca/future-students/programs/mathematics",
+    "https://uwaterloo.ca/future-students/programs/mathematics-business-administration",
+    "https://uwaterloo.ca/future-students/programs/mathematics-accounting",
+    "https://uwaterloo.ca/future-students/programs/financial-analysis-and-risk-management",
+    "https://uwaterloo.ca/future-students/programs/waterloo-math-teaching",
+    "https://uwaterloo.ca/future-students/programs/mechanical-engineering",
+    "https://uwaterloo.ca/future-students/programs/mechatronics-engineering",
+    "https://uwaterloo.ca/future-students/programs/medical-sciences-and-md",
+    "https://uwaterloo.ca/future-students/programs/medicinal-chemistry",
+    "https://uwaterloo.ca/future-students/programs/medieval-studies",
+    "https://uwaterloo.ca/future-students/programs/music",
+    "https://uwaterloo.ca/future-students/programs/nanotechnology-engineering",
+    "https://uwaterloo.ca/future-students/programs/peace-and-conflict-studies",
+    "https://uwaterloo.ca/future-students/programs/philosophy",
+    "https://uwaterloo.ca/future-students/programs/physical-sciences",
+    "https://uwaterloo.ca/future-students/programs/physics",
+    "https://uwaterloo.ca/future-students/programs/physics-and-astronomy",
+    "https://uwaterloo.ca/future-students/programs/planning",
+    "https://uwaterloo.ca/future-students/programs/political-science",
+    "https://uwaterloo.ca/future-students/programs/psychology-arts",
+    "https://uwaterloo.ca/future-students/programs/psychology-science",
+    "https://uwaterloo.ca/future-students/programs/public-health",
+    "https://uwaterloo.ca/future-students/programs/pure-mathematics",
+    "https://uwaterloo.ca/future-students/programs/recreation-and-leisure-studies",
+    "https://uwaterloo.ca/future-students/programs/recreation-leadership-health",
+    "https://uwaterloo.ca/future-students/programs/religion-culture-spirituality",
+    "https://uwaterloo.ca/future-students/programs/science-and-aviation",
+    "https://uwaterloo.ca/future-students/programs/science-and-business",
+    "https://uwaterloo.ca/future-students/programs/science-financial-management",
+    "https://uwaterloo.ca/future-students/programs/sexualities-relationships-families",
+    "https://uwaterloo.ca/future-students/programs/social-development-studies",
+    "https://uwaterloo.ca/future-students/programs/sds-social-work-double-degree",
+    "https://uwaterloo.ca/future-students/programs/sociology",
+    "https://uwaterloo.ca/future-students/programs/software-engineering",
+    "https://uwaterloo.ca/future-students/programs/sport-recreation-management",
+    "https://uwaterloo.ca/future-students/programs/statistics",
+    "https://uwaterloo.ca/future-students/programs/sustainability-financial-management",
+    "https://uwaterloo.ca/future-students/programs/systems-design-engineering",
+    "https://uwaterloo.ca/future-students/programs/theatre-performance",
+    "https://uwaterloo.ca/future-students/programs/therapeutic-recreation"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting and Financial Management",
+      "degreeType": "Bachelor of Accounting and Financial Management (BAFM)",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/accounting-and-financial-management"
+    },
+    {
+      "officialName": "Actuarial Science",
+      "degreeType": "Bachelor of Mathematics in Actuarial Science",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/actuarial-science"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor of Arts in Anthropology",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/anthropology"
+    },
+    {
+      "officialName": "Applied Mathematics",
+      "degreeType": "Bachelor of Mathematics in Applied Mathematics",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/applied-mathematics"
+    },
+    {
+      "officialName": "Applied Mathematics with Scientific Computing and Scientific Machine Learning",
+      "degreeType": "Bachelor of Mathematics in Applied Mathematics with Scientific Computing and Scientific Machine Learning",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/applied-mathematics-scientific-computing"
+    },
+    {
+      "officialName": "Architectural Engineering",
+      "degreeType": "Bachelor of Applied Science in Architectural Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/architectural-engineering"
+    },
+    {
+      "officialName": "Architecture",
+      "degreeType": "Bachelor of Architectural Studies",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/architecture"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Bachelor of Science in Biochemistry",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/biochemistry"
+    },
+    {
+      "officialName": "Biological and Medical Physics",
+      "degreeType": "Bachelor of Science in Biological and Medical Physics",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/biological-and-medical-physics"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "Bachelor of Science in Biology",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/biology"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "Bachelor of Applied Science in Biomedical Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/biomedical-engineering"
+    },
+    {
+      "officialName": "Biomedical Sciences",
+      "degreeType": "Bachelor of Science in Biomedical Sciences",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/biomedical-sciences"
+    },
+    {
+      "officialName": "Biostatistics",
+      "degreeType": "Bachelor of Mathematics in Biostatistics",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/biostatistics"
+    },
+    {
+      "officialName": "Business Administration (Laurier) and Computer Science (Waterloo) Double Degree",
+      "degreeType": "Bachelor of Computer Science (BCS) and Bachelor of Business Administration (BBA)",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/business-administration-computer-science-double-degree"
+    },
+    {
+      "officialName": "Business Administration (Laurier) and Mathematics (Waterloo) Double Degree",
+      "degreeType": "Bachelor of Mathematics and Bachelor of Business Administration",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/business-administration-mathematics-double-degree"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor of Applied Science in Chemical Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/chemical-engineering"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science in Chemistry",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/chemistry"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Applied Science in Civil Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/civil-engineering"
+    },
+    {
+      "officialName": "Classical Studies",
+      "degreeType": "Bachelor of Arts in Classical Studies or Classics",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/classical-studies"
+    },
+    {
+      "officialName": "Climate and Environmental Change",
+      "degreeType": "Bachelor of Science in Climate and Environmental Change",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/climate-environmental-change"
+    },
+    {
+      "officialName": "Combinatorics and Optimization",
+      "degreeType": "Bachelor of Mathematics in Combinatorics and Optimization",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/combinatorics-and-optimization"
+    },
+    {
+      "officialName": "Communication Studies",
+      "degreeType": "Bachelor of Arts in Communication Studies or Communication Arts and Design Practices",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/communication-studies"
+    },
+    {
+      "officialName": "Computational Mathematics",
+      "degreeType": "Bachelor of Mathematics in Computational Mathematics",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/computational-mathematics"
+    },
+    {
+      "officialName": "Computer Engineering",
+      "degreeType": "Bachelor of Applied Science in Computer Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/computer-engineering"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Computer Science in Computer Science or Bachelor of Mathematics in Computer Science",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/computer-science"
+    },
+    {
+      "officialName": "Computing and Financial Management",
+      "degreeType": "Bachelor of Computing and Financial Management",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/computing-and-financial-management"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "Bachelor of Computer Science or a Bachelor of Mathematics in Data Science",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/data-science"
+    },
+    {
+      "officialName": "Earth Sciences",
+      "degreeType": "Bachelor of Science in Earth Sciences",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/earth-sciences"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Arts in Economics",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/economics"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "Bachelor of Applied Science in Electrical Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/electrical-engineering"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts in one of the four English majors",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/english"
+    },
+    {
+      "officialName": "Environment and Business",
+      "degreeType": "Bachelor of Environmental Studies in Environment and Business",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/environment-and-business"
+    },
+    {
+      "officialName": "Environment, Resources and Sustainability",
+      "degreeType": "Bachelor of Environmental Studies in Environment, Resources and Sustainability",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/environment-resources-and-sustainability"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Bachelor of Applied Science in Environmental Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/environmental-engineering"
+    },
+    {
+      "officialName": "Environmental Sciences",
+      "degreeType": "Bachelor of Science in Environmental Sciences",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/environmental-sciences"
+    },
+    {
+      "officialName": "Fine Arts",
+      "degreeType": "Bachelor of Arts in Visual Culture or Studio Practice",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/fine-arts"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "Bachelor of Arts in French",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/french"
+    },
+    {
+      "officialName": "Gender and Social Justice",
+      "degreeType": "Bachelor of Arts in Gender and Social Justice",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/gender-and-social-justice"
+    },
+    {
+      "officialName": "Geography and Aviation",
+      "degreeType": "Bachelor of Environmental Studies in Geography and Aviation and your integrated Airline Pilot Licence with a Commercial Pilot Licence",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/geography-and-aviation"
+    },
+    {
+      "officialName": "Geography and Environmental Management",
+      "degreeType": "Bachelor of Environmental Studies in Geography and Environmental Management",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/geography-and-environmental-management"
+    },
+    {
+      "officialName": "Geological Engineering",
+      "degreeType": "Bachelor of Applied Science in Geological Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/geological-engineering"
+    },
+    {
+      "officialName": "Geospatial Data Analysis",
+      "degreeType": "Bachelor of Environmental Studies in Geospatial Data Science",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/geospatial-data-science"
+    },
+    {
+      "officialName": "Global Business and Digital Arts",
+      "degreeType": "Bachelor of Global Business and Digital Arts",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/global-business-and-digital-arts"
+    },
+    {
+      "officialName": "Health Sciences",
+      "degreeType": "Bachelor of Science in Health Sciences",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/health-sciences"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts in History",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/history"
+    },
+    {
+      "officialName": "Honours Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/honours-arts"
+    },
+    {
+      "officialName": "Honours Arts and Business",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/arts-and-business"
+    },
+    {
+      "officialName": "Honours Science",
+      "degreeType": "Bachelor of Science in Honours Science",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/honours-science"
+    },
+    {
+      "officialName": "Human Rights and Law (LLB)",
+      "degreeType": "Earn a Bachelor of Arts with a Human Rights minor from Waterloo and a Bachelor of Laws (LLB) in Human Rights Law from the UK's University of Essex.",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/human-rights-law"
+    },
+    {
+      "officialName": "Information Technology Management",
+      "degreeType": "Bachelor of Mathematics in Information Technology Management",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/information-technology-management"
+    },
+    {
+      "officialName": "Kinesiology",
+      "degreeType": "Bachelor of Science in Kinesiology",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/kinesiology"
+    },
+    {
+      "officialName": "Legal Studies",
+      "degreeType": "Bachelor of Arts in Legal Studies",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/legal-studies"
+    },
+    {
+      "officialName": "Liberal Studies",
+      "degreeType": "Bachelor of Arts in Liberal Studies",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/liberal-studies"
+    },
+    {
+      "officialName": "Life Sciences",
+      "degreeType": "Bachelor of Science in your chosen major",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/life-sciences"
+    },
+    {
+      "officialName": "Management Engineering",
+      "degreeType": "Bachelor of Applied Science in Management Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/management-engineering"
+    },
+    {
+      "officialName": "Materials and Nanosciences",
+      "degreeType": "Bachelor of Science in Materials and Nanosciences",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/materials-and-nanosciences"
+    },
+    {
+      "officialName": "Mathematical Economics",
+      "degreeType": "Bachelor of Mathematics in Mathematical Economics",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/mathematical-economics"
+    },
+    {
+      "officialName": "Mathematical Finance",
+      "degreeType": "Bachelor of Mathematics in Mathematical Finance",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/mathematical-finance"
+    },
+    {
+      "officialName": "Mathematical Optimization",
+      "degreeType": "Bachelor of Mathematics in Mathematical Optimization",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/mathematical-optimization"
+    },
+    {
+      "officialName": "Mathematical Physics",
+      "degreeType": "Bachelor of Mathematics or Bachelor of Science in Mathematical Physics",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/mathematical-physics"
+    },
+    {
+      "officialName": "Mathematical Studies",
+      "degreeType": "Bachelor of Mathematics in Mathematical Studies",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/mathematical-studies"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor of Mathematics in one of 16 majors",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/mathematics"
+    },
+    {
+      "officialName": "Mathematics/Business Administration",
+      "degreeType": "Bachelor of Mathematics in Mathematics/Business Administration",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/mathematics-business-administration"
+    },
+    {
+      "officialName": "Mathematics/Chartered Professional Accountancy",
+      "degreeType": "Bachelor of Mathematics in Math/Chartered Professional Accountancy",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/mathematics-accounting"
+    },
+    {
+      "officialName": "Mathematics/Financial Analysis and Risk Management",
+      "degreeType": "Bachelor of Mathematics in Mathematics/Financial Analysis and Risk Management",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/financial-analysis-and-risk-management"
+    },
+    {
+      "officialName": "Mathematics/Teaching",
+      "degreeType": "Bachelor of Mathematics in Mathematics/Teaching",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/waterloo-math-teaching"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Applied Science in Mechanical Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/mechanical-engineering"
+    },
+    {
+      "officialName": "Mechatronics Engineering",
+      "degreeType": "Bachelor of Applied Science in Mechatronics Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/mechatronics-engineering"
+    },
+    {
+      "officialName": "Medical Sciences (Waterloo) and Doctor of Medicine (St. George's University)",
+      "degreeType": "Undergraduate degree (credential shown on official program page)",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/medical-sciences-and-md"
+    },
+    {
+      "officialName": "Medicinal Chemistry",
+      "degreeType": "Bachelor of Science in Medicinal Chemistry",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/medicinal-chemistry"
+    },
+    {
+      "officialName": "Medieval Studies",
+      "degreeType": "Bachelor of Arts in Medieval Studies",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/medieval-studies"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Arts in Music",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/music"
+    },
+    {
+      "officialName": "Nanotechnology Engineering",
+      "degreeType": "Bachelor of Applied Science in Nanotechnology Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/nanotechnology-engineering"
+    },
+    {
+      "officialName": "Peace and Conflict Studies",
+      "degreeType": "Bachelor of Arts in Peace and Conflict Studies",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/peace-and-conflict-studies"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts in Philosophy",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/philosophy"
+    },
+    {
+      "officialName": "Physical Sciences",
+      "degreeType": "Bachelor of Science in your chosen major",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/physical-sciences"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science in Physics",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/physics"
+    },
+    {
+      "officialName": "Physics and Astronomy",
+      "degreeType": "Bachelor of Science in Physics and Astronomy",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/physics-and-astronomy"
+    },
+    {
+      "officialName": "Planning",
+      "degreeType": "Bachelor of Environmental Studies in Planning",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/planning"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts in Political Science",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/political-science"
+    },
+    {
+      "officialName": "Psychology – Bachelor of Arts",
+      "degreeType": "Bachelor of Arts in Psychology",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/psychology-arts"
+    },
+    {
+      "officialName": "Psychology – Bachelor of Science",
+      "degreeType": "Bachelor of Science in Psychology",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/psychology-science"
+    },
+    {
+      "officialName": "Public Health",
+      "degreeType": "Bachelor of Public Health (BPH)",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/public-health"
+    },
+    {
+      "officialName": "Pure Mathematics",
+      "degreeType": "Bachelor of Mathematics in Pure Mathematics",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/pure-mathematics"
+    },
+    {
+      "officialName": "Recreation and Leisure Studies",
+      "degreeType": "Bachelor of Arts in your chosen major",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/recreation-and-leisure-studies"
+    },
+    {
+      "officialName": "Recreation, Leadership and Health",
+      "degreeType": "Bachelor of Arts in Recreation, Leadership, and Health",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/recreation-leadership-health"
+    },
+    {
+      "officialName": "Religion, Culture, and Spirituality",
+      "degreeType": "Bachelor of Arts in Religion, Culture, and Spirituality",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/religion-culture-spirituality"
+    },
+    {
+      "officialName": "Science and Aviation",
+      "degreeType": "Bachelor of Science in Science and Aviation",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/science-and-aviation"
+    },
+    {
+      "officialName": "Science and Business",
+      "degreeType": "Bachelor of Science in Science and Business",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/science-and-business"
+    },
+    {
+      "officialName": "Science and Financial Management",
+      "degreeType": "Bachelor of Science and Financial Management",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/science-financial-management"
+    },
+    {
+      "officialName": "Sexualities, Relationships, and Families",
+      "degreeType": "Bachelor of Arts in Sexualities, Relationships, and Families",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/sexualities-relationships-families"
+    },
+    {
+      "officialName": "Social Development Studies",
+      "degreeType": "Bachelor of Arts in Social Development Studies",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/social-development-studies"
+    },
+    {
+      "officialName": "Social Development Studies and Bachelor of Social Work (BSW) Double Degree",
+      "degreeType": "Bachelor of Arts in Social Development Studies and Bachelor of Social Work",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/sds-social-work-double-degree"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts in Sociology",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/sociology"
+    },
+    {
+      "officialName": "Software Engineering",
+      "degreeType": "Bachelor of Software Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/software-engineering"
+    },
+    {
+      "officialName": "Sport and Recreation Management",
+      "degreeType": "Bachelor of Arts in Sport and Recreation Management",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/sport-recreation-management"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor of Mathematics in Statistics",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/statistics"
+    },
+    {
+      "officialName": "Sustainability and Financial Management",
+      "degreeType": "Bachelor of Sustainability and Financial Management",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/sustainability-financial-management"
+    },
+    {
+      "officialName": "Systems Design Engineering",
+      "degreeType": "Bachelor of Applied Science in Systems Design Engineering",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/systems-design-engineering"
+    },
+    {
+      "officialName": "Theatre and Performance",
+      "degreeType": "Bachelor of Arts in Theatre and Performance",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/theatre-performance"
+    },
+    {
+      "officialName": "Therapeutic Recreation",
+      "degreeType": "Bachelor of Arts in Therapeutic Recreation",
+      "programUrl": "https://uwaterloo.ca/future-students/programs/therapeutic-recreation"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Bachelor of Arts",
+      "url": "https://uwaterloo.ca/future-students/programs/bachelor-of-arts",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    },
+    {
+      "officialName": "Bachelor of Science",
+      "url": "https://uwaterloo.ca/future-students/programs/bachelor-of-science",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    },
+    {
+      "officialName": "Business programs",
+      "url": "https://uwaterloo.ca/future-students/programs/business",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    },
+    {
+      "officialName": "Co-op programs",
+      "url": "https://uwaterloo.ca/future-students/co-op",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    },
+    {
+      "officialName": "Education (teaching)",
+      "url": "https://uwaterloo.ca/future-students/programs/education-teaching",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    },
+    {
+      "officialName": "Environmental programs at a glance",
+      "url": "https://uwaterloo.ca/future-students/programs/environmental-degrees",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    },
+    {
+      "officialName": "Minors and specializations",
+      "url": "https://uwaterloo.ca/future-students/programs/minors",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    },
+    {
+      "officialName": "Optometry",
+      "url": "https://uwaterloo.ca/future-students/programs/optometry",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    },
+    {
+      "officialName": "Pathways to medical school and other health professions",
+      "url": "https://uwaterloo.ca/future-students/careers-health",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    },
+    {
+      "officialName": "Pharmacy",
+      "url": "https://uwaterloo.ca/future-students/programs/pharmacy",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    },
+    {
+      "officialName": "Pre-law",
+      "url": "https://uwaterloo.ca/future-students/programs/pre-law",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    },
+    {
+      "officialName": "Teaching",
+      "url": "https://uwaterloo.ca/future-students/programs/education-teaching",
+      "reason": "Exact-page review confirms this is a degree explainer, cross-program collection, customization page, teaching/pre-law/professional-school pathway, or postsecondary-entry professional doctorate rather than a distinct bachelor applicant identity."
+    }
+  ],
+  "unresolved": []
+}

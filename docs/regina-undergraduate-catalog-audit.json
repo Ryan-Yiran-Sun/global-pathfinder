@@ -1,0 +1,1633 @@
+{
+  "schoolId": "catalog-canada-19",
+  "schoolName": "University of Regina",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.uregina.ca/academics/programs/index.html",
+  "expectedDomains": [
+    "uregina.ca",
+    "sasknursingdegree.ca"
+  ],
+  "catalogAcademicYear": "2026 live Academic Programs directory",
+  "platform": "University of Regina server-rendered jPList complete Academic Programs directory plus exact-page Quick Facts",
+  "discoveredCount": 300,
+  "verifiedCount": 90,
+  "excludedCount": 210,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree.": 64,
+    "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree.": 12,
+    "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree.": 51,
+    "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree.": 13,
+    "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree.": 12,
+    "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree.": 13,
+    "Official Academic Programs card is classified by the university as Pathway, not Bachelor's Degree.": 10,
+    "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree.": 23,
+    "Official Academic Programs card is classified by the university as Camps and Youth Programs, not Bachelor's Degree.": 6,
+    "Official Academic Programs card is classified by the university as English as a Second Language (ESL), not Bachelor's Degree.": 4,
+    "Official Academic Programs card is classified by the university as Pre-professional Studies, not Bachelor's Degree.": 1,
+    "Directory card is labelled Bachelor's Degree, but the exact current Quick Facts Program field publishes only non-direct-entry credential(s): Online Bachelor of Education After Degree (OBEAD).": 1
+  },
+  "methodology": "Parsed every server-rendered card in the official Academic Programs finder. The university's own credential-type class and label define the complete 300-card denominator: all 91 unique Bachelor's Degree cards are checked against their exact program page and its Quick Facts Program field; the two collaborative nursing cards are checked against their maintained official joint-program pages after obsolete university redirects; every other officially typed card is an explicit exclusion.",
+  "note": "300 complete official program cards = 90 verified bachelor identities + 210 explicit non-bachelor exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.uregina.ca/academics/programs/index.html",
+    "https://www.uregina.ca/academics/programs/hill-levene-business/hill/accounting.html",
+    "https://www.uregina.ca/academics/programs/science/actuarial-science.html",
+    "https://www.uregina.ca/academics/programs/arts/anthropology.html",
+    "https://www.uregina.ca/academics/programs/map/art-history-curatorial-studies.html",
+    "https://www.uregina.ca/academics/programs/arts-science.html",
+    "https://www.uregina.ca/academics/programs/education/arts-education.html",
+    "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/bed-education-francaise.html",
+    "https://www.uregina.ca/academics/programs/education/baccalaureat-education-francaise-secondaire.html",
+    "https://www.uregina.ca/academics/programs/education/baccalaureat-education-francaise-elementaire.html",
+    "https://www.uregina.ca/academics/programs/social-work/social-work-bilingual.html",
+    "https://www.uregina.ca/academics/programs/science/biology.html",
+    "https://www.uregina.ca/academics/programs/hill-levene-business/hill/business-administration.html",
+    "https://www.uregina.ca/academics/programs/science/chemical-technology.html",
+    "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/cheminement-integre-pefi-droit.html",
+    "https://www.uregina.ca/academics/programs/science/chemistry-biochemistry.html",
+    "https://www.uregina.ca/academics/programs/arts/classical-medieval.html",
+    "https://www.uregina.ca/academics/programs/science/computer-science.html",
+    "https://www.uregina.ca/academics/programs/map/creative-technologies.html",
+    "https://www.uregina.ca/academics/programs/arts/criminology.html",
+    "https://www.uregina.ca/academics/programs/map/cultures-display.html",
+    "https://www.uregina.ca/academics/programs/science/data-science.html",
+    "https://www.uregina.ca/academics/programs/map/design.html",
+    "https://www.uregina.ca/academics/programs/map/devised-performance-theatre-creation.html",
+    "https://www.uregina.ca/academics/programs/arts/economics.html",
+    "https://www.uregina.ca/academics/programs/education/education-elementary-pre-k-to-8.html",
+    "https://www.uregina.ca/academics/programs/engineering/electronic-systems-engineering.html",
+    "https://www.uregina.ca/academics/programs/education/elementary-teacher-education.html",
+    "https://www.uregina.ca/academics/programs/education/elementary-teacher-education-yntep.html",
+    "https://www.uregina.ca/academics/programs/engineering/energy-systems-engineering.html",
+    "https://www.uregina.ca/academics/programs/arts/english.html",
+    "https://www.uregina.ca/academics/programs/arts/english-creative-writing.html",
+    "https://www.uregina.ca/academics/programs/science/environmental-biology.html",
+    "https://www.uregina.ca/academics/programs/engineering/environmental-systems-engineering.html",
+    "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/ba-etudes-francophone-interculturelles.html",
+    "https://www.uregina.ca/academics/programs/map/film-production.html",
+    "https://www.uregina.ca/academics/programs/map/film-studies.html",
+    "https://www.uregina.ca/academics/programs/hill-levene-business/hill/finance.html",
+    "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/ba-french-francophone-intercultural-studies.html",
+    "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/ba-french-second-language.html",
+    "https://www.uregina.ca/academics/programs/hill-levene-business/hill/general-business-studies.html",
+    "https://www.uregina.ca/academics/programs/arts/geography-environmental-studies.html",
+    "https://www.uregina.ca/academics/programs/science/geology-environmental-geoscience.html",
+    "https://www.uregina.ca/academics/programs/khs/gerontology.html",
+    "https://www.uregina.ca/academics/programs/khs/health-promotion.html",
+    "https://www.uregina.ca/academics/programs/khs/health-studies.html",
+    "https://www.uregina.ca/academics/programs/arts/history.html",
+    "https://www.uregina.ca/academics/programs/khs/human-kinetics.html",
+    "https://www.uregina.ca/academics/programs/hill-levene-business/hill/human-resource-management.html",
+    "https://www.uregina.ca/academics/programs/map/indigenous-fine-arts.html",
+    "https://www.uregina.ca/academics/programs/arts/indigenous-language-literature.html",
+    "https://www.uregina.ca/academics/programs/social-work/indigenous-social-work.html",
+    "https://www.uregina.ca/academics/programs/arts/indigenous-studies.html",
+    "https://www.uregina.ca/academics/programs/education/indigenous-teacher-education.html",
+    "https://www.uregina.ca/academics/programs/engineering/industrial-systems-engineering.html",
+    "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/ba-jd-french-francophone-intercultural-studies-law.html",
+    "https://www.uregina.ca/academics/programs/arts/international-studies.html",
+    "https://www.uregina.ca/academics/programs/arts/journalism-news-media-communication.html",
+    "https://www.uregina.ca/academics/programs/hill-levene-business/hill/marketing.html",
+    "https://www.uregina.ca/academics/programs/science/mathematics.html",
+    "https://www.uregina.ca/academics/programs/science/medical-laboratory-science.html",
+    "https://www.uregina.ca/academics/programs/science/medical-radiation-technology.html",
+    "https://www.uregina.ca/academics/programs/map/music.html",
+    "https://www.uregina.ca/academics/programs/map/music-performance-comprehensive-composition-history.html",
+    "https://www.uregina.ca/academics/programs/map/music-education.html",
+    "https://www.uregina.ca/academics/programs/education/northern-saskatchewan-indigenous-teacher-education.html",
+    "https://www.uregina.ca/academics/programs/education/online-bachelor-education-elementary.html",
+    "https://www.uregina.ca/academics/programs/arts/philosophy.html",
+    "https://www.uregina.ca/academics/programs/arts/philosophy-politics-economics.html",
+    "https://www.uregina.ca/academics/programs/khs/physical-education-literacy.html",
+    "https://www.uregina.ca/academics/programs/science/physics.html",
+    "https://www.uregina.ca/academics/programs/arts/police-studies.html",
+    "https://www.uregina.ca/academics/programs/arts/political-science.html",
+    "https://www.uregina.ca/academics/programs/map/pop-culture.html",
+    "https://www.uregina.ca/academics/programs/arts/psychology.html",
+    "https://www.uregina.ca/academics/programs/arts/religious-studies.html",
+    "https://www.uregina.ca/academics/programs/arts/resource-environmental-studies.html",
+    "https://www.sasknursingdegree.ca/scbscn/program-overview",
+    "https://www.sasknursingdegree.ca/scbscn/scbscn-bilingual-option",
+    "https://www.uregina.ca/academics/programs/education/elementary-teacher-education-suntep.html",
+    "https://www.uregina.ca/academics/programs/education/secondary-teacher-education.html",
+    "https://www.uregina.ca/academics/programs/social-work/social-work.html",
+    "https://www.uregina.ca/academics/programs/arts/sociology.html",
+    "https://www.uregina.ca/academics/programs/engineering/software-systems-engineering.html",
+    "https://www.uregina.ca/academics/programs/khs/sport-recreation-management.html",
+    "https://www.uregina.ca/academics/programs/science/statistics.html",
+    "https://www.uregina.ca/academics/programs/map/theatre-drama-studies.html",
+    "https://www.uregina.ca/academics/programs/khs/therapeutic-recreation.html",
+    "https://www.uregina.ca/academics/programs/social-work/travail-social-option-bilingue.html",
+    "https://www.uregina.ca/academics/programs/map/visual-arts-ba.html",
+    "https://www.uregina.ca/academics/programs/map/visual-arts-bfa.html",
+    "https://www.uregina.ca/academics/programs/arts/women-gender-studies.html"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting",
+      "degreeType": "Bachelor of Business Administration (BBA) with a Major in Accounting",
+      "programUrl": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/accounting.html"
+    },
+    {
+      "officialName": "Actuarial Science",
+      "degreeType": "Bachelor of Science in Actuarial Science",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/actuarial-science.html"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor of Arts in Anthropology | Bachelor of Arts Honours in Anthropology",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/anthropology.html"
+    },
+    {
+      "officialName": "Art History and Curatorial Studies",
+      "degreeType": "Bachelor of Arts in Art History and Curatorial Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/art-history-curatorial-studies.html"
+    },
+    {
+      "officialName": "Arts and Science",
+      "degreeType": "Bachelor of Arts and Science",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts-science.html"
+    },
+    {
+      "officialName": "Arts Education",
+      "degreeType": "Bachelor of Education Arts Education Elementary (BEd) | Bachelor of Education Arts Education Secondary (BEd)",
+      "programUrl": "https://www.uregina.ca/academics/programs/education/arts-education.html"
+    },
+    {
+      "officialName": "Baccalauréat en éducation française",
+      "degreeType": "Baccalauréat en éducation",
+      "programUrl": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/bed-education-francaise.html"
+    },
+    {
+      "officialName": "Baccalauréat en éducation française au secondaire",
+      "degreeType": "Baccalauréat en éducation française au secondaire | Baccalauréat en éducation française au secondaire et Baccalauréat en études francophones et interculturelles (BEd/BA)",
+      "programUrl": "https://www.uregina.ca/academics/programs/education/baccalaureat-education-francaise-secondaire.html"
+    },
+    {
+      "officialName": "Baccalauréat en éducation française élémentaire",
+      "degreeType": "Baccalauréat en éducation française élémentaire (BEd) | Baccalauréat en éducation élémentaire et BA (Français)",
+      "programUrl": "https://www.uregina.ca/academics/programs/education/baccalaureat-education-francaise-elementaire.html"
+    },
+    {
+      "officialName": "Bachelor of Social Work – Bilingual Option",
+      "degreeType": "Bachelor of Social Work (BSW)",
+      "programUrl": "https://www.uregina.ca/academics/programs/social-work/social-work-bilingual.html"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "Bachelor of Science (BSc) in Biology | BSc Honours in Biology | BSc combined major in Biology and Geography",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/biology.html"
+    },
+    {
+      "officialName": "Business Administration",
+      "degreeType": "Bachelor of Business Administration (BBA) | Bachelor of Sport and Recreation Studies Internship/Bachelor of Business Administration Joint Program (BBA/BSRS-SRMI)",
+      "programUrl": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/business-administration.html"
+    },
+    {
+      "officialName": "Chemical Technology",
+      "degreeType": "Bachelor of Science in Chemical Technology",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/chemical-technology.html"
+    },
+    {
+      "officialName": "Cheminement intégré PÉFI - Droit",
+      "degreeType": "BA en Programmes d'études francophones et interculturelles (PÉFI)",
+      "programUrl": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/cheminement-integre-pefi-droit.html"
+    },
+    {
+      "officialName": "Chemistry and Biochemistry",
+      "degreeType": "Bachelor of Science in Chemistry | Bachelor of Science Honours in Chemistry | Bachelor of Science in Biochemistry | Bachelor of Science Honours in Biochemistry",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/chemistry-biochemistry.html"
+    },
+    {
+      "officialName": "Classical and Medieval Studies",
+      "degreeType": "Bachelor of Arts in Classical and Medieval Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/classical-medieval.html"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Science (BSc) in Computer Science | Bachelor of Science Honours in Computer Science | Bachelor of Science in Computer Science and Math (combined major) | Bachelor of Science Honours in Computer Science and Math (combined major) | Bachelor of Science in Software Systems Development | Bachelor of Science in Computer Science, Business concentration",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/computer-science.html"
+    },
+    {
+      "officialName": "Creative Technologies",
+      "degreeType": "Bachelor of Arts with a major in Creative Technologies | Bachelor of Fine Arts in Creative Technologies",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/creative-technologies.html"
+    },
+    {
+      "officialName": "Criminology",
+      "degreeType": "Bachelor of Criminology (BA CRIM)",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/criminology.html"
+    },
+    {
+      "officialName": "Cultures of Display",
+      "degreeType": "Bachelor of Arts in Cultures of Display",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/cultures-display.html"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "Bachelor of Science in Data Science",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/data-science.html"
+    },
+    {
+      "officialName": "Design",
+      "degreeType": "Bachelor of Design",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/design.html"
+    },
+    {
+      "officialName": "Devised Performance and Theatre Creation (BFA)",
+      "degreeType": "Bachelor of Fine Arts in Devised Performance and Theatre Creation (BFA)",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/devised-performance-theatre-creation.html"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Arts in Economics | Bachelor of Arts Honours in Economics | Bachelor of Science in Economics | Bachelor of Science Honours in Economics",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/economics.html"
+    },
+    {
+      "officialName": "Education Elementary Pre-K-8",
+      "degreeType": "Bachelor of Education Pre-K-8",
+      "programUrl": "https://www.uregina.ca/academics/programs/education/education-elementary-pre-k-to-8.html"
+    },
+    {
+      "officialName": "Electronic Systems Engineering",
+      "degreeType": "Bachelor of Applied Science in Electronic Systems Engineering | Bachelor of Applied Science (Co-op) in Electronic Systems Engineering | Bachelor of Applied Science (Internship) in Electronic Systems Engineering",
+      "programUrl": "https://www.uregina.ca/academics/programs/engineering/electronic-systems-engineering.html"
+    },
+    {
+      "officialName": "Elementary Teacher Education",
+      "degreeType": "Bachelor of Education (BEd) Early Elementary Education (Pre-K to Grade 5) | Bachelor of Education (BEd) Middle Years Education (Grades 6 to 9)",
+      "programUrl": "https://www.uregina.ca/academics/programs/education/elementary-teacher-education.html"
+    },
+    {
+      "officialName": "Elementary Teacher Education - YNTEP",
+      "degreeType": "Bachelor of Education (BEd) Early Elementary Education (Pre-K to Grade 5)",
+      "programUrl": "https://www.uregina.ca/academics/programs/education/elementary-teacher-education-yntep.html"
+    },
+    {
+      "officialName": "Energy Systems Engineering",
+      "degreeType": "Bachelor of Applied Science in Energy Systems Engineering, Petroleum Engineering option | Bachelor of Applied Science in Energy Systems Engineering, Sustainable Energy Engineering option | Bachelor of Applied Science in Energy Systems Engineering, Energy Transportation and Storage option",
+      "programUrl": "https://www.uregina.ca/academics/programs/engineering/energy-systems-engineering.html"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts in English | Bachelor of Arts Honours in English",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/english.html"
+    },
+    {
+      "officialName": "English - Creative Writing",
+      "degreeType": "Bachelor of Arts English (Creative Writing) | Bachelor of Arts Honours English (Creative Writing)",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/english-creative-writing.html"
+    },
+    {
+      "officialName": "Environmental Biology",
+      "degreeType": "Bachelor of Science in Environmental Biology | Bachelor of Science Honours in Environmental Biology",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/environmental-biology.html"
+    },
+    {
+      "officialName": "Environmental Systems Engineering",
+      "degreeType": "Bachelor of Applied Science (BASc) in Environmental Systems Engineering",
+      "programUrl": "https://www.uregina.ca/academics/programs/engineering/environmental-systems-engineering.html"
+    },
+    {
+      "officialName": "Études francophones et interculturelles",
+      "degreeType": "Baccalauréat ès arts (BA) en études francophones et interculturelles",
+      "programUrl": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/ba-etudes-francophone-interculturelles.html"
+    },
+    {
+      "officialName": "Film Production",
+      "degreeType": "Bachelor of Fine Arts in Film Production",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/film-production.html"
+    },
+    {
+      "officialName": "Film Studies",
+      "degreeType": "Bachelor of Arts in Film Studies (BA) | Bachelor of Arts in Film Studies (BA Hons)",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/film-studies.html"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "Bachelor of Business Administration (BBA) with a Major in Finance",
+      "programUrl": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/finance.html"
+    },
+    {
+      "officialName": "French and Francophone Intercultural Studies",
+      "degreeType": "Bachelor of Arts (BA) in French and Francophone Intercultural Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/ba-french-francophone-intercultural-studies.html"
+    },
+    {
+      "officialName": "French as a Second Language",
+      "degreeType": "Bachelor of Arts in French as a Second Language (BA FSL)",
+      "programUrl": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/ba-french-second-language.html"
+    },
+    {
+      "officialName": "General Business Studies",
+      "degreeType": "Bachelor of Business Administration (BBA) with a Major in General Business Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/general-business-studies.html"
+    },
+    {
+      "officialName": "Geography and Environmental Studies",
+      "degreeType": "Bachelor of Arts in Geography and Environmental Studies | Bachelor of Arts Honours in Geography and Environmental Studies | Bachelor of Science in Geography and Environmental Studies | Bachelor of Science Honours in Geography and Environmental Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/geography-environmental-studies.html"
+    },
+    {
+      "officialName": "Geology and Environmental Geoscience",
+      "degreeType": "Bachelor of Science (BSc) in Geology | Bachelor of Science Honours in Geology | Bachelor of Science in Environmental Geoscience | Bachelor of Science Honours in Environmental Geoscience",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/geology-environmental-geoscience.html"
+    },
+    {
+      "officialName": "Gerontology",
+      "degreeType": "Bachelor of Kinesiology in Gerontology | Bachelor of Kinesiology Honours in Gerontology",
+      "programUrl": "https://www.uregina.ca/academics/programs/khs/gerontology.html"
+    },
+    {
+      "officialName": "Health Promotion",
+      "degreeType": "Bachelor of Kinesiology in Health Promotion | Bachelor of Kinesiology Honours in Health Promotion",
+      "programUrl": "https://www.uregina.ca/academics/programs/khs/health-promotion.html"
+    },
+    {
+      "officialName": "Health Studies",
+      "degreeType": "Bachelor of Health Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/khs/health-studies.html"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts in History | Bachelor of Arts Honours in History",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/history.html"
+    },
+    {
+      "officialName": "Human Kinetics",
+      "degreeType": "Bachelor of Kinesiology in Human Kinetics | Bachelor of Kinesiology Honours in Human Kinetics",
+      "programUrl": "https://www.uregina.ca/academics/programs/khs/human-kinetics.html"
+    },
+    {
+      "officialName": "Human Resource Management",
+      "degreeType": "Bachelor of Business Administration (BBA) with a Major in Human Resource Management",
+      "programUrl": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/human-resource-management.html"
+    },
+    {
+      "officialName": "Indigenous Fine Arts",
+      "degreeType": "Bachelor of Fine Arts (Indigenous Art) | Bachelor of Arts (Indigenous Art) | Bachelor of Arts (Three-year Special for students wishing to complete a combined BEd Arts Education/BA Indigenous Art degree)",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/indigenous-fine-arts.html"
+    },
+    {
+      "officialName": "Indigenous Languages",
+      "degreeType": "Bachelor of Arts in Cree, Saulteaux, and/or Linguistics | Bachelor of Arts Honours in Cree, Saulteaux, and/or Linguistics",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/indigenous-language-literature.html"
+    },
+    {
+      "officialName": "Indigenous Social Work (Qualifying)",
+      "degreeType": "Bachelor of Indigenous Social Work",
+      "programUrl": "https://www.uregina.ca/academics/programs/social-work/indigenous-social-work.html"
+    },
+    {
+      "officialName": "Indigenous Studies",
+      "degreeType": "Bachelor of Arts in Indigenous Studies | Bachelor of Arts Honours in Indigenous Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/indigenous-studies.html"
+    },
+    {
+      "officialName": "Indigenous Teacher Education",
+      "degreeType": "Bachelor of Indigenous Education (BEd) Elementary Education | Bachelor of Indigenous Education (BEd) Secondary Education: Secondary First Nations Language Minor, and Visual Arts Major",
+      "programUrl": "https://www.uregina.ca/academics/programs/education/indigenous-teacher-education.html"
+    },
+    {
+      "officialName": "Industrial Systems Engineering",
+      "degreeType": "Bachelor of Applied Science in Industrial Systems Engineering | Bachelor of Applied Science (Co-op) in Industrial Systems Engineering | Bachelor of Applied Science (Internship) in Industrial Systems Engineering",
+      "programUrl": "https://www.uregina.ca/academics/programs/engineering/industrial-systems-engineering.html"
+    },
+    {
+      "officialName": "Integrated Pathway in French and Francophone Intercultural Studies and Law - Bachelor of Arts (BA) and Juris Doctor (JD)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/ba-jd-french-francophone-intercultural-studies-law.html"
+    },
+    {
+      "officialName": "International Studies",
+      "degreeType": "Bachelor of Arts in International Studies | Bachelor of Arts Honours in International Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/international-studies.html"
+    },
+    {
+      "officialName": "Journalism, News Media, and Communication",
+      "degreeType": "Bachelor of Arts in Journalism, News Media, and Communication",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/journalism-news-media-communication.html"
+    },
+    {
+      "officialName": "Marketing",
+      "degreeType": "Bachelor of Business Administration (BBA) with a Major in Marketing",
+      "programUrl": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/marketing.html"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor of Science in Mathematics (BSc) | Bachelor of Science Honours in Mathematics | Bachelor of Science in Applied Mathematics and Statistics | Bachelor of Science in Computer Science and Mathematics (combined major)",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/mathematics.html"
+    },
+    {
+      "officialName": "Medical Laboratory Science",
+      "degreeType": "Bachelor of Medical Laboratory Science",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/medical-laboratory-science.html"
+    },
+    {
+      "officialName": "Medical Radiation Technology",
+      "degreeType": "Bachelor of Science in Medical Radiation Technology",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/medical-radiation-technology.html"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Arts in Music | Bachelor of Arts Honours in Music | Bachelor of Arts – Three Year Special in Music (combined with BEd)",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/music.html"
+    },
+    {
+      "officialName": "Music (Performance, Comprehensive, Composition, History)",
+      "degreeType": "Bachelor of Music (BMUS) Performance, Comprehensive, Composition and History major",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/music-performance-comprehensive-composition-history.html"
+    },
+    {
+      "officialName": "Music Education",
+      "degreeType": "Bachelor of Music (BMUS) | Bachelor of Music Education (BMUSED)",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/music-education.html"
+    },
+    {
+      "officialName": "Northern Saskatchewan Indigenous Teacher Education Program",
+      "degreeType": "Bachelor of Education (BEd)",
+      "programUrl": "https://www.uregina.ca/academics/programs/education/northern-saskatchewan-indigenous-teacher-education.html"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts in Philosophy",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/philosophy.html"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics",
+      "degreeType": "Bachelor of Arts in Philosophy, Politics and Economics",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/philosophy-politics-economics.html"
+    },
+    {
+      "officialName": "Physical Education and Physical Literacy",
+      "degreeType": "Bachelor of Education in Physical Education | Bachelor of Kinesiology in Physical Literacy",
+      "programUrl": "https://www.uregina.ca/academics/programs/khs/physical-education-literacy.html"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science in Physics | Bachelor of Science in Applied Physics | Bachelor of Science Honours in Physics",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/physics.html"
+    },
+    {
+      "officialName": "Police Studies",
+      "degreeType": "Bachelor of Arts in Police Studies (BAPS)",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/police-studies.html"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts in Political Science | Bachelor of Arts Honours in Political Science",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/political-science.html"
+    },
+    {
+      "officialName": "Pop Culture",
+      "degreeType": "Bachelor of Arts in Media, Art and Performance (Pop Culture)",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/pop-culture.html"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Arts in Psychology | Bachelor of Arts Honours in Psychology | Bachelor of Science in Psychology | Bachelor of Science Honours in Psychology",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/psychology.html"
+    },
+    {
+      "officialName": "Religious Studies",
+      "degreeType": "Bachelor of Arts in Religious Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/religious-studies.html"
+    },
+    {
+      "officialName": "Resource and Environmental Studies",
+      "degreeType": "Bachelor of Arts in Resource and Environmental Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/resource-environmental-studies.html"
+    },
+    {
+      "officialName": "Saskatchewan Collaborative Bachelor of Science in Nursing (SCBScN)",
+      "degreeType": "Saskatchewan Collaborative Bachelor of Science in Nursing (SCBScN)",
+      "programUrl": "https://www.sasknursingdegree.ca/scbscn/program-overview"
+    },
+    {
+      "officialName": "Saskatchewan Collaborative Bachelor of Science in Nursing (SCBScN) – Bilingual Option",
+      "degreeType": "Saskatchewan Collaborative Bachelor of Science in Nursing (SCBScN) – Bilingual Option",
+      "programUrl": "https://www.sasknursingdegree.ca/scbscn/scbscn-bilingual-option"
+    },
+    {
+      "officialName": "Elementary Teacher Education - SUNTEP",
+      "degreeType": "Bachelor of Education (BEd) Elementary Education (Pre-K to Grade 8)",
+      "programUrl": "https://www.uregina.ca/academics/programs/education/elementary-teacher-education-suntep.html"
+    },
+    {
+      "officialName": "Secondary Teacher Education",
+      "degreeType": "Bachelor of Education (BEd) Program in Secondary Education | Baccalauréat en éducation secondaire, française | Baccalauréat en éducation secondaire, française, for graduates with approved degrees | Bachelor of Education/Bachelor of Kinesiology (BEd/BKin) | Bachelor of Education/Bachelor of Science (BEd/BSc) (Mathematics) | BMusEd/BMus Program",
+      "programUrl": "https://www.uregina.ca/academics/programs/education/secondary-teacher-education.html"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "Bachelor of Social Work (BSW)",
+      "programUrl": "https://www.uregina.ca/academics/programs/social-work/social-work.html"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts in Sociology | Bachelor of Arts Honours in Sociology",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/sociology.html"
+    },
+    {
+      "officialName": "Software Systems Engineering",
+      "degreeType": "Bachelor of Applied Science in Software Systems Engineering | Bachelor of Applied Science (Co-op) in Software Systems Engineering | Bachelor of Applied Science (Internship) in Software Systems Engineering",
+      "programUrl": "https://www.uregina.ca/academics/programs/engineering/software-systems-engineering.html"
+    },
+    {
+      "officialName": "Sport and Recreation Management",
+      "degreeType": "Bachelor of Sport and Recreation Studies in Sport and Recreation Management | Bachelor of Sport and Recreation Studies Honours | Bachelor of Sport and Recreation Studies Internship/Bachelor of Business Administration Joint Program",
+      "programUrl": "https://www.uregina.ca/academics/programs/khs/sport-recreation-management.html"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor of Science in Statistics (BSc) | Bachelor of Science Honours in Statistics | Bachelor of Science in Applied Mathematics and Statistics | Bachelor of Science in Statistics and Economics (combined major)",
+      "programUrl": "https://www.uregina.ca/academics/programs/science/statistics.html"
+    },
+    {
+      "officialName": "Theatre and Drama Studies",
+      "degreeType": "Bachelor of Arts in Theatre and Drama Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/theatre-drama-studies.html"
+    },
+    {
+      "officialName": "Therapeutic Recreation",
+      "degreeType": "Bachelor of Sport & Recreation Studies in Therapeutic Recreation",
+      "programUrl": "https://www.uregina.ca/academics/programs/khs/therapeutic-recreation.html"
+    },
+    {
+      "officialName": "Travail Social – Option Bilingue",
+      "degreeType": "Baccalauréat en travail social – Option bilingue",
+      "programUrl": "https://www.uregina.ca/academics/programs/social-work/travail-social-option-bilingue.html"
+    },
+    {
+      "officialName": "Visual Arts (BA)",
+      "degreeType": "Bachelor of Arts in Visual Arts (BA) | Bachelor of Arts Honours in Visual Art (BAHons)",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/visual-arts-ba.html"
+    },
+    {
+      "officialName": "Visual Arts (BFA)",
+      "degreeType": "Bachelor of Fine Arts in Visual Arts (BFA)",
+      "programUrl": "https://www.uregina.ca/academics/programs/map/visual-arts-bfa.html"
+    },
+    {
+      "officialName": "Women's and Gender Studies",
+      "degreeType": "Bachelor of Arts in Women's and Gender Studies | Bachelor of Arts Honours in Women's and Gender Studies",
+      "programUrl": "https://www.uregina.ca/academics/programs/arts/women-gender-studies.html"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Administration — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/administration.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Administration (FNUniv) — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/dip-administration-fnuniv.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Administration in Leadership — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/levene/master-administration-leadership.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Adult Education and Human Resource Development (MEd) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/education/masters-adult-education-human-resource-development.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Advanced Leadership — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/advanced-leadership.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Advanced Manufacturing — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/engineering/master-cert-advanced-manufacturing.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Advanced Studio Art — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/cert-advanced-studio-art.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Aging Studies (MA, MSc) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/arts/master-aging-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Animation — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/cert-animation.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Artificial Intelligence in Engineering — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/engineering/master-cert-artificial-intelligence-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Artificial Intelligence: Machine Learning Solutions — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/artificial-intelligence.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Arts Education — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/education/arts-education.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Audio Recording and Sound Design — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/cert-audio-recording-sound-design.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Baccalauréat en éducation française — Pathway",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/bed-education-francaise.html",
+      "reason": "Official Academic Programs card is classified by the university as Pathway, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Baccalauréat en éducation française — Pathway",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/bed-education-francaise.html",
+      "reason": "Official Academic Programs card is classified by the university as Pathway, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Baccalauréat en éducation française au secondaire après diplôme — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/education/baccalaureat-education-francaise-secondaire-apres-diplome.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Baccalauréat en éducation française élémentaire après diplôme — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/education/baccalaureat-education-francaise-elementaire-apres-diplome.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Bachelor of Social Work After Degree — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/social-work/social-work-after-degree.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Bilingual Minor in African Studies — Pathway",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/bilingual-minor-african-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Pathway, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Biology (MSc, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-biology.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Biology (MSc, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-biology.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Business Administration — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/dip-business-administration.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Business Administration (EMBA) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/levene/master-executive-business-administration.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Business Administration (MBA) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/levene/master-business-administration.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Business Analysis — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/business-analysis.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Business Communications — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/business-communications.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Carbon Capture, Utilization and Storage — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/engineering/master-cert-carbon-capture-utilization-storage.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Certificat en traduction — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/cert-traduction.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Certificate in Translation — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/cert-translation.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Change Management — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/change-management-innovation.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Cheminement intégré PÉFI - Droit — Pathway",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/cheminement-integre-pefi-droit.html",
+      "reason": "Official Academic Programs card is classified by the university as Pathway, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Chemistry and Biochemistry (MSc, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-chemistry-biochemistry.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Chemistry and Biochemistry (MSc, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-chemistry-biochemistry.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Chinese Language and Culture — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/cert-chinese.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Clinical Psychology (MSc, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/arts/master-phd-clinical-psychology.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Clinical Psychology (MSc, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/arts/master-phd-clinical-psychology.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Collaborative Nurse Practitioner Program (CNPP) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/nursing/master-nurse-practitioner.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Computer Science — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/science/computer-science-diplomas.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Computer Science (MSc, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-computer-science.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Computer Science (MSc, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-computer-science.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Conservatory Creative Camps — Camps and Youth Programs",
+      "url": "https://www.uregina.ca/academics/programs/camps-youth/camps-creative.html",
+      "reason": "Official Academic Programs card is classified by the university as Camps and Youth Programs, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Creative Practice — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/cert-creative-practice.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Creative Technologies — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/creative-technologies.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Criminology — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/criminology.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Criminology — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/criminology.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Custom Training — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/custom-training.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Digital Marketing — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/dip-digital-marketing.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Digital Marketing — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/cert-digital-marketing.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Early Learning - Music — Camps and Youth Programs",
+      "url": "https://www.uregina.ca/academics/programs/camps-youth/early-learning-music-arts.html",
+      "reason": "Official Academic Programs card is classified by the university as Camps and Youth Programs, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Earth Sciences (MSc, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-earth-sciences.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Earth Sciences (MSc, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-earth-sciences.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Economics — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/economics.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Education — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/education/cert-education.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Education (PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/education/phd-education.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Educational Psychology (MEd) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/education/masters-educational-psychology.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Educational Technology and Media (MCert.) — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/education/masters-cert-educational-technology-media.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Effective Communication — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/effective-communication.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Electronic Systems Engineering (MASc, MEng, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-electronic-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Electronic Systems Engineering (MASc, MEng, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-electronic-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Elementary Teacher Education — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/education/elementary-teacher-education.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Elementary Teacher Education - YNTEP — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/education/elementary-teacher-education-yntep.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Energy Systems Engineering — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-energy-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Energy Systems Engineering — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-energy-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Engineering Management — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/engineering/master-cert-engineering-management.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "English and Creative Writing (MA) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/arts/master-english-creative-writing.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "English for Academic Purposes — English as a Second Language (ESL)",
+      "url": "https://www.uregina.ca/academics/programs/english-second-language/esl-english-academic-purposes.html",
+      "reason": "Official Academic Programs card is classified by the university as English as a Second Language (ESL), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Environmental Systems Engineering (MASc, MEng, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-environmental-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Environmental Systems Engineering (MASc, MEng, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-environmental-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Equity, Diversity, Inclusion and Indigenization — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/levene/grad-cert-equity-diversity-inclusion-indigenization.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Études francophones et interculturelles — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/ma-phd-etudes-francophones-interculturelles.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Études francophones et interculturelles — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/cert-etudes-francophones-interculturelles.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Experimental and Applied Psychology (MSc, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/arts/master-phd-experimental-applied-psychology.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Experimental and Applied Psychology (MSc, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/arts/master-phd-experimental-applied-psychology.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Explore — English as a Second Language (ESL)",
+      "url": "https://www.uregina.ca/academics/programs/english-second-language/esl-explore.html",
+      "reason": "Official Academic Programs card is classified by the university as English as a Second Language (ESL), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Extended Studies in Aboriginal Education — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/extended-studies-aboriginal-education.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Extended Studies in First Nations Language — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/extended-studies-first-nations-language.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Extended Studies in Inclusive Education — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/extended-studies-inclusive-education.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Film Production — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/cert-film-production.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Film Production (MFA) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/map/master-film-production.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Film Studies (MA) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/map/master-film-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Forensic Psychology — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/cert-forensic-psychology.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Science — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/science/science.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Science — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/science/science.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "français langue seconde — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/cert-francais-langue-seconde.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "French and Francophone Intercultural Studies — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/ma-phd-french-francophone-intercultural-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "French and Francophone Intercultural Studies — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/ma-phd-french-francophone-intercultural-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "French and Francophone Intercultural Studies (CFFIS) — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/cert-french-francophone-intercultural-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "French as a Second Language (CFSL) — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/cert-french-second-language.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Geothermal Engineering — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/engineering/master-cert-geothermal-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "German Language and Culture — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/cert-german-language-culture.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Graduate Studies — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/graduate/grad-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Graduate Studies — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/graduate/grad-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Graduate Studies — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/graduate/grad-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Group Music Programs — Camps and Youth Programs",
+      "url": "https://www.uregina.ca/academics/programs/camps-youth/group-music-programs.html",
+      "reason": "Official Academic Programs card is classified by the university as Camps and Youth Programs, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Health and Medical Humanities — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/health-medical-humanities.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Health Studies — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/khs/health-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Health Studies — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/khs/health-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "High Impact Leadership — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/high-impact-leadership.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "History (MA) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/arts/masters-arts-history.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Hospitality, Tourism and Gaming Entertainment Management — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/hospitality-tourism-gaming-entertainment-management.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Human Resource Management (MHRM) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/levene/master-human-resource-management.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Human Resource Management — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/levene/master-cert-human-resource-management.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Master's Certificate in Human Resources Administration in Education — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/education/masters-human-resources-administration.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Ideation, Creativity and Entrepreneurship — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/cert-ideation-creativity-entrepreneurship.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Birth Worker Certificate — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/khs/indigenous-birth-support-worker-certificate.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Communication Arts — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/dip-indigenous-communication-arts.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Economic Development — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/indigenous-economic-development.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Education (MIEd) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/education/masters-indigenous-education.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Environmental Management — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/indigenous-environmental-management.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Fine Arts — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/cert-indigenous-fine-arts.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Health Practice — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/khs/cert-indigenous-health-practice.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Journalism and Communication — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/cert-indigenous-journalism-communications.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Language — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/indigenous-language.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Language Education (MILEd) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/education/masters-indigenous-language-education.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Language Guardianship — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/indigenous-language-guardianship.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Literatures in English — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/cert-indigenous-literatures.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Management — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/indigenous-management.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Social Work — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/social-work/master-indigenous-social-work.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Social Work (Qualifying) — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/social-work/indigenous-social-work.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Indigenous Teacher Education — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/education/indigenous-teacher-education.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Industrial Systems Engineering (MASc, MEng, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-industrial-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Industrial Systems Engineering (MASc, MEng, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-industrial-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Integrated Pathway in French and Francophone Intercultural Studies and Law - Bachelor of Arts (BA) and Juris Doctor (JD) — Pathway",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/ba-jd-french-francophone-intercultural-studies-law.html",
+      "reason": "Official Academic Programs card is classified by the university as Pathway, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Intercultural Leadership — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/cert-intercultural-leadership.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "International Business — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/hill/cert-international-business.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "International Studies — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/international-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Japanese Language and Culture — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/cert-japanese.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Kinesiology (MKin) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/khs/masters-kinesiology.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Kinesiology and Health Studies (MSc, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/khs/master-phd-kinesiology-health-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Kinesiology and Health Studies (MSc, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/khs/master-phd-kinesiology-health-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Labour Relations (MCert.) — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/levene/master-cert-labour-relations.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Language and Culture — English as a Second Language (ESL)",
+      "url": "https://www.uregina.ca/academics/programs/english-second-language/esl-language-culture.html",
+      "reason": "Official Academic Programs card is classified by the university as English as a Second Language (ESL), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Language Instruction for Newcomers to Canada — English as a Second Language (ESL)",
+      "url": "https://www.uregina.ca/academics/programs/english-second-language/esl-language-instruction-newcomers-canada.html",
+      "reason": "Official Academic Programs card is classified by the university as English as a Second Language (ESL), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Leadership — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/leadership.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Liberal Arts — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/cert-dip-liberal-arts.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Liberal Arts — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/cert-dip-liberal-arts.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Local Government Administration / Advanced Local Government Administration — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/local-government-administration.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Maîtrise en éducation française — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/med-education-francaise.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Management — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/management.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Master of French Education — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/med-french-education.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Master’s Certificate in Teaching English to Speakers of Other Languages (TESOL) — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/education/masters-cert-teaching-english-tesol.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Mathematics and Statistics (MSc, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-mathematics-statistics.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Mathematics and Statistics (MSc, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-mathematics-statistics.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Media and Artistic Research (MA, MFA, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/map/master-phd-media-artistic-research.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Media and Artistic Research (MA, MFA, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/map/master-phd-media-artistic-research.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Media, Art, and Performance — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/cert-media-art-performance.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Mineure bilingue en études africaines — Pathway",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/mineure-bilangue-etudes-africaines.html",
+      "reason": "Official Academic Programs card is classified by the university as Pathway, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Mineure en français — Pathway",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/fr/mineur-francais.html",
+      "reason": "Official Academic Programs card is classified by the university as Pathway, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Minor in French — Pathway",
+      "url": "https://www.uregina.ca/academics/programs/la-cite-universitaire-francophone/en/minor-french.html",
+      "reason": "Official Academic Programs card is classified by the university as Pathway, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Movement and Dance at the Conservatory — Camps and Youth Programs",
+      "url": "https://www.uregina.ca/academics/programs/camps-youth/movement-dance.html",
+      "reason": "Official Academic Programs card is classified by the university as Camps and Youth Programs, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Museum and Heritage Studies — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/cert-museum-heritage-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Music - Conducting (MMus) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/map/master-music-conducting.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Master of Music (MMus) in Performance (Orchestral instruments), Master of Music (MMus) in Performance (Keyboard instruments) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/map/master-music-performance-instruments.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Music Performance – Voice (MMus) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/map/master-music-performance-voice.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Musical Theatre and Drama — Camps and Youth Programs",
+      "url": "https://www.uregina.ca/academics/programs/camps-youth/musical-theatre-drama.html",
+      "reason": "Official Academic Programs card is classified by the university as Camps and Youth Programs, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Musicology and Music Theory (MA) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/map/master-musicology-music-theory.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Nonprofit Sector Leadership and Innovation — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/nonprofit-sector-leadership-innovation.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Northern Saskatchewan Indigenous Teacher Education Program — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/education/northern-saskatchewan-indigenous-teacher-education.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Nursing (Course-based) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/nursing/master-nursing-course-based.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "PhD in Nursing — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/nursing/phd-nursing-education-special-case.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Graduate Certificate in Nursing Education — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/nursing/grad-cert-nursing-education.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Nursing Leadership — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/nursing/grad-cert-nursing-leadership.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "After Degree Nursing Program (ADNP) — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/nursing/nursing-after-degree.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Nursing Readiness — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/nursing-readiness-cert.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Online Bachelor of Education (Elementary) — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/education/online-bachelor-education-elementary.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Organization Studies — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/levene/master-organization-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Organizational Leadership (MCert.) — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/levene/master-organizational-leadership.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Petroleum Systems Engineering (MASc, MEng, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-petroleum-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Petroleum Systems Engineering (MASc, MEng, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-petroleum-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Physics (MSc, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-physics.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Physics (MSc, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/science/master-phd-physics.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Politics and International Governance — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/cert-politics-international-governance.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Pre-professional Studies — Pre-professional Studies",
+      "url": "https://www.uregina.ca/academics/programs/pre-professional-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Pre-professional Studies, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Private Music Lessons — Camps and Youth Programs",
+      "url": "https://www.uregina.ca/academics/programs/camps-youth/private-music-lessons.html",
+      "reason": "Official Academic Programs card is classified by the university as Camps and Youth Programs, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Process Systems Engineering (MASc, MEng, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-process-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Process Systems Engineering (MASc, MEng, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-process-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Project Management — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/project-management.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Project Management (MCert.) — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/hill-levene-business/levene/master-project-management.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Public Policy and Administration — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/johnson-shoyama-graduate-school/jsgs.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Public Policy and Administration — Graduate Certificate",
+      "url": "https://www.uregina.ca/academics/programs/johnson-shoyama-graduate-school/jsgs.html",
+      "reason": "Official Academic Programs card is classified by the university as Graduate Certificate, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Public Policy and Administration — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/johnson-shoyama-graduate-school/jsgs.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Public Relations / Advanced Public Relations and Communications Management — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/public-relations.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Certificate in Queer, Trans, and Gender Studies — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/queer-trans-gender-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Reconciliation Studies — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/cce/reconciliation-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Religious Studies (MA) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/arts/masters-religious-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Rick Hansen Foundation Accessibility Certification — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/rick-hansen-accessibility.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Saskatchewan Collaborative Bachelor of Science in Nursing (SCBScN) - LPN to BScN Pathway — Pathway",
+      "url": "https://www.uregina.ca/academics/programs/nursing/nursing-lpn-bcscn-pathway.html",
+      "reason": "Official Academic Programs card is classified by the university as Pathway, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Saskatchewan Collaborative Bachelor of Science in Nursing (SCBScN) - RPN to BScN Pathway — Pathway",
+      "url": "https://www.uregina.ca/academics/programs/nursing/nursing-rpn-bcscn-pathway.html",
+      "reason": "Official Academic Programs card is classified by the university as Pathway, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Secondary Teacher Education — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/education/secondary-teacher-education.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Social Work (MSW) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/social-work/master-social-work.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Sociology and Social Studies (MA) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/arts/master-sociology-social-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Software Systems Engineering (MASc, MEng, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-software-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Software Systems Engineering (MASc, MEng, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/engineering/masters-phd-software-systems-engineering.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Spanish Language and Hispanic Cultures — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/cert-spanish-language-hispanic-culture.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Special Case or Interdisciplinary Program (MA, MFA, MSc, PhD) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/graduate/special-case-interdisciplinary.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Special Case or Interdisciplinary Program (MA, MFA, MSc, PhD) — Doctorate Degree",
+      "url": "https://www.uregina.ca/academics/programs/graduate/special-case-interdisciplinary.html",
+      "reason": "Official Academic Programs card is classified by the university as Doctorate Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Statistics — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/science/statistics.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "String Performance Post-Baccalaureate — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/dip-string-performance-post-baccalaureate.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "String Performance Post-Baccalaureate — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/dip-string-performance-post-baccalaureate.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Sustainability — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/cert-sustainability.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Teaching, Learning and Leadership — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/education/masters-education-teaching-learning-leadership.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Trauma-Informed/Sensitive Pedagogies and Practices — Professional Development",
+      "url": "https://www.uregina.ca/academics/programs/professional-development/trauma-informed-sensitive-pedagogies-practices.html",
+      "reason": "Official Academic Programs card is classified by the university as Professional Development, not Bachelor's Degree."
+    },
+    {
+      "officialName": "User Experience Design — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/cert-user-experience-design.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Visual Arts — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/cert-visual-arts.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Visual Arts (MFA) — Master's Degree",
+      "url": "https://www.uregina.ca/academics/programs/map/master-visual-arts.html",
+      "reason": "Official Academic Programs card is classified by the university as Master's Degree, not Bachelor's Degree."
+    },
+    {
+      "officialName": "Visual Arts Post-Baccalaureate — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/cert-visual-arts-post-baccalaureate.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Visual Communication Design — Certificate (1 - 2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/map/cert-visual-communication-design.html",
+      "reason": "Official Academic Programs card is classified by the university as Certificate (1 - 2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Women's and Gender Studies — After Degree (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/women-gender-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as After Degree (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Women's and Gender Studies — Diploma (2 Years)",
+      "url": "https://www.uregina.ca/academics/programs/arts/women-gender-studies.html",
+      "reason": "Official Academic Programs card is classified by the university as Diploma (2 Years), not Bachelor's Degree."
+    },
+    {
+      "officialName": "Online Bachelor of Education (Elementary) — Bachelor's Degree",
+      "url": "https://www.uregina.ca/academics/programs/education/online-bachelor-education-elementary.html",
+      "reason": "Directory card is labelled Bachelor's Degree, but the exact current Quick Facts Program field publishes only non-direct-entry credential(s): Online Bachelor of Education After Degree (OBEAD)."
+    }
+  ],
+  "unresolved": []
+}

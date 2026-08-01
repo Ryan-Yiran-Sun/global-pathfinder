@@ -1,0 +1,21 @@
+node_modules
+.pnpm-store
+dist
+release
+.DS_Store
+*.log
+*.tsbuildinfo
+.env
+.env.local
+.runtime
+tmp/
+
+# Regenerable raw acquisition caches. Runtime-verified datasets live under
+# src/data and public/data; these multi-gigabyte source-page caches are local.
+docs/catalog-evidence/
+docs/requirement-evidence/
+docs/ranking-page-cache/
+docs/fee-evidence/
+docs/field-evidence/
+docs/catalog-platform-evidence/
+docs/program-field-evidence/

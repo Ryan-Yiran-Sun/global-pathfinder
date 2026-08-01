@@ -1,0 +1,247 @@
+{
+  "schoolId": "catalog-singapore-3",
+  "schoolName": "LASALLE College of the Arts",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.lasalle.edu.sg/wp-json/wp/v2/programmes?per_page=100&_fields=id,link,slug,title,type&_envelope=1",
+  "expectedDomains": [
+    "lasalle.edu.sg"
+  ],
+  "catalogAcademicYear": "Current official programme directory checked 2026-07-30",
+  "platform": "Official WordPress REST program collection with X-WP-Total denominator",
+  "discoveredCount": 36,
+  "verifiedCount": 16,
+  "excludedCount": 20,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Postgraduate programme; not a bachelor degree identity.": 9,
+    "Diploma programme; not a bachelor degree identity.": 11
+  },
+  "methodology": "Used the official public WordPress REST collection with `_envelope=1`, asserted HTTP 200, X-WP-Total, X-WP-TotalPages=1, response length and unique post IDs, then accounted for every official program post. Bachelor retention follows the collection own explicit programme path/title or Major label; diploma, minor and postgraduate rows are explicit exclusions.",
+  "note": "36 official program posts = 16 verified bachelor identities + 20 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.lasalle.edu.sg/wp-json/wp/v2/programmes?per_page=100&_fields=id,link,slug,title,type&_envelope=1",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/fine-arts",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/music-business",
+    "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-arts-and-ecology",
+    "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-music-therapy",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/design-social-futures",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/art-histories-and-curatorial-practices-asia-and-world",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/international-contemporary-dance-practices",
+    "https://www.lasalle.edu.sg/study/programmes/diploma/diploma-interior-design",
+    "https://www.lasalle.edu.sg/study/programmes/diploma/fine-arts",
+    "https://www.lasalle.edu.sg/study/programmes/diploma/creative-direction-fashion",
+    "https://www.lasalle.edu.sg/study/programmes/diploma/audio-production",
+    "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-asian-art-histories",
+    "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-fine-arts",
+    "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-design",
+    "https://www.lasalle.edu.sg/study/programmes/diploma/performance",
+    "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-creative-writing",
+    "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-arts-and-cultural-leadership",
+    "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-arts-pedagogy-and-practice",
+    "https://www.lasalle.edu.sg/study/programmes/diploma/theatre-production-and-management",
+    "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-art-therapy",
+    "https://www.lasalle.edu.sg/study/programmes/diploma/animation",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/musical-theatre",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/design-communication",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/fashion-design-and-textiles",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/fashion-media-and-industries",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/film",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/interior-design",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/music",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/product-design",
+    "https://www.lasalle.edu.sg/study/programmes/diploma/broadcast-media",
+    "https://www.lasalle.edu.sg/study/programmes/diploma/dance",
+    "https://www.lasalle.edu.sg/study/programmes/diploma/design-communication-and-experiences",
+    "https://www.lasalle.edu.sg/study/programmes/diploma/music",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/arts-management",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/acting",
+    "https://www.lasalle.edu.sg/study/programmes/ba-hons/animation-art"
+  ],
+  "records": [
+    {
+      "officialName": "BA (Hons) Fine Arts",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/fine-arts"
+    },
+    {
+      "officialName": "BA (Hons) Music Business",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/music-business"
+    },
+    {
+      "officialName": "BA (Hons) Design for Social Futures",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/design-social-futures"
+    },
+    {
+      "officialName": "BA (Hons) Art Histories and Curatorial Practices: Asia and the World",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/art-histories-and-curatorial-practices-asia-and-world"
+    },
+    {
+      "officialName": "BA (Hons) International Contemporary Dance Practices",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/international-contemporary-dance-practices"
+    },
+    {
+      "officialName": "BA (Hons) Musical Theatre",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/musical-theatre"
+    },
+    {
+      "officialName": "BA (Hons) Design Communication",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/design-communication"
+    },
+    {
+      "officialName": "BA (Hons) Fashion Design and Textiles",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/fashion-design-and-textiles"
+    },
+    {
+      "officialName": "BA (Hons) Fashion Media and Industries",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/fashion-media-and-industries"
+    },
+    {
+      "officialName": "BA (Hons) Film",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/film"
+    },
+    {
+      "officialName": "BA (Hons) Interior Design",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/interior-design"
+    },
+    {
+      "officialName": "BA (Hons) Music",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/music"
+    },
+    {
+      "officialName": "BA (Hons) Product Design",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/product-design"
+    },
+    {
+      "officialName": "BA (Hons) Arts Management",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/arts-management"
+    },
+    {
+      "officialName": "BA (Hons) Acting",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/acting"
+    },
+    {
+      "officialName": "BA (Hons) Animation Art",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.lasalle.edu.sg/study/programmes/ba-hons/animation-art"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "MA Arts and Ecology",
+      "url": "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-arts-and-ecology",
+      "reason": "Postgraduate programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "MA Music Therapy",
+      "url": "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-music-therapy",
+      "reason": "Postgraduate programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Diploma in Interior Design",
+      "url": "https://www.lasalle.edu.sg/study/programmes/diploma/diploma-interior-design",
+      "reason": "Diploma programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Diploma in Fine Arts",
+      "url": "https://www.lasalle.edu.sg/study/programmes/diploma/fine-arts",
+      "reason": "Diploma programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Diploma in Creative Direction for Fashion",
+      "url": "https://www.lasalle.edu.sg/study/programmes/diploma/creative-direction-fashion",
+      "reason": "Diploma programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Diploma in Audio Production",
+      "url": "https://www.lasalle.edu.sg/study/programmes/diploma/audio-production",
+      "reason": "Diploma programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "MA Asian Art Histories",
+      "url": "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-asian-art-histories",
+      "reason": "Postgraduate programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "MA Fine Arts",
+      "url": "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-fine-arts",
+      "reason": "Postgraduate programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "MA Design",
+      "url": "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-design",
+      "reason": "Postgraduate programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Diploma in Performance",
+      "url": "https://www.lasalle.edu.sg/study/programmes/diploma/performance",
+      "reason": "Diploma programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "MA Creative Writing",
+      "url": "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-creative-writing",
+      "reason": "Postgraduate programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "MA Arts and Cultural Leadership",
+      "url": "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-arts-and-cultural-leadership",
+      "reason": "Postgraduate programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "MA Arts Pedagogy and Practice",
+      "url": "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-arts-pedagogy-and-practice",
+      "reason": "Postgraduate programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Diploma in Theatre Production and Management",
+      "url": "https://www.lasalle.edu.sg/study/programmes/diploma/theatre-production-and-management",
+      "reason": "Diploma programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "MA Art Therapy",
+      "url": "https://www.lasalle.edu.sg/study/programmes/postgraduate/ma-art-therapy",
+      "reason": "Postgraduate programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Diploma in Animation",
+      "url": "https://www.lasalle.edu.sg/study/programmes/diploma/animation",
+      "reason": "Diploma programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Diploma in Broadcast Media",
+      "url": "https://www.lasalle.edu.sg/study/programmes/diploma/broadcast-media",
+      "reason": "Diploma programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Diploma in Dance",
+      "url": "https://www.lasalle.edu.sg/study/programmes/diploma/dance",
+      "reason": "Diploma programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Diploma in Design for Communication and Experiences",
+      "url": "https://www.lasalle.edu.sg/study/programmes/diploma/design-communication-and-experiences",
+      "reason": "Diploma programme; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Diploma in Music",
+      "url": "https://www.lasalle.edu.sg/study/programmes/diploma/music",
+      "reason": "Diploma programme; not a bachelor degree identity."
+    }
+  ],
+  "unresolved": []
+}

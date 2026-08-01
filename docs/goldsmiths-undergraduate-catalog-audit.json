@@ -1,0 +1,453 @@
+{
+  "schoolId": "catalog-united-kingdom-37",
+  "schoolName": "Goldsmiths University of London",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.gold.ac.uk/course-finder/results/?collection=goldsmiths~sp-courses&query=&num_ranks=500&f.Course%20level%7Ccourselevel=Undergraduate%20and%20Integrated%20Degrees%3Cbr%20%2F%3E%28BA%2C%20BSc%2C%20BMus%2C%20LLB%29",
+  "expectedDomains": [
+    "gold.ac.uk"
+  ],
+  "catalogAcademicYear": "Live course finder checked 2026-07-30",
+  "platform": "Goldsmiths official Funnelback Course Finder",
+  "discoveredCount": 71,
+  "verifiedCount": 71,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Queried the official Course Finder with the publisher-defined Undergraduate and Integrated Degrees facet and a 500-result page size. Parsed every unique programme card and asserted that the result pagination contains only the single complete page.",
+  "note": "71 official undergraduate/integrated-degree cards = 71 verified exact identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.gold.ac.uk/course-finder/results/?collection=goldsmiths~sp-courses&query=&num_ranks=500&f.Course%20level%7Ccourselevel=Undergraduate%20and%20Integrated%20Degrees%3Cbr%20%2F%3E%28BA%2C%20BSc%2C%20BMus%2C%20LLB%29",
+    "https://www.gold.ac.uk/ug/ba-anthropology",
+    "https://www.gold.ac.uk/ug/ba-anthropology-media-digital-practice",
+    "https://www.gold.ac.uk/ug/ba-applied-psychosocial-psychotherapy-studies",
+    "https://www.gold.ac.uk/ug/ba-arts-management",
+    "https://www.gold.ac.uk/ug/ba-curating",
+    "https://www.gold.ac.uk/ug/ba-design",
+    "https://www.gold.ac.uk/ug/ba-diverse-dance-styles",
+    "https://www.gold.ac.uk/ug/ba-economics",
+    "https://www.gold.ac.uk/ug/ba-economics-law",
+    "https://www.gold.ac.uk/ug/ba-education",
+    "https://www.gold.ac.uk/ug/ba-english",
+    "https://www.gold.ac.uk/ug/ba-english-creative-writing",
+    "https://www.gold.ac.uk/ug/ba-fine-art",
+    "https://www.gold.ac.uk/ug/ba-fine-art-history-of-art",
+    "https://www.gold.ac.uk/ug/ba-fine-art-extension",
+    "https://www.gold.ac.uk/ug/ba-history",
+    "https://www.gold.ac.uk/ug/ba-history-of-art",
+    "https://www.gold.ac.uk/ug/ba-history-politics",
+    "https://www.gold.ac.uk/ug/ba-international-relations",
+    "https://www.gold.ac.uk/ug/ba-journalism",
+    "https://www.gold.ac.uk/ug/ba-media-communications",
+    "https://www.gold.ac.uk/ug/ba-musical-theatre",
+    "https://www.gold.ac.uk/ug/ba-photography",
+    "https://www.gold.ac.uk/ug/ba-politics-international-relations",
+    "https://www.gold.ac.uk/ug/ba-politics-philosophy-economics",
+    "https://www.gold.ac.uk/ug/ba-promotional-media",
+    "https://www.gold.ac.uk/ug/ba-social-community-work",
+    "https://www.gold.ac.uk/ug/ba-community-youth-work",
+    "https://www.gold.ac.uk/ug/ba-social-work",
+    "https://www.gold.ac.uk/ug/ba-sociology",
+    "https://www.gold.ac.uk/ug/ba-sociology-criminology",
+    "https://www.gold.ac.uk/ug/ba-acting-performance-making",
+    "https://www.gold.ac.uk/ug/bmus-music",
+    "https://www.gold.ac.uk/ug/bmus-popular-music",
+    "https://www.gold.ac.uk/ug/bsc-business-computing-entrepreneurship",
+    "https://www.gold.ac.uk/ug/bsc-business-management",
+    "https://www.gold.ac.uk/ug/bsc-computer-science",
+    "https://www.gold.ac.uk/ug/bsc-computer-science-artificial-intelligence-data-science",
+    "https://www.gold.ac.uk/ug/bsc-computer-science-cybersecurity",
+    "https://www.gold.ac.uk/ug/bsc-computer-science-software-engineering",
+    "https://www.gold.ac.uk/ug/bsc-computer-science-user-experience",
+    "https://www.gold.ac.uk/ug/bsc-creative-computing",
+    "https://www.gold.ac.uk/ug/bsc-criminology-criminal-justice",
+    "https://www.gold.ac.uk/ug/bsc-digital-arts-computing",
+    "https://www.gold.ac.uk/ug/bsc-economics",
+    "https://www.gold.ac.uk/ug/bsc-economics-data-science",
+    "https://www.gold.ac.uk/ug/economics-finance-accounting",
+    "https://www.gold.ac.uk/ug/bsc-economics-marketing",
+    "https://www.gold.ac.uk/ug/bsc-games-development",
+    "https://www.gold.ac.uk/ug/management-accounting-finance",
+    "https://www.gold.ac.uk/ug/bsc-management-economics",
+    "https://www.gold.ac.uk/ug/bsc-management-marketing",
+    "https://www.gold.ac.uk/ug/bsc-marketing",
+    "https://www.gold.ac.uk/ug/bsc-psychology",
+    "https://www.gold.ac.uk/ug/bsc-clinical-psychology",
+    "https://www.gold.ac.uk/ug/bsc-psychology-cognitive-neuroscience",
+    "https://www.gold.ac.uk/ug/bsc-psychology-forensic-psychology",
+    "https://www.gold.ac.uk/ug/foundation-computing",
+    "https://www.gold.ac.uk/ug/integrated-degree-anthropology-open-book",
+    "https://www.gold.ac.uk/ug/integrated-degree-anthropology",
+    "https://www.gold.ac.uk/ug/integrated-degree-english",
+    "https://www.gold.ac.uk/ug/integrated-degree-history",
+    "https://www.gold.ac.uk/ug/integrated-degree-media",
+    "https://www.gold.ac.uk/ug/integrated-degree-music",
+    "https://www.gold.ac.uk/ug/integrated-degree-politics-with-international-relations",
+    "https://www.gold.ac.uk/ug/integrated-degree-psychology",
+    "https://www.gold.ac.uk/ug/integrated-degree-social-work",
+    "https://www.gold.ac.uk/ug/integrated-degree-sociology",
+    "https://www.gold.ac.uk/ug/llb-law",
+    "https://www.gold.ac.uk/ug/llb-law-criminal-justice-human-rights",
+    "https://www.gold.ac.uk/ug/llb-law-politics-human-rights"
+  ],
+  "records": [
+    {
+      "officialName": "BA (Hons) Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-anthropology"
+    },
+    {
+      "officialName": "BA (Hons) Anthropology, Media and Digital Practice …",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-anthropology-media-digital-practice"
+    },
+    {
+      "officialName": "BA (Hons) Applied Psychosocial and Psychotherapy Studies …",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-applied-psychosocial-psychotherapy-studies"
+    },
+    {
+      "officialName": "BA (Hons) Arts Management",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-arts-management"
+    },
+    {
+      "officialName": "BA (Hons) Curating",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-curating"
+    },
+    {
+      "officialName": "BA (Hons) Design",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-design"
+    },
+    {
+      "officialName": "BA (Hons) Diverse Dance Styles",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-diverse-dance-styles"
+    },
+    {
+      "officialName": "BA (Hons) Economics",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-economics"
+    },
+    {
+      "officialName": "BA (Hons) Economics with Law",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-economics-law"
+    },
+    {
+      "officialName": "BA (Hons) Education",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-education"
+    },
+    {
+      "officialName": "BA (Hons) English",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-english"
+    },
+    {
+      "officialName": "BA (Hons) English with Creative Writing",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-english-creative-writing"
+    },
+    {
+      "officialName": "BA (Hons) Fine Art",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-fine-art"
+    },
+    {
+      "officialName": "BA (Hons) Fine Art & History of Art",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-fine-art-history-of-art"
+    },
+    {
+      "officialName": "BA (Hons) Fine Art (Extension)",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-fine-art-extension"
+    },
+    {
+      "officialName": "BA (Hons) History",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-history"
+    },
+    {
+      "officialName": "BA (Hons) History of Art",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-history-of-art"
+    },
+    {
+      "officialName": "BA (Hons) History with Politics",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-history-politics"
+    },
+    {
+      "officialName": "BA (Hons) International Relations",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-international-relations"
+    },
+    {
+      "officialName": "BA (Hons) Journalism",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-journalism"
+    },
+    {
+      "officialName": "BA (Hons) Media & Communications",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-media-communications"
+    },
+    {
+      "officialName": "BA (Hons) Musical Theatre",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-musical-theatre"
+    },
+    {
+      "officialName": "BA (Hons) Photography",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-photography"
+    },
+    {
+      "officialName": "BA (Hons) Politics & International Relations …",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-politics-international-relations"
+    },
+    {
+      "officialName": "BA (Hons) Politics, Philosophy & Economics …",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-politics-philosophy-economics"
+    },
+    {
+      "officialName": "BA (Hons) Promotional Media: PR, Advertising and Branding …",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-promotional-media"
+    },
+    {
+      "officialName": "BA (Hons) Social and Community Work",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-social-community-work"
+    },
+    {
+      "officialName": "BA (Hons) Social Science, Community Development &…",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-community-youth-work"
+    },
+    {
+      "officialName": "BA (Hons) Social Work",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-social-work"
+    },
+    {
+      "officialName": "BA (Hons) Sociology",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-sociology"
+    },
+    {
+      "officialName": "BA (Hons) Sociology with Criminology",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-sociology-criminology"
+    },
+    {
+      "officialName": "BA Acting and Performance Making",
+      "degreeType": "BA",
+      "programUrl": "https://www.gold.ac.uk/ug/ba-acting-performance-making"
+    },
+    {
+      "officialName": "BMus (Hons) Music",
+      "degreeType": "BMus",
+      "programUrl": "https://www.gold.ac.uk/ug/bmus-music"
+    },
+    {
+      "officialName": "BMus (Hons) Popular Music",
+      "degreeType": "BMus",
+      "programUrl": "https://www.gold.ac.uk/ug/bmus-popular-music"
+    },
+    {
+      "officialName": "BSc (Hons) Business Computing (Entrepreneurship) …",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-business-computing-entrepreneurship"
+    },
+    {
+      "officialName": "BSc (Hons) Business Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-business-management"
+    },
+    {
+      "officialName": "BSc (Hons) Computer Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-computer-science"
+    },
+    {
+      "officialName": "BSc (Hons) Computer Science (Artificial Intelligence & …",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-computer-science-artificial-intelligence-data-science"
+    },
+    {
+      "officialName": "BSc (Hons) Computer Science (Cybersecurity) …",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-computer-science-cybersecurity"
+    },
+    {
+      "officialName": "BSc (Hons) Computer Science (Software Engineering) …",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-computer-science-software-engineering"
+    },
+    {
+      "officialName": "BSc (Hons) Computer Science (User Experience) …",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-computer-science-user-experience"
+    },
+    {
+      "officialName": "BSc (Hons) Creative Computing",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-creative-computing"
+    },
+    {
+      "officialName": "BSc (Hons) Criminology and Criminal Justice …",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-criminology-criminal-justice"
+    },
+    {
+      "officialName": "BSc (Hons) Digital Arts Computing",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-digital-arts-computing"
+    },
+    {
+      "officialName": "BSc (Hons) Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-economics"
+    },
+    {
+      "officialName": "BSc (Hons) Economics with Data Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-economics-data-science"
+    },
+    {
+      "officialName": "BSc (Hons) Economics with Finance and Accounting …",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/economics-finance-accounting"
+    },
+    {
+      "officialName": "BSc (Hons) Economics with Marketing",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-economics-marketing"
+    },
+    {
+      "officialName": "BSc (Hons) Games Development",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-games-development"
+    },
+    {
+      "officialName": "BSc (Hons) Management with Accounting and Finance …",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/management-accounting-finance"
+    },
+    {
+      "officialName": "BSc (Hons) Management with Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-management-economics"
+    },
+    {
+      "officialName": "BSc (Hons) Management with Marketing",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-management-marketing"
+    },
+    {
+      "officialName": "BSc (Hons) Marketing",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-marketing"
+    },
+    {
+      "officialName": "BSc (Hons) Psychology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-psychology"
+    },
+    {
+      "officialName": "BSc (Hons) Psychology with Clinical Psychology …",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-clinical-psychology"
+    },
+    {
+      "officialName": "BSc (Hons) Psychology with Cognitive Neuroscience …",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-psychology-cognitive-neuroscience"
+    },
+    {
+      "officialName": "BSc (Hons) Psychology with Forensic Psychology …",
+      "degreeType": "BSc",
+      "programUrl": "https://www.gold.ac.uk/ug/bsc-psychology-forensic-psychology"
+    },
+    {
+      "officialName": "Foundation Year Computing",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.gold.ac.uk/ug/foundation-computing"
+    },
+    {
+      "officialName": "Integrated Degree Anthropology (including Foundation Year) …",
+      "degreeType": "Integrated Degree",
+      "programUrl": "https://www.gold.ac.uk/ug/integrated-degree-anthropology-open-book"
+    },
+    {
+      "officialName": "Integrated Degree in Anthropology",
+      "degreeType": "Integrated Degree",
+      "programUrl": "https://www.gold.ac.uk/ug/integrated-degree-anthropology"
+    },
+    {
+      "officialName": "Integrated Degree in English",
+      "degreeType": "Integrated Degree",
+      "programUrl": "https://www.gold.ac.uk/ug/integrated-degree-english"
+    },
+    {
+      "officialName": "Integrated Degree in History",
+      "degreeType": "Integrated Degree",
+      "programUrl": "https://www.gold.ac.uk/ug/integrated-degree-history"
+    },
+    {
+      "officialName": "Integrated Degree in Media, Journalism and Promotional…",
+      "degreeType": "Integrated Degree",
+      "programUrl": "https://www.gold.ac.uk/ug/integrated-degree-media"
+    },
+    {
+      "officialName": "Integrated Degree in Music (including Foundation Year) …",
+      "degreeType": "Integrated Degree",
+      "programUrl": "https://www.gold.ac.uk/ug/integrated-degree-music"
+    },
+    {
+      "officialName": "Integrated Degree in Politics with International …",
+      "degreeType": "Integrated Degree",
+      "programUrl": "https://www.gold.ac.uk/ug/integrated-degree-politics-with-international-relations"
+    },
+    {
+      "officialName": "Integrated Degree in Psychology",
+      "degreeType": "Integrated Degree",
+      "programUrl": "https://www.gold.ac.uk/ug/integrated-degree-psychology"
+    },
+    {
+      "officialName": "Integrated Degree in Social Work",
+      "degreeType": "Integrated Degree",
+      "programUrl": "https://www.gold.ac.uk/ug/integrated-degree-social-work"
+    },
+    {
+      "officialName": "Integrated Degree in Sociology",
+      "degreeType": "Integrated Degree",
+      "programUrl": "https://www.gold.ac.uk/ug/integrated-degree-sociology"
+    },
+    {
+      "officialName": "LLB (Hons) Law",
+      "degreeType": "LLB",
+      "programUrl": "https://www.gold.ac.uk/ug/llb-law"
+    },
+    {
+      "officialName": "LLB (Hons) Law with Criminal Justice and Human Rights …",
+      "degreeType": "LLB",
+      "programUrl": "https://www.gold.ac.uk/ug/llb-law-criminal-justice-human-rights"
+    },
+    {
+      "officialName": "LLB Law with Politics and Human Rights",
+      "degreeType": "LLB",
+      "programUrl": "https://www.gold.ac.uk/ug/llb-law-politics-human-rights"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

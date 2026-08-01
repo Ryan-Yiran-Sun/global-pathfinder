@@ -1,0 +1,45 @@
+{
+  "schoolId": "catalog-japan-17",
+  "schoolName": "Ritsumeikan Asia Pacific University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://en.apu.ac.jp/academic/",
+  "expectedDomains": [
+    "apu.ac.jp"
+  ],
+  "catalogAcademicYear": "Current official undergraduate structure checked 2026",
+  "platform": "Official Japanese undergraduate academic directory",
+  "discoveredCount": 3,
+  "verifiedCount": 3,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Parsed the complete undergraduate-only academic directory section, removed navigation and graduate/legacy rows through structural scope, deduplicated exact named identities and retained every current item.",
+  "note": "3 exact undergraduate identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://en.apu.ac.jp/academic/",
+    "https://en.apu.ac.jp/academic/aps/policy",
+    "https://en.apu.ac.jp/academic/apm/policy",
+    "https://en.apu.ac.jp/academic/st/policy"
+  ],
+  "records": [
+    {
+      "officialName": "College of Asia Pacific Studies",
+      "degreeType": "Undergraduate college",
+      "programUrl": "https://en.apu.ac.jp/academic/aps/policy"
+    },
+    {
+      "officialName": "College of International Management",
+      "degreeType": "Undergraduate college",
+      "programUrl": "https://en.apu.ac.jp/academic/apm/policy"
+    },
+    {
+      "officialName": "College of Sustainability and Tourism",
+      "degreeType": "Undergraduate college",
+      "programUrl": "https://en.apu.ac.jp/academic/st/policy"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

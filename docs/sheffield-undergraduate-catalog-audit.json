@@ -1,0 +1,870 @@
+{
+  "schoolId": "sheffield",
+  "schoolName": "University of Sheffield",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://sheffield.ac.uk/undergraduate/courses/2027",
+  "expectedDomains": [
+    "sheffield.ac.uk"
+  ],
+  "catalogAcademicYear": "2027 entry",
+  "platform": "Sheffield server-rendered complete undergraduate course list",
+  "discoveredCount": 140,
+  "verifiedCount": 139,
+  "excludedCount": 1,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official row is explicitly Graduate Entry Medicine and is outside school-leaver undergraduate-entry scope.": 1
+  },
+  "methodology": "Parsed every course row rendered on the university official 2027 undergraduate course list, retained each distinct course-award URL and explicitly excluded the sole graduate-entry route.",
+  "note": "140 official 2027 rows = 139 verified undergraduate-entry identities + 1 explicit graduate-entry exclusion + 0 unresolved.",
+  "sourceUrls": [
+    "https://sheffield.ac.uk/undergraduate/courses/2027",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/accounting-and-financial-management-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/accounting-and-financial-management-and-economics-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/aerospace-engineering-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/aerospace-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/aerospace-engineering-foundation-year-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/aerospace-engineering-foundation-year-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/architectural-engineering-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/architecture-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/architecture-and-landscape-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biochemistry-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biochemistry-mbiolsci",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biological-sciences-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biological-sciences-mbiolsci",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-engineering-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-engineering-foundation-year-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-engineering-foundation-year-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-science-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-science-mbiomedsci",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/business-management-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/business-management-and-economics-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/business-management-and-modern-languages-cultures-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/chemical-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/chemical-engineering-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/chemical-engineering-foundation-year-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/chemical-engineering-foundation-year-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-mchem",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-biological-and-medicinal-chemistry-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-biological-and-medicinal-chemistry-mchem",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/civil-and-structural-engineering-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/civil-and-structural-engineering-foundation-year-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/civil-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/civil-engineering-foundation-year-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-mcomp",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-artificial-intelligence-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-artificial-intelligence-mcomp",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-artificial-intelligence-foundation-year-mcomp",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-artificial-intelligence-foundation-year-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-software-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-software-engineering-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-foundation-year-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-foundation-year-mcomp",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-systems-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-systems-engineering-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-systems-engineering-foundation-year-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-systems-engineering-foundation-year-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/criminology-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/data-science-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/dental-hygiene-and-dental-therapy-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/dental-surgery-bds",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/digital-media-and-society-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/east-asian-studies-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/economics-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/economics-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/economics-and-mathematics-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/economics-and-politics-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/economics-finance-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/education-and-psychology-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/electrical-and-electronic-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/electrical-and-electronic-engineering-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/electrical-and-electronic-engineering-foundation-year-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/electrical-and-electronic-engineering-foundation-year-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/english-and-history-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/english-and-modern-languages-cultures-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/english-and-music-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/english-and-philosophy-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/english-language-and-linguistics-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/english-language-and-literature-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/english-literature-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/environmental-science-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/financial-mathematics-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/general-engineering-beng-hons",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/general-engineering-meng-hons",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/general-engineering-foundation-year-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/general-engineering-foundation-year-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/geography-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/geography-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/geography-and-planning-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/global-sustainable-development-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/graduate-entry-medicine-mbchb",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/history-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/history-and-modern-languages-cultures-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/history-and-philosophy-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/history-and-politics-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/journalism-studies-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/landscape-architecture-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/landscape-architecture-mla",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/law-llb",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/law-european-and-international-llb",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/law-and-criminology-llb",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/linguistics-and-modern-languages-cultures-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/materials-science-and-engineering-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/materials-science-and-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/materials-science-and-engineering-foundation-year-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/materials-science-and-engineering-foundation-year-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mathematics-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mathematics-mmath",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mathematics-and-philosophy-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-foundation-year-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-foundation-year-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mechatronic-and-robotic-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mechatronic-and-robotic-engineering-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mechatronic-and-robotic-engineering-foundation-year-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mechatronic-and-robotic-engineering-foundation-year-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/medicine-mbchb",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/modern-languages-and-cultures-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/music-bmus",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/music-and-east-asian-studies-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/music-and-modern-languages-cultures-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/nursing-adult-bmedsci",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/orthoptics-bmedsci",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/pharmacy-mpharm",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/philosophy-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/philosophy-politics-and-economics-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/philosophy-religion-and-ethics-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/physics-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/physics-mphys",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/physics-and-astrophysics-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/physics-and-astrophysics-mphys",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/physics-foundation-year-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/physics-foundation-year-mphys",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-international-relations-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-modern-languages-cultures-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-philosophy-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-sociology-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/psychology-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/social-sciences-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/sociology-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/software-engineering-foundation-year-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/software-engineering-foundation-year-meng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/speech-and-language-therapy-bmedsci",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/theoretical-physics-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/theoretical-physics-mphys",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/urban-planning-mplanug",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/zoology-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/zoology-mbiolsci"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting and Financial Management BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/accounting-and-financial-management-ba"
+    },
+    {
+      "officialName": "Accounting and Financial Management and Economics BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/accounting-and-financial-management-and-economics-ba"
+    },
+    {
+      "officialName": "Aerospace Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/aerospace-engineering-meng"
+    },
+    {
+      "officialName": "Aerospace Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/aerospace-engineering-beng"
+    },
+    {
+      "officialName": "Aerospace Engineering with a Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/aerospace-engineering-foundation-year-beng"
+    },
+    {
+      "officialName": "Aerospace Engineering with a Foundation Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/aerospace-engineering-foundation-year-meng"
+    },
+    {
+      "officialName": "Architectural Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/architectural-engineering-meng"
+    },
+    {
+      "officialName": "Architecture BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/architecture-ba"
+    },
+    {
+      "officialName": "Architecture and Landscape BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/architecture-and-landscape-ba"
+    },
+    {
+      "officialName": "Biochemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/biochemistry-bsc"
+    },
+    {
+      "officialName": "Biochemistry MBiolSci",
+      "degreeType": "MBiolSci",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/biochemistry-mbiolsci"
+    },
+    {
+      "officialName": "Biological Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/biological-sciences-bsc"
+    },
+    {
+      "officialName": "Biological Sciences MBiolSci",
+      "degreeType": "MBiolSci",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/biological-sciences-mbiolsci"
+    },
+    {
+      "officialName": "Biomedical Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-engineering-beng"
+    },
+    {
+      "officialName": "Biomedical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-engineering-meng"
+    },
+    {
+      "officialName": "Biomedical Engineering with a Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-engineering-foundation-year-beng"
+    },
+    {
+      "officialName": "Biomedical Engineering with a Foundation Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-engineering-foundation-year-meng"
+    },
+    {
+      "officialName": "Biomedical Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-science-bsc"
+    },
+    {
+      "officialName": "Biomedical Science MBiomedSci",
+      "degreeType": "MBiomedSci",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-science-mbiomedsci"
+    },
+    {
+      "officialName": "Business Management BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/business-management-ba"
+    },
+    {
+      "officialName": "Business Management and Economics BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/business-management-and-economics-ba"
+    },
+    {
+      "officialName": "Business Management and Modern Languages & Cultures BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/business-management-and-modern-languages-cultures-ba"
+    },
+    {
+      "officialName": "Chemical Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/chemical-engineering-beng"
+    },
+    {
+      "officialName": "Chemical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/chemical-engineering-meng"
+    },
+    {
+      "officialName": "Chemical Engineering with a Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/chemical-engineering-foundation-year-beng"
+    },
+    {
+      "officialName": "Chemical Engineering with a Foundation Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/chemical-engineering-foundation-year-meng"
+    },
+    {
+      "officialName": "Chemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-bsc"
+    },
+    {
+      "officialName": "Chemistry MChem",
+      "degreeType": "MChem",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-mchem"
+    },
+    {
+      "officialName": "Chemistry with Biological and Medicinal Chemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-biological-and-medicinal-chemistry-bsc"
+    },
+    {
+      "officialName": "Chemistry with Biological and Medicinal Chemistry MChem",
+      "degreeType": "MChem",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-biological-and-medicinal-chemistry-mchem"
+    },
+    {
+      "officialName": "Civil and Structural Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/civil-and-structural-engineering-meng"
+    },
+    {
+      "officialName": "Civil and Structural Engineering with a Foundation Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/civil-and-structural-engineering-foundation-year-meng"
+    },
+    {
+      "officialName": "Civil Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/civil-engineering-beng"
+    },
+    {
+      "officialName": "Civil Engineering with a Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/civil-engineering-foundation-year-beng"
+    },
+    {
+      "officialName": "Computer Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc"
+    },
+    {
+      "officialName": "Computer Science MComp",
+      "degreeType": "MComp",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-mcomp"
+    },
+    {
+      "officialName": "Computer Science (Artificial Intelligence) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-artificial-intelligence-bsc"
+    },
+    {
+      "officialName": "Computer Science (Artificial Intelligence) MComp",
+      "degreeType": "MComp",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-artificial-intelligence-mcomp"
+    },
+    {
+      "officialName": "Computer Science (Artificial Intelligence) with a Foundation Year MComp",
+      "degreeType": "MComp",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-artificial-intelligence-foundation-year-mcomp"
+    },
+    {
+      "officialName": "Computer Science (Artificial Intelligence) with a Foundation Year BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-artificial-intelligence-foundation-year-bsc"
+    },
+    {
+      "officialName": "Computer Science (Software Engineering) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-software-engineering-beng"
+    },
+    {
+      "officialName": "Computer Science (Software Engineering) MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-software-engineering-meng"
+    },
+    {
+      "officialName": "Computer Science with a Foundation Year BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-foundation-year-bsc"
+    },
+    {
+      "officialName": "Computer Science with a Foundation Year MComp",
+      "degreeType": "MComp",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-foundation-year-mcomp"
+    },
+    {
+      "officialName": "Computer Systems Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-systems-engineering-beng"
+    },
+    {
+      "officialName": "Computer Systems Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-systems-engineering-meng"
+    },
+    {
+      "officialName": "Computer Systems Engineering with a Foundation Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-systems-engineering-foundation-year-meng"
+    },
+    {
+      "officialName": "Computer Systems Engineering with a Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-systems-engineering-foundation-year-beng"
+    },
+    {
+      "officialName": "Criminology BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/criminology-ba"
+    },
+    {
+      "officialName": "Data Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/data-science-bsc"
+    },
+    {
+      "officialName": "Dental Hygiene and Dental Therapy BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/dental-hygiene-and-dental-therapy-bsc"
+    },
+    {
+      "officialName": "Dental Surgery BDS",
+      "degreeType": "BDS",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/dental-surgery-bds"
+    },
+    {
+      "officialName": "Digital Media and Society BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/digital-media-and-society-ba"
+    },
+    {
+      "officialName": "East Asian Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/east-asian-studies-ba"
+    },
+    {
+      "officialName": "Economics BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/economics-ba"
+    },
+    {
+      "officialName": "Economics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/economics-bsc"
+    },
+    {
+      "officialName": "Economics and Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/economics-and-mathematics-bsc"
+    },
+    {
+      "officialName": "Economics and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/economics-and-politics-ba"
+    },
+    {
+      "officialName": "Economics with Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/economics-finance-bsc"
+    },
+    {
+      "officialName": "Education and Psychology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/education-and-psychology-bsc"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/electrical-and-electronic-engineering-beng"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/electrical-and-electronic-engineering-meng"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering with a Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/electrical-and-electronic-engineering-foundation-year-beng"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering with a Foundation Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/electrical-and-electronic-engineering-foundation-year-meng"
+    },
+    {
+      "officialName": "English and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/english-and-history-ba"
+    },
+    {
+      "officialName": "English and Modern Languages & Cultures BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/english-and-modern-languages-cultures-ba"
+    },
+    {
+      "officialName": "English and Music BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/english-and-music-ba"
+    },
+    {
+      "officialName": "English and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/english-and-philosophy-ba"
+    },
+    {
+      "officialName": "English Language and Linguistics BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/english-language-and-linguistics-ba"
+    },
+    {
+      "officialName": "English Language and Literature BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/english-language-and-literature-ba"
+    },
+    {
+      "officialName": "English Literature BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/english-literature-ba"
+    },
+    {
+      "officialName": "Environmental Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/environmental-science-bsc"
+    },
+    {
+      "officialName": "Financial Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/financial-mathematics-bsc"
+    },
+    {
+      "officialName": "General Engineering BEng (Hons)",
+      "degreeType": "BEng (Hons)",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/general-engineering-beng-hons"
+    },
+    {
+      "officialName": "General Engineering MEng (Hons)",
+      "degreeType": "MEng (Hons)",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/general-engineering-meng-hons"
+    },
+    {
+      "officialName": "General Engineering with a Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/general-engineering-foundation-year-beng"
+    },
+    {
+      "officialName": "General Engineering with a Foundation Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/general-engineering-foundation-year-meng"
+    },
+    {
+      "officialName": "Geography BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/geography-bsc"
+    },
+    {
+      "officialName": "Geography BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/geography-ba"
+    },
+    {
+      "officialName": "Geography and Planning BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/geography-and-planning-ba"
+    },
+    {
+      "officialName": "Global Sustainable Development BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/global-sustainable-development-ba"
+    },
+    {
+      "officialName": "History BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/history-ba"
+    },
+    {
+      "officialName": "History and Modern Languages & Cultures BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/history-and-modern-languages-cultures-ba"
+    },
+    {
+      "officialName": "History and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/history-and-philosophy-ba"
+    },
+    {
+      "officialName": "History and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/history-and-politics-ba"
+    },
+    {
+      "officialName": "Journalism Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/journalism-studies-ba"
+    },
+    {
+      "officialName": "Landscape Architecture BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/landscape-architecture-ba"
+    },
+    {
+      "officialName": "Landscape Architecture MLA",
+      "degreeType": "MLA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/landscape-architecture-mla"
+    },
+    {
+      "officialName": "Law LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/law-llb"
+    },
+    {
+      "officialName": "Law (European and International) LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/law-european-and-international-llb"
+    },
+    {
+      "officialName": "Law and Criminology LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/law-and-criminology-llb"
+    },
+    {
+      "officialName": "Linguistics and Modern Languages & Cultures BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/linguistics-and-modern-languages-cultures-ba"
+    },
+    {
+      "officialName": "Materials Science and Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/materials-science-and-engineering-meng"
+    },
+    {
+      "officialName": "Materials Science and Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/materials-science-and-engineering-beng"
+    },
+    {
+      "officialName": "Materials Science and Engineering with a Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/materials-science-and-engineering-foundation-year-beng"
+    },
+    {
+      "officialName": "Materials Science and Engineering with a Foundation Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/materials-science-and-engineering-foundation-year-meng"
+    },
+    {
+      "officialName": "Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/mathematics-bsc"
+    },
+    {
+      "officialName": "Mathematics MMath",
+      "degreeType": "MMath",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/mathematics-mmath"
+    },
+    {
+      "officialName": "Mathematics and Philosophy BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/mathematics-and-philosophy-bsc"
+    },
+    {
+      "officialName": "Mechanical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering with a Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-foundation-year-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering with a Foundation Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-foundation-year-meng"
+    },
+    {
+      "officialName": "Mechatronic and Robotic Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/mechatronic-and-robotic-engineering-beng"
+    },
+    {
+      "officialName": "Mechatronic and Robotic Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/mechatronic-and-robotic-engineering-meng"
+    },
+    {
+      "officialName": "Mechatronic and Robotic Engineering with a Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/mechatronic-and-robotic-engineering-foundation-year-beng"
+    },
+    {
+      "officialName": "Mechatronic and Robotic Engineering with a Foundation Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/mechatronic-and-robotic-engineering-foundation-year-meng"
+    },
+    {
+      "officialName": "Medicine MBChB",
+      "degreeType": "MBChB",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/medicine-mbchb"
+    },
+    {
+      "officialName": "Modern Languages and Cultures BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/modern-languages-and-cultures-ba"
+    },
+    {
+      "officialName": "Music BMus",
+      "degreeType": "BMus",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/music-bmus"
+    },
+    {
+      "officialName": "Music and East Asian Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/music-and-east-asian-studies-ba"
+    },
+    {
+      "officialName": "Music and Modern Languages & Cultures BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/music-and-modern-languages-cultures-ba"
+    },
+    {
+      "officialName": "Nursing (Adult) BMedSci",
+      "degreeType": "BMedSci",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/nursing-adult-bmedsci"
+    },
+    {
+      "officialName": "Orthoptics BMedSci",
+      "degreeType": "BMedSci",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/orthoptics-bmedsci"
+    },
+    {
+      "officialName": "Pharmacy MPharm",
+      "degreeType": "MPharm",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/pharmacy-mpharm"
+    },
+    {
+      "officialName": "Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/philosophy-ba"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/philosophy-politics-and-economics-ba"
+    },
+    {
+      "officialName": "Philosophy, Religion and Ethics BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/philosophy-religion-and-ethics-ba"
+    },
+    {
+      "officialName": "Physics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/physics-bsc"
+    },
+    {
+      "officialName": "Physics MPhys",
+      "degreeType": "MPhys",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/physics-mphys"
+    },
+    {
+      "officialName": "Physics and Astrophysics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/physics-and-astrophysics-bsc"
+    },
+    {
+      "officialName": "Physics and Astrophysics MPhys",
+      "degreeType": "MPhys",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/physics-and-astrophysics-mphys"
+    },
+    {
+      "officialName": "Physics with a Foundation Year BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/physics-foundation-year-bsc"
+    },
+    {
+      "officialName": "Physics with a Foundation Year MPhys",
+      "degreeType": "MPhys",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/physics-foundation-year-mphys"
+    },
+    {
+      "officialName": "Politics and International Relations BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-international-relations-ba"
+    },
+    {
+      "officialName": "Politics and Modern Languages & Cultures BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-modern-languages-cultures-ba"
+    },
+    {
+      "officialName": "Politics and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-philosophy-ba"
+    },
+    {
+      "officialName": "Politics and Sociology BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-sociology-ba"
+    },
+    {
+      "officialName": "Psychology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/psychology-bsc"
+    },
+    {
+      "officialName": "Social Sciences BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/social-sciences-ba"
+    },
+    {
+      "officialName": "Sociology BA",
+      "degreeType": "BA",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/sociology-ba"
+    },
+    {
+      "officialName": "Software Engineering with a Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/software-engineering-foundation-year-beng"
+    },
+    {
+      "officialName": "Software Engineering with a Foundation Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/software-engineering-foundation-year-meng"
+    },
+    {
+      "officialName": "Speech and Language Therapy BMedSci",
+      "degreeType": "BMedSci",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/speech-and-language-therapy-bmedsci"
+    },
+    {
+      "officialName": "Theoretical Physics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/theoretical-physics-bsc"
+    },
+    {
+      "officialName": "Theoretical Physics MPhys",
+      "degreeType": "MPhys",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/theoretical-physics-mphys"
+    },
+    {
+      "officialName": "Urban Planning MPlan(UG)",
+      "degreeType": "MPlan(UG)",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/urban-planning-mplanug"
+    },
+    {
+      "officialName": "Zoology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/zoology-bsc"
+    },
+    {
+      "officialName": "Zoology MBiolSci",
+      "degreeType": "MBiolSci",
+      "programUrl": "https://sheffield.ac.uk/undergraduate/courses/2027/zoology-mbiolsci"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Graduate Entry Medicine MBChB",
+      "url": "https://sheffield.ac.uk/undergraduate/courses/2027/graduate-entry-medicine-mbchb",
+      "reason": "Official row is explicitly Graduate Entry Medicine and is outside school-leaver undergraduate-entry scope."
+    }
+  ],
+  "unresolved": []
+}

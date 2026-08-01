@@ -1,0 +1,673 @@
+{
+  "schoolId": "catalog-united-kingdom-22",
+  "schoolName": "University of Surrey",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.surrey.ac.uk/undergraduate",
+  "expectedDomains": [
+    "surrey.ac.uk",
+    "isc.surrey.ac.uk"
+  ],
+  "catalogAcademicYear": "2027 entry",
+  "platform": "Surrey official Algolia undergraduate search",
+  "discoveredCount": 107,
+  "verifiedCount": 102,
+  "excludedCount": 5,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official search result is for 2026 entry while this reconciliation targets the published 2027 course set.": 5
+  },
+  "methodology": "Traversed all five official search pages and reconciled the displayed “107 results found” denominator. Retained all 102 results explicitly marked 2027, including official International Study Centre foundation pathways; explicitly excluded five 2026-entry rows.",
+  "note": "107 official search results = 102 verified 2027 identities + 5 explicit 2026 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.surrey.ac.uk/undergraduate",
+    "https://www.surrey.ac.uk/undergraduate/accounting-and-finance",
+    "https://www.surrey.ac.uk/undergraduate/acting",
+    "https://www.surrey.ac.uk/undergraduate/actor-musician",
+    "https://www.surrey.ac.uk/undergraduate/aerospace-engineering",
+    "https://www.surrey.ac.uk/undergraduate/applied-and-contemporary-theatre",
+    "https://www.surrey.ac.uk/undergraduate/astronautics-and-space-engineering",
+    "https://www.surrey.ac.uk/undergraduate/biochemistry",
+    "https://www.surrey.ac.uk/undergraduate/biological-sciences",
+    "https://www.surrey.ac.uk/undergraduate/biomedical-engineering",
+    "https://www.surrey.ac.uk/undergraduate/biomedical-science",
+    "https://www.surrey.ac.uk/undergraduate/business-economics-and-data-analytics",
+    "https://www.surrey.ac.uk/undergraduate/business-management",
+    "https://www.surrey.ac.uk/undergraduate/business-management-and-modern-languages",
+    "https://www.surrey.ac.uk/undergraduate/business-management-business-analytics",
+    "https://www.surrey.ac.uk/undergraduate/business-management-entrepreneurship-and-innovation",
+    "https://www.surrey.ac.uk/undergraduate/business-management-human-resource-management",
+    "https://www.surrey.ac.uk/undergraduate/business-management-marketing",
+    "https://isc.surrey.ac.uk/programmes/international-foundation-year/business-economics-law-social-sciences",
+    "https://isc.surrey.ac.uk/programmes/international-foundation-year/business-economics-law-social-sciences",
+    "https://www.surrey.ac.uk/undergraduate/chemical-engineering",
+    "https://www.surrey.ac.uk/undergraduate/chemistry",
+    "https://www.surrey.ac.uk/undergraduate/chemistry-forensic-investigation",
+    "https://www.surrey.ac.uk/undergraduate/civil-engineering",
+    "https://www.surrey.ac.uk/undergraduate/computer-and-internet-engineering",
+    "https://www.surrey.ac.uk/undergraduate/computer-science",
+    "https://www.surrey.ac.uk/undergraduate/computer-science-and-artificial-intelligence",
+    "https://www.surrey.ac.uk/undergraduate/computer-science-and-cyber-security",
+    "https://isc.surrey.ac.uk/programmes/international-foundation-year/engineering-and-physical-sciences",
+    "https://isc.surrey.ac.uk/programmes/international-foundation-year/engineering-and-physical-sciences",
+    "https://www.surrey.ac.uk/undergraduate/creative-music-technology",
+    "https://www.surrey.ac.uk/undergraduate/criminology",
+    "https://www.surrey.ac.uk/undergraduate/criminology-and-psychology",
+    "https://www.surrey.ac.uk/undergraduate/criminology-and-sociology",
+    "https://www.surrey.ac.uk/undergraduate/criminology-forensic-investigation",
+    "https://www.surrey.ac.uk/undergraduate/economics",
+    "https://www.surrey.ac.uk/undergraduate/economics-and-finance",
+    "https://www.surrey.ac.uk/undergraduate/economics-and-mathematics",
+    "https://www.surrey.ac.uk/undergraduate/electrical-and-electronic-engineering",
+    "https://www.surrey.ac.uk/undergraduate/electronic-engineering",
+    "https://www.surrey.ac.uk/undergraduate/electronic-engineering-artificial-intelligence",
+    "https://www.surrey.ac.uk/undergraduate/english-literature",
+    "https://www.surrey.ac.uk/undergraduate/english-literature-and-creative-writing",
+    "https://www.surrey.ac.uk/undergraduate/english-literature-and-french",
+    "https://www.surrey.ac.uk/undergraduate/english-literature-and-spanish",
+    "https://www.surrey.ac.uk/undergraduate/film-production-and-broadcast-engineering",
+    "https://www.surrey.ac.uk/undergraduate/financial-mathematics",
+    "https://www.surrey.ac.uk/undergraduate/food-science-and-nutrition",
+    "https://www.surrey.ac.uk/undergraduate/foundation-acting",
+    "https://www.surrey.ac.uk/undergraduate/foundation-musical-theatre",
+    "https://www.surrey.ac.uk/undergraduate/games-art",
+    "https://www.surrey.ac.uk/undergraduate/games-design",
+    "https://www.surrey.ac.uk/clearing/healthcare-practice",
+    "https://www.surrey.ac.uk/undergraduate/international-accounting-finance-fheq-level-5-direct-entry",
+    "https://www.surrey.ac.uk/undergraduate/international-accounting-finance-fheq-level-6-direct-entry",
+    "https://www.surrey.ac.uk/undergraduate/international-airline-and-airport-management",
+    "https://www.surrey.ac.uk/undergraduate/international-business-fheq-level-5-direct-entry",
+    "https://www.surrey.ac.uk/undergraduate/international-business-fheq-level-6-direct-entry",
+    "https://www.surrey.ac.uk/undergraduate/international-business-management",
+    "https://www.surrey.ac.uk/undergraduate/international-event-management",
+    "https://www.surrey.ac.uk/undergraduate/international-hospitality-and-tourism-management",
+    "https://www.surrey.ac.uk/undergraduate/international-hospitality-management",
+    "https://www.surrey.ac.uk/undergraduate/international-relations",
+    "https://www.surrey.ac.uk/undergraduate/international-tourism-management",
+    "https://www.surrey.ac.uk/undergraduate/law",
+    "https://www.surrey.ac.uk/undergraduate/law-law-and-technology-pathway",
+    "https://www.surrey.ac.uk/undergraduate/law-law-environment-and-sustainability-pathway",
+    "https://www.surrey.ac.uk/undergraduate/law-philosophy-politics-and-law-pathway",
+    "https://www.surrey.ac.uk/undergraduate/law-criminology",
+    "https://www.surrey.ac.uk/undergraduate/law-international-relations",
+    "https://isc.surrey.ac.uk/programmes/international-foundation-year/life-sciences",
+    "https://isc.surrey.ac.uk/programmes/international-foundation-year/life-sciences",
+    "https://www.surrey.ac.uk/undergraduate/mathematics",
+    "https://www.surrey.ac.uk/undergraduate/mathematics-data-science",
+    "https://www.surrey.ac.uk/undergraduate/mechanical-engineering",
+    "https://www.surrey.ac.uk/undergraduate/media-and-communication",
+    "https://www.surrey.ac.uk/undergraduate/medicinal-chemistry",
+    "https://www.surrey.ac.uk/undergraduate/medicine-graduate-entry",
+    "https://www.surrey.ac.uk/undergraduate/microbiology",
+    "https://www.surrey.ac.uk/undergraduate/midwifery-registered-midwife",
+    "https://www.surrey.ac.uk/undergraduate/modern-languages-french-and-spanish",
+    "https://www.surrey.ac.uk/undergraduate/music",
+    "https://www.surrey.ac.uk/undergraduate/music-and-sound-recording-tonmeister",
+    "https://www.surrey.ac.uk/undergraduate/musical-theatre",
+    "https://www.surrey.ac.uk/undergraduate/nursing-studies-registered-nurse-adult-nursing",
+    "https://www.surrey.ac.uk/undergraduate/nursing-studies-registered-nurse-children-and-young-people-nursing",
+    "https://www.surrey.ac.uk/undergraduate/nursing-studies-registered-nurse-mental-health-nursing",
+    "https://www.surrey.ac.uk/undergraduate/nutrition",
+    "https://www.surrey.ac.uk/undergraduate/nutrition-and-dietetics",
+    "https://www.surrey.ac.uk/undergraduate/paramedic-science",
+    "https://www.surrey.ac.uk/undergraduate/pharmaceutical-sciences",
+    "https://www.surrey.ac.uk/undergraduate/physics",
+    "https://www.surrey.ac.uk/undergraduate/physics-astronomy",
+    "https://www.surrey.ac.uk/undergraduate/physics-nuclear-astrophysics",
+    "https://www.surrey.ac.uk/undergraduate/physics-quantum-computing",
+    "https://www.surrey.ac.uk/undergraduate/politics",
+    "https://www.surrey.ac.uk/undergraduate/politics-and-economics",
+    "https://www.surrey.ac.uk/undergraduate/politics-and-international-relations",
+    "https://www.surrey.ac.uk/undergraduate/politics-and-sociology",
+    "https://www.surrey.ac.uk/undergraduate/psychology",
+    "https://www.surrey.ac.uk/undergraduate/sociology",
+    "https://www.surrey.ac.uk/undergraduate/spacecraft-engineering",
+    "https://www.surrey.ac.uk/undergraduate/sport-and-exercise-science",
+    "https://www.surrey.ac.uk/undergraduate/theatre",
+    "https://www.surrey.ac.uk/clearing/theatre",
+    "https://www.surrey.ac.uk/undergraduate/theatre-production",
+    "https://www.surrey.ac.uk/undergraduate/veterinary-biosciences",
+    "https://www.surrey.ac.uk/undergraduate/veterinary-medicine-and-science"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting and Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/accounting-and-finance"
+    },
+    {
+      "officialName": "Acting",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/acting"
+    },
+    {
+      "officialName": "Actor-Musician",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/actor-musician"
+    },
+    {
+      "officialName": "Aerospace Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/aerospace-engineering"
+    },
+    {
+      "officialName": "Applied and Contemporary Theatre",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/applied-and-contemporary-theatre"
+    },
+    {
+      "officialName": "Astronautics and Space Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/astronautics-and-space-engineering"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "MSci / BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/biochemistry"
+    },
+    {
+      "officialName": "Biological Sciences",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/biological-sciences"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/biomedical-engineering"
+    },
+    {
+      "officialName": "Biomedical Science",
+      "degreeType": "MSci / BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/biomedical-science"
+    },
+    {
+      "officialName": "Business Economics and Data Analytics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/business-economics-and-data-analytics"
+    },
+    {
+      "officialName": "Business Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/business-management"
+    },
+    {
+      "officialName": "Business Management and Modern Languages",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/business-management-and-modern-languages"
+    },
+    {
+      "officialName": "Business Management with Business Analytics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/business-management-business-analytics"
+    },
+    {
+      "officialName": "Business Management with Entrepreneurship and Innovation",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/business-management-entrepreneurship-and-innovation"
+    },
+    {
+      "officialName": "Business Management with Human Resource Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/business-management-human-resource-management"
+    },
+    {
+      "officialName": "Business Management with Marketing",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/business-management-marketing"
+    },
+    {
+      "officialName": "Business, Economics, Law and Social Sciences International Foundation Year",
+      "degreeType": "International Foundation Year",
+      "programUrl": "https://isc.surrey.ac.uk/programmes/international-foundation-year/business-economics-law-social-sciences"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/chemical-engineering"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/chemistry"
+    },
+    {
+      "officialName": "Chemistry with Forensic Investigation",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/chemistry-forensic-investigation"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/civil-engineering"
+    },
+    {
+      "officialName": "Computer and Internet Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/computer-and-internet-engineering"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/computer-science"
+    },
+    {
+      "officialName": "Computer Science and Artificial Intelligence",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/computer-science-and-artificial-intelligence"
+    },
+    {
+      "officialName": "Computer Science and Cyber Security",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/computer-science-and-cyber-security"
+    },
+    {
+      "officialName": "Computing, Engineering and Physical Sciences International Foundation Year",
+      "degreeType": "International Foundation Year",
+      "programUrl": "https://isc.surrey.ac.uk/programmes/international-foundation-year/engineering-and-physical-sciences"
+    },
+    {
+      "officialName": "Creative Music Technology",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/creative-music-technology"
+    },
+    {
+      "officialName": "Criminology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/criminology"
+    },
+    {
+      "officialName": "Criminology and Psychology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/criminology-and-psychology"
+    },
+    {
+      "officialName": "Criminology and Sociology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/criminology-and-sociology"
+    },
+    {
+      "officialName": "Criminology with Forensic Investigation",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/criminology-forensic-investigation"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/economics"
+    },
+    {
+      "officialName": "Economics and Finance",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/economics-and-finance"
+    },
+    {
+      "officialName": "Economics and Mathematics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/economics-and-mathematics"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/electrical-and-electronic-engineering"
+    },
+    {
+      "officialName": "Electronic Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/electronic-engineering"
+    },
+    {
+      "officialName": "Electronic Engineering with Artificial Intelligence",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/electronic-engineering-artificial-intelligence"
+    },
+    {
+      "officialName": "English Literature",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/english-literature"
+    },
+    {
+      "officialName": "English Literature and Creative Writing",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/english-literature-and-creative-writing"
+    },
+    {
+      "officialName": "English Literature and French",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/english-literature-and-french"
+    },
+    {
+      "officialName": "English Literature and Spanish",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/english-literature-and-spanish"
+    },
+    {
+      "officialName": "Film Production and Broadcast Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/film-production-and-broadcast-engineering"
+    },
+    {
+      "officialName": "Financial Mathematics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/financial-mathematics"
+    },
+    {
+      "officialName": "Food Science and Nutrition",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/food-science-and-nutrition"
+    },
+    {
+      "officialName": "Foundation Acting",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/foundation-acting"
+    },
+    {
+      "officialName": "Foundation Musical Theatre",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/foundation-musical-theatre"
+    },
+    {
+      "officialName": "Games Art",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/games-art"
+    },
+    {
+      "officialName": "Games Design",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/games-design"
+    },
+    {
+      "officialName": "International Accounting with Finance (FHEQ LEVEL 5 Direct Entry)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/international-accounting-finance-fheq-level-5-direct-entry"
+    },
+    {
+      "officialName": "International Accounting with Finance (FHEQ LEVEL 6 Direct Entry)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/international-accounting-finance-fheq-level-6-direct-entry"
+    },
+    {
+      "officialName": "International Airline and Airport Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/international-airline-and-airport-management"
+    },
+    {
+      "officialName": "International Business (FHEQ LEVEL 5 Direct Entry)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/international-business-fheq-level-5-direct-entry"
+    },
+    {
+      "officialName": "International Business (FHEQ LEVEL 6 Direct Entry)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/international-business-fheq-level-6-direct-entry"
+    },
+    {
+      "officialName": "International Business Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/international-business-management"
+    },
+    {
+      "officialName": "International Event Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/international-event-management"
+    },
+    {
+      "officialName": "International Hospitality and Tourism Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/international-hospitality-and-tourism-management"
+    },
+    {
+      "officialName": "International Hospitality Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/international-hospitality-management"
+    },
+    {
+      "officialName": "International Relations",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/international-relations"
+    },
+    {
+      "officialName": "International Tourism Management",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/international-tourism-management"
+    },
+    {
+      "officialName": "Law",
+      "degreeType": "LLB",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/law"
+    },
+    {
+      "officialName": "Law (Law and Technology Pathway)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/law-law-and-technology-pathway"
+    },
+    {
+      "officialName": "Law (Law, Environment and Sustainability Pathway)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/law-law-environment-and-sustainability-pathway"
+    },
+    {
+      "officialName": "Law (Philosophy, Politics and Law Pathway)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/law-philosophy-politics-and-law-pathway"
+    },
+    {
+      "officialName": "Law with Criminology",
+      "degreeType": "LLB",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/law-criminology"
+    },
+    {
+      "officialName": "Law with International Relations",
+      "degreeType": "LLB",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/law-international-relations"
+    },
+    {
+      "officialName": "Life Sciences International Foundation Year",
+      "degreeType": "International Foundation Year",
+      "programUrl": "https://isc.surrey.ac.uk/programmes/international-foundation-year/life-sciences"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/mathematics"
+    },
+    {
+      "officialName": "Mathematics with Data Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/mathematics-data-science"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/mechanical-engineering"
+    },
+    {
+      "officialName": "Media and Communication",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/media-and-communication"
+    },
+    {
+      "officialName": "Medicinal Chemistry",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/medicinal-chemistry"
+    },
+    {
+      "officialName": "Medicine (Graduate Entry)",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/medicine-graduate-entry"
+    },
+    {
+      "officialName": "Microbiology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/microbiology"
+    },
+    {
+      "officialName": "Midwifery (Registered Midwife)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/midwifery-registered-midwife"
+    },
+    {
+      "officialName": "Modern Languages (French and Spanish)",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/modern-languages-french-and-spanish"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/music"
+    },
+    {
+      "officialName": "Music and Sound Recording (Tonmeister)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/music-and-sound-recording-tonmeister"
+    },
+    {
+      "officialName": "Musical Theatre",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/musical-theatre"
+    },
+    {
+      "officialName": "Nursing Studies (Registered Nurse Adult Nursing)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/nursing-studies-registered-nurse-adult-nursing"
+    },
+    {
+      "officialName": "Nursing Studies (Registered Nurse Children and Young People Nursing)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/nursing-studies-registered-nurse-children-and-young-people-nursing"
+    },
+    {
+      "officialName": "Nursing Studies (Registered Nurse Mental Health Nursing)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/nursing-studies-registered-nurse-mental-health-nursing"
+    },
+    {
+      "officialName": "Nutrition",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/nutrition"
+    },
+    {
+      "officialName": "Nutrition and Dietetics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/nutrition-and-dietetics"
+    },
+    {
+      "officialName": "Paramedic Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/paramedic-science"
+    },
+    {
+      "officialName": "Pharmaceutical Sciences",
+      "degreeType": "MSci / BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/pharmaceutical-sciences"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/physics"
+    },
+    {
+      "officialName": "Physics with Astronomy",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/physics-astronomy"
+    },
+    {
+      "officialName": "Physics with Nuclear Astrophysics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/physics-nuclear-astrophysics"
+    },
+    {
+      "officialName": "Physics with Quantum Computing",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/physics-quantum-computing"
+    },
+    {
+      "officialName": "Politics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/politics"
+    },
+    {
+      "officialName": "Politics and Economics",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/politics-and-economics"
+    },
+    {
+      "officialName": "Politics and International Relations",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/politics-and-international-relations"
+    },
+    {
+      "officialName": "Politics and Sociology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/politics-and-sociology"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/psychology"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/sociology"
+    },
+    {
+      "officialName": "Spacecraft Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/spacecraft-engineering"
+    },
+    {
+      "officialName": "Sport and Exercise Science",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/sport-and-exercise-science"
+    },
+    {
+      "officialName": "Theatre",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/theatre"
+    },
+    {
+      "officialName": "Theatre Production",
+      "degreeType": "BA",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/theatre-production"
+    },
+    {
+      "officialName": "Veterinary Biosciences",
+      "degreeType": "BSc",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/veterinary-biosciences"
+    },
+    {
+      "officialName": "Veterinary Medicine and Science",
+      "degreeType": "BVMSci",
+      "programUrl": "https://www.surrey.ac.uk/undergraduate/veterinary-medicine-and-science"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Business, Economics, Law and Social Sciences International Foundation Year",
+      "url": "https://isc.surrey.ac.uk/programmes/international-foundation-year/business-economics-law-social-sciences",
+      "reason": "Official search result is for 2026 entry while this reconciliation targets the published 2027 course set."
+    },
+    {
+      "officialName": "Computing, Engineering and Physical Sciences International Foundation Year",
+      "url": "https://isc.surrey.ac.uk/programmes/international-foundation-year/engineering-and-physical-sciences",
+      "reason": "Official search result is for 2026 entry while this reconciliation targets the published 2027 course set."
+    },
+    {
+      "officialName": "Healthcare Practice",
+      "url": "https://www.surrey.ac.uk/clearing/healthcare-practice",
+      "reason": "Official search result is for 2026 entry while this reconciliation targets the published 2027 course set."
+    },
+    {
+      "officialName": "Life Sciences International Foundation Year",
+      "url": "https://isc.surrey.ac.uk/programmes/international-foundation-year/life-sciences",
+      "reason": "Official search result is for 2026 entry while this reconciliation targets the published 2027 course set."
+    },
+    {
+      "officialName": "Theatre",
+      "url": "https://www.surrey.ac.uk/clearing/theatre",
+      "reason": "Official search result is for 2026 entry while this reconciliation targets the published 2027 course set."
+    }
+  ],
+  "unresolved": []
+}

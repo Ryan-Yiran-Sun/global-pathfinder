@@ -1,0 +1,47 @@
+{
+  "schoolId": "catalog-france-8",
+  "schoolName": "EDHEC Business School",
+  "catalogUrl": "https://www.edhec.edu/en/programmes",
+  "expectedDomains": [
+    "edhec.edu"
+  ],
+  "catalogAcademicYear": "2026 live official directory",
+  "platform": "EDHEC official Programmes portfolio",
+  "sourceUrls": [
+    "https://www.edhec.edu/en/programmes",
+    "https://www.edhec.edu/en/programmes/bba"
+  ],
+  "checkedAt": "2026-07-30",
+  "discoveredCount": 1,
+  "records": [
+    {
+      "id": "program-catalog-france-8-edhec-international-bba-001",
+      "schoolId": "catalog-france-8",
+      "officialName": "EDHEC International BBA",
+      "degreeType": "Four-year undergraduate Bachelor of Business Administration",
+      "subjectAreas": [
+        "edhec",
+        "international",
+        "bba"
+      ],
+      "programUrl": "https://www.edhec.edu/en/programmes/bba",
+      "sourceUrl": "https://www.edhec.edu/en/programmes",
+      "sourceName": "EDHEC Business School official undergraduate directory",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-course-catalog",
+      "confidence": 0.99,
+      "note": "Business Management and Global Business are tracks inside the same EDHEC International BBA award, not duplicate degrees.",
+      "canonicalProgramKey": "https://www.edhec.edu/en/programmes/bba",
+      "catalogAcademicYear": "2026 live official directory",
+      "catalogSourceUrl": "https://www.edhec.edu/en/programmes",
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    }
+  ],
+  "exclusions": [],
+  "unresolved": [],
+  "methodology": "Used the institution-wide official Programmes page as the denominator. It explicitly states that EDHEC offers “an undergraduate programme (BBA, four years)” and later names that award EDHEC International BBA. Master, MSc, MBA, executive, PhD, summer, certificate and professional online portfolios are separate level/audience sections and do not create additional initial-entry undergraduate award identities in this directory.",
+  "note": "The official institution-wide portfolio declares one initial-entry undergraduate programme. Its Business Management and Global Business tracks and double-degree options remain pathways within EDHEC International BBA."
+}

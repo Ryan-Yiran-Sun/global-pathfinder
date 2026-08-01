@@ -1,0 +1,2011 @@
+{
+  "schoolId": "catalog-australia-12",
+  "schoolName": "La Trobe University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.latrobe.edu.au/sitemap.xml",
+  "expectedDomains": [
+    "latrobe.edu.au"
+  ],
+  "catalogAcademicYear": "Live official sitemap checked 2026-07-31",
+  "platform": "La Trobe complete official sitemap /courses/ reconciliation",
+  "discoveredCount": 395,
+  "verifiedCount": 84,
+  "excludedCount": 311,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official course sitemap identity is a directory or study-area landing page, not an award": 11,
+    "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award": 175,
+    "Official course sitemap identity is an Associate Degree, not a Bachelor award": 3,
+    "Official course sitemap identity is a Diploma, not a Bachelor award": 13,
+    "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award": 103,
+    "Official course sitemap identity is an Undergraduate Certificate, not a Bachelor award": 6
+  },
+  "methodology": "Enumerated every unique /courses/ identity published in La Trobe University's official sitemap, asserted the complete 395-URL denominator, retained every exact URL whose publisher identity begins bachelor-of-, and assigned every other subject, component, pathway, certificate, diploma, postgraduate, professional, directory or study-area page an explicit exclusion.",
+  "note": "395 complete official sitemap /courses/ identities = 84 verified Bachelor identities + 311 explicit non-Bachelor/information exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.latrobe.edu.au/sitemap.xml",
+    "https://www.latrobe.edu.au/courses/a-z"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Accounting",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-accounting"
+    },
+    {
+      "officialName": "Bachelor of Agriculture",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-agriculture"
+    },
+    {
+      "officialName": "Bachelor of Animal and Veterinary Biosciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-animal-and-veterinary-biosciences"
+    },
+    {
+      "officialName": "Bachelor of Archaeology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-archaeology"
+    },
+    {
+      "officialName": "Bachelor of Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Arts Bachelor of Health Sciences",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-arts-bachelor-of-health-sciences"
+    },
+    {
+      "officialName": "Bachelor of Arts Bachelor of Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-arts-bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Arts Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-arts-honours"
+    },
+    {
+      "officialName": "Bachelor of Biological Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-biological-sciences"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-biomedical-science"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-biomedical-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science Medical",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-biomedical-science-medical"
+    },
+    {
+      "officialName": "Bachelor of Biomedicine",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-biomedicine"
+    },
+    {
+      "officialName": "Bachelor of Biomedicine Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-biomedicine-honours"
+    },
+    {
+      "officialName": "Bachelor of Business",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Business Analytics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-business-analytics"
+    },
+    {
+      "officialName": "Bachelor of Business Bachelor of Arts",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-business-bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Business Bachelor of Psychological Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-business-bachelor-of-psychological-science"
+    },
+    {
+      "officialName": "Bachelor of Civil Engineering Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-civil-engineering-honours"
+    },
+    {
+      "officialName": "Bachelor of Commerce",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-commerce"
+    },
+    {
+      "officialName": "Bachelor of Commerce Bachelor of Arts",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-commerce-bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Commerce Bachelor of Biomedicine",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-commerce-bachelor-of-biomedicine"
+    },
+    {
+      "officialName": "Bachelor of Commerce Bachelor of Computer Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-commerce-bachelor-of-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Commerce Bachelor of Global Studies",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-commerce-bachelor-of-global-studies"
+    },
+    {
+      "officialName": "Bachelor of Commerce Bachelor of Health Sciences",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-commerce-bachelor-of-health-sciences"
+    },
+    {
+      "officialName": "Bachelor of Commerce Bachelor of Psychological Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-commerce-bachelor-of-psychological-science"
+    },
+    {
+      "officialName": "Bachelor of Commerce Bachelor of Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-commerce-bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Criminology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-criminology"
+    },
+    {
+      "officialName": "Bachelor of Criminology Bachelor of Psychological Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-criminology-bachelor-of-psychological-science"
+    },
+    {
+      "officialName": "Bachelor of Cybersecurity",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-cybersecurity"
+    },
+    {
+      "officialName": "Bachelor of Cybersecurity Bachelor of Commerce",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-cybersecurity-bachelor-of-commerce"
+    },
+    {
+      "officialName": "Bachelor of Cybersecurity Bachelor of Criminology",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-cybersecurity-bachelor-of-criminology"
+    },
+    {
+      "officialName": "Bachelor of Cybersecurity Bachelor of Psychological Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-cybersecurity-bachelor-of-psychological-science"
+    },
+    {
+      "officialName": "Bachelor of Dental Science Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-dental-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Early Childhood Education",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-early-childhood-education"
+    },
+    {
+      "officialName": "Bachelor of Education",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-education"
+    },
+    {
+      "officialName": "Bachelor of Education Nexus",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-education-nexus"
+    },
+    {
+      "officialName": "Bachelor of Food and Nutrition",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-food-and-nutrition"
+    },
+    {
+      "officialName": "Bachelor of Global Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-global-studies"
+    },
+    {
+      "officialName": "Bachelor of Health Information Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-health-information-management"
+    },
+    {
+      "officialName": "Bachelor of Health Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-health-sciences"
+    },
+    {
+      "officialName": "Bachelor of Health Sciences Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-health-sciences-honours"
+    },
+    {
+      "officialName": "Bachelor of Information Technology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-information-technology"
+    },
+    {
+      "officialName": "Bachelor of Languages and Linguistics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-languages-and-linguistics"
+    },
+    {
+      "officialName": "Bachelor of Laws Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Laws Honours Bachelor of Arts",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-laws-honours-bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Laws Honours Bachelor of Biomedicine",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-laws-honours-bachelor-of-biomedicine"
+    },
+    {
+      "officialName": "Bachelor of Laws Honours Bachelor of Business",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-laws-honours-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Laws Honours Bachelor of Commerce",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-laws-honours-bachelor-of-commerce"
+    },
+    {
+      "officialName": "Bachelor of Laws Honours Bachelor of Criminology",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-laws-honours-bachelor-of-criminology"
+    },
+    {
+      "officialName": "Bachelor of Laws Honours Bachelor of Global Studies",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-laws-honours-bachelor-of-global-studies"
+    },
+    {
+      "officialName": "Bachelor of Laws Honours Bachelor of Media and Communication",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-laws-honours-bachelor-of-media-and-communication"
+    },
+    {
+      "officialName": "Bachelor of Laws Honours Bachelor of Politics Philosophy and Economics",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-laws-honours-bachelor-of-politics-philosophy-and-economics"
+    },
+    {
+      "officialName": "Bachelor of Laws Honours Bachelor of Psychological Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-laws-honours-bachelor-of-psychological-science"
+    },
+    {
+      "officialName": "Bachelor of Laws Honours Bachelor of Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-laws-honours-bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-media-and-communication"
+    },
+    {
+      "officialName": "Bachelor of Nursing",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-nursing"
+    },
+    {
+      "officialName": "Bachelor of Nursing Bachelor of Midwifery",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-nursing-bachelor-of-midwifery"
+    },
+    {
+      "officialName": "Bachelor of Nursing Bachelor of Psychological Science",
+      "degreeType": "Combined bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-nursing-bachelor-of-psychological-science"
+    },
+    {
+      "officialName": "Bachelor of Nursing Enrolled Nurse Pathway",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-nursing-enrolled-nurse-pathway"
+    },
+    {
+      "officialName": "Bachelor of Nursing Graduate Entry Pathway",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-nursing-graduate-entry-pathway"
+    },
+    {
+      "officialName": "Bachelor of Occupational Therapy Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-occupational-therapy-honours"
+    },
+    {
+      "officialName": "Bachelor of Oral Health Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-oral-health-science"
+    },
+    {
+      "officialName": "Bachelor of Orthoptics Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-orthoptics-honours"
+    },
+    {
+      "officialName": "Bachelor of Outdoor and Sustainability Education",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-outdoor-and-sustainability-education"
+    },
+    {
+      "officialName": "Bachelor of Paramedic Practice with Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-paramedic-practice-with-honours"
+    },
+    {
+      "officialName": "Bachelor of Pharmacy Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-pharmacy-honours"
+    },
+    {
+      "officialName": "Bachelor of Physiotherapy Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-physiotherapy-honours"
+    },
+    {
+      "officialName": "Bachelor of Podiatry Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-podiatry-honours"
+    },
+    {
+      "officialName": "Bachelor of Politics Philosophy and Economics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-politics-philosophy-and-economics"
+    },
+    {
+      "officialName": "Bachelor of Prosthetics and Orthotics Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-prosthetics-and-orthotics-honours"
+    },
+    {
+      "officialName": "Bachelor of Psychological Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-psychological-science"
+    },
+    {
+      "officialName": "Bachelor of Psychological Science with Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-psychological-science-with-honours"
+    },
+    {
+      "officialName": "Bachelor of Psychology Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-psychology-honours"
+    },
+    {
+      "officialName": "Bachelor of Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Science Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Social Work Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-social-work-honours"
+    },
+    {
+      "officialName": "Bachelor of Speech Pathology Honours",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-speech-pathology-honours"
+    },
+    {
+      "officialName": "Bachelor of Sport and Exercise Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-sport-and-exercise-science"
+    },
+    {
+      "officialName": "Bachelor of Sport and Recreation Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-sport-and-recreation-management"
+    },
+    {
+      "officialName": "Bachelor of Veterinary Nursing and Technology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-veterinary-nursing-and-technology"
+    },
+    {
+      "officialName": "Bachelor of Visual Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-visual-arts"
+    },
+    {
+      "officialName": "Bachelor of Wildlife and Conservation Biology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.latrobe.edu.au/courses/bachelor-of-wildlife-and-conservation-biology"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "A Z",
+      "url": "https://www.latrobe.edu.au/courses/a-z",
+      "reason": "Official course sitemap identity is a directory or study-area landing page, not an award"
+    },
+    {
+      "officialName": "Aboriginal Studies",
+      "url": "https://www.latrobe.edu.au/courses/aboriginal-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Accounting",
+      "url": "https://www.latrobe.edu.au/courses/accounting",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Ageing and Aged Care",
+      "url": "https://www.latrobe.edu.au/courses/ageing-and-aged-care",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Agribusiness",
+      "url": "https://www.latrobe.edu.au/courses/agribusiness",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Agricultural Sciences",
+      "url": "https://www.latrobe.edu.au/courses/agricultural-sciences",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Ancient Societies and Human Origins",
+      "url": "https://www.latrobe.edu.au/courses/ancient-societies-and-human-origins",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Animal Veterinary Biosciences",
+      "url": "https://www.latrobe.edu.au/courses/animal-veterinary-biosciences",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Anthropology",
+      "url": "https://www.latrobe.edu.au/courses/anthropology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Archaeology",
+      "url": "https://www.latrobe.edu.au/courses/archaeology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Art Therapy",
+      "url": "https://www.latrobe.edu.au/courses/art-therapy",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Artificial Intelligence",
+      "url": "https://www.latrobe.edu.au/courses/artificial-intelligence",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Arts",
+      "url": "https://www.latrobe.edu.au/courses/arts",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Asian Studies",
+      "url": "https://www.latrobe.edu.au/courses/asian-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Associate Degree in Early Childhood Education",
+      "url": "https://www.latrobe.edu.au/courses/associate-degree-in-early-childhood-education",
+      "reason": "Official course sitemap identity is an Associate Degree, not a Bachelor award"
+    },
+    {
+      "officialName": "Associate Degree in Engineering Technology",
+      "url": "https://www.latrobe.edu.au/courses/associate-degree-in-engineering-technology",
+      "reason": "Official course sitemap identity is an Associate Degree, not a Bachelor award"
+    },
+    {
+      "officialName": "Associate Degree of Teacher Education",
+      "url": "https://www.latrobe.edu.au/courses/associate-degree-of-teacher-education",
+      "reason": "Official course sitemap identity is an Associate Degree, not a Bachelor award"
+    },
+    {
+      "officialName": "Audiology",
+      "url": "https://www.latrobe.edu.au/courses/audiology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Auslan",
+      "url": "https://www.latrobe.edu.au/courses/auslan",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Biochemistry",
+      "url": "https://www.latrobe.edu.au/courses/biochemistry",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Biology",
+      "url": "https://www.latrobe.edu.au/courses/biology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Biomedical Science",
+      "url": "https://www.latrobe.edu.au/courses/biomedical-science",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Biomedicine",
+      "url": "https://www.latrobe.edu.au/courses/biomedicine",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Biotechnology",
+      "url": "https://www.latrobe.edu.au/courses/biotechnology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Botany",
+      "url": "https://www.latrobe.edu.au/courses/botany",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Business",
+      "url": "https://www.latrobe.edu.au/courses/business",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Business Analytics",
+      "url": "https://www.latrobe.edu.au/courses/business-analytics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://www.latrobe.edu.au/courses/chemistry",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Chinese Studies",
+      "url": "https://www.latrobe.edu.au/courses/chinese-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "url": "https://www.latrobe.edu.au/courses/civil-engineering",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Classics and Ancient History",
+      "url": "https://www.latrobe.edu.au/courses/classics-and-ancient-history",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Cloud Analytics",
+      "url": "https://www.latrobe.edu.au/courses/cloud-analytics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://www.latrobe.edu.au/courses/computer-science",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Corporate Finance",
+      "url": "https://www.latrobe.edu.au/courses/corporate-finance",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Creative and Professional Writing",
+      "url": "https://www.latrobe.edu.au/courses/creative-and-professional-writing",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Crime Justice and Legal Studies",
+      "url": "https://www.latrobe.edu.au/courses/crime-justice-and-legal-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Cybersecurity",
+      "url": "https://www.latrobe.edu.au/courses/cybersecurity",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Dentistry",
+      "url": "https://www.latrobe.edu.au/courses/dentistry",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Digital Business",
+      "url": "https://www.latrobe.edu.au/courses/digital-business",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Digital Health",
+      "url": "https://www.latrobe.edu.au/courses/digital-health",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Digital Marketing",
+      "url": "https://www.latrobe.edu.au/courses/digital-marketing",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Diploma in Business",
+      "url": "https://www.latrobe.edu.au/courses/diploma-in-business",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma in Health Sciences",
+      "url": "https://www.latrobe.edu.au/courses/diploma-in-health-sciences",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma in Languages",
+      "url": "https://www.latrobe.edu.au/courses/diploma-in-languages",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma of Agricultural Science",
+      "url": "https://www.latrobe.edu.au/courses/diploma-of-agricultural-science",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma of Arts",
+      "url": "https://www.latrobe.edu.au/courses/diploma-of-arts",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma of Biological Sciences",
+      "url": "https://www.latrobe.edu.au/courses/diploma-of-biological-sciences",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma of Elite Sport Business",
+      "url": "https://www.latrobe.edu.au/courses/diploma-of-elite-sport-business",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma of Information Technology",
+      "url": "https://www.latrobe.edu.au/courses/diploma-of-information-technology",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma of Rural Health",
+      "url": "https://www.latrobe.edu.au/courses/diploma-of-rural-health",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma of Science",
+      "url": "https://www.latrobe.edu.au/courses/diploma-of-science",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma of Sport Coaching and Development",
+      "url": "https://www.latrobe.edu.au/courses/diploma-of-sport-coaching-and-development",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma of Teacher Education",
+      "url": "https://www.latrobe.edu.au/courses/diploma-of-teacher-education",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diploma of Teacher Education Nexus",
+      "url": "https://www.latrobe.edu.au/courses/diploma-of-teacher-education-nexus",
+      "reason": "Official course sitemap identity is a Diploma, not a Bachelor award"
+    },
+    {
+      "officialName": "Diplomas",
+      "url": "https://www.latrobe.edu.au/courses/diplomas",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Disability Practice",
+      "url": "https://www.latrobe.edu.au/courses/disability-practice",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Discrete Mathematics",
+      "url": "https://www.latrobe.edu.au/courses/discrete-mathematics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Doctor of Clinical Science",
+      "url": "https://www.latrobe.edu.au/courses/doctor-of-clinical-science",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Doctor of Education Professional Doctorate",
+      "url": "https://www.latrobe.edu.au/courses/doctor-of-education-professional-doctorate",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Doctor of Laws",
+      "url": "https://www.latrobe.edu.au/courses/doctor-of-laws",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Doctor of Letters",
+      "url": "https://www.latrobe.edu.au/courses/doctor-of-letters",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Doctor of Midwifery",
+      "url": "https://www.latrobe.edu.au/courses/doctor-of-midwifery",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Doctor of Nursing Professional Doctorate",
+      "url": "https://www.latrobe.edu.au/courses/doctor-of-nursing-professional-doctorate",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Doctor of Philosophy",
+      "url": "https://www.latrobe.edu.au/courses/doctor-of-philosophy",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Doctor of Public Health Professional Doctorate",
+      "url": "https://www.latrobe.edu.au/courses/doctor-of-public-health-professional-doctorate",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Doctor of Science",
+      "url": "https://www.latrobe.edu.au/courses/doctor-of-science",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Doctor of Social Work Professional Doctorate",
+      "url": "https://www.latrobe.edu.au/courses/doctor-of-social-work-professional-doctorate",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Early Childhood Education",
+      "url": "https://www.latrobe.edu.au/courses/early-childhood-education",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Ecological Genetics and Evolution",
+      "url": "https://www.latrobe.edu.au/courses/ecological-genetics-and-evolution",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Economics",
+      "url": "https://www.latrobe.edu.au/courses/economics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Educational Leadership and Management",
+      "url": "https://www.latrobe.edu.au/courses/educational-leadership-and-management",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Educational Nature Tourism",
+      "url": "https://www.latrobe.edu.au/courses/educational-nature-tourism",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Educational Studies",
+      "url": "https://www.latrobe.edu.au/courses/educational-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Electronics Engineering",
+      "url": "https://www.latrobe.edu.au/courses/electronics-engineering",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "English",
+      "url": "https://www.latrobe.edu.au/courses/english",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Environment and Sustainability",
+      "url": "https://www.latrobe.edu.au/courses/environment-and-sustainability",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Environmental Geoscience",
+      "url": "https://www.latrobe.edu.au/courses/environmental-geoscience",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Environmental Humanities",
+      "url": "https://www.latrobe.edu.au/courses/environmental-humanities",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Environmental Management",
+      "url": "https://www.latrobe.edu.au/courses/environmental-management",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Ethics and Social Justice",
+      "url": "https://www.latrobe.edu.au/courses/ethics-and-social-justice",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Event Management",
+      "url": "https://www.latrobe.edu.au/courses/event-management",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Exercise Physiology",
+      "url": "https://www.latrobe.edu.au/courses/exercise-physiology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Exercise Science",
+      "url": "https://www.latrobe.edu.au/courses/exercise-science",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Family Therapy",
+      "url": "https://www.latrobe.edu.au/courses/family-therapy",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Finance",
+      "url": "https://www.latrobe.edu.au/courses/finance",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Food Nutrition and Dietetics",
+      "url": "https://www.latrobe.edu.au/courses/food-nutrition-and-dietetics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Forensic Accounting",
+      "url": "https://www.latrobe.edu.au/courses/forensic-accounting",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "French Studies",
+      "url": "https://www.latrobe.edu.au/courses/french-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Gender Sexuality and Diversity Studies",
+      "url": "https://www.latrobe.edu.au/courses/gender-sexuality-and-diversity-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Genetics",
+      "url": "https://www.latrobe.edu.au/courses/genetics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Global Master of Business Administration",
+      "url": "https://www.latrobe.edu.au/courses/global-master-of-business-administration",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Artificial Intelligence",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-artificial-intelligence",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Business",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-business",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Business Administration",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-business-administration",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Business Analytics",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-business-analytics",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Cybersecurity",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-cybersecurity",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Data Science Fundamentals",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-data-science-fundamentals",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Digital Health",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-digital-health",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Education",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-education",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Education Language and Literacy",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-education-language-and-literacy",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Family Therapy",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-family-therapy",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Family Therapy First Nations",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-family-therapy-first-nations",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Information Technology Fundamentals",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-information-technology-fundamentals",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in International Business",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-international-business",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Logistics and Supply Chain Management",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-logistics-and-supply-chain-management",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Marketing",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-marketing",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Mental Health",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-mental-health",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Mental Health for Education",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-mental-health-for-education",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Professional Accounting",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-professional-accounting",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Public Health",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-public-health",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Registered Nurse Prescribing",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-registered-nurse-prescribing",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Rural and Remote Nursing Practice",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-rural-and-remote-nursing-practice",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate in Sport Analytics",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-in-sport-analytics",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Certificate of Archaeology",
+      "url": "https://www.latrobe.edu.au/courses/graduate-certificate-of-archaeology",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Artificial Intelligence",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-artificial-intelligence",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Business Administration",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-business-administration",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Child Family and Community Nursing",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-child-family-and-community-nursing",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Cybersecurity",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-cybersecurity",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Data Science",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-data-science",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Early Childhood Education",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-early-childhood-education",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Education",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-education",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Engineering Management",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-engineering-management",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Information Technology",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-information-technology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Logistics and Supply Chain Management",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-logistics-and-supply-chain-management",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Midwifery",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-midwifery",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Rehabilitation Counselling",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-rehabilitation-counselling",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Rural and Remote Nursing Practice",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-rural-and-remote-nursing-practice",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma in Sport Analytics",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-in-sport-analytics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Graduate Diploma of Archaeology",
+      "url": "https://www.latrobe.edu.au/courses/graduate-diploma-of-archaeology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Greek Studies",
+      "url": "https://www.latrobe.edu.au/courses/greek-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Health Administration",
+      "url": "https://www.latrobe.edu.au/courses/health-administration",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Health and Medical Sciences",
+      "url": "https://www.latrobe.edu.au/courses/health-and-medical-sciences",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Health and Sustainability",
+      "url": "https://www.latrobe.edu.au/courses/health-and-sustainability",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Health Information Management",
+      "url": "https://www.latrobe.edu.au/courses/health-information-management",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Health Policy",
+      "url": "https://www.latrobe.edu.au/courses/health-policy",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Health Promoting Palliative Care",
+      "url": "https://www.latrobe.edu.au/courses/health-promoting-palliative-care",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Health Promotion",
+      "url": "https://www.latrobe.edu.au/courses/health-promotion",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Health Sciences",
+      "url": "https://www.latrobe.edu.au/courses/health-sciences",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Health Wellbeing and Performance",
+      "url": "https://www.latrobe.edu.au/courses/health-wellbeing-and-performance",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Hindi Studies",
+      "url": "https://www.latrobe.edu.au/courses/hindi-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "History",
+      "url": "https://www.latrobe.edu.au/courses/history",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Human Resource Management",
+      "url": "https://www.latrobe.edu.au/courses/human-resource-management",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Indonesian Studies",
+      "url": "https://www.latrobe.edu.au/courses/indonesian-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Information Systems",
+      "url": "https://www.latrobe.edu.au/courses/information-systems",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "International Business",
+      "url": "https://www.latrobe.edu.au/courses/international-business",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "International Development",
+      "url": "https://www.latrobe.edu.au/courses/international-development",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "International Relations",
+      "url": "https://www.latrobe.edu.au/courses/international-relations",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "International Studies",
+      "url": "https://www.latrobe.edu.au/courses/international-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Italian Studies",
+      "url": "https://www.latrobe.edu.au/courses/italian-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Japanese Studies",
+      "url": "https://www.latrobe.edu.au/courses/japanese-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Journalism",
+      "url": "https://www.latrobe.edu.au/courses/journalism",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Juris Doctor",
+      "url": "https://www.latrobe.edu.au/courses/juris-doctor",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Linguistics",
+      "url": "https://www.latrobe.edu.au/courses/linguistics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Management",
+      "url": "https://www.latrobe.edu.au/courses/management",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Management and Marketing",
+      "url": "https://www.latrobe.edu.au/courses/management-and-marketing",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Manufacturing Engineering",
+      "url": "https://www.latrobe.edu.au/courses/manufacturing-engineering",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Marketing",
+      "url": "https://www.latrobe.edu.au/courses/marketing",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Master of Archaeology",
+      "url": "https://www.latrobe.edu.au/courses/master-of-archaeology",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Art Therapy",
+      "url": "https://www.latrobe.edu.au/courses/master-of-art-therapy",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Artificial Intelligence",
+      "url": "https://www.latrobe.edu.au/courses/master-of-artificial-intelligence",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Artificial Intelligence Accelerated",
+      "url": "https://www.latrobe.edu.au/courses/master-of-artificial-intelligence-accelerated",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Arts Humanities and Social Sciences",
+      "url": "https://www.latrobe.edu.au/courses/master-of-arts-humanities-and-social-sciences",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Biotechnology and Bioinformatics",
+      "url": "https://www.latrobe.edu.au/courses/master-of-biotechnology-and-bioinformatics",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Biotechnology Management",
+      "url": "https://www.latrobe.edu.au/courses/master-of-biotechnology-management",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Business Administration",
+      "url": "https://www.latrobe.edu.au/courses/master-of-business-administration",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Business Analytics",
+      "url": "https://www.latrobe.edu.au/courses/master-of-business-analytics",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Business Information Systems",
+      "url": "https://www.latrobe.edu.au/courses/master-of-business-information-systems",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Business Research",
+      "url": "https://www.latrobe.edu.au/courses/master-of-business-research",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Civil Engineering",
+      "url": "https://www.latrobe.edu.au/courses/master-of-civil-engineering",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Clinical Audiology",
+      "url": "https://www.latrobe.edu.au/courses/master-of-clinical-audiology",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Clinical Family Therapy",
+      "url": "https://www.latrobe.edu.au/courses/master-of-clinical-family-therapy",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Clinical Neuropsychology",
+      "url": "https://www.latrobe.edu.au/courses/master-of-clinical-neuropsychology",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Clinical Psychology",
+      "url": "https://www.latrobe.edu.au/courses/master-of-clinical-psychology",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Construction Engineering and Management",
+      "url": "https://www.latrobe.edu.au/courses/master-of-construction-engineering-and-management",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Counselling Rehabilitation and Mental Health",
+      "url": "https://www.latrobe.edu.au/courses/master-of-counselling-rehabilitation-and-mental-health",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Cybersecurity",
+      "url": "https://www.latrobe.edu.au/courses/master-of-cybersecurity",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Data Science",
+      "url": "https://www.latrobe.edu.au/courses/master-of-data-science",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Data Science Accelerated",
+      "url": "https://www.latrobe.edu.au/courses/master-of-data-science-accelerated",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Dietetics",
+      "url": "https://www.latrobe.edu.au/courses/master-of-dietetics",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Digital Health",
+      "url": "https://www.latrobe.edu.au/courses/master-of-digital-health",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Education",
+      "url": "https://www.latrobe.edu.au/courses/master-of-education",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Education Research",
+      "url": "https://www.latrobe.edu.au/courses/master-of-education-research",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Engineering",
+      "url": "https://www.latrobe.edu.au/courses/master-of-engineering",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Engineering Management",
+      "url": "https://www.latrobe.edu.au/courses/master-of-engineering-management",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Engineering Research",
+      "url": "https://www.latrobe.edu.au/courses/master-of-engineering-research",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Exercise Physiology",
+      "url": "https://www.latrobe.edu.au/courses/master-of-exercise-physiology",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Extended Professional Accounting",
+      "url": "https://www.latrobe.edu.au/courses/master-of-extended-professional-accounting",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Health Administration",
+      "url": "https://www.latrobe.edu.au/courses/master-of-health-administration",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Health Information Management",
+      "url": "https://www.latrobe.edu.au/courses/master-of-health-information-management",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Information Technology",
+      "url": "https://www.latrobe.edu.au/courses/master-of-information-technology",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Information Technology Accelerated",
+      "url": "https://www.latrobe.edu.au/courses/master-of-information-technology-accelerated",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Laws Research",
+      "url": "https://www.latrobe.edu.au/courses/master-of-laws-research",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Logistics and Supply Chain Management",
+      "url": "https://www.latrobe.edu.au/courses/master-of-logistics-and-supply-chain-management",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Manufacturing Engineering",
+      "url": "https://www.latrobe.edu.au/courses/master-of-manufacturing-engineering",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Mental Health",
+      "url": "https://www.latrobe.edu.au/courses/master-of-mental-health",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Mental Health Nursing",
+      "url": "https://www.latrobe.edu.au/courses/master-of-mental-health-nursing",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Midwifery Practice",
+      "url": "https://www.latrobe.edu.au/courses/master-of-midwifery-practice",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Musculoskeletal Physiotherapy",
+      "url": "https://www.latrobe.edu.au/courses/master-of-musculoskeletal-physiotherapy",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Nurse Practitioner",
+      "url": "https://www.latrobe.edu.au/courses/master-of-nurse-practitioner",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Nursing",
+      "url": "https://www.latrobe.edu.au/courses/master-of-nursing",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Nursing Practice",
+      "url": "https://www.latrobe.edu.au/courses/master-of-nursing-practice",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Nursing Research",
+      "url": "https://www.latrobe.edu.au/courses/master-of-nursing-research",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Occupational Therapy Practice",
+      "url": "https://www.latrobe.edu.au/courses/master-of-occupational-therapy-practice",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Philosophy",
+      "url": "https://www.latrobe.edu.au/courses/master-of-philosophy",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Physiotherapy Practice",
+      "url": "https://www.latrobe.edu.au/courses/master-of-physiotherapy-practice",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Professional Accounting",
+      "url": "https://www.latrobe.edu.au/courses/master-of-professional-accounting",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Professional Engineering",
+      "url": "https://www.latrobe.edu.au/courses/master-of-professional-engineering",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Professional Psychology",
+      "url": "https://www.latrobe.edu.au/courses/master-of-professional-psychology",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Psychological Science",
+      "url": "https://www.latrobe.edu.au/courses/master-of-psychological-science",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Public Health",
+      "url": "https://www.latrobe.edu.au/courses/master-of-public-health",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Public Health and Master of Health Administration",
+      "url": "https://www.latrobe.edu.au/courses/master-of-public-health-and-master-of-health-administration",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Science",
+      "url": "https://www.latrobe.edu.au/courses/master-of-science",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Social Work",
+      "url": "https://www.latrobe.edu.au/courses/master-of-social-work",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Social Work Research",
+      "url": "https://www.latrobe.edu.au/courses/master-of-social-work-research",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Speech Pathology",
+      "url": "https://www.latrobe.edu.au/courses/master-of-speech-pathology",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Sport Analytics",
+      "url": "https://www.latrobe.edu.au/courses/master-of-sport-analytics",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Sports and Exercise Physiotherapy",
+      "url": "https://www.latrobe.edu.au/courses/master-of-sports-and-exercise-physiotherapy",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Teaching Nexus Primary",
+      "url": "https://www.latrobe.edu.au/courses/master-of-teaching-nexus-primary",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Teaching Nexus Secondary",
+      "url": "https://www.latrobe.edu.au/courses/master-of-teaching-nexus-secondary",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Teaching Primary",
+      "url": "https://www.latrobe.edu.au/courses/master-of-teaching-primary",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Master of Teaching Secondary",
+      "url": "https://www.latrobe.edu.au/courses/master-of-teaching-secondary",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://www.latrobe.edu.au/courses/mathematics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Mba",
+      "url": "https://www.latrobe.edu.au/courses/mba",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Contact Us",
+      "url": "https://www.latrobe.edu.au/courses/mba/contact-us",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Flexibility and Timetables",
+      "url": "https://www.latrobe.edu.au/courses/mba/flexibility-and-timetables",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Global Study Opportunities",
+      "url": "https://www.latrobe.edu.au/courses/mba/global-study-opportunities",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Industry Connected",
+      "url": "https://www.latrobe.edu.au/courses/mba/industry-connected",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Mba Director and Staff",
+      "url": "https://www.latrobe.edu.au/courses/mba/mba-director-and-staff",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Responsible Leadership",
+      "url": "https://www.latrobe.edu.au/courses/mba/responsible-leadership",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Media Industries",
+      "url": "https://www.latrobe.edu.au/courses/media-industries",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Microbiology",
+      "url": "https://www.latrobe.edu.au/courses/microbiology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Midwifery",
+      "url": "https://www.latrobe.edu.au/courses/midwifery",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Molecular Biology",
+      "url": "https://www.latrobe.edu.au/courses/molecular-biology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Neuroscience",
+      "url": "https://www.latrobe.edu.au/courses/neuroscience",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Nursing",
+      "url": "https://www.latrobe.edu.au/courses/nursing",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Occupational Therapy",
+      "url": "https://www.latrobe.edu.au/courses/occupational-therapy",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Ohs and Ergonomics",
+      "url": "https://www.latrobe.edu.au/courses/ohs-and-ergonomics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Oral Health",
+      "url": "https://www.latrobe.edu.au/courses/oral-health",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Orthoptics",
+      "url": "https://www.latrobe.edu.au/courses/orthoptics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Outdoor Education",
+      "url": "https://www.latrobe.edu.au/courses/outdoor-education",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Packages",
+      "url": "https://www.latrobe.edu.au/courses/packages",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Paramedicine",
+      "url": "https://www.latrobe.edu.au/courses/paramedicine",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Pharmaceutical Chemistry",
+      "url": "https://www.latrobe.edu.au/courses/pharmaceutical-chemistry",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Pharmacy",
+      "url": "https://www.latrobe.edu.au/courses/pharmacy",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Philosophy",
+      "url": "https://www.latrobe.edu.au/courses/philosophy",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Physical Education",
+      "url": "https://www.latrobe.edu.au/courses/physical-education",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://www.latrobe.edu.au/courses/physics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Physiotherapy",
+      "url": "https://www.latrobe.edu.au/courses/physiotherapy",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Planning",
+      "url": "https://www.latrobe.edu.au/courses/planning",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Podiatry",
+      "url": "https://www.latrobe.edu.au/courses/podiatry",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Politics",
+      "url": "https://www.latrobe.edu.au/courses/politics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Politics Philosophy and Economics",
+      "url": "https://www.latrobe.edu.au/courses/politics-philosophy-and-economics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Primary Education",
+      "url": "https://www.latrobe.edu.au/courses/primary-education",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Professional Certificate in Business Administration",
+      "url": "https://www.latrobe.edu.au/courses/professional-certificate-in-business-administration",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Professional Certificate in Business Analytics",
+      "url": "https://www.latrobe.edu.au/courses/professional-certificate-in-business-analytics",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Professional Certificate in Cybersecurity",
+      "url": "https://www.latrobe.edu.au/courses/professional-certificate-in-cybersecurity",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Professional Certificate in Marketing",
+      "url": "https://www.latrobe.edu.au/courses/professional-certificate-in-marketing",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Professional Certificate in Sports and Musculoskeletal Physiotherapy Practice",
+      "url": "https://www.latrobe.edu.au/courses/professional-certificate-in-sports-and-musculoskeletal-physiotherapy-practice",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Professional Certificate in Supply Chain Management",
+      "url": "https://www.latrobe.edu.au/courses/professional-certificate-in-supply-chain-management",
+      "reason": "Official course sitemap identity is a postgraduate or professional award, not an undergraduate Bachelor award"
+    },
+    {
+      "officialName": "Psychology",
+      "url": "https://www.latrobe.edu.au/courses/psychology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Public Health",
+      "url": "https://www.latrobe.edu.au/courses/public-health",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Public Relations",
+      "url": "https://www.latrobe.edu.au/courses/public-relations",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Rehabilitation Counselling",
+      "url": "https://www.latrobe.edu.au/courses/rehabilitation-counselling",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Social Media",
+      "url": "https://www.latrobe.edu.au/courses/social-media",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Social Work",
+      "url": "https://www.latrobe.edu.au/courses/social-work",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Sociology",
+      "url": "https://www.latrobe.edu.au/courses/sociology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Software Engineering",
+      "url": "https://www.latrobe.edu.au/courses/software-engineering",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Spanish Studies",
+      "url": "https://www.latrobe.edu.au/courses/spanish-studies",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Special Education and Student Welfare",
+      "url": "https://www.latrobe.edu.au/courses/special-education-and-student-welfare",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Speech Pathology",
+      "url": "https://www.latrobe.edu.au/courses/speech-pathology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Spiritual Care",
+      "url": "https://www.latrobe.edu.au/courses/spiritual-care",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Sport",
+      "url": "https://www.latrobe.edu.au/courses/sport",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Sport Management",
+      "url": "https://www.latrobe.edu.au/courses/sport-management",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Sports Media",
+      "url": "https://www.latrobe.edu.au/courses/sports-media",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Statistics",
+      "url": "https://www.latrobe.edu.au/courses/statistics",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Strategic Communication",
+      "url": "https://www.latrobe.edu.au/courses/strategic-communication",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Study Arts Social Sciences and Communications",
+      "url": "https://www.latrobe.edu.au/courses/study-arts-social-sciences-and-communications",
+      "reason": "Official course sitemap identity is a directory or study-area landing page, not an award"
+    },
+    {
+      "officialName": "All",
+      "url": "https://www.latrobe.edu.au/courses/study-arts-social-sciences-and-communications/all",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Study Business and Commerce",
+      "url": "https://www.latrobe.edu.au/courses/study-business-and-commerce",
+      "reason": "Official course sitemap identity is a directory or study-area landing page, not an award"
+    },
+    {
+      "officialName": "All",
+      "url": "https://www.latrobe.edu.au/courses/study-business-and-commerce/all",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Study Criminology",
+      "url": "https://www.latrobe.edu.au/courses/study-criminology",
+      "reason": "Official course sitemap identity is a directory or study-area landing page, not an award"
+    },
+    {
+      "officialName": "All",
+      "url": "https://www.latrobe.edu.au/courses/study-criminology/all",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Study Education Teaching",
+      "url": "https://www.latrobe.edu.au/courses/study-education-teaching",
+      "reason": "Official course sitemap identity is a directory or study-area landing page, not an award"
+    },
+    {
+      "officialName": "All",
+      "url": "https://www.latrobe.edu.au/courses/study-education-teaching/all",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Study Engineering",
+      "url": "https://www.latrobe.edu.au/courses/study-engineering",
+      "reason": "Official course sitemap identity is a directory or study-area landing page, not an award"
+    },
+    {
+      "officialName": "All",
+      "url": "https://www.latrobe.edu.au/courses/study-engineering/all",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Study Health",
+      "url": "https://www.latrobe.edu.au/courses/study-health",
+      "reason": "Official course sitemap identity is a directory or study-area landing page, not an award"
+    },
+    {
+      "officialName": "All",
+      "url": "https://www.latrobe.edu.au/courses/study-health/all",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Study Information Technology",
+      "url": "https://www.latrobe.edu.au/courses/study-information-technology",
+      "reason": "Official course sitemap identity is a directory or study-area landing page, not an award"
+    },
+    {
+      "officialName": "All",
+      "url": "https://www.latrobe.edu.au/courses/study-information-technology/all",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Study Law",
+      "url": "https://www.latrobe.edu.au/courses/study-law",
+      "reason": "Official course sitemap identity is a directory or study-area landing page, not an award"
+    },
+    {
+      "officialName": "All",
+      "url": "https://www.latrobe.edu.au/courses/study-law/all",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Study Science",
+      "url": "https://www.latrobe.edu.au/courses/study-science",
+      "reason": "Official course sitemap identity is a directory or study-area landing page, not an award"
+    },
+    {
+      "officialName": "All",
+      "url": "https://www.latrobe.edu.au/courses/study-science/all",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Studyflex",
+      "url": "https://www.latrobe.edu.au/courses/studyflex",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Sustainability and Development",
+      "url": "https://www.latrobe.edu.au/courses/sustainability-and-development",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Telecommunication and Network Engineering",
+      "url": "https://www.latrobe.edu.au/courses/telecommunication-and-network-engineering",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Theatre",
+      "url": "https://www.latrobe.edu.au/courses/theatre",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Tourism and Hospitality",
+      "url": "https://www.latrobe.edu.au/courses/tourism-and-hospitality",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Undergraduate Certificate in Agriculture",
+      "url": "https://www.latrobe.edu.au/courses/undergraduate-certificate-in-agriculture",
+      "reason": "Official course sitemap identity is an Undergraduate Certificate, not a Bachelor award"
+    },
+    {
+      "officialName": "Undergraduate Certificate in Cybersecurity",
+      "url": "https://www.latrobe.edu.au/courses/undergraduate-certificate-in-cybersecurity",
+      "reason": "Official course sitemap identity is an Undergraduate Certificate, not a Bachelor award"
+    },
+    {
+      "officialName": "Undergraduate Certificate in Food and Nutrition",
+      "url": "https://www.latrobe.edu.au/courses/undergraduate-certificate-in-food-and-nutrition",
+      "reason": "Official course sitemap identity is an Undergraduate Certificate, not a Bachelor award"
+    },
+    {
+      "officialName": "Undergraduate Certificate in Health Sciences",
+      "url": "https://www.latrobe.edu.au/courses/undergraduate-certificate-in-health-sciences",
+      "reason": "Official course sitemap identity is an Undergraduate Certificate, not a Bachelor award"
+    },
+    {
+      "officialName": "Undergraduate Certificate in Information Technology",
+      "url": "https://www.latrobe.edu.au/courses/undergraduate-certificate-in-information-technology",
+      "reason": "Official course sitemap identity is an Undergraduate Certificate, not a Bachelor award"
+    },
+    {
+      "officialName": "Undergraduate Certificate in Psychological Science",
+      "url": "https://www.latrobe.edu.au/courses/undergraduate-certificate-in-psychological-science",
+      "reason": "Official course sitemap identity is an Undergraduate Certificate, not a Bachelor award"
+    },
+    {
+      "officialName": "Undergraduate Open Access Majors and Minors",
+      "url": "https://www.latrobe.edu.au/courses/undergraduate-open-access-majors-and-minors",
+      "reason": "Official course sitemap identity is a directory or study-area landing page, not an award"
+    },
+    {
+      "officialName": "Visual Arts",
+      "url": "https://www.latrobe.edu.au/courses/visual-arts",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Visual Cultures",
+      "url": "https://www.latrobe.edu.au/courses/visual-cultures",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Wildlife and Conservation Biology",
+      "url": "https://www.latrobe.edu.au/courses/wildlife-and-conservation-biology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Writing",
+      "url": "https://www.latrobe.edu.au/courses/writing",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    },
+    {
+      "officialName": "Zoology",
+      "url": "https://www.latrobe.edu.au/courses/zoology",
+      "reason": "Official course sitemap identity is a subject, major, specialisation, pathway, or information page rather than a standalone Bachelor award"
+    }
+  ],
+  "unresolved": []
+}

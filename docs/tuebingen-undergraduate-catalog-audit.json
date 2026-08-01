@@ -1,0 +1,1825 @@
+{
+  "schoolId": "catalog-germany-8",
+  "schoolName": "University of Tübingen",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/",
+  "expectedDomains": [
+    "uni-tuebingen.de"
+  ],
+  "catalogAcademicYear": "Live official directory checked 2026-07-31",
+  "platform": "Official 35-page degree-program directory",
+  "discoveredCount": 350,
+  "verifiedCount": 161,
+  "excludedCount": 189,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog.": 102,
+    "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), minor subject; not a first undergraduate/bachelor award in this undergraduate catalog.": 2,
+    "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog.": 14,
+    "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog.": 27,
+    "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog.": 13,
+    "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog.": 19,
+    "Official degree type is Diploma; not a first undergraduate/bachelor award in this undergraduate catalog.": 1,
+    "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major and minor subject; not a first undergraduate/bachelor award in this undergraduate catalog.": 8,
+    "Official degree type is Doctorate; not a first undergraduate/bachelor award in this undergraduate catalog.": 1,
+    "Official degree type is Legum Magister; not a first undergraduate/bachelor award in this undergraduate catalog.": 1,
+    "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), major subject; not a first undergraduate/bachelor award in this undergraduate catalog.": 1
+  },
+  "methodology": "Fetched every page exposed by the official paginator (35 pages x 10 rows), required an exact official detail URL and degree type for every row, deduplicated by URL, retained bachelor and first-professional undergraduate identities, and explicitly excluded master, doctorate, diploma, supplementary-subject preparation and other non-bachelor awards.",
+  "note": "350 official rows = 161 verified undergraduate identities + 189 explicit non-undergraduate exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=1",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=2",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=3",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=4",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=5",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=6",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=7",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=8",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=9",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=10",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=11",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=12",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=13",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=14",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=15",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=16",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=17",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=18",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=19",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=20",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=21",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=22",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=23",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=24",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=25",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=26",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=27",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=28",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=29",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=30",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=31",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=32",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=33",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=34",
+    "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/?tx_in2utcourses_list%5BcoursesPaginator%5D%5BcurrentPage%5D=35"
+  ],
+  "records": [
+    {
+      "officialName": "Ägyptologie",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/aegyptologie-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Ägyptologie",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/aegyptologie-bachelor-nebenfach"
+    },
+    {
+      "officialName": "African Literary and Cultural Studies",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/african-literary-and-cultural-studies-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Allgemeine Rhetorik",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/allgemeine-rhetorik-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Allgemeine Rhetorik",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/allgemeine-rhetorik-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Altorientalische Philologie",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/altorientalische-philologie-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Altorientalische Philologie",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/altorientalische-philologie-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/biochemistry-bachelor-mono"
+    },
+    {
+      "officialName": "Bioinformatik",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/bioinformatik-bachelor-mono"
+    },
+    {
+      "officialName": "Biologie",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/biologie-bachelor-mono"
+    },
+    {
+      "officialName": "Biologie",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/biologie-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Business Administration",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/business-administration-bachelor-minor-subject"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chemistry-bachelor-mono"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chemie-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chemie-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Chinesisch",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chinesisch-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Cognitive Science",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/cognitive-science-bachelor-mono"
+    },
+    {
+      "officialName": "Computational Linguistics",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/computerlinguistik-computational-linguistics-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Computational Linguistics",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/computerlinguistik-computational-linguistics-bachelor-mono"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/informatik-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/informatik-bachelor-mono"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/informatik-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/informatik-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Deutsch",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/deutsch-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Deutsch",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/deutsch-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Deutsch als Zweitsprache: Sprachdiagnostik und Sprachförderung",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/deutsch-als-zweitsprache-sprachdiagnostik-und-sprachfoerderung-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/economics-bachelor-minor-subject"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/economics-secondary-school-teaching-degree-bachelor-of-education-major"
+    },
+    {
+      "officialName": "Economics and Business Administration",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/economics-and-business-administration-bachelor-mono"
+    },
+    {
+      "officialName": "Empirische Bildungsforschung und Pädagogische Psychologie",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/empirische-bildungsforschung-und-paedagogische-psychologie-bachelor-mono"
+    },
+    {
+      "officialName": "Empirische Kulturwissenschaft",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/empirische-kulturwissenschaft-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Empirische Kulturwissenschaft",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/empirische-kulturwissenschaft-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Englisch",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/englisch-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Englisch",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/englisch-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "English and American Studies",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/english-and-american-studies-bachelor-hauptfach"
+    },
+    {
+      "officialName": "English and American Studies",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/english-and-american-studies-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Erziehungswissenschaft",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/erziehungswissenschaft-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Erziehungswissenschaft und Soziale Arbeit / Erwachsenenbildung",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/erziehungswissenschaft-und-soziale-arbeit-erwachsenenbildung-bachelor-mono"
+    },
+    {
+      "officialName": "Ethnologie/Social and Cultural Anthropology",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/ethnologie-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Ethnologie/Social and Cultural Anthropology",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/ethnologie-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Evangelische Theologie",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/evangelische-theologie-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Evangelische Theologie",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/evangelische-theologie-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Evangelische Theologie",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/evangelische-theologie-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Evangelische Theologie",
+      "degreeType": "Theology degree",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/evangelische-theologie-kirchlicher-abschluss"
+    },
+    {
+      "officialName": "Evangelische Theologie für Berufsqualifizierte",
+      "degreeType": "Theology degree",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/evangelische-theologie-fuer-berufsqualifizierte-kirchlicher-abschluss"
+    },
+    {
+      "officialName": "Französisch",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/franzoesisch-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Französisch",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/franzoesisch-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Französisch",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/franzoesisch-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Französisch",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/franzoesisch-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "General Linguistics",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/allgemeine-sprachwissenschaft-bachelor-major-subject"
+    },
+    {
+      "officialName": "General Linguistics",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/allgemeine-sprachwissenschaft-bachelor-minor-subject"
+    },
+    {
+      "officialName": "Geographie",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geographie-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Geographie",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geographie-bachelor-mono"
+    },
+    {
+      "officialName": "Geographie",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geographie-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Geoökologie",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geooekologie-bachelor-mono"
+    },
+    {
+      "officialName": "Geowissenschaften",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geowissenschaften-bachelor-mono"
+    },
+    {
+      "officialName": "Germanistik",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/germanistik-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Germanistik",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/germanistik-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Geschichte",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geschichte-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Geschichte",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geschichte-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Geschichtswissenschaft",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geschichtswissenschaft-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Geschichtswissenschaft",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geschichtswissenschaft-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Griechisch",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/griechisch-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Griechisch",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/griechisch-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Griechisch",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/griechisch-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Hebammenwissenschaft",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/hebammenwissenschaft-bachelor-mono"
+    },
+    {
+      "officialName": "Indologie/South Asian Studies",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/indologiesouth-asian-studies-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Indologie/South Asian Studies",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/indologiesouth-asian-studies-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Interdisciplinary American Studies",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/interdisciplinary-american-studies-bachelor-mono"
+    },
+    {
+      "officialName": "Interdisciplinary American Studies with integrated year abroad",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/interdisciplinary-american-studies-with-integrated-year-abroad-bachelor-mono"
+    },
+    {
+      "officialName": "International Business Administration",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/international-business-administration-bachelor-mono"
+    },
+    {
+      "officialName": "International Economics",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/international-economics-bachelor-mono"
+    },
+    {
+      "officialName": "Internationale Literaturen",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/internationale-literaturen-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Internationale Literaturen",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/internationale-literaturen-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Islamische Religionslehre",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/islamische-religionslehre-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Islamische Theologie",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/islamische-theologie-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Islamische Theologie",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/islamische-theologie-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Islamische Theologie",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/islamische-theologie-bachelor-mono"
+    },
+    {
+      "officialName": "Italienisch",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/italienisch-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Italienisch",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/italienisch-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Italienisch",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/italienisch-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Japanologie/Japanese Studies",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/japanologiejapanese-studies-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Japanologie/Japanese Studies",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/japanologiejapanese-studies-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Judaistik",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/judaistik-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Judaistik",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/judaistik-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Katholische Theologie",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/katholische-theologie-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Katholische Theologie",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/katholische-theologie-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Katholische Theologie",
+      "degreeType": "Magister / Magistra Theologiae",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/katholische-theologie-magister-magistra-theologiae"
+    },
+    {
+      "officialName": "Katholische Theologie",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/katholische-theologie-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Katholische Theologie",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/katholische-theologie-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Katholische Theologie",
+      "degreeType": "Theologische Hauptprüfung",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/katholische-theologie-theologische-hauptpruefung"
+    },
+    {
+      "officialName": "Klassische Archäologie",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/klassische-archaeologie-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Klassische Archäologie",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/klassische-archaeologie-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Koreanistik/Korean Studies",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/koreanistik-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Koreanistik/Korean Studies",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/koreanistik-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Kunstgeschichte",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/kunstgeschichte-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Kunstgeschichte",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/kunstgeschichte-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Latein",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/latein-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Latein",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/latein-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Latein",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/latein-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Lateinamerikastudien",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/lateinamerikastudien-bachelor-mono"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/mathematics-bachelor-mono"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/mathematics-qualification-for-senior-teachers-at-vocational-schools-bachelor-of-education-second-subject"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/mathematics-secondary-school-teaching-degree-bachelor-of-education-major"
+    },
+    {
+      "officialName": "Media Informatics",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/medieninformatik-bachelor-mono"
+    },
+    {
+      "officialName": "Medizin",
+      "degreeType": "Staatsexamen",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/medizin-staatsexamen"
+    },
+    {
+      "officialName": "Medizininformatik",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/medizininformatik-bachelor-mono"
+    },
+    {
+      "officialName": "Medizintechnik",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/medizintechnik-bachelor-mono"
+    },
+    {
+      "officialName": "Molekulare Medizin",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/molekulare-medizin-bachelor-mono"
+    },
+    {
+      "officialName": "Musikwissenschaft",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/musikwissenschaft-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Musikwissenschaft",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/musikwissenschaft-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Nano-Science",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/nano-science-bachelor-mono"
+    },
+    {
+      "officialName": "Naturwissenschaft und Technik",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/naturwissenschaft-und-technik-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Naturwissenschaftliche Archäologie",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/naturwissenschaftliche-archaeologie-bachelor-minor-subject"
+    },
+    {
+      "officialName": "Palaeoanthropology",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/palaeoanthropology-bachelor-minor-subject"
+    },
+    {
+      "officialName": "Pflege",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/pflege-bachelor-mono"
+    },
+    {
+      "officialName": "Pharmacy",
+      "degreeType": "Staatsexamen",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/pharmacy-staatsexamen"
+    },
+    {
+      "officialName": "Philosophie",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/philosophie-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Philosophie",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/philosophie-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Philosophie / Ethik",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/philosophie-ethik-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Philosophie / Ethik",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/philosophie-ethik-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/physics-bachelor-mono"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/physik-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/physik-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Politikwissenschaft",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/politikwissenschaft-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Politikwissenschaft",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/politikwissenschaft-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Politikwissenschaft",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/politikwissenschaft-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Politikwissenschaft",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/politikwissenschaft-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Portugiesisch",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/portugiesisch-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Psychologie",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/psychologie-bachelor-mono"
+    },
+    {
+      "officialName": "Psychologie - polyvalent",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/psychologie-polyvalent-bachelor-mono"
+    },
+    {
+      "officialName": "Rechtswissenschaft / Jura",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/rechtswissenschaft-jura-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Rechtswissenschaft / Jura",
+      "degreeType": "Staatsexamen",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/rechtswissenschaft-jura-staatsexamen"
+    },
+    {
+      "officialName": "Religionswissenschaft",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/religionswissenschaft-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Religionswissenschaft",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/religionswissenschaft-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Russisch",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/russisch-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Sinologie / Chinese Studies",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sinologie-chinese-studies-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Sinologie / Chinese Studies",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sinologie-chinese-studies-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Sinologie/Chinese Studies mit berufspraktischem Schwerpunkt",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sinologiechinese-studies-mit-berufspraktischem-schwerpunkt-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Skandinavistik mit Schwerpunkt Mediävistik",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/skandinavistik-mit-schwerpunkt-mediaevistik-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Slavistik",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/slavistik-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Slavistik",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/slavistik-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Sozialpädagogik/Pädagogik und allgemeinbildendes Fach",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), major subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sozialpaedagogikpaedagogik-und-allgemeinbildendes-fach-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Soziologie",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/soziologie-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Soziologie",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/soziologie-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Spanisch",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/spanisch-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Spanisch",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/spanisch-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Spanisch",
+      "degreeType": "Qualification for senior teachers at vocational schools (Bachelor of Education), second subject",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/spanisch-hoeheres-lehramt-an-beruflichen-schulen-bachelor-of-education-zweitfach"
+    },
+    {
+      "officialName": "Spanisch",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/spanisch-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Sport",
+      "degreeType": "Secondary-school teaching degree: (Bachelor of Education major)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sport-lehramt-gymnasium-bachelor-of-education-hauptfach"
+    },
+    {
+      "officialName": "Sportwissenschaft mit dem Profil Gesundheitsförderung",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sportwissenschaft-mit-dem-profil-gesundheitsfoerderung-bachelor-mono"
+    },
+    {
+      "officialName": "Sportwissenschaft mit dem Profil Medien und Kommunikation",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sportwissenschaft-mit-dem-profil-medien-und-kommunikation-bachelor-mono"
+    },
+    {
+      "officialName": "Sportwissenschaft mit dem Profil Sportmanagement",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sportwissenschaft-mit-dem-profil-sportmanagement-bachelor-mono"
+    },
+    {
+      "officialName": "Sprachen, Geschichte und Kulturen des Nahen Ostens",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sprachen-geschichte-und-kulturen-des-nahen-ostens-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Sprachen, Geschichte und Kulturen des Nahen Ostens",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sprachen-geschichte-und-kulturen-des-nahen-ostens-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Umweltnaturwissenschaften",
+      "degreeType": "Bachelor (mono)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/umweltnaturwissenschaften-bachelor-mono"
+    },
+    {
+      "officialName": "Ur- und Frühgeschichtliche Archäologie und Archäologie des Mittelalters",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/ur-und-fruehgeschichtliche-archaeologie-und-archaeologie-des-mittelalters-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Ur- und Frühgeschichtliche Archäologie und Archäologie des Mittelalters",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/ur-und-fruehgeschichtliche-archaeologie-und-archaeologie-des-mittelalters-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Vorderasiatische Archäologie und Palästina-Archäologie",
+      "degreeType": "Bachelor (major subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/vorderasiatische-archaeologie-und-palaestina-archaeologie-bachelor-hauptfach"
+    },
+    {
+      "officialName": "Vorderasiatische Archäologie und Palästina-Archäologie",
+      "degreeType": "Bachelor (minor subject)",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/vorderasiatische-archaeologie-und-palaestina-archaeologie-bachelor-nebenfach"
+    },
+    {
+      "officialName": "Zahnmedizin",
+      "degreeType": "Staatsexamen",
+      "programUrl": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/zahnmedizin-staatsexamen"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Accounting and Finance",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/accounting-and-finance-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Advanced Quantum Physics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/advanced-quantum-physics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Ägyptologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/aegyptologie-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Allgemeine Rhetorik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/allgemeine-rhetorik-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Altorientalische Philologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/altorientalische-philologie-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "American Studies",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/american-studies-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Applied + Environmental Geoscience AEG",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/applied-environmental-geoscience-aeg-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Archaeological Sciences and Human Evolution",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/archaeological-sciences-and-human-evolution-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Archäologie des Mittelalters und der Neuzeit",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/archaeologie-des-mittelalters-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Archaeology",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/archaeology-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Astro and Particle Physics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/astro-and-particle-physics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Astronomie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/astronomie-lehramt-gymnasium-master-of-education-erweiterungsfach-beifach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), minor subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Bildung und Erziehung: Kultur - Politik - Gesellschaft",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/bildung-und-erziehung-kultur-politik-gesellschaft-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Biochemistry",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/biochemistry-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Biodiversity, Ecology and Evolution",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/biodiversity-ecology-and-evolution-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Bioinformatics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/bioinformatics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Biologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/biologie-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Biologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/biologie-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Biomedical Technologies",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/biomedical-technologies-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Cellular and Immunological Biosciences - From Single Cells to Plants, Animals and Humans",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/cellular-and-immunological-biosciences-from-single-cells-to-plants-animals-and-humans-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Cellular and Molecular Neuroscience",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/cellular-and-molecular-neuroscience-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chemistry-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chemie-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chemie-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chemie-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chemie-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Chinesisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chinesisch-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Chinesisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chinesisch-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Chinesisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/chinesisch-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Cognitive Science",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/cognitive-science-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Comparative + Middle East Politics and Society (CMEPS)",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/comparative-middle-east-politics-and-society-cmeps-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Computational Linguistics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/computational-linguistics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Computational Neuroscience",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/computational-neuroscience-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/computer-science-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/informatik-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/informatik-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/informatik-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/informatik-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Cultures of the Global South / Culturas del Sur Global / Cultures du Sud global",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/cultures-of-the-global-south-culturas-del-sur-global-cultures-du-sud-global-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Data Science in Business and Economics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/data-science-in-business-and-economics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Demokratie und Regieren in Europa",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/demokratie-und-regieren-in-europa-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Deutsch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/deutsch-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Deutsch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/deutsch-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Deutsch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/deutsch-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Deutsch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/deutsch-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Deutsche Literatur",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/deutsche-literatur-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Economics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/economics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Economics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/wirtschaftswissenschaft-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Economics and Finance",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/economics-and-finance-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Empirische Bildungsforschung und Pädagogische Psychologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/empirische-bildungsforschung-und-paedagogische-psychologie-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Empirische Kulturwissenschaft",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/empirische-kulturwissenschaft-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Englisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/englisch-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Englisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/englisch-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Englisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/englisch-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Englisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/englisch-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "English Linguistics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/english-linguistics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "English Literatures and Cultures",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/english-literatures-and-cultures-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Erwachsenenbildung/Weiterbildung",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/erwachsenenbildungweiterbildung-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Erziehungswissenschaft",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/erziehungswissenschaft-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Ethnologie/Social and Cultural Anthropology",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/ethnologiesocial-and-cultural-anthropology-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "European Economics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/european-economics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "European Management",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/european-management-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Evangelische Theologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/evangelische-theologie-diplom",
+      "reason": "Official degree type is Diploma; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Evangelische Theologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/evangelische-theologie-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Evangelische Theologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/evangelische-theologie-lehramt-gymnasium-master-of-education-erweiterungsfach-bei-und-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major and minor subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Evangelische Theologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/evangelische-theologie-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Evangelische Theologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/evangelische-theologie-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Experimentelle Medizin",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/experimentelle-medizin-phd",
+      "reason": "Official degree type is Doctorate; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Forschung und Entwicklung in der Sozialpädagogik/Sozialen Arbeit",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/forschung-und-entwicklung-in-der-sozialpaedagogiksozialen-arbeit-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Französisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/franzoesisch-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Französisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/franzoesisch-lehramt-gymnasium-master-of-education-erweiterungsfach-bei-und-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major and minor subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Französisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/franzoesisch-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Französisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/franzoesisch-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "General Linguistics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/allgemeine-sprachwissenschaft-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "General Management",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/general-management-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Geoecology",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geooekologiegeoecology-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Geographie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geographie-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Geowissenschaften / Geosciences",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geowissenschaften-geosciences-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Germanistische Linguistik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/germanistische-linguistik-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Geschichte",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geschichte-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Geschichte",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geschichte-lehramt-gymnasium-master-of-education-erweiterungsfach-bei-und-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major and minor subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Geschichte",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geschichte-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Geschichte",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geschichte-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Geschichtswissenschaft",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/geschichtswissenschaft-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Griechisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/griechisch-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Griechisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/griechisch-lehramt-gymnasium-master-of-education-erweiterungsfach-bei-und-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major and minor subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Griechisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/griechisch-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Griechisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/griechisch-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Hebammenwissenschaft und Frauengesundheit",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/hebammenwissenschaft-und-frauengesundheit-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Hebräisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/hebraeisch-lehramt-gymnasium-master-of-education-erweiterungsfach-bei-und-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), minor subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Humangeographie / Global Studies",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/humangeographie-global-studies-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Infection Biology and Control",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/infection-biology-and-control-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Integrierter Deutsch-Französischer Masterstudiengang Geschichte",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/integrierter-deutsch-franzoesischer-masterstudiengang-geschichte-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Interkulturelle deutsch-französische Studien / Études interculturelles franco-allemandes",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/interkulturelle-deutsch-franzoesische-studien-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "International Business",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/international-business-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Internationale Literaturen",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/internationale-literaturen-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Islamische Praktische Theologie für Seelsorge und Soziale Arbeit",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/islamische-praktische-theologie-fuer-seelsorge-und-soziale-arbeit-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Islamische Religionslehre",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/islamische-religionslehre-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Islamische Religionslehre",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/islamische-religionslehre-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Islamische Religionslehre",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/islamische-religionslehre-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Islamische Theologie im europäischen Kontext",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/islamische-theologie-im-europaeischen-kontext-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Islamwissenschaft / Islamic and Middle Eastern Studies",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/islamwissenschaft-islamic-and-middle-eastern-studies-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Italienisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/italienisch-lehramt-gymnasium-master-of-education-erweiterungsfach-bei-und-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major and minor subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Italienisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/italienisch-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Italienisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/italienisch-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Japanologie/Japanese Studies",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/japanologiejapanese-studies-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Judaistik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/judaistik-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Katholische Theologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/katholische-theologie-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Katholische Theologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/katholische-theologie-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Katholische Theologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/katholische-theologie-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Katholische Theologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/katholische-theologie-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Klassische Archäologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/klassische-archaeologie-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Koreanistik/Korean Studies",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/koreanistikkorean-studies-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Kunstgeschichte",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/kunstgeschichte-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Latein",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/latein-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Latein",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/latein-lehramt-gymnasium-master-of-education-erweiterungsfach-bei-und-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major and minor subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Latein",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/latein-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Latein",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/latein-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Literatur- und Kulturtheorie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/literatur-und-kulturtheorie-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Machine Learning",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/machine-learning-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Management and Economics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/management-and-economics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Master of Public Policy and Social Change",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/master-of-public-policy-and-social-change-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Mathematical Physics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/mathematical-physics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/mathematics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/mathematics-qualification-for-senior-teachers-at-vocational-schools-master-of-education-second-subject",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/mathematics-secondary-school-teaching-degree-master-of-education-supplementary-subject-major-subject",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/mathematics-secondary-school-teaching-degree-master-of-education-major",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/mathematics-supplementary-subject-preparatory-work",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Media Informatics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/media-informatics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Medical Informatics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/medical-informatics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Medizinische Strahlenwissenschaften / Medical Radiation Sciences",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/medizinische-strahlenwissenschaften-medical-radiation-sciences-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Microbiology and Infection Biology",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/microbiology-and-infection-biology-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Molekulare Medizin",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/molekulare-medizin-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Musikwissenschaft",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/musikwissenschaft-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Nano-Science",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/nano-science-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Naturwissenschaft und Technik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/naturwissenschaft-und-technik-lehramt-gymnasium-master-of-education-erweiterungsfach-bei-und-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major and minor subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Naturwissenschaft und Technik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/naturwissenschaft-und-technik-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Naturwissenschaft und Technik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/naturwissenschaft-und-technik-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Neural and Behavioural Sciences",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/neural-and-behavioural-sciences-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Neurobiology",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/neurobiology-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Palaeolithic Archaeology",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/palaeolithic-archaeology-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Peace Research and International Relations",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/peace-research-and-international-relations-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Pharmaceutical Sciences and Technologies",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/pharmaceutical-sciences-and-technologies-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Philosophie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/philosophie-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Philosophie / Ethik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/philosophie-ethik-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Philosophie / Ethik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/philosophie-ethik-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Philosophie / Ethik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/philosophie-ethik-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Philosophie / Ethik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/philosophie-ethik-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Physical Geography",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/physical-geography-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/physics-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/physik-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/physik-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/physik-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/physik-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Politik und Gesellschaft Ostasiens",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/politik-und-gesellschaft-ostasiens-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Politikwissenschaft",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/politikwissenschaft-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Politikwissenschaft",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/politikwissenschaft-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Population-Based Medicine",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/population-based-medicine-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Psychologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/psychologie-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Psychologie mit Schwerpunkt Klinische Psychologie und Psychotherapie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/psychologie-mit-schwerpunkt-klinische-psychologie-und-psychotherapie-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Quantitative Data Science Methods – Psychometrics, Econometrics and Machine Learning",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/quantitative-data-science-methods-psychometrics-econometrics-and-machine-learning-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Quereinstieg Informatik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/quereinstieg-informatik-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Quereinstieg Mathematik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/quereinstieg-mathematik-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Quereinstieg Physik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/quereinstieg-physik-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Rechtswissenschaft / Jura",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/rechtswissenschaft-jura-legum-magister",
+      "reason": "Official degree type is Legum Magister; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Romanische Literaturwissenschaft",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/romanische-literaturwissenschaft-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Romanische Sprachwissenschaft",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/romanische-sprachwissenschaft-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Russisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/russisch-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Russisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/russisch-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Russisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/russisch-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Schulforschung und Schulentwicklung",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/schulforschung-und-schulentwicklung-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Schulmanagement und Leadership",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/schulmanagement-und-leadership-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Schulpsychologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/schulpsychologie-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Sinologie / Chinese Studies",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sinologie-chinese-studies-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Slavistik",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/slavistik-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Sozialpädagogik/Pädagogik und allgemeinbildendes Fach",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sozialpaedagogikpaedagogik-und-allgemeinbildendes-fach-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-hauptfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Soziologie mit Schwerpunkt empirische Sozialforschung",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/soziologie-mit-schwerpunkt-empirische-sozialforschung-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Soziologie: Diversität und Gesellschaft",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/soziologie-diversitaet-und-gesellschaft-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Spanisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/spanisch-hoeheres-lehramt-an-beruflichen-schulen-master-of-education-zweitfach",
+      "reason": "Official degree type is Qualification for senior teachers at vocational schools (Master of Education), second subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Spanisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/spanisch-lehramt-gymnasium-master-of-education-erweiterungsfach-bei-und-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major and minor subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Spanisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/spanisch-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Spanisch",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/spanisch-vorleistungen-erweiterungsfach",
+      "reason": "Official degree type is Supplementary subject preparatory work; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Sport",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sport-lehramt-gymnasium-master-of-education-erweiterungsfach-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree (Master of Education supplementary subject), major subject; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Sport",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sport-lehramt-gymnasium-master-of-education-hauptfach",
+      "reason": "Official degree type is Secondary-school teaching degree: (Master of Education major); not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Sportmanagement",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sportmanagement-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Sportwissenschaft",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/sportwissenschaft-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Theologien interreligiös - Interfaith Studies",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/theologien-interreligioes-interfaith-studies-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Ur- und Frühgeschichtliche Archäologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/ur-und-fruehgeschichtliche-archaeologie-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    },
+    {
+      "officialName": "Vorderasiatische Archäologie",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/vorderasiatische-archaeologie-master",
+      "reason": "Official degree type is Master; not a first undergraduate/bachelor award in this undergraduate catalog."
+    }
+  ],
+  "unresolved": []
+}

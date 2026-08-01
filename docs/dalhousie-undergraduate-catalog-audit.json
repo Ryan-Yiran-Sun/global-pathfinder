@@ -1,0 +1,758 @@
+{
+  "schoolId": "catalog-canada-6",
+  "schoolName": "Dalhousie University",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://www.dal.ca/study/programs.html#level=Undergraduate",
+  "expectedDomains": [
+    "dal.ca"
+  ],
+  "catalogAcademicYear": "2026 live undergraduate directory",
+  "platform": "Adobe AEM Generic Finder structured undergraduate directory",
+  "discoveredCount": 145,
+  "verifiedCount": 96,
+  "excludedCount": 49,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Diploma without a bachelor award": 7,
+    "Standalone minor without a bachelor award": 41,
+    "Upgrading or pathway route": 1
+  },
+  "methodology": "Validated that the official Explore Programs page references the first-party AEM finder model, then parsed every Undergraduate record from that model using its explicit schema: program name, faculty, degree level, options and exact URL. Rows explicitly containing Bachelor or Entry-to-practice are accepted; the named Entrepreneurship (BComm) Major is retained as the one official blank-level bachelor exception; pure minors, diploma-only entries and the pre-veterinary pathway carry explicit exclusion reasons.",
+  "note": "145 official undergraduate-directory rows reconciled as 96 exact bachelor or bachelor-major identities plus 49 explicit non-bachelor exclusions and zero unresolved.",
+  "sourceUrls": [
+    "https://www.dal.ca/study/programs.html#level=Undergraduate",
+    "https://www.dal.ca/study/programs/_jcr_content/root/maincontent/main/programfinder.model.json"
+  ],
+  "records": [
+    {
+      "officialName": "Agricultural Business (BSc Agr)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/agricultural-business-bsc.html"
+    },
+    {
+      "officialName": "Animal Science (BSc Agr)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/animal-science-bsc-agr.html"
+    },
+    {
+      "officialName": "Applied Computer Science (BACS)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/applied-computer-science-bacs.html"
+    },
+    {
+      "officialName": "Aquaculture (BSc Agr)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/aquaculture-bsc.html"
+    },
+    {
+      "officialName": "Accounting (BComm)",
+      "degreeType": "Bachelor, Entry-to-practice",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/accounting-bcomm.html"
+    },
+    {
+      "officialName": "Actuarial Science (BSc)",
+      "degreeType": "Bachelor, Entry-to-practice",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/actuarial-science-bsc.html"
+    },
+    {
+      "officialName": "Agriculture (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/agriculture-bsc.html"
+    },
+    {
+      "officialName": "Arctic Nursing (BScN)",
+      "degreeType": "Bachelor, Entry-to-practice",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/arctic-nursing-bscn.html"
+    },
+    {
+      "officialName": "Arts (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/arts-ba.html"
+    },
+    {
+      "officialName": "Biochemistry (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/biochemistry-bsc.html"
+    },
+    {
+      "officialName": "Biology (BSc)(BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/biology-bsc-ba.html"
+    },
+    {
+      "officialName": "Bioveterinary Science (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/bioveterinary-science-bsc.html"
+    },
+    {
+      "officialName": "Canadian Studies (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/canadian-studies-ba.html"
+    },
+    {
+      "officialName": "Chemical Engineering (BEng)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/chemical-engineering-beng.html"
+    },
+    {
+      "officialName": "Chemistry (BSc)(BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/chemistry-bsc-ba.html"
+    },
+    {
+      "officialName": "Cinema and Media Studies (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/cinema-media-studies-ba.html"
+    },
+    {
+      "officialName": "Civil Engineering (BEng)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/civil-engineering-beng.html"
+    },
+    {
+      "officialName": "Classics (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/classics-ba.html"
+    },
+    {
+      "officialName": "Commerce (BComm)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/commerce-bcomm.html"
+    },
+    {
+      "officialName": "Community Design (BCD)",
+      "degreeType": "Bachelor, Entry-to-practice",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/community-design-bcd.html"
+    },
+    {
+      "officialName": "Computer Science (BCS)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/computer-science-bcs.html"
+    },
+    {
+      "officialName": "Contemporary Studies (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/contemporary-studies-ba.html"
+    },
+    {
+      "officialName": "Theatre (Costume Studies) (BA)",
+      "degreeType": "Bachelor, Diploma",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/costume-studies-ba.html"
+    },
+    {
+      "officialName": "Creative Writing (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/creative-writing-ba.html"
+    },
+    {
+      "officialName": "Health Sciences (Diagnostic Medical Ultrasound) (BHSc)",
+      "degreeType": "Bachelor, Entry-to-practice",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/diagnostic-medical-ultrasound-bhsc.html"
+    },
+    {
+      "officialName": "Early Modern Studies (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/early-modern-studies-ba.html"
+    },
+    {
+      "officialName": "Earth Sciences (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/earth-sciences-bsc.html"
+    },
+    {
+      "officialName": "Economics (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/economics-bsc.html"
+    },
+    {
+      "officialName": "Electrical Engineering (BEng)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/electrical-engineering-beng.html"
+    },
+    {
+      "officialName": "Engineering (BEng)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/engineering-beng.html"
+    },
+    {
+      "officialName": "English (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/english-ba.html"
+    },
+    {
+      "officialName": "Entrepreneurship & Innovation (BMgmt)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/entrepreneurship-innovation-bmgmt.html"
+    },
+    {
+      "officialName": "Entrepreneurship (BComm)",
+      "degreeType": "Bachelor of Commerce major",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/entrepreneurship-bcomm.html"
+    },
+    {
+      "officialName": "Environment, Sustainability, and Society (BA)(BSc)(BMgmt)(BCD)(BJH)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/environment-sustainability-society-ba-bsc.html"
+    },
+    {
+      "officialName": "Environmental Engineering (BEng)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/environmental-engineering-beng.html"
+    },
+    {
+      "officialName": "Environmental Science (BSc)(BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/environmental-science-bsc-ba.html"
+    },
+    {
+      "officialName": "European Studies (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/european-studies-ba.html"
+    },
+    {
+      "officialName": "Finance (BComm)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/finance-bcomm.html"
+    },
+    {
+      "officialName": "French (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/french-ba.html"
+    },
+    {
+      "officialName": "Gender and Women’s Studies (BA) ",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/gender-womens-studies-ba.html"
+    },
+    {
+      "officialName": "German (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/german-ba.html"
+    },
+    {
+      "officialName": "Health Promotion (BHP)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/health-promotion-bhp-bsc.html"
+    },
+    {
+      "officialName": "Health Sciences (Post Diploma) (BHSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/health-sciences-post-diploma-bhsc.html"
+    },
+    {
+      "officialName": "History of Science and Technology (BA)(BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/history-science-technology-ba-bsc.html"
+    },
+    {
+      "officialName": "History (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/history-ba.html"
+    },
+    {
+      "officialName": "Industrial Engineering (BEng)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/industrial-engineering-beng.html"
+    },
+    {
+      "officialName": "Integrated Environmental Management (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/integrated-environmental-management-bsc.html"
+    },
+    {
+      "officialName": "International Business (BComm)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/international-business-bcomm.html"
+    },
+    {
+      "officialName": "International Development Studies (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/international-development-studies-ba.html"
+    },
+    {
+      "officialName": "International Food Business (BAgr)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/international-food-business-bagr.html"
+    },
+    {
+      "officialName": "Kinesiology (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/kinesiology-bsc.html"
+    },
+    {
+      "officialName": "Landscape Architecture (BLA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/landscape-architecture-bla.html"
+    },
+    {
+      "officialName": "Law, Justice, and Society (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/law-justice-society-ba.html"
+    },
+    {
+      "officialName": "Leadership and Organization (BMgmt)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/leadership-organization-bmgmt.html"
+    },
+    {
+      "officialName": "Management (BMgmt)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/management-bmgmt.html"
+    },
+    {
+      "officialName": "Managing Data and Information (BMgmt)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/managing-data-information-bmgmt.html"
+    },
+    {
+      "officialName": "Managing People & Organizations (BComm)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/managing-people-organizations-bcomm.html"
+    },
+    {
+      "officialName": "Marine Biology (BSc)(BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/marine-biology-bsc-ba.html"
+    },
+    {
+      "officialName": "Marketing (BComm)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/marketing-bcomm.html"
+    },
+    {
+      "officialName": "Mathematics (BA)(BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/mathematics-ba-bsc.html"
+    },
+    {
+      "officialName": "Mechanical Engineering (BEng)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/mechanical-engineering-beng.html"
+    },
+    {
+      "officialName": "Medical Sciences (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/medical-sciences-bsc.html"
+    },
+    {
+      "officialName": "Microbiology and Immunology (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/microbiology-immunology-bsc.html"
+    },
+    {
+      "officialName": "Music (BMus)(BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/music-bmus-ba.html"
+    },
+    {
+      "officialName": "Neuroscience (BSc)(BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/neuroscience-bsc-ba.html"
+    },
+    {
+      "officialName": "Health Sciences (Nuclear Medicine Technology) (BHSc)",
+      "degreeType": "Bachelor, Entry-to-practice",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/nuclear-medicine-technology-bhsc.html"
+    },
+    {
+      "officialName": "Nursing (BScN)",
+      "degreeType": "Bachelor, Entry-to-practice",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/nursing-bscn.html"
+    },
+    {
+      "officialName": "Ocean Sciences (BSc)(BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/ocean-sciences-bsc-ba.html"
+    },
+    {
+      "officialName": "Philosophy (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/philosophy-ba.html"
+    },
+    {
+      "officialName": "Physics and Atmospheric Science (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/physics-atmospheric-science-bsc.html"
+    },
+    {
+      "officialName": "Plant Science (BSc Agr, DipTech)",
+      "degreeType": "Bachelor, Diploma",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/plant-science-bsc-agr-dip-tech.html"
+    },
+    {
+      "officialName": "Political Science (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/political-science-ba.html"
+    },
+    {
+      "officialName": "Psychology (BSc)(BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/psychology-bsc-ba.html"
+    },
+    {
+      "officialName": "Public Sector Management (BMgmt)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/public-sector-management-bmgmt.html"
+    },
+    {
+      "officialName": "Health Sciences (Radiological Technology) (BHSc)",
+      "degreeType": "Bachelor, Entry-to-practice",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/radiological-technology-bhsc.html"
+    },
+    {
+      "officialName": "Recreation Management (BSc)(BMgmt)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/recreation-management-bsc-bmgmt.html"
+    },
+    {
+      "officialName": "Religious Studies (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/religious-studies-ba.html"
+    },
+    {
+      "officialName": "Health Sciences (Respiratory Therapy) (BHSc)",
+      "degreeType": "Bachelor, Entry-to-practice",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/respiratory-therapy-bhsc.html"
+    },
+    {
+      "officialName": "Russian Studies (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/russian-studies-ba.html"
+    },
+    {
+      "officialName": "Science (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/science-bsc.html"
+    },
+    {
+      "officialName": "Small Business Management (BTech)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/small-business-management-btech.html"
+    },
+    {
+      "officialName": "Sociology and Social Anthropology (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/sociology-social-anthropology-ba.html"
+    },
+    {
+      "officialName": "Spanish and Latin American Studies (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/spanish-latin-american-studies-ba.html"
+    },
+    {
+      "officialName": "Theatre (Stage Design and Technical Theatre) (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/stage-design-technical-theatre-ba.html"
+    },
+    {
+      "officialName": "Statistics (BSc)(BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/statistics-bsc-ba.html"
+    },
+    {
+      "officialName": "Supply Chain and Logistics Management (BComm)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/supply-chain-logistics-management-bcomm.html"
+    },
+    {
+      "officialName": "Theatre (Acting) (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/theatre-acting-ba.html"
+    },
+    {
+      "officialName": "Theatre (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/theatre-ba.html"
+    },
+    {
+      "officialName": "Theatre (Theatre Studies) (BA)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/theatre-studies-ba.html"
+    },
+    {
+      "officialName": "Therapeutic Recreation (BScR-TR)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/therapeutic-recreation-bscrtr.html"
+    },
+    {
+      "officialName": "Agricultural Economics (BSc Agr)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/agricultural-economics-bsc-agr.html"
+    },
+    {
+      "officialName": "Social Work (BSW)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/social-work-bsw.html"
+    },
+    {
+      "officialName": "Integrated Science (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/integrated-science-bsc.html"
+    },
+    {
+      "officialName": "Architecture (BEDS)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/architecture-beds.html"
+    },
+    {
+      "officialName": "Black and African Diaspora Studies (BA) (BSc)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/black-african-diaspora-studies-ba-bsc.html"
+    },
+    {
+      "officialName": "Environmental Sciences (BSc Agr)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.dal.ca/study/programs/undergraduate/environmental-sciences-bsc-agr.html"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Veterinary Technology (DipTech)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/veterinary-technology-diptech.html",
+      "reason": "Diploma without a bachelor award"
+    },
+    {
+      "officialName": "Spanish (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/spanish-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Business Management (DipTech)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/business-management-diptech.html",
+      "reason": "Diploma without a bachelor award"
+    },
+    {
+      "officialName": "EHS Management",
+      "url": "https://www.dal.ca/study/programs/undergraduate/ehs-management-diploma.html",
+      "reason": "Diploma without a bachelor award"
+    },
+    {
+      "officialName": "Health Services Administration",
+      "url": "https://www.dal.ca/study/programs/undergraduate/health-services-administration-diploma.html",
+      "reason": "Diploma without a bachelor award"
+    },
+    {
+      "officialName": "Landscape Horticulture (Diploma)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/landscape-horticulture-diploma.html",
+      "reason": "Diploma without a bachelor award"
+    },
+    {
+      "officialName": "Managed Landscapes (Dip)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/managed-landscapes-diploma.html",
+      "reason": "Diploma without a bachelor award"
+    },
+    {
+      "officialName": "Meteorology (Dip)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/meteorology-diploma.html",
+      "reason": "Diploma without a bachelor award"
+    },
+    {
+      "officialName": "Abrahamic Religions (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/abrahamic-religions-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Agricultural Business Management (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/agricultural-business-management-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "American Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/american-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Ancient History (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/ancient-history-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Animal Agriculture (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/animal-agriculture-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Applied Ethics (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/applied-ethics-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Arabic Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/arabic-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Bioethics (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/bioethics-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Bioinformatics (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/bioinformatics-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Business (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/business-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Chinese Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/chinese-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Classical Literature (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/classical-literature-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Classics - Ancient Philosophy (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/classics-ancient-philosophy-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Classics - Medieval Philosophy (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/classics-medieval-philosophy-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Entrepreneurship and Innovation (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/entrepreneurship-innovation-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Environmental Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/environmental-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Esoteric and Occult Traditions (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/esoteric-occult-traditions-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Film Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/film-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "French-Linguistics and Translation (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/french-linguistics-translation-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "French-Literature and Culture (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/french-literature-culture-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Geography (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/geography-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "German Philosophy (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/german-philosophy-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "German Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/german-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Health Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/health-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Hispanic Cultures (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/hispanic-cultures-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Hispanic Literature (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/hispanic-literature-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Informatics (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/informatics-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Italian Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/italian-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Journalism Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/journalism-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Latin American Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/latin-american-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Medieval Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/medieval-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Middle East and South Asian Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/middle-east-south-asian-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Musicology (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/musicology-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Physics (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/physics-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Popular Culture Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/popular-culture-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Security Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/security-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Sociology and Social Anthropology of Critical Health Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/sociology-social-anthropology-critical-health-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Sociology and Social Anthropology of Economy, Work and Development (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/sociology-social-anthropology-economy-work-development-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Sociology and Social Anthropology of Social Justice and Inequality (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/sociology-social-anthropology-social-justice-inequality-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    },
+    {
+      "officialName": "Pre-Veterinary Medicine",
+      "url": "https://www.dal.ca/study/programs/undergraduate/pre-veterinary-medicine.html",
+      "reason": "Upgrading or pathway route"
+    },
+    {
+      "officialName": "Indigenous Studies (Minor)",
+      "url": "https://www.dal.ca/study/programs/undergraduate/indigenous-studies-minor.html",
+      "reason": "Standalone minor without a bachelor award"
+    }
+  ],
+  "unresolved": []
+}

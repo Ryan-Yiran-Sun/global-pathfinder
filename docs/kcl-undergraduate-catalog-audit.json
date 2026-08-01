@@ -1,0 +1,933 @@
+{
+  "schoolId": "catalog-united-kingdom-2",
+  "schoolName": "King's College London",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.kcl.ac.uk/study/undergraduate/courses",
+  "expectedDomains": [
+    "kcl.ac.uk"
+  ],
+  "catalogAcademicYear": "Live official A-Z checked 2026-07-31",
+  "platform": "King's paginated official Undergraduate courses A-Z",
+  "discoveredCount": 150,
+  "verifiedCount": 135,
+  "excludedCount": 15,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official course is an intercalated BSc route for students already enrolled in an eligible medical or health degree, not a standard school-leaver bachelor application identity.": 9,
+    "Official course is a restricted SUSTech–King’s route for students in China, not a general international school-leaver application identity.": 2,
+    "Official course explicitly identifies a graduate-entry Medicine route.": 2,
+    "Official undergraduate A-Z page includes a pre-registration MSc route; the award is postgraduate-level rather than a bachelor or first-degree integrated master identity.": 2
+  },
+  "methodology": "Traversed all ten numbered pages of the official Undergraduate courses A-Z, captured 15 exact rows per page, asserted 150 unique exact URLs, retained standard school-leaver bachelor, professional first-degree and integrated-master routes, and explicitly excluded intercalated iBSc, graduate-entry Medicine, SUSTech partner-only and postgraduate MSc identities.",
+  "note": "150 official A-Z rows = 135 verified undergraduate-entry identities + 15 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.kcl.ac.uk/study/undergraduate/courses",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/accounting-finance-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/accounting-finance-with-year-in-industry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/anatomy-developmental-and-human-biology-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/anatomy-developmental-and-human-biology-ibsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/ancient-history-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-and-philosophy",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-with-a-year-in-industry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/biochemistry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-engineering-meng",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-engineering-beng",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-engineering-beng-sustech-award",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-science-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-sciences-bsc-sustech-award",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/business-management-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/business-management-with-year-in-industry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/cardiovascular-medicine-ibsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-year-in-industry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-year-in-industry-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-biomedicine-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-biomedicine-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-biomedicine-with-year-in-industry",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-biomedicine-with-year-in-industry-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/classical-studies-with-english-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/classics-and-the-ancient-world-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/comparative-literature-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/comparative-literature-with-film-studies-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-with-a-year-in-industry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-with-management-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-with-management-and-a-year-in-industry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/culture-media-creative-industries-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/data-analytics-for-business-and-finance-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/data-analytics-for-business-and-finance-with-year-in-industry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/dental-therapy-and-hygiene-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/dentistry-bds",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/dentistry-entry-programme-for-medical-graduates-bds",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/dentistry-graduate-professional-entry-bds",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/digital-media-culture-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/economics-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/economics-and-management-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/economics-and-management-with-year-in-industry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/electronic-engineering-beng",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/electronic-engineering-meng",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/english-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/english-and-modern-languages-with-a-year-abroad-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/english-language-and-linguistics-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/english-law-and-french-law-llb",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/english-law-and-german-law-llb",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/english-law-and-hong-kong-law-llb-jd",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/english-law-and-spanish-law-llb",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/english-with-creative-writing",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/english-with-film-studies-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/enhanced-support-dentistry-programme-bds",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/environmental-science-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/european-studies-french-pathway-with-a-year-abroad-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/european-studies-german-pathway-with-a-year-abroad-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/european-studies-spanish-pathway-with-a-year-abroad-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/extended-medical-degree-programme-mbbs",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/film-studies-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/general-engineering-meng",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/general-engineering-beng",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/geography-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/geography-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/global-health-ibsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/global-health-and-social-medicine-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/global-health-and-social-science-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/global-media-and-languages",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/medicine-graduate-professional-entry-mbbs",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/graduate-entry-medicine-programme-university-of-portsmouth-campus",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/healthcare-entry-medicine-mbbs",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/medical-genetics-ibsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/history-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/history-and-international-relations",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/history-and-modern-languages-with-a-year-abroad-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/history-political-economy",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/infectious-disease-autoimmunity-and-immunotherapies-ibsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/international-business-analytics-and-management-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/international-development-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/international-management-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/international-relations-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/law-with-criminology-llb",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/liberal-arts-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/management-and-modern-languages-with-a-year-abroad-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/marketing",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/marketing-with-year-in-industry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/master-of-nursing-dual-award-with-registration-as-an-adult-nurse-and-a-mental-health-nurse",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-and-philosophy-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-management-and-finance-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-management-finance-with-year-in-industry",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-statistics-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-statistics-with-year-in-industry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-year-in-industry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-year-in-industry-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/medical-physiology-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/medicine-mbbs",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/medicine-max-fax-entry-programme-mbbs",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/midwifery-with-registration-as-a-midwife-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/modern-languages-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/molecular-genetics-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/music-bmus",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/natural-sciences",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/natural-sciences-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/natural-sciences-bsc-year-in-industry",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/neuroscience-ibsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/neuroscience-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/neuroscience-and-psychology-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-a-childrens-nurse-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-a-mental-health-nurse-msc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-a-mental-health-nurse-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-msc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/nutrition-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/pharmacology-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/pharmacy-mpharm",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/philosophy-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/philosophy-and-modern-languages-with-a-year-abroad-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-ba-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/physics-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/physics-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/physics-and-philosophy-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/physics-and-philosophy-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/physics-with-astrophysics-and-cosmology-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/physics-with-astrophysics-and-cosmology-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/physics-with-theoretical-physics-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/physics-with-theoretical-physics-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/physiology-ibsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/physiotherapy-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/political-economy-ba-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/politics-ba-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/politics-international-affairs-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/politics-philosophy-and-law-llb",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/primary-care-ibsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-and-criminology",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/quantitative-mathematics-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/regenerative-medicine-and-innovation-technology-ibsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/religion-philosophy-and-ethics-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/social-sciences-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/sociology-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/sociology-politics-and-religion-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/sport-and-exercise-medical-sciences-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/war-studies-ba"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting & Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/accounting-finance-bsc"
+    },
+    {
+      "officialName": "Accounting & Finance with Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/accounting-finance-with-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Anatomy, Developmental & Human Biology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/anatomy-developmental-and-human-biology-bsc"
+    },
+    {
+      "officialName": "Ancient History BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/ancient-history-ba"
+    },
+    {
+      "officialName": "Artificial Intelligence MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-msci"
+    },
+    {
+      "officialName": "Artificial Intelligence BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-bsc"
+    },
+    {
+      "officialName": "Artificial Intelligence & Philosophy BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-and-philosophy"
+    },
+    {
+      "officialName": "Artificial Intelligence with a Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-with-a-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Biochemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/biochemistry-bsc"
+    },
+    {
+      "officialName": "Biomedical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-engineering-meng"
+    },
+    {
+      "officialName": "Biomedical Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-engineering-beng"
+    },
+    {
+      "officialName": "Biomedical Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-science-bsc"
+    },
+    {
+      "officialName": "Business Management BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/business-management-bsc"
+    },
+    {
+      "officialName": "Business Management with Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/business-management-with-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Chemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-bsc"
+    },
+    {
+      "officialName": "Chemistry MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-msci"
+    },
+    {
+      "officialName": "Chemistry with a Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Chemistry with a Year in Industry MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-year-in-industry-msci"
+    },
+    {
+      "officialName": "Chemistry with Biomedicine MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-biomedicine-msci"
+    },
+    {
+      "officialName": "Chemistry with Biomedicine BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-biomedicine-bsc"
+    },
+    {
+      "officialName": "Chemistry with Biomedicine with a Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-biomedicine-with-year-in-industry"
+    },
+    {
+      "officialName": "Chemistry with Biomedicine with a Year in Industry MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/chemistry-with-biomedicine-with-year-in-industry-msci"
+    },
+    {
+      "officialName": "Classical Studies with English BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/classical-studies-with-english-ba"
+    },
+    {
+      "officialName": "Classics & the Ancient World BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/classics-and-the-ancient-world-ba"
+    },
+    {
+      "officialName": "Comparative Literature BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/comparative-literature-ba"
+    },
+    {
+      "officialName": "Comparative Literature with Film Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/comparative-literature-with-film-studies-ba"
+    },
+    {
+      "officialName": "Computer Science MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-msci"
+    },
+    {
+      "officialName": "Computer Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc"
+    },
+    {
+      "officialName": "Computer Science with a Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-with-a-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Computer Science with Management BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-with-management-bsc"
+    },
+    {
+      "officialName": "Computer Science with Management & a Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-with-management-and-a-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Culture, Media & Creative Industries BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/culture-media-creative-industries-ba"
+    },
+    {
+      "officialName": "Data Analytics for Business & Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/data-analytics-for-business-and-finance-bsc"
+    },
+    {
+      "officialName": "Data Analytics for Business & Finance with Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/data-analytics-for-business-and-finance-with-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Dental Therapy & Hygiene BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/dental-therapy-and-hygiene-bsc"
+    },
+    {
+      "officialName": "Dentistry BDS",
+      "degreeType": "BDS",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/dentistry-bds"
+    },
+    {
+      "officialName": "Dentistry Entry Programme for Medical Graduates BDS",
+      "degreeType": "BDS",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/dentistry-entry-programme-for-medical-graduates-bds"
+    },
+    {
+      "officialName": "Dentistry Graduate/Professional Entry Programme BDS",
+      "degreeType": "BDS",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/dentistry-graduate-professional-entry-bds"
+    },
+    {
+      "officialName": "Digital Media & Culture BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/digital-media-culture-ba"
+    },
+    {
+      "officialName": "Economics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/economics-bsc"
+    },
+    {
+      "officialName": "Economics & Management BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/economics-and-management-bsc"
+    },
+    {
+      "officialName": "Economics & Management with Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/economics-and-management-with-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Electronic Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/electronic-engineering-beng"
+    },
+    {
+      "officialName": "Electronic Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/electronic-engineering-meng"
+    },
+    {
+      "officialName": "English BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/english-ba"
+    },
+    {
+      "officialName": "English & Modern Languages (French, German, Portuguese or Spanish) with a year abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/english-and-modern-languages-with-a-year-abroad-ba"
+    },
+    {
+      "officialName": "English Language & Linguistics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/english-language-and-linguistics-ba"
+    },
+    {
+      "officialName": "English Law & French Law LLB and Maîtrise en droit (Master 1)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/english-law-and-french-law-llb"
+    },
+    {
+      "officialName": "English Law & German Law LLB and LLM or First State Exam (erste juristische Staatsprüfung)",
+      "degreeType": "LLB",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/english-law-and-german-law-llb"
+    },
+    {
+      "officialName": "English Law & Hong Kong Law LLB and JD",
+      "degreeType": "LLB",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/english-law-and-hong-kong-law-llb-jd"
+    },
+    {
+      "officialName": "English Law & Spanish Law LLB and Grado en Derecho (Spanish equivalent of LLB)",
+      "degreeType": "LLB / LLB",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/english-law-and-spanish-law-llb"
+    },
+    {
+      "officialName": "English with Creative Writing BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/english-with-creative-writing"
+    },
+    {
+      "officialName": "English with Film Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/english-with-film-studies-ba"
+    },
+    {
+      "officialName": "Enhanced Support Dentistry Programme BDS",
+      "degreeType": "BDS",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/enhanced-support-dentistry-programme-bds"
+    },
+    {
+      "officialName": "Environmental Science MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/environmental-science-msci"
+    },
+    {
+      "officialName": "European Studies (French pathway) with a year abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/european-studies-french-pathway-with-a-year-abroad-ba"
+    },
+    {
+      "officialName": "European Studies (German pathway) with a year abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/european-studies-german-pathway-with-a-year-abroad-ba"
+    },
+    {
+      "officialName": "European Studies (Spanish pathway) with a year abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/european-studies-spanish-pathway-with-a-year-abroad-ba"
+    },
+    {
+      "officialName": "Extended Medical Degree Programme MBBS",
+      "degreeType": "MBBS",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/extended-medical-degree-programme-mbbs"
+    },
+    {
+      "officialName": "Film Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/film-studies-ba"
+    },
+    {
+      "officialName": "General Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/general-engineering-meng"
+    },
+    {
+      "officialName": "General Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/general-engineering-beng"
+    },
+    {
+      "officialName": "Geography BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/geography-ba"
+    },
+    {
+      "officialName": "Geography & Environmental Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/geography-bsc"
+    },
+    {
+      "officialName": "Global Health & Social Medicine BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/global-health-and-social-medicine-bsc"
+    },
+    {
+      "officialName": "Global Health & Social Science BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/global-health-and-social-science-ba"
+    },
+    {
+      "officialName": "Global Media and Languages BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/global-media-and-languages"
+    },
+    {
+      "officialName": "Healthcare Entry Medicine MBBS",
+      "degreeType": "MBBS",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/healthcare-entry-medicine-mbbs"
+    },
+    {
+      "officialName": "History BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/history-ba"
+    },
+    {
+      "officialName": "History & International Relations BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/history-and-international-relations"
+    },
+    {
+      "officialName": "History & Modern Languages (French, German, Portuguese or Spanish) with a year abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/history-and-modern-languages-with-a-year-abroad-ba"
+    },
+    {
+      "officialName": "History & Political Economy BA/BSc",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/history-political-economy"
+    },
+    {
+      "officialName": "International Business Analytics & Management BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/international-business-analytics-and-management-bsc"
+    },
+    {
+      "officialName": "International Development BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/international-development-ba"
+    },
+    {
+      "officialName": "International Management BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/international-management-bsc"
+    },
+    {
+      "officialName": "International Relations BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/international-relations-ba"
+    },
+    {
+      "officialName": "Law LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb"
+    },
+    {
+      "officialName": "Law with Criminology LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/law-with-criminology-llb"
+    },
+    {
+      "officialName": "Liberal Arts BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/liberal-arts-ba"
+    },
+    {
+      "officialName": "Management & Modern Languages (French, German, Portuguese or Spanish) with a year abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/management-and-modern-languages-with-a-year-abroad-ba"
+    },
+    {
+      "officialName": "Marketing BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/marketing"
+    },
+    {
+      "officialName": "Marketing with Year In Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/marketing-with-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Master of Nursing in Nursing with Registration as an Adult Nurse and a Mental Health Nurse MNurs",
+      "degreeType": "MNurs",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/master-of-nursing-dual-award-with-registration-as-an-adult-nurse-and-a-mental-health-nurse"
+    },
+    {
+      "officialName": "Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-bsc"
+    },
+    {
+      "officialName": "Mathematics MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-msci"
+    },
+    {
+      "officialName": "Mathematics & Philosophy BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-and-philosophy-bsc"
+    },
+    {
+      "officialName": "Mathematics with Management & Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-management-and-finance-bsc"
+    },
+    {
+      "officialName": "Mathematics with Management & Finance with Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-management-finance-with-year-in-industry"
+    },
+    {
+      "officialName": "Mathematics with Statistics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-statistics-bsc"
+    },
+    {
+      "officialName": "Mathematics with Statistics with Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-statistics-with-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Mathematics with Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Mathematics with Year in Industry MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/mathematics-with-year-in-industry-msci"
+    },
+    {
+      "officialName": "Medical Physiology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/medical-physiology-bsc"
+    },
+    {
+      "officialName": "Medicine MBBS",
+      "degreeType": "MBBS",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/medicine-mbbs"
+    },
+    {
+      "officialName": "Medicine Maxfax Entry Programme MBBS",
+      "degreeType": "MBBS",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/medicine-max-fax-entry-programme-mbbs"
+    },
+    {
+      "officialName": "Midwifery with Registration as a Midwife BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/midwifery-with-registration-as-a-midwife-bsc"
+    },
+    {
+      "officialName": "Modern Languages (French, German, Spanish, Portuguese) with a year abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/modern-languages-ba"
+    },
+    {
+      "officialName": "Molecular Genetics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/molecular-genetics-bsc"
+    },
+    {
+      "officialName": "Music BMus",
+      "degreeType": "BMus",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/music-bmus"
+    },
+    {
+      "officialName": "Natural Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/natural-sciences"
+    },
+    {
+      "officialName": "Natural Sciences MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/natural-sciences-msci"
+    },
+    {
+      "officialName": "Natural Sciences with a Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/natural-sciences-bsc-year-in-industry"
+    },
+    {
+      "officialName": "Neuroscience BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/neuroscience-bsc"
+    },
+    {
+      "officialName": "Neuroscience and Psychology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/neuroscience-and-psychology-bsc"
+    },
+    {
+      "officialName": "Nursing with Registration as a Children’s Nurse BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-a-childrens-nurse-bsc"
+    },
+    {
+      "officialName": "Nursing with Registration as a Mental Health Nurse BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-a-mental-health-nurse-bsc"
+    },
+    {
+      "officialName": "Nursing with Registration as an Adult Nurse BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc"
+    },
+    {
+      "officialName": "Nutritional Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/nutrition-bsc"
+    },
+    {
+      "officialName": "Pharmacology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/pharmacology-bsc"
+    },
+    {
+      "officialName": "Pharmacy MPharm",
+      "degreeType": "MPharm",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/pharmacy-mpharm"
+    },
+    {
+      "officialName": "Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/philosophy-ba"
+    },
+    {
+      "officialName": "Philosophy & Modern Languages (French, German, Portuguese or Spanish) with a year abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/philosophy-and-modern-languages-with-a-year-abroad-ba"
+    },
+    {
+      "officialName": "Philosophy, Politics & Economics BA/BSc",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-ba-bsc"
+    },
+    {
+      "officialName": "Physics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/physics-bsc"
+    },
+    {
+      "officialName": "Physics MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/physics-msci"
+    },
+    {
+      "officialName": "Physics & Philosophy MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/physics-and-philosophy-msci"
+    },
+    {
+      "officialName": "Physics & Philosophy BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/physics-and-philosophy-bsc"
+    },
+    {
+      "officialName": "Physics with Astrophysics and Cosmology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/physics-with-astrophysics-and-cosmology-bsc"
+    },
+    {
+      "officialName": "Physics with Astrophysics and Cosmology MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/physics-with-astrophysics-and-cosmology-msci"
+    },
+    {
+      "officialName": "Physics with Theoretical Physics MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/physics-with-theoretical-physics-msci"
+    },
+    {
+      "officialName": "Physics with Theoretical Physics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/physics-with-theoretical-physics-bsc"
+    },
+    {
+      "officialName": "Physiotherapy BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/physiotherapy-bsc"
+    },
+    {
+      "officialName": "Political Economy BA/BSc",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/political-economy-ba-bsc"
+    },
+    {
+      "officialName": "Politics BA/BSc",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/politics-ba-bsc"
+    },
+    {
+      "officialName": "Politics & International Affairs BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/politics-international-affairs-ba"
+    },
+    {
+      "officialName": "Politics, Philosophy & Law LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/politics-philosophy-and-law-llb"
+    },
+    {
+      "officialName": "Psychology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc"
+    },
+    {
+      "officialName": "Psychology and Criminology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-and-criminology"
+    },
+    {
+      "officialName": "Quantitative Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/quantitative-mathematics-bsc"
+    },
+    {
+      "officialName": "Religion, Philosophy & Ethics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/religion-philosophy-and-ethics-ba"
+    },
+    {
+      "officialName": "Social Sciences BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/social-sciences-ba"
+    },
+    {
+      "officialName": "Sociology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/sociology-bsc"
+    },
+    {
+      "officialName": "Sociology, Politics and Religion BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/sociology-politics-and-religion-ba"
+    },
+    {
+      "officialName": "Sport & Exercise Medical Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/sport-and-exercise-medical-sciences-bsc"
+    },
+    {
+      "officialName": "War Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/war-studies-ba"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Anatomy, Developmental & Human Biology iBSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/anatomy-developmental-and-human-biology-ibsc",
+      "reason": "Official course is an intercalated BSc route for students already enrolled in an eligible medical or health degree, not a standard school-leaver bachelor application identity."
+    },
+    {
+      "officialName": "Biomedical Engineering (SUSTech - King’s School of Medicine) for students in China BEng",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-engineering-beng-sustech-award",
+      "reason": "Official course is a restricted SUSTech–King’s route for students in China, not a general international school-leaver application identity."
+    },
+    {
+      "officialName": "Biomedical Science (SUSTech - King’s School of Medicine) for students in China BSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-sciences-bsc-sustech-award",
+      "reason": "Official course is a restricted SUSTech–King’s route for students in China, not a general international school-leaver application identity."
+    },
+    {
+      "officialName": "Cardiovascular Medicine iBSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/cardiovascular-medicine-ibsc",
+      "reason": "Official course is an intercalated BSc route for students already enrolled in an eligible medical or health degree, not a standard school-leaver bachelor application identity."
+    },
+    {
+      "officialName": "Global Health iBSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/global-health-ibsc",
+      "reason": "Official course is an intercalated BSc route for students already enrolled in an eligible medical or health degree, not a standard school-leaver bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Entry Medicine Programme MBBS",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/medicine-graduate-professional-entry-mbbs",
+      "reason": "Official course explicitly identifies a graduate-entry Medicine route."
+    },
+    {
+      "officialName": "Graduate Entry Medicine Programme (University of Portsmouth branch campus) MBBS",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/graduate-entry-medicine-programme-university-of-portsmouth-campus",
+      "reason": "Official course explicitly identifies a graduate-entry Medicine route."
+    },
+    {
+      "officialName": "Healthcare Genetics & Genomics iBSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/medical-genetics-ibsc",
+      "reason": "Official course is an intercalated BSc route for students already enrolled in an eligible medical or health degree, not a standard school-leaver bachelor application identity."
+    },
+    {
+      "officialName": "Infectious Disease, Autoimmunity & Immunotherapies iBSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/infectious-disease-autoimmunity-and-immunotherapies-ibsc",
+      "reason": "Official course is an intercalated BSc route for students already enrolled in an eligible medical or health degree, not a standard school-leaver bachelor application identity."
+    },
+    {
+      "officialName": "Neuroscience iBSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/neuroscience-ibsc",
+      "reason": "Official course is an intercalated BSc route for students already enrolled in an eligible medical or health degree, not a standard school-leaver bachelor application identity."
+    },
+    {
+      "officialName": "Nursing with Registration as a Mental Health Nurse MSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-a-mental-health-nurse-msc",
+      "reason": "Official undergraduate A-Z page includes a pre-registration MSc route; the award is postgraduate-level rather than a bachelor or first-degree integrated master identity."
+    },
+    {
+      "officialName": "Nursing with Registration as an Adult Nurse MSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-msc",
+      "reason": "Official undergraduate A-Z page includes a pre-registration MSc route; the award is postgraduate-level rather than a bachelor or first-degree integrated master identity."
+    },
+    {
+      "officialName": "Physiology iBSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/physiology-ibsc",
+      "reason": "Official course is an intercalated BSc route for students already enrolled in an eligible medical or health degree, not a standard school-leaver bachelor application identity."
+    },
+    {
+      "officialName": "Primary Care iBSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/primary-care-ibsc",
+      "reason": "Official course is an intercalated BSc route for students already enrolled in an eligible medical or health degree, not a standard school-leaver bachelor application identity."
+    },
+    {
+      "officialName": "Regenerative Medicine & Innovation Technology iBSc",
+      "url": "https://www.kcl.ac.uk/study/undergraduate/courses/regenerative-medicine-and-innovation-technology-ibsc",
+      "reason": "Official course is an intercalated BSc route for students already enrolled in an eligible medical or health degree, not a standard school-leaver bachelor application identity."
+    }
+  ],
+  "unresolved": []
+}

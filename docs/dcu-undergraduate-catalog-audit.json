@@ -1,0 +1,465 @@
+{
+  "schoolId": "catalog-ireland-0",
+  "schoolName": "Dublin City University",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://www.dcu.ie/courses#tab-99371-1",
+  "expectedDomains": [
+    "dcu.ie"
+  ],
+  "catalogAcademicYear": "2026 live undergraduate directory",
+  "platform": "DCU Drupal server-rendered faculty course views",
+  "discoveredCount": 86,
+  "verifiedCount": 79,
+  "excludedCount": 7,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Foundation pathway, not a bachelor degree identity": 1,
+    "Official directory states that this restricted bachelor pathway has no 2026 entry route": 1,
+    "Higher Diploma, not a bachelor degree identity": 1,
+    "Certificate, not a bachelor degree identity": 1,
+    "Single-module study route, not a bachelor degree identity": 2,
+    "Exact duplicate card repeated across official faculty groups": 1
+  },
+  "methodology": "Parsed every views-row inside the official Undergraduate Course Listings tab across all five faculty groups. Deduplicated only an exact repeated name/URL card. Retained bachelor awards, integrated undergraduate-entry awards and formal common-entry routes; explicitly excluded foundation, certificate, higher-diploma, single-module and no-current-entry rows.",
+  "note": "All 86 official undergraduate cards are reconciled as 79 exact degree/entry identities plus 7 explicit exclusions, with 0 unresolved.",
+  "sourceUrls": [
+    "https://www.dcu.ie/courses#tab-99371-1"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Education - Church of Ireland Pathway (Restricted Entry)",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/bachelor-education-church-ireland-pathway-restricted"
+    },
+    {
+      "officialName": "Bachelor of Education in Early Childhood",
+      "degreeType": "Bachelor of Education in Early Childhood",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/early-childhood-education"
+    },
+    {
+      "officialName": "Bachelor of Science in Education and Training",
+      "degreeType": "Bachelor of Science in Education and Training",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/bachelor-science-education-and-training"
+    },
+    {
+      "officialName": "Bachelor of Education - Gaeltacht Applicants Pathway",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/bachelor-education-gaeltacht-applicants-pathway"
+    },
+    {
+      "officialName": "Bachelor of Education in Home Economics and Technology - (Post Primary)",
+      "degreeType": "Bachelor of Education in Home Economics and Technology",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/bachelor-education-home-economics-and-technology-post"
+    },
+    {
+      "officialName": "Bachelor of Education in Gaeilge and French or German or Spanish",
+      "degreeType": "Bachelor of Education in Gaeilge and French or German or Spanish",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/bachelor-education-gaeilge-and-french-or-german-or"
+    },
+    {
+      "officialName": "Bachelor of Education in Technology, Engineering and Graphics - (Post-Primary)",
+      "degreeType": "Bachelor of Education in Technology, Engineering and Graphics",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/bachelor-education-technology-engineering-and-graphics"
+    },
+    {
+      "officialName": "Bachelor of Education (Primary Teaching)",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/bachelor-education-primary-teaching"
+    },
+    {
+      "officialName": "Bachelor of Religious Education and English",
+      "degreeType": "Bachelor of Religious Education and English",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/religious-education-and-english"
+    },
+    {
+      "officialName": "Bachelor of Religious Education and History",
+      "degreeType": "Bachelor of Religious Education and History",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/religious-education-and-history"
+    },
+    {
+      "officialName": "Bachelor of Religious Education and Music",
+      "degreeType": "Bachelor of Religious Education and Music",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/religious-education-and-music"
+    },
+    {
+      "officialName": "Bachelor of Science in Science and Mathematics Education",
+      "degreeType": "Bachelor of Science in Science and Mathematics Education",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/institute-education/bachelor-science-science-and-mathematics-education"
+    },
+    {
+      "officialName": "BA Global Business (Spain)",
+      "degreeType": "BA",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/business-school/global-business-spain"
+    },
+    {
+      "officialName": "Accounting and Finance",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/business-school/accounting-and-finance"
+    },
+    {
+      "officialName": "Aviation Management/Aviation Management with Pilot Studies/Aviation Management with Air Traffic Controller Studies",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/business-school/aviation-managementaviation-management-pilot-studiesaviation-management"
+    },
+    {
+      "officialName": "Bachelor of Business Studies",
+      "degreeType": "Bachelor of Business Studies",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/business-school/business-studies"
+    },
+    {
+      "officialName": "BA Business Studies International",
+      "degreeType": "BA",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/business-school/business-studies-international"
+    },
+    {
+      "officialName": "BSc Digital Business and Innovation",
+      "degreeType": "BSc",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/business-school/digital-business-and-innovation"
+    },
+    {
+      "officialName": "BA Global Business (Canada)",
+      "degreeType": "BA",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/business-school/global-business-canada"
+    },
+    {
+      "officialName": "BA Global Business (France)",
+      "degreeType": "BA",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/business-school/global-business-france"
+    },
+    {
+      "officialName": "BA Global Business (Germany)",
+      "degreeType": "BA",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/business-school/global-business-germany"
+    },
+    {
+      "officialName": "BA Global Business (USA)",
+      "degreeType": "BA",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/business-school/global-business-usa"
+    },
+    {
+      "officialName": "BSc Marketing, Innovation and Technology",
+      "degreeType": "BSc",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/business-school/marketing-innovation-and-technology"
+    },
+    {
+      "officialName": "Common Entry into Actuarial and Financial Mathematics",
+      "degreeType": "Undergraduate common-entry bachelor pathway",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-mathematical-sciences/common-entry-actuarial-and-financial-mathematics"
+    },
+    {
+      "officialName": "Actuarial Mathematics",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-mathematical-sciences/actuarial-mathematics"
+    },
+    {
+      "officialName": "Analytical Science",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-chemical-sciences/analytical-science"
+    },
+    {
+      "officialName": "Applied Physics",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-physical-sciences/applied-physics"
+    },
+    {
+      "officialName": "Athletic Therapy and Training / Athletic Therapy and Strength and Conditioning (Integrated MSc)",
+      "degreeType": "Integrated bachelor and master undergraduate-entry programme",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-health-and-human-performance/athletic-therapy-and-training-athletic"
+    },
+    {
+      "officialName": "Biological Sciences General Entry",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-biotechnology/biological-sciences-general-entry"
+    },
+    {
+      "officialName": "Bioprocessing",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-biotechnology/bioprocessing"
+    },
+    {
+      "officialName": "Biotechnology",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-biotechnology/biotechnology"
+    },
+    {
+      "officialName": "Chemical and Pharmaceutical Sciences",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-chemical-sciences/chemical-and-pharmaceutical-sciences"
+    },
+    {
+      "officialName": "Chemical Sciences General Entry",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-chemical-sciences/chemical-sciences-general-entry"
+    },
+    {
+      "officialName": "Chemistry with Artificial Intelligence",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-chemical-sciences/chemistry-artificial-intelligence"
+    },
+    {
+      "officialName": "Environmental Science and Technology",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-chemical-sciences/environmental-science-and-technology"
+    },
+    {
+      "officialName": "Financial Mathematics",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-mathematical-sciences/financial-mathematics"
+    },
+    {
+      "officialName": "Genetics and Cell Biology",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-biotechnology/genetics-and-cell-biology"
+    },
+    {
+      "officialName": "Health and Society",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-nursing-psychotherapy-and-community-health/health-and-society"
+    },
+    {
+      "officialName": "Nursing (Children's and General Integrated)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-nursing-psychotherapy-and-community-health/nursing-childrens-and"
+    },
+    {
+      "officialName": "Nursing (General)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-nursing-psychotherapy-and-community-health/nursing-general"
+    },
+    {
+      "officialName": "Nursing (Intellectual Disability)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-nursing-psychotherapy-and-community-health/nursing-intellectual"
+    },
+    {
+      "officialName": "Nursing (Mental Health)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-nursing-psychotherapy-and-community-health/nursing-mental-health"
+    },
+    {
+      "officialName": "Physical Education with Biology",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-health-and-human-performance/physical-education-biology"
+    },
+    {
+      "officialName": "Physical Education with Mathematics",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-health-and-human-performance/physical-education-mathematics"
+    },
+    {
+      "officialName": "Physics with Astronomy",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-physical-sciences/physics-astronomy"
+    },
+    {
+      "officialName": "Physics with Biomedical Sciences",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-physical-sciences/physics-biomedical-sciences"
+    },
+    {
+      "officialName": "Physics with Data Analytics",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-physical-sciences/physics-data-analytics"
+    },
+    {
+      "officialName": "Physics General Entry",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-physical-sciences/physics-general-entry"
+    },
+    {
+      "officialName": "Psychology and Disruptive Technologies",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-psychology/psychology-and-disruptive-technologies"
+    },
+    {
+      "officialName": "Psychology and Mathematics",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-psychology/psychology-and-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Arts in Psychology",
+      "degreeType": "Bachelor of Arts in Psychology",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-psychology/bachelor-arts-psychology"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-psychology/psychology"
+    },
+    {
+      "officialName": "Sport Science and Health",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-health-and-human-performance/sport-science-and-health"
+    },
+    {
+      "officialName": "Computing for Business",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-computing/computing-business"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-mechanical-and-manufacturing-engineering/biomedical-engineering"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-computing/computer-science"
+    },
+    {
+      "officialName": "Data Science and Artificial Intelligence",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-computing/data-science-and-artificial-intelligence"
+    },
+    {
+      "officialName": "Electronic and Computer Engineering",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-electronic-engineering/electronic-and-computer-engineering"
+    },
+    {
+      "officialName": "Common Entry into Engineering",
+      "degreeType": "Undergraduate common-entry bachelor pathway",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-electronic-engineering/common-entry-engineering"
+    },
+    {
+      "officialName": "Mechanical and Manufacturing Engineering",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-mechanical-and-manufacturing-engineering/mechanical-and-manufacturing"
+    },
+    {
+      "officialName": "Mechanical and Sustainability Engineering",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-mechanical-and-manufacturing-engineering/Sustainability-Engineering"
+    },
+    {
+      "officialName": "Mechatronic Engineering",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-mechanical-and-manufacturing-engineering/mechatronic-engineering"
+    },
+    {
+      "officialName": "Applied Language and Translation Studies",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/salis/applied-language-and-translation-studies"
+    },
+    {
+      "officialName": "Arts: Joint Honours (Humanities)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-communications/arts-joint-honours-humanities"
+    },
+    {
+      "officialName": "Arts: Joint Honours (International Languages)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/salis/arts-joint-honours-international-languages"
+    },
+    {
+      "officialName": "Arts: Joint Honours (Law)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-law-and-government/arts-joint-honours-law"
+    },
+    {
+      "officialName": "Arts: Joint Honours (Media Studies)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-communications/arts-joint-honours-media-studies"
+    },
+    {
+      "officialName": "Arts: Joint Honours (Politics)",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-law-and-government/arts-joint-honours-politics"
+    },
+    {
+      "officialName": "Bachelor of Civil Law - BCL",
+      "degreeType": "Bachelor of Civil Law",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-law-and-government/bachelor-civil-law-bcl"
+    },
+    {
+      "officialName": "Climate and Environmental Sustainability",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-history-and-geography/climate-and-environmental-sustainability"
+    },
+    {
+      "officialName": "Communication Studies",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-communications/communication-studies"
+    },
+    {
+      "officialName": "Economics, Politics and Law",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-law-and-government/economics-politics-and-law"
+    },
+    {
+      "officialName": "Gnó agus Gaeilge",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/fiontar-scoil-na-gaeilge/gno-agus-gaeilge"
+    },
+    {
+      "officialName": "International Relations",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-law-and-government/international-relations"
+    },
+    {
+      "officialName": "Jazz and Contemporary Music Performance",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-theology-philosophy-and-music/jazz-and-contemporary-music-performance"
+    },
+    {
+      "officialName": "Journalism",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-communications/journalism"
+    },
+    {
+      "officialName": "Multimedia",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-communications/multimedia"
+    },
+    {
+      "officialName": "Social Sciences and Cultural Innovation",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/salis/social-sciences-and-cultural-innovation"
+    },
+    {
+      "officialName": "Theology and Religious Studies",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://www.dcu.ie/courses/undergraduate/school-theology-philosophy-and-music/theology-and-religious-studies"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Foundation Programme in Education and Training",
+      "url": "https://www.dcu.ie/courses/undergraduate/institute-education/foundation-programme-education-and-training",
+      "reason": "Foundation pathway, not a bachelor degree identity"
+    },
+    {
+      "officialName": "Bachelor of Education - Irish Sign Language Pathway (Restricted Entry) (No entry route in 2026)",
+      "url": "https://www.dcu.ie/courses/undergraduate/institute-education/bachelor-education-irish-sign-language-pathway-restricted",
+      "reason": "Official directory states that this restricted bachelor pathway has no 2026 entry route"
+    },
+    {
+      "officialName": "Higher Diploma in Children's Nursing",
+      "url": "https://www.dcu.ie/courses/undergraduate/snpch/prcn",
+      "reason": "Higher Diploma, not a bachelor degree identity"
+    },
+    {
+      "officialName": "Certificate in Peer Support Working in Mental Health",
+      "url": "https://www.dcu.ie/courses/undergraduate/school-nursing-psychotherapy-and-community-health/certificate-peer-support",
+      "reason": "Certificate, not a bachelor degree identity"
+    },
+    {
+      "officialName": "Single Module Programme Psychology",
+      "url": "https://www.dcu.ie/courses/undergraduate/school-psychology/single-module-programme-psychology",
+      "reason": "Single-module study route, not a bachelor degree identity"
+    },
+    {
+      "officialName": "Arts (Single Module)",
+      "url": "https://www.dcu.ie/courses/undergraduate/school-theology-philosophy-and-music/arts-single-module",
+      "reason": "Single-module study route, not a bachelor degree identity"
+    },
+    {
+      "officialName": "Bachelor of Education in Gaeilge and French or German or Spanish",
+      "url": "https://www.dcu.ie/courses/undergraduate/institute-education/bachelor-education-gaeilge-and-french-or-german-or",
+      "reason": "Exact duplicate card repeated across official faculty groups"
+    }
+  ],
+  "unresolved": []
+}

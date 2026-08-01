@@ -1,0 +1,3411 @@
+{
+  "schoolId": "catalog-united-states-47",
+  "schoolName": "University of Utah",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://catalog.utah.edu/programs?type=Major&page=1&pq=",
+  "expectedDomains": [
+    "catalog.utah.edu"
+  ],
+  "catalogAcademicYear": "2026-2027 Catalog",
+  "platform": "Coursedog current Programs directory using official catalog filter and public read-only search API",
+  "discoveredCount": 563,
+  "verifiedCount": 101,
+  "excludedCount": 462,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity.": 212,
+    "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity.": 199,
+    "Undergraduate certificate; not a standalone bachelor application identity.": 47,
+    "Official current catalog row does not publish a bachelor-level credential.": 4
+  },
+  "methodology": "Parsed the official Coursedog catalog bootstrap to obtain the active catalog ID, effective-date range and institution-maintained program filter, then queried the same public read-only search endpoint used by the visible Programs page with a 50,000-row limit. Every unique programGroupId in the filtered current result is accounted for. Only rows with an explicit bachelor title or bachelor degree designation are retained; non-bachelor rows are explicitly excluded, and ambiguous undergraduate rows remain unresolved rather than guessed.",
+  "note": "563 official current filtered program rows = 101 verified bachelor identities + 462 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://catalog.utah.edu/programs?type=Major&page=1&pq=",
+    "https://catalog.utah.edu/programs/BUS",
+    "https://catalog.utah.edu/programs/ACCTBABS",
+    "https://catalog.utah.edu/programs/ANTHBABS",
+    "https://catalog.utah.edu/programs/AMTHBS",
+    "https://catalog.utah.edu/programs/HeoBuGVSLzHGwcsZ8d6h",
+    "https://catalog.utah.edu/programs/ARSTBS",
+    "https://catalog.utah.edu/programs/ARTHBA",
+    "https://catalog.utah.edu/programs/ARTBFAT",
+    "https://catalog.utah.edu/programs/z4FAlQ3B8Rim25n8msD8",
+    "https://catalog.utah.edu/programs/ATMOSBS",
+    "https://catalog.utah.edu/programs/BALLBFA",
+    "https://catalog.utah.edu/programs/BIOCHEMBABS",
+    "https://catalog.utah.edu/programs/d6XQ1X2RG3XZouee9daU",
+    "https://catalog.utah.edu/programs/BIOLBABS",
+    "https://catalog.utah.edu/programs/BICTBABS.T",
+    "https://catalog.utah.edu/programs/BIMEBS",
+    "https://catalog.utah.edu/programs/BUADBABS",
+    "https://catalog.utah.edu/programs/CHENBS",
+    "https://catalog.utah.edu/programs/CHEMBABS",
+    "https://catalog.utah.edu/programs/CVENBS",
+    "https://catalog.utah.edu/programs/COMMBABS",
+    "https://catalog.utah.edu/programs/DEOKBMoVxXEm56epwfaK",
+    "https://catalog.utah.edu/programs/CECSBS",
+    "https://catalog.utah.edu/programs/CPSCBS",
+    "https://catalog.utah.edu/programs/CNENBS",
+    "https://catalog.utah.edu/programs/MDNCBFA",
+    "https://catalog.utah.edu/programs/CRIMBABS",
+    "https://catalog.utah.edu/programs/DANCBFA.T",
+    "https://catalog.utah.edu/programs/DATASCBS",
+    "https://catalog.utah.edu/programs/DSGNBS",
+    "https://catalog.utah.edu/programs/PCSTBABS",
+    "https://catalog.utah.edu/programs/EESBS",
+    "https://catalog.utah.edu/programs/ESCTBS.T",
+    "https://catalog.utah.edu/programs/ECONBABS",
+    "https://catalog.utah.edu/programs/EDPSBABS",
+    "https://catalog.utah.edu/programs/ELENBS",
+    "https://catalog.utah.edu/programs/ELEDBABS",
+    "https://catalog.utah.edu/programs/MHYMZGxuIjuKc1gAcv4o",
+    "https://catalog.utah.edu/programs/ENGLBABS",
+    "https://catalog.utah.edu/programs/ENGLBA.T",
+    "https://catalog.utah.edu/programs/numksbU07eD19bPgT7Fd",
+    "https://catalog.utah.edu/programs/ENTPBS",
+    "https://catalog.utah.edu/programs/EVSTBABS",
+    "https://catalog.utah.edu/programs/ETHNBABS",
+    "https://catalog.utah.edu/programs/FMSTBA",
+    "https://catalog.utah.edu/programs/FIN.BABS",
+    "https://catalog.utah.edu/programs/FPCBABS",
+    "https://catalog.utah.edu/programs/GAMESBS",
+    "https://catalog.utah.edu/programs/GNDRBABS",
+    "https://catalog.utah.edu/programs/GIS..BS",
+    "https://catalog.utah.edu/programs/GEOGBABS",
+    "https://catalog.utah.edu/programs/GLENBS",
+    "https://catalog.utah.edu/programs/GEOSBS",
+    "https://catalog.utah.edu/programs/GDESBFA",
+    "https://catalog.utah.edu/programs/HVfzXNe5GszZMToFuoOr",
+    "https://catalog.utah.edu/programs/KINEBS.T",
+    "https://catalog.utah.edu/programs/HSP.BABS",
+    "https://catalog.utah.edu/programs/HISTBA",
+    "https://catalog.utah.edu/programs/HISTBA.T",
+    "https://catalog.utah.edu/programs/HDFSBABS",
+    "https://catalog.utah.edu/programs/IS..BABS",
+    "https://catalog.utah.edu/programs/INTLBABS",
+    "https://catalog.utah.edu/programs/BxW6HUnt2yAqJUo60bET",
+    "https://catalog.utah.edu/programs/o4yCkkkJWQzV1LwY7qJz",
+    "https://catalog.utah.edu/programs/LINGBA",
+    "https://catalog.utah.edu/programs/MGT.BABS",
+    "https://catalog.utah.edu/programs/MKTGBABS",
+    "https://catalog.utah.edu/programs/MSE.BS",
+    "https://catalog.utah.edu/programs/MATHBABS",
+    "https://catalog.utah.edu/programs/MATHBABS.T",
+    "https://catalog.utah.edu/programs/MEENBS",
+    "https://catalog.utah.edu/programs/azMy6Vj0fmX0wY8nqzkp",
+    "https://catalog.utah.edu/programs/MDLSBS",
+    "https://catalog.utah.edu/programs/MTENBS",
+    "https://catalog.utah.edu/programs/MGENBS",
+    "https://catalog.utah.edu/programs/MUSCBA",
+    "https://catalog.utah.edu/programs/MUSCBMU",
+    "https://catalog.utah.edu/programs/JTUvSMOD2kMvy3Z7ajHc",
+    "https://catalog.utah.edu/programs/lwF1jS8syWDasOnWps9P",
+    "https://catalog.utah.edu/programs/NURSBS",
+    "https://catalog.utah.edu/programs/OM..BS",
+    "https://catalog.utah.edu/programs/PRT.BABS",
+    "https://catalog.utah.edu/programs/PHILBABS",
+    "https://catalog.utah.edu/programs/PHYSBABS",
+    "https://catalog.utah.edu/programs/PHYSBABS.T",
+    "https://catalog.utah.edu/programs/POLSBABS",
+    "https://catalog.utah.edu/programs/PSYCBABS",
+    "https://catalog.utah.edu/programs/QAMOBS",
+    "https://catalog.utah.edu/programs/RCTHBABS",
+    "https://catalog.utah.edu/programs/SOWKBSW",
+    "https://catalog.utah.edu/programs/SOC.BABS",
+    "https://catalog.utah.edu/programs/SFTDEVBS",
+    "https://catalog.utah.edu/programs/SPEDBS",
+    "https://catalog.utah.edu/programs/SPHSBABS",
+    "https://catalog.utah.edu/programs/ARTBFA",
+    "https://catalog.utah.edu/programs/MSdkjVTPO4chuIgM9dhW",
+    "https://catalog.utah.edu/programs/THEABFA",
+    "https://catalog.utah.edu/programs/THEABFA.T",
+    "https://catalog.utah.edu/programs/URBEBABS",
+    "https://catalog.utah.edu/programs/WLCBA",
+    "https://catalog.utah.edu/programs/WRTGBABS",
+    "https://catalog.utah.edu/programs/r0iveLSEcWw5oyoBJciE",
+    "https://catalog.utah.edu/programs/auPRmbqxPMQcAV1rvOR9",
+    "https://catalog.utah.edu/programs/SPANMIN",
+    "https://catalog.utah.edu/programs/ACCTMAC",
+    "https://catalog.utah.edu/programs/M1KAPibR71NmYqPaWwub",
+    "https://catalog.utah.edu/programs/NrAw3UyjDbamWeZKaDX8",
+    "https://catalog.utah.edu/programs/AACNCRG",
+    "https://catalog.utah.edu/programs/AFA.MIN",
+    "https://catalog.utah.edu/programs/ADVGENDENTACD",
+    "https://catalog.utah.edu/programs/ADVGENDENTCOMMCRG",
+    "https://catalog.utah.edu/programs/UNmUsRkaBxrZUZH0Ku3u",
+    "https://catalog.utah.edu/programs/ADVGENDENTFXPROSCRG",
+    "https://catalog.utah.edu/programs/ADVGENDENTGENRCRG",
+    "https://catalog.utah.edu/programs/ADVGENDENTGHSP",
+    "https://catalog.utah.edu/programs/ADVGENDENTLDR",
+    "https://catalog.utah.edu/programs/ADVGENDENTORALRSRCH",
+    "https://catalog.utah.edu/programs/ADVGENDENTOMPCRG",
+    "https://catalog.utah.edu/programs/ADVGENDENTORLRDLYCRG",
+    "https://catalog.utah.edu/programs/ADVGENDENTORLMAXSRGCRG",
+    "https://catalog.utah.edu/programs/ADVGENDENTORTHCRG",
+    "https://catalog.utah.edu/programs/ADVGENDENTPEDCRG",
+    "https://catalog.utah.edu/programs/ADVDENTPERIODCRG",
+    "https://catalog.utah.edu/programs/ADVGENDENTPBLCHLTHCRG",
+    "https://catalog.utah.edu/programs/ADVGENDENTTDSCRG",
+    "https://catalog.utah.edu/programs/ASUDTCRU",
+    "https://catalog.utah.edu/programs/lRRMkuud1JWgr8d14jqv",
+    "https://catalog.utah.edu/programs/AEROMIN",
+    "https://catalog.utah.edu/programs/AFAMMIN",
+    "https://catalog.utah.edu/programs/NASTMIN",
+    "https://catalog.utah.edu/programs/ANATHLTHSCICRG",
+    "https://catalog.utah.edu/programs/ANIMMIN",
+    "https://catalog.utah.edu/programs/ANTHMAMS",
+    "https://catalog.utah.edu/programs/ANTHMIN",
+    "https://catalog.utah.edu/programs/ANTHPHD",
+    "https://catalog.utah.edu/programs/APETMIN",
+    "https://catalog.utah.edu/programs/PPSYCRU",
+    "https://catalog.utah.edu/programs/ARSTMS",
+    "https://catalog.utah.edu/programs/ARSTMIN",
+    "https://catalog.utah.edu/programs/ARCHMAR",
+    "https://catalog.utah.edu/programs/ART.MFA",
+    "https://catalog.utah.edu/programs/DRAWMIN",
+    "https://catalog.utah.edu/programs/ARTHMA",
+    "https://catalog.utah.edu/programs/ARTHMIN",
+    "https://catalog.utah.edu/programs/tvxD9mWbz9Rn1gcWXSLq",
+    "https://catalog.utah.edu/programs/APAMMIN",
+    "https://catalog.utah.edu/programs/ASIAMA",
+    "https://catalog.utah.edu/programs/ASIAMIN",
+    "https://catalog.utah.edu/programs/ASTRMIN",
+    "https://catalog.utah.edu/programs/M.ATHLTRNG",
+    "https://catalog.utah.edu/programs/ATMOMS",
+    "https://catalog.utah.edu/programs/ATMOSPHD",
+    "https://catalog.utah.edu/programs/ATMOMIN",
+    "https://catalog.utah.edu/programs/AUDIAUD",
+    "https://catalog.utah.edu/programs/BALLMFA",
+    "https://catalog.utah.edu/programs/BLSTCRU",
+    "https://catalog.utah.edu/programs/cIHbbjap8CCNmHq7ZGh3",
+    "https://catalog.utah.edu/programs/BIOCPHD",
+    "https://catalog.utah.edu/programs/BIOLMS",
+    "https://catalog.utah.edu/programs/BIOLPHD",
+    "https://catalog.utah.edu/programs/BIOLMIN",
+    "https://catalog.utah.edu/programs/BIOLMIN.T",
+    "https://catalog.utah.edu/programs/BIOEMS",
+    "https://catalog.utah.edu/programs/BIOEPHD",
+    "https://catalog.utah.edu/programs/BIMEMIN",
+    "https://catalog.utah.edu/programs/BMINMS",
+    "https://catalog.utah.edu/programs/BMINPHD",
+    "https://catalog.utah.edu/programs/BISTMST",
+    "https://catalog.utah.edu/programs/BIOTPSM",
+    "https://catalog.utah.edu/programs/BARTCRU",
+    "https://catalog.utah.edu/programs/BARTMIN",
+    "https://catalog.utah.edu/programs/BUSNMIN",
+    "https://catalog.utah.edu/programs/BUADPHD",
+    "https://catalog.utah.edu/programs/BUANMS",
+    "https://catalog.utah.edu/programs/BUANCRG",
+    "https://catalog.utah.edu/programs/BAMIN",
+    "https://catalog.utah.edu/programs/KzKgNpmPOBzlVW8UnSnE",
+    "https://catalog.utah.edu/programs/BUSCRAT",
+    "https://catalog.utah.edu/programs/BULWCRG",
+    "https://catalog.utah.edu/programs/BUSCCRU",
+    "https://catalog.utah.edu/programs/CRTGBU",
+    "https://catalog.utah.edu/programs/BUADMBA",
+    "https://catalog.utah.edu/programs/CPMGMIN",
+    "https://catalog.utah.edu/programs/CARDPRFMS",
+    "https://catalog.utah.edu/programs/CHENMS",
+    "https://catalog.utah.edu/programs/CHENPHD",
+    "https://catalog.utah.edu/programs/CHEMMAMS",
+    "https://catalog.utah.edu/programs/CHEMPHD",
+    "https://catalog.utah.edu/programs/CHEMMIN",
+    "https://catalog.utah.edu/programs/CHEMMIN.T",
+    "https://catalog.utah.edu/programs/CHICMIN",
+    "https://catalog.utah.edu/programs/CHINMIN",
+    "https://catalog.utah.edu/programs/MCMPMCP",
+    "https://catalog.utah.edu/programs/CVENMS",
+    "https://catalog.utah.edu/programs/CVENPHD",
+    "https://catalog.utah.edu/programs/CLCVMIN",
+    "https://catalog.utah.edu/programs/CLASMIN",
+    "https://catalog.utah.edu/programs/CLCHCRU",
+    "https://catalog.utah.edu/programs/CI..MS",
+    "https://catalog.utah.edu/programs/CLPHARMPHD",
+    "https://catalog.utah.edu/programs/CLTRNSINVCERT",
+    "https://catalog.utah.edu/programs/COGSCICRU",
+    "https://catalog.utah.edu/programs/CGSCMIN",
+    "https://catalog.utah.edu/programs/COMMMAMS",
+    "https://catalog.utah.edu/programs/COMMPHD",
+    "https://catalog.utah.edu/programs/CCLTCRG",
+    "https://catalog.utah.edu/programs/COMENGPRACT",
+    "https://catalog.utah.edu/programs/COMENGCERT",
+    "https://catalog.utah.edu/programs/Gt4oCiR7DQ5CA08Wzs5p",
+    "https://catalog.utah.edu/programs/COMPLINGCRU",
+    "https://catalog.utah.edu/programs/CSCIPSM",
+    "https://catalog.utah.edu/programs/CPSCMS",
+    "https://catalog.utah.edu/programs/CPSCPHD",
+    "https://catalog.utah.edu/programs/CPSCMIN",
+    "https://catalog.utah.edu/programs/CMPTMS",
+    "https://catalog.utah.edu/programs/CMPTPHD",
+    "https://catalog.utah.edu/programs/MSCNEN",
+    "https://catalog.utah.edu/programs/CRLWCRG",
+    "https://catalog.utah.edu/programs/BRhyBEMLhr5UVpkSNz1j",
+    "https://catalog.utah.edu/programs/CCC.CRU",
+    "https://catalog.utah.edu/programs/CCMCRG",
+    "https://catalog.utah.edu/programs/CYBERMGTMS",
+    "https://catalog.utah.edu/programs/MDNCMIN",
+    "https://catalog.utah.edu/programs/MDNCMFA",
+    "https://catalog.utah.edu/programs/DRKSKYMIN",
+    "https://catalog.utah.edu/programs/DATAFLCERT",
+    "https://catalog.utah.edu/programs/BGDTCRG",
+    "https://catalog.utah.edu/programs/BGDT.CERT",
+    "https://catalog.utah.edu/programs/DPLRNAIROBO",
+    "https://catalog.utah.edu/programs/DEMOCRG",
+    "https://catalog.utah.edu/programs/DENTDDS",
+    "https://catalog.utah.edu/programs/DSGNMIN",
+    "https://catalog.utah.edu/programs/DCRMCRU",
+    "https://catalog.utah.edu/programs/ayZV3iYxrJ09d3mSZJOa",
+    "https://catalog.utah.edu/programs/MOO0Jbcm6afJveN0tjnf",
+    "https://catalog.utah.edu/programs/DLBCRT",
+    "https://catalog.utah.edu/programs/DISBMIN",
+    "https://catalog.utah.edu/programs/DIVRCRU",
+    "https://catalog.utah.edu/programs/DOSTMIN",
+    "https://catalog.utah.edu/programs/ERM.PSM",
+    "https://catalog.utah.edu/programs/ESCIMIN",
+    "https://catalog.utah.edu/programs/ECOLEGMIN",
+    "https://catalog.utah.edu/programs/ECMTMST",
+    "https://catalog.utah.edu/programs/ECONMAMS",
+    "https://catalog.utah.edu/programs/ECONPHD",
+    "https://catalog.utah.edu/programs/ECONMIN",
+    "https://catalog.utah.edu/programs/EDHLTHPROFCERT",
+    "https://catalog.utah.edu/programs/EDCSPHD",
+    "https://catalog.utah.edu/programs/EDCSMAMS",
+    "https://catalog.utah.edu/programs/EDCSMED",
+    "https://catalog.utah.edu/programs/ELP.PHD",
+    "https://catalog.utah.edu/programs/ELP.EDD",
+    "https://catalog.utah.edu/programs/ELP.MED",
+    "https://catalog.utah.edu/programs/EDPS.EDS",
+    "https://catalog.utah.edu/programs/EDPSMED",
+    "https://catalog.utah.edu/programs/EDPSMS",
+    "https://catalog.utah.edu/programs/EDPSMST",
+    "https://catalog.utah.edu/programs/EDPSPHD",
+    "https://catalog.utah.edu/programs/ED%20PSMIN",
+    "https://catalog.utah.edu/programs/yhNnjYXOGRuucdaV1l0A",
+    "https://catalog.utah.edu/programs/ELENMS",
+    "https://catalog.utah.edu/programs/ELENPHD",
+    "https://catalog.utah.edu/programs/EMRGHLCRG",
+    "https://catalog.utah.edu/programs/ENENCRG",
+    "https://catalog.utah.edu/programs/ENENCRU",
+    "https://catalog.utah.edu/programs/0doQ5RKrube1tLXI6g0A",
+    "https://catalog.utah.edu/programs/pFvdhCLzrnSmJqGThOqM",
+    "https://catalog.utah.edu/programs/ENGLMA",
+    "https://catalog.utah.edu/programs/ENGLPHD",
+    "https://catalog.utah.edu/programs/ENGLMIN",
+    "https://catalog.utah.edu/programs/CRWRMFA",
+    "https://catalog.utah.edu/programs/ENGLMIN.T",
+    "https://catalog.utah.edu/programs/ECWRMIN",
+    "https://catalog.utah.edu/programs/EAE.MAE",
+    "https://catalog.utah.edu/programs/ENTRCRU",
+    "https://catalog.utah.edu/programs/ENTPMIN",
+    "https://catalog.utah.edu/programs/EVSTMIN",
+    "https://catalog.utah.edu/programs/EVHUMAMS",
+    "https://catalog.utah.edu/programs/EHTRJCRU",
+    "https://catalog.utah.edu/programs/EVSCPSM",
+    "https://catalog.utah.edu/programs/ERLWCRG",
+    "https://catalog.utah.edu/programs/EVRLLLM",
+    "https://catalog.utah.edu/programs/ETHNMIN",
+    "https://catalog.utah.edu/programs/FNP.CRG",
+    "https://catalog.utah.edu/programs/FMSTMFA",
+    "https://catalog.utah.edu/programs/FIN.MS",
+    "https://catalog.utah.edu/programs/l2ppNhodnYueil8JEKge",
+    "https://catalog.utah.edu/programs/FNPLCNSMIN",
+    "https://catalog.utah.edu/programs/MgnYcG2QOxgSqo3t6ch7",
+    "https://catalog.utah.edu/programs/oXxTZhtaiXLWv3CBOUZ8",
+    "https://catalog.utah.edu/programs/FINEART.MAT",
+    "https://catalog.utah.edu/programs/KIQF8wxh7fnXY9NX6ZG2",
+    "https://catalog.utah.edu/programs/FINTECHMIN",
+    "https://catalog.utah.edu/programs/adUu3KdC28c9PQJT49Xw",
+    "https://catalog.utah.edu/programs/FRENMIN",
+    "https://catalog.utah.edu/programs/FRENMIN.T",
+    "https://catalog.utah.edu/programs/GMDSGCRG",
+    "https://catalog.utah.edu/programs/GAMESMINOR",
+    "https://catalog.utah.edu/programs/GNDRCRG",
+    "https://catalog.utah.edu/programs/GNDRMIN",
+    "https://catalog.utah.edu/programs/JjuSJtwJRQHsrs1PEQM7",
+    "https://catalog.utah.edu/programs/GENCMS",
+    "https://catalog.utah.edu/programs/GNSCCRG",
+    "https://catalog.utah.edu/programs/GIS.CRU",
+    "https://catalog.utah.edu/programs/GEOGMS",
+    "https://catalog.utah.edu/programs/GEOGPHD",
+    "https://catalog.utah.edu/programs/GEOGMIN",
+    "https://catalog.utah.edu/programs/GEOGMIN.T",
+    "https://catalog.utah.edu/programs/GLENMEN",
+    "https://catalog.utah.edu/programs/GLENMS",
+    "https://catalog.utah.edu/programs/GLENPHD",
+    "https://catalog.utah.edu/programs/GEOLMS",
+    "https://catalog.utah.edu/programs/GEOLPHD",
+    "https://catalog.utah.edu/programs/GEOPMS",
+    "https://catalog.utah.edu/programs/GEOPPHD",
+    "https://catalog.utah.edu/programs/GERMMIN",
+    "https://catalog.utah.edu/programs/GERNCRG",
+    "https://catalog.utah.edu/programs/GERNCRU",
+    "https://catalog.utah.edu/programs/GERNMS",
+    "https://catalog.utah.edu/programs/GERNMIN",
+    "https://catalog.utah.edu/programs/GLHECRG",
+    "https://catalog.utah.edu/programs/GLMDCRG",
+    "https://catalog.utah.edu/programs/HEM.CRU",
+    "https://catalog.utah.edu/programs/HLTHMIN",
+    "https://catalog.utah.edu/programs/HCOMCRG",
+    "https://catalog.utah.edu/programs/HCOMCRU",
+    "https://catalog.utah.edu/programs/HEALTHPRF.MED",
+    "https://catalog.utah.edu/programs/HSPAMS",
+    "https://catalog.utah.edu/programs/HLTHMIN.T",
+    "https://catalog.utah.edu/programs/HKMS",
+    "https://catalog.utah.edu/programs/HKPHD",
+    "https://catalog.utah.edu/programs/O2OcdULhr8emDSJvBozu",
+    "https://catalog.utah.edu/programs/HADM.MHA",
+    "https://catalog.utah.edu/programs/HISPCRG",
+    "https://catalog.utah.edu/programs/HISTMAMS",
+    "https://catalog.utah.edu/programs/HISTMIN",
+    "https://catalog.utah.edu/programs/HISTPHD",
+    "https://catalog.utah.edu/programs/HISTMIN.T",
+    "https://catalog.utah.edu/programs/HONIHUMRGHT",
+    "https://catalog.utah.edu/programs/IHLTHMIN",
+    "https://catalog.utah.edu/programs/u43Jwu3UUqqhtDnfVuH1",
+    "https://catalog.utah.edu/programs/zgfA40nd3tdz9M2p9g6C",
+    "https://catalog.utah.edu/programs/HDFSMIN",
+    "https://catalog.utah.edu/programs/HDSPMS",
+    "https://catalog.utah.edu/programs/HDSP.PHD",
+    "https://catalog.utah.edu/programs/HUFACRU",
+    "https://catalog.utah.edu/programs/HGENPHD",
+    "https://catalog.utah.edu/programs/HWR.CRG",
+    "https://catalog.utah.edu/programs/IMPSCICERT",
+    "https://catalog.utah.edu/programs/IECMHCERT",
+    "https://catalog.utah.edu/programs/INF.CRG",
+    "https://catalog.utah.edu/programs/IS..CRG",
+    "https://catalog.utah.edu/programs/IS..MS",
+    "https://catalog.utah.edu/programs/IS.MIN",
+    "https://catalog.utah.edu/programs/IHB.MIN",
+    "https://catalog.utah.edu/programs/INPRCRG",
+    "https://catalog.utah.edu/programs/IAGE.CRG",
+    "https://catalog.utah.edu/programs/IAGEMS",
+    "https://catalog.utah.edu/programs/INLWCRG",
+    "https://catalog.utah.edu/programs/INR.CRU",
+    "https://catalog.utah.edu/programs/ITALMIN",
+    "https://catalog.utah.edu/programs/JAPNMIN",
+    "https://catalog.utah.edu/programs/LAW.JD",
+    "https://catalog.utah.edu/programs/KOREMIN",
+    "https://catalog.utah.edu/programs/MDLSMS",
+    "https://catalog.utah.edu/programs/LAPGMA",
+    "https://catalog.utah.edu/programs/LANGCLTR",
+    "https://catalog.utah.edu/programs/LTNAMERGCRT",
+    "https://catalog.utah.edu/programs/LASTMA",
+    "https://catalog.utah.edu/programs/LASTMIN",
+    "https://catalog.utah.edu/programs/LcnJxkNHbVRfO2fMKWAr",
+    "https://catalog.utah.edu/programs/LJCPGCR",
+    "https://catalog.utah.edu/programs/dsagQlnOuOOMQuYC89Z5",
+    "https://catalog.utah.edu/programs/LEGALSTUDS",
+    "https://catalog.utah.edu/programs/LINGMA",
+    "https://catalog.utah.edu/programs/LINGPHD",
+    "https://catalog.utah.edu/programs/LINGMIN",
+    "https://catalog.utah.edu/programs/LDR.CRG",
+    "https://catalog.utah.edu/programs/MNGTMN",
+    "https://catalog.utah.edu/programs/OZor31iG7WoSNvFoB2bu",
+    "https://catalog.utah.edu/programs/MSE.MS",
+    "https://catalog.utah.edu/programs/MSE.PHD",
+    "https://catalog.utah.edu/programs/MATHMAMS",
+    "https://catalog.utah.edu/programs/MATHMST",
+    "https://catalog.utah.edu/programs/MATHMIN",
+    "https://catalog.utah.edu/programs/MATHPHD",
+    "https://catalog.utah.edu/programs/MATHMS.T",
+    "https://catalog.utah.edu/programs/MATHMIN.T",
+    "https://catalog.utah.edu/programs/MEENPH",
+    "https://catalog.utah.edu/programs/MEENMS",
+    "https://catalog.utah.edu/programs/MEC.CRG",
+    "https://catalog.utah.edu/programs/MEC.CRU",
+    "https://catalog.utah.edu/programs/MESTMIN",
+    "https://catalog.utah.edu/programs/MDHUMIN",
+    "https://catalog.utah.edu/programs/X2dJgHKs8NnNK8il5kfx",
+    "https://catalog.utah.edu/programs/MEDREGCRU",
+    "https://catalog.utah.edu/programs/MDCHPHD",
+    "https://catalog.utah.edu/programs/MED.MD",
+    "https://catalog.utah.edu/programs/MTENMEN",
+    "https://catalog.utah.edu/programs/MTENMS",
+    "https://catalog.utah.edu/programs/sIbDY1x4Q2846MVIlqNT",
+    "https://catalog.utah.edu/programs/MTENPHD",
+    "https://catalog.utah.edu/programs/MPPDPHD",
+    "https://catalog.utah.edu/programs/MICIPHD",
+    "https://catalog.utah.edu/programs/MIDEMIN",
+    "https://catalog.utah.edu/programs/MEARMIN",
+    "https://catalog.utah.edu/programs/MEPRMIN",
+    "https://catalog.utah.edu/programs/MILSMIN",
+    "https://catalog.utah.edu/programs/MGENMEN",
+    "https://catalog.utah.edu/programs/MGENMS",
+    "https://catalog.utah.edu/programs/MGENPHD",
+    "https://catalog.utah.edu/programs/PHCHPHD",
+    "https://catalog.utah.edu/programs/MUSCPHD",
+    "https://catalog.utah.edu/programs/MUSCMMU",
+    "https://catalog.utah.edu/programs/MUSCMIN",
+    "https://catalog.utah.edu/programs/MUSCENTPCRU",
+    "https://catalog.utah.edu/programs/MTECCRU",
+    "https://catalog.utah.edu/programs/MSTCMIN",
+    "https://catalog.utah.edu/programs/MUSCDMA",
+    "https://catalog.utah.edu/programs/MCLGMA",
+    "https://catalog.utah.edu/programs/qab7439PpBbgsmf15V9G",
+    "https://catalog.utah.edu/programs/NVSCMIN",
+    "https://catalog.utah.edu/programs/PGUHvTuj8nMT9YeL76Fe",
+    "https://catalog.utah.edu/programs/OhIyxIPEFZ9SrHYYrXoh",
+    "https://catalog.utah.edu/programs/M90P8JfRhQqnusEqs0J6",
+    "https://catalog.utah.edu/programs/ANATPHD",
+    "https://catalog.utah.edu/programs/NESCPHD",
+    "https://catalog.utah.edu/programs/p4suPGpz2mtNxnwN95Od",
+    "https://catalog.utah.edu/programs/DgArn3vwYKVxQNrYyCe5",
+    "https://catalog.utah.edu/programs/FL79j27RZJHq7W6DMcDY",
+    "https://catalog.utah.edu/programs/NUENMS",
+    "https://catalog.utah.edu/programs/NUENPHD",
+    "https://catalog.utah.edu/programs/NUENMIN",
+    "https://catalog.utah.edu/programs/NRMDCRG",
+    "https://catalog.utah.edu/programs/NURSMS",
+    "https://catalog.utah.edu/programs/NURSPHD",
+    "https://catalog.utah.edu/programs/NREDCRG",
+    "https://catalog.utah.edu/programs/NOL.CRG",
+    "https://catalog.utah.edu/programs/NURPDNP",
+    "https://catalog.utah.edu/programs/NUTRMIN",
+    "https://catalog.utah.edu/programs/NUIPPHD",
+    "https://catalog.utah.edu/programs/NUIPMS",
+    "https://catalog.utah.edu/programs/OCHEMS",
+    "https://catalog.utah.edu/programs/OCHEMOH",
+    "https://catalog.utah.edu/programs/OSH.CRG",
+    "https://catalog.utah.edu/programs/OSH.MIN",
+    "https://catalog.utah.edu/programs/OCTHOTD",
+    "https://catalog.utah.edu/programs/OCTHMOT",
+    "https://catalog.utah.edu/programs/OEHEPHD",
+    "https://catalog.utah.edu/programs/ONSCPHD",
+    "https://catalog.utah.edu/programs/OPSUPCRG",
+    "https://catalog.utah.edu/programs/PISCERT",
+    "https://catalog.utah.edu/programs/PRT.MIN",
+    "https://catalog.utah.edu/programs/PRT.MS",
+    "https://catalog.utah.edu/programs/PRT.PHD",
+    "https://catalog.utah.edu/programs/PATHMS",
+    "https://catalog.utah.edu/programs/PDCRMIN",
+    "https://catalog.utah.edu/programs/PHC.CRG",
+    "https://catalog.utah.edu/programs/PETRMS",
+    "https://catalog.utah.edu/programs/PHCLMS",
+    "https://catalog.utah.edu/programs/PHCLPHD",
+    "https://catalog.utah.edu/programs/PHCTPHD",
+    "https://catalog.utah.edu/programs/PHARMD",
+    "https://catalog.utah.edu/programs/PHILMAMS",
+    "https://catalog.utah.edu/programs/PHILPHD",
+    "https://catalog.utah.edu/programs/PHILMIN",
+    "https://catalog.utah.edu/programs/PHTHDPT",
+    "https://catalog.utah.edu/programs/PA..MPS",
+    "https://catalog.utah.edu/programs/PHYSMAMS",
+    "https://catalog.utah.edu/programs/PHYSMIN",
+    "https://catalog.utah.edu/programs/PHYSPHD",
+    "https://catalog.utah.edu/programs/PHYSMIN.T",
+    "https://catalog.utah.edu/programs/POLSMAMS",
+    "https://catalog.utah.edu/programs/POLSPHD",
+    "https://catalog.utah.edu/programs/POLSMIN",
+    "https://catalog.utah.edu/programs/POPHLTHSCICRG",
+    "https://catalog.utah.edu/programs/PHSPHD",
+    "https://catalog.utah.edu/programs/PBSTMIN",
+    "https://catalog.utah.edu/programs/sIcJJPfjUoRCWlubD39G",
+    "https://catalog.utah.edu/programs/PRSELLINGMIN",
+    "https://catalog.utah.edu/programs/PROFTECHWRTGCRU",
+    "https://catalog.utah.edu/programs/PMHNPCERT",
+    "https://catalog.utah.edu/programs/PSYCMAMS",
+    "https://catalog.utah.edu/programs/PSYCPHD",
+    "https://catalog.utah.edu/programs/PSYCMIN",
+    "https://catalog.utah.edu/programs/PADMMPA",
+    "https://catalog.utah.edu/programs/PBHLCRG",
+    "https://catalog.utah.edu/programs/PBHLMS",
+    "https://catalog.utah.edu/programs/PBHLPHD",
+    "https://catalog.utah.edu/programs/PBHLMPH",
+    "https://catalog.utah.edu/programs/PBHSCRG",
+    "https://catalog.utah.edu/programs/PILPCRG",
+    "https://catalog.utah.edu/programs/PUBPLGCR",
+    "https://catalog.utah.edu/programs/PPLCMPP",
+    "https://catalog.utah.edu/programs/QRA.SSCRU",
+    "https://catalog.utah.edu/programs/RLESTATEMIN",
+    "https://catalog.utah.edu/programs/REDVCRG",
+    "https://catalog.utah.edu/programs/REDVMRD",
+    "https://catalog.utah.edu/programs/RECTHMS",
+    "https://catalog.utah.edu/programs/REGAFFCRG",
+    "https://catalog.utah.edu/programs/REHBPHD",
+    "https://catalog.utah.edu/programs/zQfwzjAbd3m5W4Mv3YW4",
+    "https://catalog.utah.edu/programs/RELIMIN",
+    "https://catalog.utah.edu/programs/NPYruxYJlatDzTv5Fcvs",
+    "https://catalog.utah.edu/programs/ROBOTCRG",
+    "https://catalog.utah.edu/programs/ROBOTCRU",
+    "https://catalog.utah.edu/programs/ROBOTMS",
+    "https://catalog.utah.edu/programs/ROBOTPHD",
+    "https://catalog.utah.edu/programs/ROBOTMIN",
+    "https://catalog.utah.edu/programs/RTUMCRG",
+    "https://catalog.utah.edu/programs/RUSSMIN",
+    "https://catalog.utah.edu/programs/SCINPSM",
+    "https://catalog.utah.edu/programs/vMo8wt522gf8cT0iKdm1",
+    "https://catalog.utah.edu/programs/SCRNPRFCRU",
+    "https://catalog.utah.edu/programs/SCRNCRG",
+    "https://catalog.utah.edu/programs/SSTMS",
+    "https://catalog.utah.edu/programs/smnnOey99eW3Gj4vLEXU",
+    "https://catalog.utah.edu/programs/SECCOMPCRG",
+    "https://catalog.utah.edu/programs/SJA.CRU",
+    "https://catalog.utah.edu/programs/SOWKMSW",
+    "https://catalog.utah.edu/programs/SOWKPHD",
+    "https://catalog.utah.edu/programs/SOC.MST",
+    "https://catalog.utah.edu/programs/SOC.PHD",
+    "https://catalog.utah.edu/programs/SOC.MIN",
+    "https://catalog.utah.edu/programs/SFDVMSD",
+    "https://catalog.utah.edu/programs/SDEVGCERT",
+    "https://catalog.utah.edu/programs/SWDEVSYSDATACRG",
+    "https://catalog.utah.edu/programs/SPANMIN.T",
+    "https://catalog.utah.edu/programs/GIS.MS",
+    "https://catalog.utah.edu/programs/SPEDMED",
+    "https://catalog.utah.edu/programs/SPEDMS",
+    "https://catalog.utah.edu/programs/SPEDPHD",
+    "https://catalog.utah.edu/programs/SPEDMN",
+    "https://catalog.utah.edu/programs/SLP.MAMS",
+    "https://catalog.utah.edu/programs/SLPATHGCERT",
+    "https://catalog.utah.edu/programs/SLPAPHD",
+    "https://catalog.utah.edu/programs/STGMNGCRT",
+    "https://catalog.utah.edu/programs/STAT.CRG",
+    "https://catalog.utah.edu/programs/STCMMIN",
+    "https://catalog.utah.edu/programs/TobaGoWXu3gMKjmmpWBR",
+    "https://catalog.utah.edu/programs/SUDTCRU",
+    "https://catalog.utah.edu/programs/SUSTCRU",
+    "https://catalog.utah.edu/programs/SUSTCRG",
+    "https://catalog.utah.edu/programs/CRTGSE",
+    "https://catalog.utah.edu/programs/SYSENGCRU",
+    "https://catalog.utah.edu/programs/SYSENGMS",
+    "https://catalog.utah.edu/programs/TESOCRG",
+    "https://catalog.utah.edu/programs/TESOCRU",
+    "https://catalog.utah.edu/programs/TCHHIGHEDCRG",
+    "https://catalog.utah.edu/programs/THEAMIN",
+    "https://catalog.utah.edu/programs/URDNCRG",
+    "https://catalog.utah.edu/programs/URBEMIN",
+    "https://catalog.utah.edu/programs/URPLCRG",
+    "https://catalog.utah.edu/programs/WHLTCRG",
+    "https://catalog.utah.edu/programs/WHNPCRG",
+    "https://catalog.utah.edu/programs/NTVCOMMCRG",
+    "https://catalog.utah.edu/programs/WL..MA",
+    "https://catalog.utah.edu/programs/WLCTMA",
+    "https://catalog.utah.edu/programs/WLCTPHD",
+    "https://catalog.utah.edu/programs/WLCMIN",
+    "https://catalog.utah.edu/programs/WRTGRHTCMA%2FMS",
+    "https://catalog.utah.edu/programs/WRTGRHTCPHD",
+    "https://catalog.utah.edu/programs/WRTGMIN"
+  ],
+  "records": [
+    {
+      "officialName": "Interdisciplinary Studies",
+      "degreeType": "Bachelor of Interdisciplinary Studies",
+      "programUrl": "https://catalog.utah.edu/programs/BUS"
+    },
+    {
+      "officialName": "Accounting",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/ACCTBABS"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/ANTHBABS"
+    },
+    {
+      "officialName": "Applied Mathematics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/AMTHBS"
+    },
+    {
+      "officialName": "Architectural Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://catalog.utah.edu/programs/HeoBuGVSLzHGwcsZ8d6h"
+    },
+    {
+      "officialName": "Architectural Studies",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/ARSTBS"
+    },
+    {
+      "officialName": "Art History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://catalog.utah.edu/programs/ARTHBA"
+    },
+    {
+      "officialName": "Art Teaching",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://catalog.utah.edu/programs/ARTBFAT"
+    },
+    {
+      "officialName": "Artificial Intelligence",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/z4FAlQ3B8Rim25n8msD8"
+    },
+    {
+      "officialName": "Atmospheric Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/ATMOSBS"
+    },
+    {
+      "officialName": "Ballet",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://catalog.utah.edu/programs/BALLBFA"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/BIOCHEMBABS"
+    },
+    {
+      "officialName": "Bioinformatics BS",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/d6XQ1X2RG3XZouee9daU"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/BIOLBABS"
+    },
+    {
+      "officialName": "Biology Teaching",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/BICTBABS.T"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/BIMEBS"
+    },
+    {
+      "officialName": "Business Administration",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/BUADBABS"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/CHENBS"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/CHEMBABS"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/CVENBS"
+    },
+    {
+      "officialName": "Communication",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/COMMBABS"
+    },
+    {
+      "officialName": "Community Health Promotion and Education",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/DEOKBMoVxXEm56epwfaK"
+    },
+    {
+      "officialName": "Computer Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/CECSBS"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/CPSCBS"
+    },
+    {
+      "officialName": "Construction Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/CNENBS"
+    },
+    {
+      "officialName": "Contemporary Dance",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://catalog.utah.edu/programs/MDNCBFA"
+    },
+    {
+      "officialName": "Criminology",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/CRIMBABS"
+    },
+    {
+      "officialName": "Dance Teaching",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://catalog.utah.edu/programs/DANCBFA.T"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/DATASCBS"
+    },
+    {
+      "officialName": "Design",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/DSGNBS"
+    },
+    {
+      "officialName": "Diplomacy",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/PCSTBABS"
+    },
+    {
+      "officialName": "Earth & Environmental Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/EESBS"
+    },
+    {
+      "officialName": "Earth Science Composite Teaching",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/ESCTBS.T"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/ECONBABS"
+    },
+    {
+      "officialName": "Educational Psychology",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/EDPSBABS"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/ELENBS"
+    },
+    {
+      "officialName": "Elementary Education",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/ELEDBABS"
+    },
+    {
+      "officialName": "Emergency Medical Services",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/MHYMZGxuIjuKc1gAcv4o"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/ENGLBABS"
+    },
+    {
+      "officialName": "English Education",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://catalog.utah.edu/programs/ENGLBA.T"
+    },
+    {
+      "officialName": "English Education",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/numksbU07eD19bPgT7Fd"
+    },
+    {
+      "officialName": "Entrepreneurship",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/ENTPBS"
+    },
+    {
+      "officialName": "Environmental & Sustainability Studies",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/EVSTBABS"
+    },
+    {
+      "officialName": "Ethnic Studies",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/ETHNBABS"
+    },
+    {
+      "officialName": "Film & Media Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://catalog.utah.edu/programs/FMSTBA"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/FIN.BABS"
+    },
+    {
+      "officialName": "Financial Planning and Counseling",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/FPCBABS"
+    },
+    {
+      "officialName": "Games",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/GAMESBS"
+    },
+    {
+      "officialName": "Gender Studies",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/GNDRBABS"
+    },
+    {
+      "officialName": "Geographic Information Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/GIS..BS"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/GEOGBABS"
+    },
+    {
+      "officialName": "Geological Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/GLENBS"
+    },
+    {
+      "officialName": "Geoscience",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/GEOSBS"
+    },
+    {
+      "officialName": "Graphic Design",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://catalog.utah.edu/programs/GDESBFA"
+    },
+    {
+      "officialName": "Health & Human Services",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/HVfzXNe5GszZMToFuoOr"
+    },
+    {
+      "officialName": "Health and Physical Education Teaching",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/KINEBS.T"
+    },
+    {
+      "officialName": "Health, Society, and Policy",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/HSP.BABS"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/HISTBA"
+    },
+    {
+      "officialName": "History Teaching",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://catalog.utah.edu/programs/HISTBA.T"
+    },
+    {
+      "officialName": "Human Development and Family Studies",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/HDFSBABS"
+    },
+    {
+      "officialName": "Information Systems",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/IS..BABS"
+    },
+    {
+      "officialName": "International and Area Studies",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/INTLBABS"
+    },
+    {
+      "officialName": "Kinesiology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/BxW6HUnt2yAqJUo60bET"
+    },
+    {
+      "officialName": "Legal Studies",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/o4yCkkkJWQzV1LwY7qJz"
+    },
+    {
+      "officialName": "Linguistics",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/LINGBA"
+    },
+    {
+      "officialName": "Management",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/MGT.BABS"
+    },
+    {
+      "officialName": "Marketing",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/MKTGBABS"
+    },
+    {
+      "officialName": "Materials Science and Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/MSE.BS"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/MATHBABS"
+    },
+    {
+      "officialName": "Mathematics Teaching",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/MATHBABS.T"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/MEENBS"
+    },
+    {
+      "officialName": "Medical Humanities BA/BS",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/azMy6Vj0fmX0wY8nqzkp"
+    },
+    {
+      "officialName": "Medical Laboratory Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/MDLSBS"
+    },
+    {
+      "officialName": "Metallurgical Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/MTENBS"
+    },
+    {
+      "officialName": "Mining Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/MGENBS"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://catalog.utah.edu/programs/MUSCBA"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://catalog.utah.edu/programs/MUSCBMU"
+    },
+    {
+      "officialName": "Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://catalog.utah.edu/programs/JTUvSMOD2kMvy3Z7ajHc"
+    },
+    {
+      "officialName": "Neuroscience",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/lwF1jS8syWDasOnWps9P"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/NURSBS"
+    },
+    {
+      "officialName": "Operations and Supply Chain",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/OM..BS"
+    },
+    {
+      "officialName": "Parks, Recreation and Tourism",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/PRT.BABS"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/PHILBABS"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/PHYSBABS"
+    },
+    {
+      "officialName": "Physics Teaching",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/PHYSBABS.T"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/POLSBABS"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/PSYCBABS"
+    },
+    {
+      "officialName": "Quantitative Analysis of Markets and Organizations",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/QAMOBS"
+    },
+    {
+      "officialName": "Recreational Therapy",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/RCTHBABS"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "Bachelor of Social Work",
+      "programUrl": "https://catalog.utah.edu/programs/SOWKBSW"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/SOC.BABS"
+    },
+    {
+      "officialName": "Software Development",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/SFTDEVBS"
+    },
+    {
+      "officialName": "Special Education",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/SPEDBS"
+    },
+    {
+      "officialName": "Speech and Hearing Science",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/SPHSBABS"
+    },
+    {
+      "officialName": "Studio Art",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://catalog.utah.edu/programs/ARTBFA"
+    },
+    {
+      "officialName": "Theatre",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/MSdkjVTPO4chuIgM9dhW"
+    },
+    {
+      "officialName": "Theatre",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://catalog.utah.edu/programs/THEABFA"
+    },
+    {
+      "officialName": "Theatre Teaching",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://catalog.utah.edu/programs/THEABFA.T"
+    },
+    {
+      "officialName": "Urban Ecology",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/URBEBABS"
+    },
+    {
+      "officialName": "World Languages and Cultures (Emphases: Arabic, Chinese, Classical Civilization, Comparative Literature, Cultural Studies, French, German, Greek, Italian, Japanese, Korean, Latin, Persian, Portuguese, Religious Studies, Russian, Spanish)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://catalog.utah.edu/programs/WLCBA"
+    },
+    {
+      "officialName": "Writing and Rhetoric Studies",
+      "degreeType": "Bachelor of Arts/Bachelor of Science",
+      "programUrl": "https://catalog.utah.edu/programs/WRTGBABS"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Graduate Certificate in STEM Leadership & Management",
+      "url": "https://catalog.utah.edu/programs/r0iveLSEcWw5oyoBJciE",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Aerospace Engineering",
+      "url": "https://catalog.utah.edu/programs/auPRmbqxPMQcAV1rvOR9",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Spanish",
+      "url": "https://catalog.utah.edu/programs/SPANMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Accounting",
+      "url": "https://catalog.utah.edu/programs/ACCTMAC",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Accounting",
+      "url": "https://catalog.utah.edu/programs/M1KAPibR71NmYqPaWwub",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Acute Care Pediatric Nurse Practitioner",
+      "url": "https://catalog.utah.edu/programs/NrAw3UyjDbamWeZKaDX8",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Adult/Gerontology Acute Care Nurse Practitioner",
+      "url": "https://catalog.utah.edu/programs/AACNCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced Financial Analysis",
+      "url": "https://catalog.utah.edu/programs/AFA.MIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Academic Dentistry",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTACD",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Community-Engaged Dentistry",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTCOMMCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Endodontics",
+      "url": "https://catalog.utah.edu/programs/UNmUsRkaBxrZUZH0Ku3u",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Fixed Prosthodontics",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTFXPROSCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in General Practice Dentistry",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTGENRCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Geriatric, Hospital and Special Care Dentistry",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTGHSP",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Leadership in Dentistry",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTLDR",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Oral Research",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTORALRSRCH",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Oral and Maxillofacial Pathology/Oral Medicine",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTOMPCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Oral and Maxillofacial Radiology",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTORLRDLYCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Oral and Maxillofacial Surgery",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTORLMAXSRGCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Orthodontics",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTORTHCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Pediatric Dentistry",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTPEDCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Periodontics",
+      "url": "https://catalog.utah.edu/programs/ADVDENTPERIODCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Public Health Dentistry",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTPBLCHLTHCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced General Dentistry in Temporomandibular Dysfunction and Sleep Dentistry",
+      "url": "https://catalog.utah.edu/programs/ADVGENDENTTDSCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Advanced Substance Use Disorder Treatment Training",
+      "url": "https://catalog.utah.edu/programs/ASUDTCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Aerospace Engineering",
+      "url": "https://catalog.utah.edu/programs/lRRMkuud1JWgr8d14jqv",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Aerospace Studies",
+      "url": "https://catalog.utah.edu/programs/AEROMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "African American Studies",
+      "url": "https://catalog.utah.edu/programs/AFAMMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "American Indian Studies",
+      "url": "https://catalog.utah.edu/programs/NASTMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Anatomical Health Sciences",
+      "url": "https://catalog.utah.edu/programs/ANATHLTHSCICRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Animation Studies",
+      "url": "https://catalog.utah.edu/programs/ANIMMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Anthropology",
+      "url": "https://catalog.utah.edu/programs/ANTHMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Anthropology",
+      "url": "https://catalog.utah.edu/programs/ANTHMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Anthropology",
+      "url": "https://catalog.utah.edu/programs/ANTHPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Applied Ethics",
+      "url": "https://catalog.utah.edu/programs/APETMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Applied Positive Psychology",
+      "url": "https://catalog.utah.edu/programs/PPSYCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Architectural Studies",
+      "url": "https://catalog.utah.edu/programs/ARSTMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Architectural Studies",
+      "url": "https://catalog.utah.edu/programs/ARSTMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Architecture",
+      "url": "https://catalog.utah.edu/programs/ARCHMAR",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Art",
+      "url": "https://catalog.utah.edu/programs/ART.MFA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Art",
+      "url": "https://catalog.utah.edu/programs/DRAWMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Art History",
+      "url": "https://catalog.utah.edu/programs/ARTHMA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Art History",
+      "url": "https://catalog.utah.edu/programs/ARTHMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Artificial Intelligence",
+      "url": "https://catalog.utah.edu/programs/tvxD9mWbz9Rn1gcWXSLq",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Asian Pacific American Studies",
+      "url": "https://catalog.utah.edu/programs/APAMMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Asian Studies",
+      "url": "https://catalog.utah.edu/programs/ASIAMA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Asian Studies",
+      "url": "https://catalog.utah.edu/programs/ASIAMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Astronomy",
+      "url": "https://catalog.utah.edu/programs/ASTRMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Athletic Training",
+      "url": "https://catalog.utah.edu/programs/M.ATHLTRNG",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Atmospheric Sciences",
+      "url": "https://catalog.utah.edu/programs/ATMOMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Atmospheric Sciences",
+      "url": "https://catalog.utah.edu/programs/ATMOSPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Atmospheric Sciences",
+      "url": "https://catalog.utah.edu/programs/ATMOMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Audiology",
+      "url": "https://catalog.utah.edu/programs/AUDIAUD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ballet",
+      "url": "https://catalog.utah.edu/programs/BALLMFA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ballet Studio Teaching",
+      "url": "https://catalog.utah.edu/programs/BLSTCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Behavioral Health Technician",
+      "url": "https://catalog.utah.edu/programs/cIHbbjap8CCNmHq7ZGh3",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Biochemistry",
+      "url": "https://catalog.utah.edu/programs/BIOCPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Biology",
+      "url": "https://catalog.utah.edu/programs/BIOLMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Biology",
+      "url": "https://catalog.utah.edu/programs/BIOLPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Biology",
+      "url": "https://catalog.utah.edu/programs/BIOLMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Biology Teaching",
+      "url": "https://catalog.utah.edu/programs/BIOLMIN.T",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "url": "https://catalog.utah.edu/programs/BIOEMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "url": "https://catalog.utah.edu/programs/BIOEPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "url": "https://catalog.utah.edu/programs/BIMEMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Biomedical Informatics",
+      "url": "https://catalog.utah.edu/programs/BMINMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Biomedical Informatics",
+      "url": "https://catalog.utah.edu/programs/BMINPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Biostatistics",
+      "url": "https://catalog.utah.edu/programs/BISTMST",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Biotechnology",
+      "url": "https://catalog.utah.edu/programs/BIOTPSM",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Book Arts",
+      "url": "https://catalog.utah.edu/programs/BARTCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Book Arts",
+      "url": "https://catalog.utah.edu/programs/BARTMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Business",
+      "url": "https://catalog.utah.edu/programs/BUSNMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Business Administration",
+      "url": "https://catalog.utah.edu/programs/BUADPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Business Analytics",
+      "url": "https://catalog.utah.edu/programs/BUANMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Business Analytics",
+      "url": "https://catalog.utah.edu/programs/BUANCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Business Analytics",
+      "url": "https://catalog.utah.edu/programs/BAMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Business Artificial Intelligence",
+      "url": "https://catalog.utah.edu/programs/KzKgNpmPOBzlVW8UnSnE",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Business Creation",
+      "url": "https://catalog.utah.edu/programs/BUSCRAT",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Business Law",
+      "url": "https://catalog.utah.edu/programs/BULWCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Business Scholars",
+      "url": "https://catalog.utah.edu/programs/BUSCCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Business Studies",
+      "url": "https://catalog.utah.edu/programs/CRTGBU",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Business of Administration",
+      "url": "https://catalog.utah.edu/programs/BUADMBA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Campaign Management",
+      "url": "https://catalog.utah.edu/programs/CPMGMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Cardiovascular Perfusion",
+      "url": "https://catalog.utah.edu/programs/CARDPRFMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "url": "https://catalog.utah.edu/programs/CHENMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "url": "https://catalog.utah.edu/programs/CHENPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://catalog.utah.edu/programs/CHEMMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://catalog.utah.edu/programs/CHEMPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://catalog.utah.edu/programs/CHEMMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Chemistry Teaching",
+      "url": "https://catalog.utah.edu/programs/CHEMMIN.T",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Chicana/o and Latina/o Studies",
+      "url": "https://catalog.utah.edu/programs/CHICMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Chinese",
+      "url": "https://catalog.utah.edu/programs/CHINMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "City and Metropolitan Planning",
+      "url": "https://catalog.utah.edu/programs/MCMPMCP",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Civil and Environmental Engineering",
+      "url": "https://catalog.utah.edu/programs/CVENMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Civil and Environmental Engineering",
+      "url": "https://catalog.utah.edu/programs/CVENPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Classical Civilization",
+      "url": "https://catalog.utah.edu/programs/CLCVMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Classics",
+      "url": "https://catalog.utah.edu/programs/CLASMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Climate Change",
+      "url": "https://catalog.utah.edu/programs/CLCHCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Clinical Investigation",
+      "url": "https://catalog.utah.edu/programs/CI..MS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Clinical Pharmacology",
+      "url": "https://catalog.utah.edu/programs/CLPHARMPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Clinical and Translational Investigation",
+      "url": "https://catalog.utah.edu/programs/CLTRNSINVCERT",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Cognitive Science",
+      "url": "https://catalog.utah.edu/programs/COGSCICRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Cognitive Science",
+      "url": "https://catalog.utah.edu/programs/CGSCMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Communication",
+      "url": "https://catalog.utah.edu/programs/COMMMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Communication",
+      "url": "https://catalog.utah.edu/programs/COMMPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Community College Leadership & Teaching",
+      "url": "https://catalog.utah.edu/programs/CCLTCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Community Engaged Practices",
+      "url": "https://catalog.utah.edu/programs/COMENGPRACT",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Community Engagement",
+      "url": "https://catalog.utah.edu/programs/COMENGCERT",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Composing Music for Film and Games",
+      "url": "https://catalog.utah.edu/programs/Gt4oCiR7DQ5CA08Wzs5p",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Computational Linguistics",
+      "url": "https://catalog.utah.edu/programs/COMPLINGCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Computational and Data Science",
+      "url": "https://catalog.utah.edu/programs/CSCIPSM",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://catalog.utah.edu/programs/CPSCMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://catalog.utah.edu/programs/CPSCPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://catalog.utah.edu/programs/CPSCMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Computing",
+      "url": "https://catalog.utah.edu/programs/CMPTMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Computing",
+      "url": "https://catalog.utah.edu/programs/CMPTPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Construction Engineering",
+      "url": "https://catalog.utah.edu/programs/MSCNEN",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Criminal Law",
+      "url": "https://catalog.utah.edu/programs/CRLWCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Criminology",
+      "url": "https://catalog.utah.edu/programs/BRhyBEMLhr5UVpkSNz1j",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Criminology and Corrections",
+      "url": "https://catalog.utah.edu/programs/CCC.CRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Cybersecurity Management",
+      "url": "https://catalog.utah.edu/programs/CCMCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Cybersecurity Management",
+      "url": "https://catalog.utah.edu/programs/CYBERMGTMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dance",
+      "url": "https://catalog.utah.edu/programs/MDNCMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Dance and Choreography",
+      "url": "https://catalog.utah.edu/programs/MDNCMFA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dark Sky Studies",
+      "url": "https://catalog.utah.edu/programs/DRKSKYMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Data Fluency",
+      "url": "https://catalog.utah.edu/programs/DATAFLCERT",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Data Science",
+      "url": "https://catalog.utah.edu/programs/BGDTCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Data Science",
+      "url": "https://catalog.utah.edu/programs/BGDT.CERT",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Deep Learning in AI and Robotics",
+      "url": "https://catalog.utah.edu/programs/DPLRNAIROBO",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Demography",
+      "url": "https://catalog.utah.edu/programs/DEMOCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Dental Surgery",
+      "url": "https://catalog.utah.edu/programs/DENTDDS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Design",
+      "url": "https://catalog.utah.edu/programs/DSGNMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Dialogue, Conflict Resolution, and Mediation",
+      "url": "https://catalog.utah.edu/programs/DCRMCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Digital Culture Studies",
+      "url": "https://catalog.utah.edu/programs/ayZV3iYxrJ09d3mSZJOa",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Digital Dentistry",
+      "url": "https://catalog.utah.edu/programs/MOO0Jbcm6afJveN0tjnf",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Digital Literacy for Business",
+      "url": "https://catalog.utah.edu/programs/DLBCRT",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Disability Studies",
+      "url": "https://catalog.utah.edu/programs/DISBMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Diversity",
+      "url": "https://catalog.utah.edu/programs/DIVRCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Documentary Studies",
+      "url": "https://catalog.utah.edu/programs/DOSTMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Earth Resource Management",
+      "url": "https://catalog.utah.edu/programs/ERM.PSM",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Earth Science",
+      "url": "https://catalog.utah.edu/programs/ESCIMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Ecology and Legacy",
+      "url": "https://catalog.utah.edu/programs/ECOLEGMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Econometrics",
+      "url": "https://catalog.utah.edu/programs/ECMTMST",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Economics",
+      "url": "https://catalog.utah.edu/programs/ECONMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Economics",
+      "url": "https://catalog.utah.edu/programs/ECONPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Economics",
+      "url": "https://catalog.utah.edu/programs/ECONMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Education in Health Professions",
+      "url": "https://catalog.utah.edu/programs/EDHLTHPROFCERT",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Education, Culture and Society",
+      "url": "https://catalog.utah.edu/programs/EDCSPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Education, Culture, and Society",
+      "url": "https://catalog.utah.edu/programs/EDCSMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Education, Culture, and Society",
+      "url": "https://catalog.utah.edu/programs/EDCSMED",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Educational Leadership & Policy",
+      "url": "https://catalog.utah.edu/programs/ELP.PHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Educational Leadership & Policy",
+      "url": "https://catalog.utah.edu/programs/ELP.EDD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Educational Leadership & Policy",
+      "url": "https://catalog.utah.edu/programs/ELP.MED",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Educational Psychology",
+      "url": "https://catalog.utah.edu/programs/EDPS.EDS",
+      "reason": "Official current catalog row does not publish a bachelor-level credential."
+    },
+    {
+      "officialName": "Educational Psychology",
+      "url": "https://catalog.utah.edu/programs/EDPSMED",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Educational Psychology",
+      "url": "https://catalog.utah.edu/programs/EDPSMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Educational Psychology",
+      "url": "https://catalog.utah.edu/programs/EDPSMST",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Educational Psychology",
+      "url": "https://catalog.utah.edu/programs/EDPSPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Educational Psychology",
+      "url": "https://catalog.utah.edu/programs/ED%20PSMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Electrical Engineering Minor",
+      "url": "https://catalog.utah.edu/programs/yhNnjYXOGRuucdaV1l0A",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Electrical and Computer Engineering",
+      "url": "https://catalog.utah.edu/programs/ELENMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Electrical and Computer Engineering",
+      "url": "https://catalog.utah.edu/programs/ELENPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Emergency Health",
+      "url": "https://catalog.utah.edu/programs/EMRGHLCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Engineering Entrepreneurship",
+      "url": "https://catalog.utah.edu/programs/ENENCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Engineering Entrepreneurship",
+      "url": "https://catalog.utah.edu/programs/ENENCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Engineering Management",
+      "url": "https://catalog.utah.edu/programs/0doQ5RKrube1tLXI6g0A",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Engineering Management",
+      "url": "https://catalog.utah.edu/programs/pFvdhCLzrnSmJqGThOqM",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "English",
+      "url": "https://catalog.utah.edu/programs/ENGLMA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "English",
+      "url": "https://catalog.utah.edu/programs/ENGLPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "English",
+      "url": "https://catalog.utah.edu/programs/ENGLMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "English Creative Writing",
+      "url": "https://catalog.utah.edu/programs/CRWRMFA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "English Education",
+      "url": "https://catalog.utah.edu/programs/ENGLMIN.T",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "English-Creative Writing",
+      "url": "https://catalog.utah.edu/programs/ECWRMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Entertainment Arts and Engineering",
+      "url": "https://catalog.utah.edu/programs/EAE.MAE",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Entrepreneurship",
+      "url": "https://catalog.utah.edu/programs/ENTRCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Entrepreneurship",
+      "url": "https://catalog.utah.edu/programs/ENTPMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Environmental & Sustainability Studies",
+      "url": "https://catalog.utah.edu/programs/EVSTMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Environmental Humanities",
+      "url": "https://catalog.utah.edu/programs/EVHUMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Environmental Humanities and Transformative Justice",
+      "url": "https://catalog.utah.edu/programs/EHTRJCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Environmental Science",
+      "url": "https://catalog.utah.edu/programs/EVSCPSM",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Environmental and Natural Resource Law",
+      "url": "https://catalog.utah.edu/programs/ERLWCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Environmental and Resource",
+      "url": "https://catalog.utah.edu/programs/EVRLLLM",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ethnic Studies",
+      "url": "https://catalog.utah.edu/programs/ETHNMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Family Nurse Practitioner",
+      "url": "https://catalog.utah.edu/programs/FNP.CRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Film & Media Arts",
+      "url": "https://catalog.utah.edu/programs/FMSTMFA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Finance",
+      "url": "https://catalog.utah.edu/programs/FIN.MS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Financial Planning and Counseling",
+      "url": "https://catalog.utah.edu/programs/l2ppNhodnYueil8JEKge",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Financial Planning and Counseling",
+      "url": "https://catalog.utah.edu/programs/FNPLCNSMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Financial Planning and Counseling Online",
+      "url": "https://catalog.utah.edu/programs/MgnYcG2QOxgSqo3t6ch7",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Financial Technology",
+      "url": "https://catalog.utah.edu/programs/oXxTZhtaiXLWv3CBOUZ8",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Fine Arts",
+      "url": "https://catalog.utah.edu/programs/FINEART.MAT",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Fintech",
+      "url": "https://catalog.utah.edu/programs/KIQF8wxh7fnXY9NX6ZG2",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Fintech",
+      "url": "https://catalog.utah.edu/programs/FINTECHMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Foundational Digital Dentistry",
+      "url": "https://catalog.utah.edu/programs/adUu3KdC28c9PQJT49Xw",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "French",
+      "url": "https://catalog.utah.edu/programs/FRENMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "French Teaching",
+      "url": "https://catalog.utah.edu/programs/FRENMIN.T",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Game Design",
+      "url": "https://catalog.utah.edu/programs/GMDSGCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Games",
+      "url": "https://catalog.utah.edu/programs/GAMESMINOR",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Gender Studies",
+      "url": "https://catalog.utah.edu/programs/GNDRCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Gender Studies",
+      "url": "https://catalog.utah.edu/programs/GNDRMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "General Education and Bachelor Degree Requirements",
+      "url": "https://catalog.utah.edu/programs/JjuSJtwJRQHsrs1PEQM7",
+      "reason": "Official current catalog row does not publish a bachelor-level credential."
+    },
+    {
+      "officialName": "Genetic Counseling",
+      "url": "https://catalog.utah.edu/programs/GENCMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Genome Science",
+      "url": "https://catalog.utah.edu/programs/GNSCCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Geographic Information Science",
+      "url": "https://catalog.utah.edu/programs/GIS.CRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Geography",
+      "url": "https://catalog.utah.edu/programs/GEOGMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Geography",
+      "url": "https://catalog.utah.edu/programs/GEOGPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Geography",
+      "url": "https://catalog.utah.edu/programs/GEOGMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Geography Teaching",
+      "url": "https://catalog.utah.edu/programs/GEOGMIN.T",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Geological Engineering",
+      "url": "https://catalog.utah.edu/programs/GLENMEN",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Geological Engineering",
+      "url": "https://catalog.utah.edu/programs/GLENMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Geological Engineering",
+      "url": "https://catalog.utah.edu/programs/GLENPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Geology",
+      "url": "https://catalog.utah.edu/programs/GEOLMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Geology",
+      "url": "https://catalog.utah.edu/programs/GEOLPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Geophysics",
+      "url": "https://catalog.utah.edu/programs/GEOPMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Geophysics",
+      "url": "https://catalog.utah.edu/programs/GEOPPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "German",
+      "url": "https://catalog.utah.edu/programs/GERMMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Gerontology",
+      "url": "https://catalog.utah.edu/programs/GERNCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Gerontology",
+      "url": "https://catalog.utah.edu/programs/GERNCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Gerontology",
+      "url": "https://catalog.utah.edu/programs/GERNMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Gerontology",
+      "url": "https://catalog.utah.edu/programs/GERNMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Global Health",
+      "url": "https://catalog.utah.edu/programs/GLHECRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Global Medicine",
+      "url": "https://catalog.utah.edu/programs/GLMDCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Hazards and Emergency Management",
+      "url": "https://catalog.utah.edu/programs/HEM.CRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Health",
+      "url": "https://catalog.utah.edu/programs/HLTHMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Health Communication",
+      "url": "https://catalog.utah.edu/programs/HCOMCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Health Communication",
+      "url": "https://catalog.utah.edu/programs/HCOMCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Health Professions",
+      "url": "https://catalog.utah.edu/programs/HEALTHPRF.MED",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Health System Pharmacy Administration",
+      "url": "https://catalog.utah.edu/programs/HSPAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Health Teaching",
+      "url": "https://catalog.utah.edu/programs/HLTHMIN.T",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Health and Kinesiology",
+      "url": "https://catalog.utah.edu/programs/HKMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Health and Kinesiology",
+      "url": "https://catalog.utah.edu/programs/HKPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Health and Medical Writing",
+      "url": "https://catalog.utah.edu/programs/O2OcdULhr8emDSJvBozu",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Healthcare Administration",
+      "url": "https://catalog.utah.edu/programs/HADM.MHA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Historic Preservation",
+      "url": "https://catalog.utah.edu/programs/HISPCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "History",
+      "url": "https://catalog.utah.edu/programs/HISTMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "History",
+      "url": "https://catalog.utah.edu/programs/HISTMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "History",
+      "url": "https://catalog.utah.edu/programs/HISTPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "History Teaching",
+      "url": "https://catalog.utah.edu/programs/HISTMIN.T",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Honors Integrated Minor in Human Rights",
+      "url": "https://catalog.utah.edu/programs/HONIHUMRGHT",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Honors Minor in Integrated Health",
+      "url": "https://catalog.utah.edu/programs/IHLTHMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Honors Program",
+      "url": "https://catalog.utah.edu/programs/u43Jwu3UUqqhtDnfVuH1",
+      "reason": "Official current catalog row does not publish a bachelor-level credential."
+    },
+    {
+      "officialName": "Hospitality Management",
+      "url": "https://catalog.utah.edu/programs/zgfA40nd3tdz9M2p9g6C",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Human Development and Family Studies",
+      "url": "https://catalog.utah.edu/programs/HDFSMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Human Development and Social Policy",
+      "url": "https://catalog.utah.edu/programs/HDSPMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Human Development and Social Policy",
+      "url": "https://catalog.utah.edu/programs/HDSP.PHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Human Factors",
+      "url": "https://catalog.utah.edu/programs/HUFACRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Human Genetics",
+      "url": "https://catalog.utah.edu/programs/HGENPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Hydrology and Water Resources",
+      "url": "https://catalog.utah.edu/programs/HWR.CRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Implementation Science",
+      "url": "https://catalog.utah.edu/programs/IMPSCICERT",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Infant and Early Childhood Mental Health",
+      "url": "https://catalog.utah.edu/programs/IECMHCERT",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Informatics",
+      "url": "https://catalog.utah.edu/programs/INF.CRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Information Systems",
+      "url": "https://catalog.utah.edu/programs/IS..CRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Information Systems",
+      "url": "https://catalog.utah.edu/programs/IS..MS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Information Systems",
+      "url": "https://catalog.utah.edu/programs/IS.MIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Integrative Human Biology",
+      "url": "https://catalog.utah.edu/programs/IHB.MIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Intellectual Property",
+      "url": "https://catalog.utah.edu/programs/INPRCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "International Affairs & Global Enterprise",
+      "url": "https://catalog.utah.edu/programs/IAGE.CRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "International Affairs and Global Enterprise",
+      "url": "https://catalog.utah.edu/programs/IAGEMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "International Law",
+      "url": "https://catalog.utah.edu/programs/INLWCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "International Relations",
+      "url": "https://catalog.utah.edu/programs/INR.CRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Italian",
+      "url": "https://catalog.utah.edu/programs/ITALMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Japanese",
+      "url": "https://catalog.utah.edu/programs/JAPNMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Juris Doctor",
+      "url": "https://catalog.utah.edu/programs/LAW.JD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Korean and Korean Studies",
+      "url": "https://catalog.utah.edu/programs/KOREMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Laboratory Medicine and Biomedical Science",
+      "url": "https://catalog.utah.edu/programs/MDLSMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Language Pedagogy",
+      "url": "https://catalog.utah.edu/programs/LAPGMA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Language and Culture",
+      "url": "https://catalog.utah.edu/programs/LANGCLTR",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Latin American Studies",
+      "url": "https://catalog.utah.edu/programs/LTNAMERGCRT",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Latin American Studies",
+      "url": "https://catalog.utah.edu/programs/LASTMA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Latin American Studies",
+      "url": "https://catalog.utah.edu/programs/LASTMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Leadership in Health Systems and Practice",
+      "url": "https://catalog.utah.edu/programs/LcnJxkNHbVRfO2fMKWAr",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Leadership, Justice, & Community Practice",
+      "url": "https://catalog.utah.edu/programs/LJCPGCR",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Legal Studies",
+      "url": "https://catalog.utah.edu/programs/dsagQlnOuOOMQuYC89Z5",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Legal Studies",
+      "url": "https://catalog.utah.edu/programs/LEGALSTUDS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Linguistics",
+      "url": "https://catalog.utah.edu/programs/LINGMA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Linguistics",
+      "url": "https://catalog.utah.edu/programs/LINGPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Linguistics",
+      "url": "https://catalog.utah.edu/programs/LINGMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Litigation & Dispute Resolution",
+      "url": "https://catalog.utah.edu/programs/LDR.CRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Management",
+      "url": "https://catalog.utah.edu/programs/MNGTMN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Materials Engineering and Management",
+      "url": "https://catalog.utah.edu/programs/OZor31iG7WoSNvFoB2bu",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Materials Science and Engineering",
+      "url": "https://catalog.utah.edu/programs/MSE.MS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Materials Science and Engineering",
+      "url": "https://catalog.utah.edu/programs/MSE.PHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://catalog.utah.edu/programs/MATHMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://catalog.utah.edu/programs/MATHMST",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://catalog.utah.edu/programs/MATHMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://catalog.utah.edu/programs/MATHPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Mathematics Teaching",
+      "url": "https://catalog.utah.edu/programs/MATHMS.T",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Mathematics Teaching",
+      "url": "https://catalog.utah.edu/programs/MATHMIN.T",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "url": "https://catalog.utah.edu/programs/MEENPH",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "url": "https://catalog.utah.edu/programs/MEENMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Mechatronics",
+      "url": "https://catalog.utah.edu/programs/MEC.CRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Mechatronics",
+      "url": "https://catalog.utah.edu/programs/MEC.CRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Media Studies",
+      "url": "https://catalog.utah.edu/programs/MESTMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Medical Humanities",
+      "url": "https://catalog.utah.edu/programs/MDHUMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Medical Laboratory Science Minor",
+      "url": "https://catalog.utah.edu/programs/X2dJgHKs8NnNK8il5kfx",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Medical Products Regulatory Affairs",
+      "url": "https://catalog.utah.edu/programs/MEDREGCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Medicinal Chemistry",
+      "url": "https://catalog.utah.edu/programs/MDCHPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Medicine",
+      "url": "https://catalog.utah.edu/programs/MED.MD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Metallurgical Engineering",
+      "url": "https://catalog.utah.edu/programs/MTENMEN",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Metallurgical Engineering",
+      "url": "https://catalog.utah.edu/programs/MTENMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Metallurgical Engineering",
+      "url": "https://catalog.utah.edu/programs/sIbDY1x4Q2846MVIlqNT",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Metallurgical Engineering",
+      "url": "https://catalog.utah.edu/programs/MTENPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Metropolitan Planning, Policy and Design",
+      "url": "https://catalog.utah.edu/programs/MPPDPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Microbiology and Immunology",
+      "url": "https://catalog.utah.edu/programs/MICIPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Middle East Studies",
+      "url": "https://catalog.utah.edu/programs/MIDEMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Middle East Studies - Arabic",
+      "url": "https://catalog.utah.edu/programs/MEARMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Middle East Studies - Persian",
+      "url": "https://catalog.utah.edu/programs/MEPRMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Military Science",
+      "url": "https://catalog.utah.edu/programs/MILSMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Mining Engineering",
+      "url": "https://catalog.utah.edu/programs/MGENMEN",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Mining Engineering",
+      "url": "https://catalog.utah.edu/programs/MGENMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Mining Engineering",
+      "url": "https://catalog.utah.edu/programs/MGENPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Molecular Pharmaceutics",
+      "url": "https://catalog.utah.edu/programs/PHCHPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Music",
+      "url": "https://catalog.utah.edu/programs/MUSCPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Music",
+      "url": "https://catalog.utah.edu/programs/MUSCMMU",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Music",
+      "url": "https://catalog.utah.edu/programs/MUSCMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Music Entrepreneurship",
+      "url": "https://catalog.utah.edu/programs/MUSCENTPCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Music Technology",
+      "url": "https://catalog.utah.edu/programs/MTECCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Music Technology",
+      "url": "https://catalog.utah.edu/programs/MSTCMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Musical Arts",
+      "url": "https://catalog.utah.edu/programs/MUSCDMA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Musicology",
+      "url": "https://catalog.utah.edu/programs/MCLGMA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Nanotechnology",
+      "url": "https://catalog.utah.edu/programs/qab7439PpBbgsmf15V9G",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Naval Science",
+      "url": "https://catalog.utah.edu/programs/NVSCMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Neonatal Nurse Practitioner",
+      "url": "https://catalog.utah.edu/programs/PGUHvTuj8nMT9YeL76Fe",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Neural Engineering",
+      "url": "https://catalog.utah.edu/programs/OhIyxIPEFZ9SrHYYrXoh",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Neural Engineering",
+      "url": "https://catalog.utah.edu/programs/M90P8JfRhQqnusEqs0J6",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Neurobiology",
+      "url": "https://catalog.utah.edu/programs/ANATPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Neuroscience",
+      "url": "https://catalog.utah.edu/programs/NESCPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Neurotechnology",
+      "url": "https://catalog.utah.edu/programs/p4suPGpz2mtNxnwN95Od",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Neurotechnology",
+      "url": "https://catalog.utah.edu/programs/DgArn3vwYKVxQNrYyCe5",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Neurotechnology",
+      "url": "https://catalog.utah.edu/programs/FL79j27RZJHq7W6DMcDY",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Nuclear Engineering",
+      "url": "https://catalog.utah.edu/programs/NUENMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Nuclear Engineering",
+      "url": "https://catalog.utah.edu/programs/NUENPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Nuclear Engineering",
+      "url": "https://catalog.utah.edu/programs/NUENMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Nurse Midwifery",
+      "url": "https://catalog.utah.edu/programs/NRMDCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Nursing",
+      "url": "https://catalog.utah.edu/programs/NURSMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Nursing",
+      "url": "https://catalog.utah.edu/programs/NURSPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Nursing Education",
+      "url": "https://catalog.utah.edu/programs/NREDCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Nursing Organizational Leadership",
+      "url": "https://catalog.utah.edu/programs/NOL.CRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Nursing Practice",
+      "url": "https://catalog.utah.edu/programs/NURPDNP",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Nutrition",
+      "url": "https://catalog.utah.edu/programs/NUTRMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Nutrition & Integrative Physiology",
+      "url": "https://catalog.utah.edu/programs/NUIPPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Nutrition & Integrative Physiology",
+      "url": "https://catalog.utah.edu/programs/NUIPMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Occupational Health",
+      "url": "https://catalog.utah.edu/programs/OCHEMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Occupational Health",
+      "url": "https://catalog.utah.edu/programs/OCHEMOH",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Occupational Safety and Health",
+      "url": "https://catalog.utah.edu/programs/OSH.CRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Occupational Safety and Health",
+      "url": "https://catalog.utah.edu/programs/OSH.MIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Occupational Therapy",
+      "url": "https://catalog.utah.edu/programs/OCTHOTD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Occupational Therapy",
+      "url": "https://catalog.utah.edu/programs/OCTHMOT",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Occupational and Environmental Health",
+      "url": "https://catalog.utah.edu/programs/OEHEPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Oncological Sciences",
+      "url": "https://catalog.utah.edu/programs/ONSCPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Operations and Supply Chain",
+      "url": "https://catalog.utah.edu/programs/OPSUPCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Pacific Islands Studies",
+      "url": "https://catalog.utah.edu/programs/PISCERT",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Parks, Recreation & Tourism",
+      "url": "https://catalog.utah.edu/programs/PRT.MIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Parks, Recreation, and Tourism",
+      "url": "https://catalog.utah.edu/programs/PRT.MS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Parks, Recreation, and Tourism",
+      "url": "https://catalog.utah.edu/programs/PRT.PHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Pathology",
+      "url": "https://catalog.utah.edu/programs/PATHMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Pediatric Clinical Research",
+      "url": "https://catalog.utah.edu/programs/PDCRMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Personalized Health Care",
+      "url": "https://catalog.utah.edu/programs/PHC.CRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Petroleum Engineering",
+      "url": "https://catalog.utah.edu/programs/PETRMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Pharmacology & Toxicology",
+      "url": "https://catalog.utah.edu/programs/PHCLMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Pharmacology & Toxicology",
+      "url": "https://catalog.utah.edu/programs/PHCLPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Pharmacotherapy Outcomes Research & Health Policy",
+      "url": "https://catalog.utah.edu/programs/PHCTPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Pharmacy",
+      "url": "https://catalog.utah.edu/programs/PHARMD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Philosophy",
+      "url": "https://catalog.utah.edu/programs/PHILMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Philosophy",
+      "url": "https://catalog.utah.edu/programs/PHILPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Philosophy",
+      "url": "https://catalog.utah.edu/programs/PHILMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Physical Therapy",
+      "url": "https://catalog.utah.edu/programs/PHTHDPT",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Physician Assistant Studies",
+      "url": "https://catalog.utah.edu/programs/PA..MPS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://catalog.utah.edu/programs/PHYSMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://catalog.utah.edu/programs/PHYSMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://catalog.utah.edu/programs/PHYSPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Physics Teaching",
+      "url": "https://catalog.utah.edu/programs/PHYSMIN.T",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Political Science",
+      "url": "https://catalog.utah.edu/programs/POLSMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Political Science",
+      "url": "https://catalog.utah.edu/programs/POLSPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Political Science",
+      "url": "https://catalog.utah.edu/programs/POLSMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Population Health Sciences",
+      "url": "https://catalog.utah.edu/programs/POPHLTHSCICRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Population Health Sciences",
+      "url": "https://catalog.utah.edu/programs/PHSPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Portuguese and Brazilian Studies",
+      "url": "https://catalog.utah.edu/programs/PBSTMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Primary Care Pediatric Nurse Practitioner",
+      "url": "https://catalog.utah.edu/programs/sIcJJPfjUoRCWlubD39G",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Professional Selling & Business Development",
+      "url": "https://catalog.utah.edu/programs/PRSELLINGMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Professional and Technical Writing",
+      "url": "https://catalog.utah.edu/programs/PROFTECHWRTGCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Psychiatric Mental Health Nurse Practitioner",
+      "url": "https://catalog.utah.edu/programs/PMHNPCERT",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Psychology",
+      "url": "https://catalog.utah.edu/programs/PSYCMAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Psychology",
+      "url": "https://catalog.utah.edu/programs/PSYCPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Psychology",
+      "url": "https://catalog.utah.edu/programs/PSYCMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Public Administration",
+      "url": "https://catalog.utah.edu/programs/PADMMPA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Public Health",
+      "url": "https://catalog.utah.edu/programs/PBHLCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Public Health",
+      "url": "https://catalog.utah.edu/programs/PBHLMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Public Health",
+      "url": "https://catalog.utah.edu/programs/PBHLPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Public Health",
+      "url": "https://catalog.utah.edu/programs/PBHLMPH",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Public History",
+      "url": "https://catalog.utah.edu/programs/PBHSCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Public Interest Law and Policy",
+      "url": "https://catalog.utah.edu/programs/PILPCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Public Policy",
+      "url": "https://catalog.utah.edu/programs/PUBPLGCR",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Public Policy",
+      "url": "https://catalog.utah.edu/programs/PPLCMPP",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Quantitative Research Analytics in the Social Sciences",
+      "url": "https://catalog.utah.edu/programs/QRA.SSCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Real Estate",
+      "url": "https://catalog.utah.edu/programs/RLESTATEMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Real Estate Development",
+      "url": "https://catalog.utah.edu/programs/REDVCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Real Estate Development",
+      "url": "https://catalog.utah.edu/programs/REDVMRD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Recreational Therapy",
+      "url": "https://catalog.utah.edu/programs/RECTHMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Regulatory Affairs in Healthcare",
+      "url": "https://catalog.utah.edu/programs/REGAFFCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Rehabilitation Science",
+      "url": "https://catalog.utah.edu/programs/REHBPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Religion, Media and Journalism",
+      "url": "https://catalog.utah.edu/programs/zQfwzjAbd3m5W4Mv3YW4",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Religious Studies",
+      "url": "https://catalog.utah.edu/programs/RELIMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Resilient Energy",
+      "url": "https://catalog.utah.edu/programs/NPYruxYJlatDzTv5Fcvs",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Robotics",
+      "url": "https://catalog.utah.edu/programs/ROBOTCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Robotics",
+      "url": "https://catalog.utah.edu/programs/ROBOTCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Robotics",
+      "url": "https://catalog.utah.edu/programs/ROBOTMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Robotics",
+      "url": "https://catalog.utah.edu/programs/ROBOTPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Robotics",
+      "url": "https://catalog.utah.edu/programs/ROBOTMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Rural, Tribal and Underserved Medical Education",
+      "url": "https://catalog.utah.edu/programs/RTUMCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Russian",
+      "url": "https://catalog.utah.edu/programs/RUSSMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Science Instrumentation",
+      "url": "https://catalog.utah.edu/programs/SCINPSM",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Scoring for Film and Games",
+      "url": "https://catalog.utah.edu/programs/vMo8wt522gf8cT0iKdm1",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Screen Performance",
+      "url": "https://catalog.utah.edu/programs/SCRNPRFCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Screendance",
+      "url": "https://catalog.utah.edu/programs/SCRNCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Secondary School Teachers - Science & Math",
+      "url": "https://catalog.utah.edu/programs/SSTMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Secondary Teacher Licensure",
+      "url": "https://catalog.utah.edu/programs/smnnOey99eW3Gj4vLEXU",
+      "reason": "Official current catalog row does not publish a bachelor-level credential."
+    },
+    {
+      "officialName": "Secure Computing",
+      "url": "https://catalog.utah.edu/programs/SECCOMPCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Social Justice Advocacy",
+      "url": "https://catalog.utah.edu/programs/SJA.CRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Social Work",
+      "url": "https://catalog.utah.edu/programs/SOWKMSW",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Social Work",
+      "url": "https://catalog.utah.edu/programs/SOWKPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Sociology",
+      "url": "https://catalog.utah.edu/programs/SOC.MST",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Sociology",
+      "url": "https://catalog.utah.edu/programs/SOC.PHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Sociology",
+      "url": "https://catalog.utah.edu/programs/SOC.MIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Software Development",
+      "url": "https://catalog.utah.edu/programs/SFDVMSD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Software Development Programming",
+      "url": "https://catalog.utah.edu/programs/SDEVGCERT",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Software Development Systems and Data",
+      "url": "https://catalog.utah.edu/programs/SWDEVSYSDATACRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Spanish Teaching",
+      "url": "https://catalog.utah.edu/programs/SPANMIN.T",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Spatial Data Science",
+      "url": "https://catalog.utah.edu/programs/GIS.MS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Special Education",
+      "url": "https://catalog.utah.edu/programs/SPEDMED",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Special Education",
+      "url": "https://catalog.utah.edu/programs/SPEDMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Special Education",
+      "url": "https://catalog.utah.edu/programs/SPEDPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Special Education",
+      "url": "https://catalog.utah.edu/programs/SPEDMN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Speech-Language Pathology",
+      "url": "https://catalog.utah.edu/programs/SLP.MAMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Speech-Language Pathology Assistant",
+      "url": "https://catalog.utah.edu/programs/SLPATHGCERT",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Speech-Language Pathology and Audiology",
+      "url": "https://catalog.utah.edu/programs/SLPAPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Stage Management",
+      "url": "https://catalog.utah.edu/programs/STGMNGCRT",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Statistics",
+      "url": "https://catalog.utah.edu/programs/STAT.CRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Strategic Communication",
+      "url": "https://catalog.utah.edu/programs/STCMMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Student Financial Aid Administration",
+      "url": "https://catalog.utah.edu/programs/TobaGoWXu3gMKjmmpWBR",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Substance Use Disorder Treatment Training",
+      "url": "https://catalog.utah.edu/programs/SUDTCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Sustainability",
+      "url": "https://catalog.utah.edu/programs/SUSTCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Sustainability - Interdisciplinary",
+      "url": "https://catalog.utah.edu/programs/SUSTCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Systems Engineering",
+      "url": "https://catalog.utah.edu/programs/CRTGSE",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Systems Engineering",
+      "url": "https://catalog.utah.edu/programs/SYSENGCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Systems Engineering",
+      "url": "https://catalog.utah.edu/programs/SYSENGMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Teaching English to Speakers of Other Language",
+      "url": "https://catalog.utah.edu/programs/TESOCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Teaching English to Speakers of Other Languages",
+      "url": "https://catalog.utah.edu/programs/TESOCRU",
+      "reason": "Undergraduate certificate; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Teaching in Higher Education",
+      "url": "https://catalog.utah.edu/programs/TCHHIGHEDCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Theatre",
+      "url": "https://catalog.utah.edu/programs/THEAMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Urban Design",
+      "url": "https://catalog.utah.edu/programs/URDNCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Urban Ecology",
+      "url": "https://catalog.utah.edu/programs/URBEMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Urban Planning",
+      "url": "https://catalog.utah.edu/programs/URPLCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Women's Health",
+      "url": "https://catalog.utah.edu/programs/WHLTCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Women's Health Nurse Practitioner",
+      "url": "https://catalog.utah.edu/programs/WHNPCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Working with Native Communities",
+      "url": "https://catalog.utah.edu/programs/NTVCOMMCRG",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "World Languages",
+      "url": "https://catalog.utah.edu/programs/WL..MA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "World Languages and Cultures",
+      "url": "https://catalog.utah.edu/programs/WLCTMA",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "World Languages and Cultures",
+      "url": "https://catalog.utah.edu/programs/WLCTPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "World Languages and Cultures",
+      "url": "https://catalog.utah.edu/programs/WLCMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Writing and Rhetoric Studies",
+      "url": "https://catalog.utah.edu/programs/WRTGRHTCMA%2FMS",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Writing and Rhetoric Studies",
+      "url": "https://catalog.utah.edu/programs/WRTGRHTCPHD",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Writing and Rhetoric Studies",
+      "url": "https://catalog.utah.edu/programs/WRTGMIN",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    }
+  ],
+  "unresolved": []
+}

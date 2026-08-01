@@ -1,0 +1,1002 @@
+{
+  "schoolId": "catalog-italy-6",
+  "schoolName": "University of Milan",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
+  "expectedDomains": [
+    "cineca.it",
+    "unimi.it"
+  ],
+  "catalogAcademicYear": "2026/2027",
+  "platform": "Italian Ministry/CINECA Universitaly official course API + University of Milan exact course subsites",
+  "discoveredCount": 175,
+  "verifiedCount": 96,
+  "excludedCount": 79,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme.": 79
+  },
+  "methodology": "Enumerated every page of the official Ministry/CINECA Universitaly course API, filtered the exact institution code 15, selected the latest published academic year, and separated Triennale/Single-cycle from Magistrale routes. Ministry course IDs distinguish separately registered exact programmes even where a faculty subsite URL is shared.",
+  "note": "Latest official year 2026/2027: 175 exact University of Milan routes = 96 undergraduate-entry verified + 79 graduate exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
+    "https://agricoltura-sostenibile.cdl.unimi.it/",
+    "https://abaa.cdl.unimi.it/it",
+    "https://ancient-civilization.cdl.unimi.it/en",
+    "https://assistenzasanitaria.cdl.unimi.it/",
+    "https://beniculturali-std.cdl.unimi.it/it",
+    "https://biotecnologia.cdl.unimi.it/",
+    "https://biotecnologiemediche.cdl.unimi.it/",
+    "https://chimica.cdl.unimi.it/",
+    "https://ctf.cdl.unimi.it/it",
+    "https://chimicaindustriale.cdl.unimi.it/",
+    "https://ces.cdl.unimi.it/it",
+    "https://dietistica.cdl.unimi.it/",
+    "https://eaonline.cdl.unimi.it/",
+    "https://ema.cdl.unimi.it/it",
+    "https://econ.cdl.unimi.it/en",
+    "https://educazioneprofessionale.cdl.unimi.it/",
+    "https://educazioneprofessionale.cdl.unimi.it/",
+    "https://farmacia.cdl.unimi.it/",
+    "https://filosofia.cdl.unimi.it/",
+    "https://fisica.cdl.unimi.it/",
+    "https://fisioterapia.cdl.unimi.it/",
+    "https://suatp.cdl.unimi.it/",
+    "https://giurisprudenza.cdl.unimi.it/",
+    "https://igienedentale.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://infermieristica.cdl.unimi.it/",
+    "https://informatica.cdl.unimi.it/",
+    "https://informaticamusicale.cdl.unimi.it/",
+    "https://icd.cdl.unimi.it/",
+    "https://iple.cdl.unimi.it/en",
+    "https://lettere.cdl.unimi.it/it",
+    "https://lingue.cdl.unimi.it/",
+    "https://logopedia.cdl.unimi.it/",
+    "https://mol.cdl.unimi.it/it",
+    "https://magips.cdl.unimi.it/",
+    "https://matematica.cdl.unimi.it/",
+    "https://mediazione.cdl.unimi.it/it",
+    "https://medicina-centrale.cdl.unimi.it/",
+    "https://medicina-vialba.cdl.unimi.it/",
+    "https://medicina-spaolo.cdl.unimi.it/",
+    "https://ims.cdl.unimi.it/",
+    "https://veterinaria.cdl.unimi.it/",
+    "https://odontoiatria.cdl.unimi.it/",
+    "https://ortottica.cdl.unimi.it/",
+    "https://ostetricia.cdl.unimi.it/",
+    "https://ostetricia.cdl.unimi.it/",
+    "https://podologia.cdl.unimi.it/",
+    "https://ppsv.cdl.unimi.it/",
+    "https://spa.cdl.unimi.it/",
+    "https://scienzebiologiche.cdl.unimi.it/",
+    "https://beniculturali.cdl.unimi.it/",
+    "https://sepnas.cdl.unimi.it/it",
+    "https://servizigiuridici.cdl.unimi.it/it",
+    "https://risda.cdl.unimi.it/it",
+    "https://produzionianimali.cdl.unimi.it/",
+    "https://stals.cdl.unimi.it/it",
+    "https://geologia.cdl.unimi.it/",
+    "https://sie.cdl.unimi.it/it",
+    "https://scienzemotorie.cdl.unimi.it/it",
+    "https://scienzenaturali.cdl.unimi.it/",
+    "https://spo.cdl.unimi.it/it",
+    "https://scienze-psicologiche.cdl.unimi.it/it",
+    "https://glo.cdl.unimi.it/it",
+    "https://scienzeumanistichecomunicazione.cdl.unimi.it/it",
+    "https://ssri.cdl.unimi.it/",
+    "https://secaionline.cdl.unimi.it/",
+    "https://agricoltura-digitale.cdl.unimi.it/it",
+    "https://storia.cdl.unimi.it/it",
+    "https://riabilitazionepsichiatrica.cdl.unimi.it/",
+    "https://tecnicheaudiometriche.cdl.unimi.it/",
+    "https://tecnicheaudioprotesiche.cdl.unimi.it/",
+    "https://tpal.cdl.unimi.it/",
+    "https://fcpc.cdl.unimi.it/",
+    "https://tlb.cdl.unimi.it/",
+    "https://neurofisiopatologia.cdl.unimi.it/it",
+    "https://trm.cdl.unimi.it/",
+    "https://tecnicheortopediche.cdl.unimi.it/",
+    "https://neuropsicomotricita.cdl.unimi.it/",
+    "https://terapiaoccupazionale.cdl.unimi.it/",
+    "https://tops.cdl.unimi.it/",
+    "https://vtatm.cdl.unimi.it/",
+    "https://viticolturaenologia.cdl.unimi.it/it"
+  ],
+  "records": [
+    {
+      "officialName": "Sustainable agriculture",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://agricoltura-sostenibile.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Breeding and welfare of companion animals",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://abaa.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Ancient Civilizations for the Contemporary World",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://ancient-civilization.cdl.unimi.it/en"
+    },
+    {
+      "officialName": "Health Assistance",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://assistenzasanitaria.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Cultural heritage: sciences, technologies and diagnostics",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://beniculturali-std.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Biotechnology",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://biotecnologia.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Medical Biotechnology",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://biotecnologiemediche.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://chimica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Pharmaceutical chemistry and technology",
+      "degreeType": "Single-cycle degree",
+      "programUrl": "https://ctf.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Industrial chemistry",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://chimicaindustriale.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Communication and Society",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://ces.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Dietistic",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://dietistica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Management",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://eaonline.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Economics and management",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://ema.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Economics: Behavior, Data and Policy",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://econ.cdl.unimi.it/en"
+    },
+    {
+      "officialName": "Professional education",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://educazioneprofessionale.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Professional education REPLICA BOSISIO PARINI",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://educazioneprofessionale.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Pharmacy",
+      "degreeType": "Single-cycle degree",
+      "programUrl": "https://farmacia.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://filosofia.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://fisica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Physiotherapy",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://fisioterapia.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Geography, environment and territory",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://suatp.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Law",
+      "degreeType": "Single-cycle degree",
+      "programUrl": "https://giurisprudenza.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Dental Hygiene",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://igienedentale.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA CERNUSCO SUL NAVIGLIO",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA CREMA",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA LODI",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA MAGENTA",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA MILANO B",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA MILANO C",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA MILANO D",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA MILANO E",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA MILANO F",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA MILANO G",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA MILANO H",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA MILANO I",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA MILANO J",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA RHO",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Nursing REPLICA SAN DONATO MILANESE",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://infermieristica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://informatica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Sound and Music Computing",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://informaticamusicale.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Computer science for media communications",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://icd.cdl.unimi.it/"
+    },
+    {
+      "officialName": "International Politics, Law and Economics",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://iple.cdl.unimi.it/en"
+    },
+    {
+      "officialName": "Humanities",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://lettere.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Modern Languages and Literatures",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://lingue.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Speech and Language Therapy",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://logopedia.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Management of Organizations and Labour",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://mol.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Management, Governance and Innovation in Public and Health & Social Services",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://magips.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://matematica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Language Mediation and Intercultural Communication for business, law and community services",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://mediazione.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Medicine and Surgery",
+      "degreeType": "Single-cycle degree",
+      "programUrl": "https://medicina-centrale.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Medicine and Surgery",
+      "degreeType": "Single-cycle degree",
+      "programUrl": "https://medicina-vialba.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Medicine and Surgery",
+      "degreeType": "Single-cycle degree",
+      "programUrl": "https://medicina-spaolo.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Medicine and Surgery",
+      "degreeType": "Single-cycle degree",
+      "programUrl": "https://ims.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Veterinary Medicine",
+      "degreeType": "Single-cycle degree",
+      "programUrl": "https://veterinaria.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Dental Medicine",
+      "degreeType": "Single-cycle degree",
+      "programUrl": "https://odontoiatria.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Orthoptic and ophtalmologic assistance",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://ortottica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Midwifery",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://ostetricia.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Midwifery REPLICA MANTOVA",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://ostetricia.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Podiatry",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://podologia.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Production and protection of plants and green areas",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://ppsv.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Environmental science and policy for sustainability",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://spa.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Biological Sciences",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://scienzebiologiche.cdl.unimi.it/"
+    },
+    {
+      "officialName": "STUDIES IN CULTURAL HERITAGE",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://beniculturali.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Natural health products sciences",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://sepnas.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Legal services",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://servizigiuridici.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Food service and retail sciences",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://risda.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Animal Science",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://produzionianimali.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Science and technology for sustainable food",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://stals.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Geological Sciences",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://geologia.cdl.unimi.it/"
+    },
+    {
+      "officialName": "International Studies and European Institutions",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://sie.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Exercise, Sport and Health Sciences",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://scienzemotorie.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Natural Sciences",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://scienzenaturali.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Political Sciences",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://spo.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Psychological Sciences for Prevention and Treatment",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://scienze-psicologiche.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Social Sciences for Globalisation",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://glo.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Humanistic studies for communication",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://scienzeumanistichecomunicazione.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Computer systems and networks security",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://ssri.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Cybersecurity and Artificial Intelligence",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://secaionline.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Digital systems in agriculture",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://agricoltura-digitale.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://storia.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Psychiatric Rehabilitation Technique",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://riabilitazionepsichiatrica.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Audiometric techniques",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://tecnicheaudiometriche.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Audioprothesic Techniques",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://tecnicheaudioprotesiche.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Environment and Workplace Prevention Techniques",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://tpal.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Cardiocirculatory and Cardiovascular Perfusion techniques",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://fcpc.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Biomedical Laboratory techniques",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://tlb.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Neurophysiopathology techniques",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://neurofisiopatologia.cdl.unimi.it/it"
+    },
+    {
+      "officialName": "Imaging and Radiotherapy techniques",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://trm.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Orthopaedics techniques",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://tecnicheortopediche.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Childhood neuro and psycomotricity",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://neuropsicomotricita.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Occupational therapy",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://terapiaoccupazionale.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Toxicology for the human and environmental Safety",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://tops.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Development and protection of mountain environment",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://vtatm.cdl.unimi.it/"
+    },
+    {
+      "officialName": "Viticulture and Enology",
+      "degreeType": "Laurea / Triennale",
+      "programUrl": "https://viticolturaenologia.cdl.unimi.it/it"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Human nutrition and food science",
+      "url": "https://alimentazionenutrizione.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Administration and public policy",
+      "url": "https://app.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Analysis, Planning and Sustainable Management of Land and Territory",
+      "url": "https://apgest.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Archaeology",
+      "url": "https://archeologia.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Biodiversity and Evolutionary Biology",
+      "url": "https://bioevo.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Biogeosciences: Ecosystem analysis and science communication",
+      "url": "https://biogeoscienze.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Bioinformatics for Computational Genomics",
+      "url": "https://bcg.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Biology applied to research in Biomedicine",
+      "url": "https://barb.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Applied Biology in Nutritional Sciences",
+      "url": "https://bionutri.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Biomedical Omics",
+      "url": "https://bo.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Biotechnology for the bioeconomy",
+      "url": "https://biotechnologybioeconomy.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Pharmaceutical biotechnology",
+      "url": "https://biotecnologiafarmaco.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Computational Social and Political Science",
+      "url": "https://csps.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Public and Corporate Communication",
+      "url": "https://com.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Cosmetic Industrial Science",
+      "url": "https://cosmis.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Cultural, Intellectual and Visual History",
+      "url": "https://visual.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Data Science for Economics and Health",
+      "url": "https://dseh.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Business Administration, Law & Corporate Governance",
+      "url": "https://edg.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Economics and political science",
+      "url": "https://eps.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Publishing and communication, fashion cultures",
+      "url": "https://eccm.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Environmental and Food Economics",
+      "url": "https://efe.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Environmental Change and Global Sustainability",
+      "url": "https://ecgs.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Philology, Literature and History of Antiquity",
+      "url": "https://flsa.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Finance and Economics",
+      "url": "https://mef.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://fisica-lm.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Geophysics",
+      "url": "https://geophysics.cdl.unimi.it/en/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Global Environment and Development",
+      "url": "https://merged.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Global Politics and Society",
+      "url": "https://gps.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Human-Centered Artificial Intelligence",
+      "url": "https://hcai.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://informatica-lm.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Law and Sustainable Development",
+      "url": "https://llmsd.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Modern Humanities",
+      "url": "https://letteremoderne.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Languages and Cultures for International Communication and Cooperation",
+      "url": "https://lin.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Languages and Literatures for education, criticism, and translation",
+      "url": "https://lingue-lm.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Management of Health Systems and Organizations",
+      "url": "https://mass.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Management of Human Resources: people, data and intelligent technologies",
+      "url": "https://mhr.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Management of innovation and entrepreneurship",
+      "url": "https://mie.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://matematica-lm.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Medical Biotechnology and Molecular Medicine",
+      "url": "https://medicalbiotechnology.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Migration Studies and New Societies",
+      "url": "https://migrations.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Molecular Biology of the Cell",
+      "url": "https://mbc.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Molecular biotechnology and Bioinformatics",
+      "url": "https://mbb.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Music, Cultures, Media, Performance",
+      "url": "https://mcmp.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Clinical and Experimental Neuropsychology",
+      "url": "https://neuropsicologia.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Plant Science",
+      "url": "https://plantscience.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Politics, Philosophy and Public Affairs",
+      "url": "https://pppa.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Psychology in Healthcare",
+      "url": "https://psicologia-sanita.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Quantitative biology",
+      "url": "https://qbio.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "International Relations",
+      "url": "https://rel.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Safety Assessment of Xenobiotics and Biotechnological Products",
+      "url": "https://safetyassessment.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Preventive and Adapted Exercise Science",
+      "url": "https://afb.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Individual and team sport science",
+      "url": "https://sport.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Agricultural sciences for sustainability",
+      "url": "https://sas.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Veterinary Biotechnology Sciences",
+      "url": "https://biotecnologiaveterinaria.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Chemical sciences",
+      "url": "https://scienzechimiche.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Cognitive Sciences and Decision - Making Processes",
+      "url": "https://sco.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Crops and plant sciences",
+      "url": "https://sppp.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Earth Sciences",
+      "url": "https://scienzeterra.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Health Professions of Prevention Sciences",
+      "url": "https://psp.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Health Professions of Technical Sciences (assistential)",
+      "url": "https://psta.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Health Professions of Technical Sciences (diagnostic)",
+      "url": "https://pstd.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Food science and technology",
+      "url": "https://scienzealimentari-lm.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Animal Husbandry Sciences and Technologies",
+      "url": "https://produzionianimali-lm.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Philosophical Sciences",
+      "url": "https://scienzefilosofiche.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Nursing and Midwifery Sciences – Nursing Profile",
+      "url": "https://sio.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Nursing and Midwifery Sciences – Midwifery Profile",
+      "url": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Advanced Nursing Sciences in Intensive and Emergency Care",
+      "url": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Advanced Nursing Sciences in Neonatal and Pediatric Care",
+      "url": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Advanced Nursing Sciences in Primary Care and Family and Community Nursing",
+      "url": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Cultural heritage conservation science",
+      "url": "https://conservazionebeniculturali-lm.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Political Science and Government",
+      "url": "https://gov.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Health Professions of Rehabilitation Sciences",
+      "url": "https://scienzeriabilitative.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Historical studies",
+      "url": "https://scienzestoriche.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Cybersecurity",
+      "url": "https://sicurezzainformatica.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "History and Criticism of Art",
+      "url": "https://arte.cdl.unimi.it/",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Sustainable industrial chemistry",
+      "url": "https://sic.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Sustainable natural resource management",
+      "url": "https://snrm.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Theatre, Arts, Literatures. International Studies in Intermediality",
+      "url": "https://tal.cdl.unimi.it/it",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    },
+    {
+      "officialName": "Valorization and Sustainable Development of Mountain Areas",
+      "url": "https://mountainside.cdl.unimi.it/en",
+      "reason": "Official current credential type Magistrale is not a first-cycle or single-cycle undergraduate-entry programme."
+    }
+  ],
+  "unresolved": []
+}

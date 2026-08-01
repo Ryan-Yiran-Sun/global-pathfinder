@@ -1,0 +1,1017 @@
+{
+  "schoolId": "ubc",
+  "schoolName": "University of British Columbia",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://you.ubc.ca/programs/",
+  "expectedDomains": [
+    "you.ubc.ca"
+  ],
+  "catalogAcademicYear": "Live official directory checked 2026-07-31",
+  "platform": "UBC WordPress complete embedded structured program directory + official CPT sitemap",
+  "discoveredCount": 196,
+  "verifiedCount": 187,
+  "excludedCount": 9,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Non-bachelor award: Master of Architecture": 1,
+    "Non-bachelor award: Doctor of Dental Medicine": 1,
+    "Non-bachelor award: Master of Journalism": 1,
+    "Non-bachelor award: Juris Doctor": 1,
+    "Non-bachelor award: Doctor of Medicine": 1,
+    "Non-bachelor award: Doctor of Pharmacy": 1,
+    "Undergraduate pathway without its own bachelor award": 3
+  },
+  "methodology": "Parsed the complete structured programs array embedded by UBC Undergraduate Programs and Admissions, asserted 196 unique IDs and URLs, then required exact URL-set equality with all 196 entries in the official ubc_programs custom-post-type sitemap. Official degree and campus taxonomies classify every record; Bachelor-awarding cards are retained and professional/master/pathway-only cards are explicit exclusions.",
+  "note": "196 official program cards = 187 bachelor identities + 9 non-bachelor/pathway exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://you.ubc.ca/programs/",
+    "https://you.ubc.ca/ubc_programs-sitemap.xml"
+  ],
+  "records": [
+    {
+      "officialName": "Ancient Mediterranean and Near Eastern Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/ancient-mediterranean-near-eastern-studies"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/anthropology-okanagan"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/anthropology-vancouver"
+    },
+    {
+      "officialName": "Applied Animal Biology",
+      "degreeType": "Bachelor of Science in Applied Biology",
+      "programUrl": "https://you.ubc.ca/ubc_programs/applied-animal-biology"
+    },
+    {
+      "officialName": "Archaeology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/archaeology"
+    },
+    {
+      "officialName": "Architecture, Landscape Architecture, and Urbanism",
+      "degreeType": "Bachelor of Design in Architecture, Landscape Architecture, and Urbanism",
+      "programUrl": "https://you.ubc.ca/ubc_programs/architecture-landscape-architecture-and-urbanism"
+    },
+    {
+      "officialName": "Art History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/art-history"
+    },
+    {
+      "officialName": "Art History and Visual Culture",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/art-history-visual-culture"
+    },
+    {
+      "officialName": "Asian Area Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/asian-area-studies"
+    },
+    {
+      "officialName": "Asian Language and Culture",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/asian-language-culture"
+    },
+    {
+      "officialName": "Astronomy",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/astronomy"
+    },
+    {
+      "officialName": "Atmospheric Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/atmospheric-science"
+    },
+    {
+      "officialName": "Bachelor + Master of Management Dual Degree",
+      "degreeType": "Bachelor of Applied Science (Engineering) / Bachelor of Arts / Bachelor of Commerce / Bachelor of Fine Arts / Bachelor of Health and Exercise Sciences (Kinesiology) / Bachelor of Media Studies / Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/master-management-dual-degree-okanagan"
+    },
+    {
+      "officialName": "Bachelor + Master of Management Dual Degree",
+      "degreeType": "Bachelor of Arts / Bachelor of Fine Arts / Bachelor of Kinesiology / Bachelor of Media Studies / Bachelor of Music / Bachelor of Science / Bachelor of Science in Applied Biology / Bachelor of Science in Food and Resource Economics / Bachelor of Science in Food, Nutrition, and Health / Bachelor of Science in Global Resource Systems / Bachelor of Science in Wood Products Processing",
+      "programUrl": "https://you.ubc.ca/ubc_programs/master-management-dual-degree"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/biochemistry"
+    },
+    {
+      "officialName": "Biochemistry and Molecular Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/biochemistry-molecular-biology"
+    },
+    {
+      "officialName": "Bioeconomy Sciences and Technology",
+      "degreeType": "Bachelor of Science in Natural Resources",
+      "programUrl": "https://you.ubc.ca/ubc_programs/bioeconomy-sciences-technology"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/biology-okanagan"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/biology-vancouver"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/biomedical-engineering"
+    },
+    {
+      "officialName": "Biophysics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/biophysics"
+    },
+    {
+      "officialName": "Biotechnology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/biotechnology"
+    },
+    {
+      "officialName": "Business and Computer Science",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://you.ubc.ca/ubc_programs/business-computer-science"
+    },
+    {
+      "officialName": "Business and Markets",
+      "degreeType": "Bachelor of Science in Food and Resource Economics",
+      "programUrl": "https://you.ubc.ca/ubc_programs/business-and-markets"
+    },
+    {
+      "officialName": "Canadian Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/canadian-studies"
+    },
+    {
+      "officialName": "Cellular, Anatomical, and Physiological Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/cellular-anatomical-physiological-sciences"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/chemical-engineering"
+    },
+    {
+      "officialName": "Chemical and Biological Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/chemical-biological-engineering"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/chemistry-okanagan"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/chemistry-vancouver"
+    },
+    {
+      "officialName": "Cinema Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/cinema-studies"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/civil-engineering-vancouver"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/civil-engineering-okanagan"
+    },
+    {
+      "officialName": "Cognitive Systems (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/cognitive-systems-ba"
+    },
+    {
+      "officialName": "Cognitive Systems (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/cognitive-systems-bsc"
+    },
+    {
+      "officialName": "Combined Major in Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/science-combined-major"
+    },
+    {
+      "officialName": "Combined Majors in Statistics",
+      "degreeType": "Bachelor of Arts / Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/statistics-combined-majors"
+    },
+    {
+      "officialName": "Commerce",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://you.ubc.ca/ubc_programs/commerce-okanagan"
+    },
+    {
+      "officialName": "Commerce",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://you.ubc.ca/ubc_programs/commerce"
+    },
+    {
+      "officialName": "Computer Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/computer-engineering-okanagan"
+    },
+    {
+      "officialName": "Computer Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/computer-engineering"
+    },
+    {
+      "officialName": "Computer Science (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/computer-science-okanagan-ba"
+    },
+    {
+      "officialName": "Computer Science (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/computer-science-vancouver-ba"
+    },
+    {
+      "officialName": "Computer Science (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/computer-science-vancouver-bsc"
+    },
+    {
+      "officialName": "Computer Science (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/computer-science-okanagan-bsc"
+    },
+    {
+      "officialName": "Conservation",
+      "degreeType": "Bachelor of Science in Natural Resources",
+      "programUrl": "https://you.ubc.ca/ubc_programs/conservation"
+    },
+    {
+      "officialName": "Creative Writing",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/creative-writing-vancouver"
+    },
+    {
+      "officialName": "Creative Writing",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/creative-writing-okanagan"
+    },
+    {
+      "officialName": "Cultural Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/cultural-studies"
+    },
+    {
+      "officialName": "Data Analytics",
+      "degreeType": "Bachelor of Science in Food and Resource Economics",
+      "programUrl": "https://you.ubc.ca/ubc_programs/data-analytics"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/data-science-vancouver"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/data-science"
+    },
+    {
+      "officialName": "Dental Hygiene",
+      "degreeType": "Bachelor of Dental Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/dental-hygiene"
+    },
+    {
+      "officialName": "Dietetics",
+      "degreeType": "Bachelor of Science in Food, Nutrition, and Health",
+      "programUrl": "https://you.ubc.ca/ubc_programs/dietetics"
+    },
+    {
+      "officialName": "Earth and Environmental Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/earth-environmental-sciences"
+    },
+    {
+      "officialName": "Earth and Ocean Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/earth-ocean-sciences"
+    },
+    {
+      "officialName": "Ecology, Evolution, and Conservation Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/ecology-evolution-conservation-biology"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/economics-vancouver"
+    },
+    {
+      "officialName": "Economics (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/economics-okanagan-ba"
+    },
+    {
+      "officialName": "Economics (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/economics-okanagan-bsc"
+    },
+    {
+      "officialName": "Education: Elementary and Middle Years",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://you.ubc.ca/ubc_programs/education-elementary-middle-years"
+    },
+    {
+      "officialName": "Education: Indigenous Teacher Education Program (NITEP)",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://you.ubc.ca/ubc_programs/education-nitep"
+    },
+    {
+      "officialName": "Education: International Baccalaureate",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://you.ubc.ca/ubc_programs/education-ib"
+    },
+    {
+      "officialName": "Education: Secondary",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://you.ubc.ca/ubc_programs/education-secondary"
+    },
+    {
+      "officialName": "Education: West Kootenay Teacher Education Program (WKTEP)",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://you.ubc.ca/ubc_programs/education-wktep"
+    },
+    {
+      "officialName": "Education: Teaching Adolescents",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://you.ubc.ca/ubc_programs/education-teaching-adolescents"
+    },
+    {
+      "officialName": "Education: Teaching Children",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://you.ubc.ca/ubc_programs/education-teaching-children"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/electrical-engineering-vancouver"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/electrical-engineering-okanagan"
+    },
+    {
+      "officialName": "Engineering Physics",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/engineering-physics"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/english-vancouver"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/english-okanagan"
+    },
+    {
+      "officialName": "Environmental Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/environmental-chemistry"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/engineering-environmental"
+    },
+    {
+      "officialName": "Environmental Engineering (joint UNBC/UBC)",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/environmental-engineering-joint-unbc-ubc"
+    },
+    {
+      "officialName": "Environmental Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/environmental-sciences"
+    },
+    {
+      "officialName": "Film Production",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/film-production"
+    },
+    {
+      "officialName": "First Nations and Endangered Languages",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/first-nations-endangered-languages"
+    },
+    {
+      "officialName": "First Nations and Indigenous Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/first-nations-indigenous-studies"
+    },
+    {
+      "officialName": "Food Science",
+      "degreeType": "Bachelor of Science in Food, Nutrition, and Health",
+      "programUrl": "https://you.ubc.ca/ubc_programs/food-science"
+    },
+    {
+      "officialName": "Food and Nutritional Sciences",
+      "degreeType": "Bachelor of Science in Food, Nutrition, and Health",
+      "programUrl": "https://you.ubc.ca/ubc_programs/food-nutritional-sciences"
+    },
+    {
+      "officialName": "Food, Nutrition, and Health",
+      "degreeType": "Bachelor of Science in Food, Nutrition, and Health",
+      "programUrl": "https://you.ubc.ca/ubc_programs/food-nutrition-and-health"
+    },
+    {
+      "officialName": "Forest Management",
+      "degreeType": "Bachelor of Science in Natural Resources",
+      "programUrl": "https://you.ubc.ca/ubc_programs/forest-management"
+    },
+    {
+      "officialName": "Forest Operations",
+      "degreeType": "Bachelor of Science in Natural Resources",
+      "programUrl": "https://you.ubc.ca/ubc_programs/forest-operations"
+    },
+    {
+      "officialName": "Forest Sciences",
+      "degreeType": "Bachelor of Science in Natural Resources",
+      "programUrl": "https://you.ubc.ca/ubc_programs/forest-sciences"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/french-okanagan"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/french-vancouver"
+    },
+    {
+      "officialName": "Freshwater Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/freshwater-science"
+    },
+    {
+      "officialName": "Gender, Race, Sexuality, and Social Justice",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/gender-race-sexuality-social-justice"
+    },
+    {
+      "officialName": "Gender, Women and Sexuality Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/gender-women-sexuality-studies"
+    },
+    {
+      "officialName": "General Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/general-science"
+    },
+    {
+      "officialName": "General Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/general-studies"
+    },
+    {
+      "officialName": "Geographical Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/geographical-sciences"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/geography"
+    },
+    {
+      "officialName": "Geography: Environment and Sustainability",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/geo-environment-sustainability"
+    },
+    {
+      "officialName": "Geography: Human Geography",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/human-geography"
+    },
+    {
+      "officialName": "Geological Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/geological-engineering"
+    },
+    {
+      "officialName": "Geology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/geology"
+    },
+    {
+      "officialName": "Geophysics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/geophysics"
+    },
+    {
+      "officialName": "German",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/german"
+    },
+    {
+      "officialName": "Global Resource Systems",
+      "degreeType": "Bachelor of Science in Global Resource Systems",
+      "programUrl": "https://you.ubc.ca/ubc_programs/global-resource-systems"
+    },
+    {
+      "officialName": "Health and Exercise Sciences (Kinesiology)",
+      "degreeType": "Bachelor of Health and Exercise Sciences (Kinesiology)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/health-and-exercise-sciences-kinesiology"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/history-okanagan"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/history-vancouver"
+    },
+    {
+      "officialName": "Indigenous Land Stewardship",
+      "degreeType": "Bachelor of Indigenous Land Stewardship",
+      "programUrl": "https://you.ubc.ca/ubc_programs/indigenous-land-stewardship"
+    },
+    {
+      "officialName": "Indigenous Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/indigenous-studies"
+    },
+    {
+      "officialName": "Integrated Computer Science",
+      "degreeType": "Bachelor of Computer Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/integrated-computer-science"
+    },
+    {
+      "officialName": "Integrated Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/integrated-engineering"
+    },
+    {
+      "officialName": "Integrated Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/integrated-sciences"
+    },
+    {
+      "officialName": "Interdisciplinary Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/interdisciplinary-studies"
+    },
+    {
+      "officialName": "International Economics",
+      "degreeType": "Bachelor of International Economics",
+      "programUrl": "https://you.ubc.ca/ubc_programs/international-economics"
+    },
+    {
+      "officialName": "International Relations",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/international-relations-okanagan"
+    },
+    {
+      "officialName": "International Relations",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/international-relations-vancouver"
+    },
+    {
+      "officialName": "Kinesiology: Multidisciplinary Science",
+      "degreeType": "Bachelor of Kinesiology",
+      "programUrl": "https://you.ubc.ca/ubc_programs/kinesiology-multidisciplinary-science"
+    },
+    {
+      "officialName": "Kinesiology: Neuromechanical and Physiological Sciences",
+      "degreeType": "Bachelor of Kinesiology",
+      "programUrl": "https://you.ubc.ca/ubc_programs/kinesiology-neuromechanical-physiological-sciences"
+    },
+    {
+      "officialName": "Kinesiology: Social and Behavioural Sciences",
+      "degreeType": "Bachelor of Kinesiology",
+      "programUrl": "https://you.ubc.ca/ubc_programs/kinesiology-social-behavioural-sciences"
+    },
+    {
+      "officialName": "Languages",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/languages"
+    },
+    {
+      "officialName": "Latin American Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/latin-american-studies-vancouver"
+    },
+    {
+      "officialName": "Linguistics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/linguistics"
+    },
+    {
+      "officialName": "Manufacturing Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/manufacturing-engineering-vancouver"
+    },
+    {
+      "officialName": "Manufacturing Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/manufacturing-engineering-okanagan"
+    },
+    {
+      "officialName": "Materials Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/materials-engineering"
+    },
+    {
+      "officialName": "Mathematical Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/mathematical-sciences-vancouver"
+    },
+    {
+      "officialName": "Mathematics (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/mathematics-vancouver-ba"
+    },
+    {
+      "officialName": "Mathematics (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/mathematics-okanagan-ba"
+    },
+    {
+      "officialName": "Mathematics (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/mathematics-vancouver-bsc"
+    },
+    {
+      "officialName": "Mathematics (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/mathematics-okanagan-bsc"
+    },
+    {
+      "officialName": "Mathematics and Economics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/mathematics-economics"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/mechanical-engineering-okanagan"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/mechanical-engineering-vancouver"
+    },
+    {
+      "officialName": "Media Studies",
+      "degreeType": "Bachelor of Media Studies",
+      "programUrl": "https://you.ubc.ca/ubc_programs/media-studies-okanagan"
+    },
+    {
+      "officialName": "Media Studies",
+      "degreeType": "Bachelor of Media Studies",
+      "programUrl": "https://you.ubc.ca/ubc_programs/media-studies"
+    },
+    {
+      "officialName": "Medical Laboratory Science",
+      "degreeType": "Bachelor of Medical Laboratory Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/medical-laboratory-science"
+    },
+    {
+      "officialName": "Medieval Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/medieval-studies"
+    },
+    {
+      "officialName": "Microbiology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/microbiology"
+    },
+    {
+      "officialName": "Microbiology and Immunology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/microbiology-immunology"
+    },
+    {
+      "officialName": "Midwifery",
+      "degreeType": "Bachelor of Midwifery",
+      "programUrl": "https://you.ubc.ca/ubc_programs/midwifery"
+    },
+    {
+      "officialName": "Mining Engineering",
+      "degreeType": "Bachelor of Applied Science (Engineering)",
+      "programUrl": "https://you.ubc.ca/ubc_programs/mining-engineering"
+    },
+    {
+      "officialName": "Modern European Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/modern-european-studies"
+    },
+    {
+      "officialName": "Museum Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/museum-studies"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/music"
+    },
+    {
+      "officialName": "Music: Advanced Performance",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://you.ubc.ca/ubc_programs/music-advanced-performance"
+    },
+    {
+      "officialName": "Music: Composition",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://you.ubc.ca/ubc_programs/music-composition"
+    },
+    {
+      "officialName": "Music: General Studies",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://you.ubc.ca/ubc_programs/music-general-studies"
+    },
+    {
+      "officialName": "Music: Scholarship",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://you.ubc.ca/ubc_programs/music-scholarship"
+    },
+    {
+      "officialName": "Neuroscience",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/neuroscience"
+    },
+    {
+      "officialName": "Nsyilxcn Language Fluency",
+      "degreeType": "Bachelor of Nsyilxcn Language Fluency",
+      "programUrl": "https://you.ubc.ca/ubc_programs/nsyilxcn-language-fluency"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Bachelor of Science in Nursing",
+      "programUrl": "https://you.ubc.ca/ubc_programs/nursing-okanagan"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Bachelor of Science in Nursing",
+      "programUrl": "https://you.ubc.ca/ubc_programs/nursing-vancouver"
+    },
+    {
+      "officialName": "Nutritional Sciences",
+      "degreeType": "Bachelor of Science in Food, Nutrition, and Health",
+      "programUrl": "https://you.ubc.ca/ubc_programs/nutritional-sciences"
+    },
+    {
+      "officialName": "NłeɁkepmx Language Fluency",
+      "degreeType": "Bachelor of NłeɁkepmx Language Fluency",
+      "programUrl": "https://you.ubc.ca/ubc_programs/nle%c9%82kepmx-language-fluency"
+    },
+    {
+      "officialName": "Oceanography",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/oceanography"
+    },
+    {
+      "officialName": "Pharmaceutical Sciences",
+      "degreeType": "Bachelor of Pharmaceutical Sciences",
+      "programUrl": "https://you.ubc.ca/ubc_programs/pharmaceutical-sciences"
+    },
+    {
+      "officialName": "Pharmacology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/pharmacology"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/philosophy-vancouver"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/philosophy-okanagan"
+    },
+    {
+      "officialName": "Philosophy, Politics, and Economics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/philosophy-politics-okanagan"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/physics-okanagan"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/physics-vancouver"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/political-science-vancouver"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/political-science-okanagan"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/psychology-vancouver-ba"
+    },
+    {
+      "officialName": "Psychology (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/psychology-okanagan-ba"
+    },
+    {
+      "officialName": "Psychology (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/psychology-okanagan-bsc"
+    },
+    {
+      "officialName": "Religion",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/religion"
+    },
+    {
+      "officialName": "Romance Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/romance-studies"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "Bachelor of Social Work",
+      "programUrl": "https://you.ubc.ca/ubc_programs/social-work"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/sociology-okanagan"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/sociology-vancouver"
+    },
+    {
+      "officialName": "Spanish",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/spanish-hispanic-studies"
+    },
+    {
+      "officialName": "Speech Sciences",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/speech-sciences"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/statistics-okanagan"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/statistics-vancouver"
+    },
+    {
+      "officialName": "St’át’imc Language Fluency",
+      "degreeType": "Bachelor of St’át’imc Language Fluency",
+      "programUrl": "https://you.ubc.ca/ubc_programs/statimc-language-fluency"
+    },
+    {
+      "officialName": "Sustainability",
+      "degreeType": "Bachelor of Sustainability",
+      "programUrl": "https://you.ubc.ca/ubc_programs/sustainability"
+    },
+    {
+      "officialName": "Sustainable Agriculture and Environment",
+      "degreeType": "Bachelor of Science in Applied Biology",
+      "programUrl": "https://you.ubc.ca/ubc_programs/sustainable-agriculture-environment"
+    },
+    {
+      "officialName": "Theatre Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/theatre"
+    },
+    {
+      "officialName": "Theatre: Acting",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/theatre-acting"
+    },
+    {
+      "officialName": "Theatre: Design and Production",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/theatre-design-production"
+    },
+    {
+      "officialName": "United States Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/united-states-studies"
+    },
+    {
+      "officialName": "Urban Forestry",
+      "degreeType": "Bachelor of Urban Forestry",
+      "programUrl": "https://you.ubc.ca/ubc_programs/urban-forestry"
+    },
+    {
+      "officialName": "Urban Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/urbanstudies"
+    },
+    {
+      "officialName": "Visual Art (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/visual-art-ba"
+    },
+    {
+      "officialName": "Visual Art (BFA)",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/visual-art-bfa"
+    },
+    {
+      "officialName": "Visual Arts (BFA)",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://you.ubc.ca/ubc_programs/visual-arts"
+    },
+    {
+      "officialName": "Wood Products",
+      "degreeType": "Bachelor of Science in Natural Resources",
+      "programUrl": "https://you.ubc.ca/ubc_programs/wood-products"
+    },
+    {
+      "officialName": "Zoology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://you.ubc.ca/ubc_programs/zoology"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Architecture",
+      "url": "https://you.ubc.ca/ubc_programs/architecture",
+      "reason": "Non-bachelor award: Master of Architecture"
+    },
+    {
+      "officialName": "Dentistry",
+      "url": "https://you.ubc.ca/ubc_programs/dentistry",
+      "reason": "Non-bachelor award: Doctor of Dental Medicine"
+    },
+    {
+      "officialName": "Journalism",
+      "url": "https://you.ubc.ca/ubc_programs/journalism",
+      "reason": "Non-bachelor award: Master of Journalism"
+    },
+    {
+      "officialName": "Law",
+      "url": "https://you.ubc.ca/ubc_programs/law",
+      "reason": "Non-bachelor award: Juris Doctor"
+    },
+    {
+      "officialName": "Medicine",
+      "url": "https://you.ubc.ca/ubc_programs/medicine",
+      "reason": "Non-bachelor award: Doctor of Medicine"
+    },
+    {
+      "officialName": "Pharmacy",
+      "url": "https://you.ubc.ca/ubc_programs/pharmacy",
+      "reason": "Non-bachelor award: Doctor of Pharmacy"
+    },
+    {
+      "officialName": "Vantage One: Applied Science (Engineering)",
+      "url": "https://you.ubc.ca/ubc_programs/vantage-one-applied-science",
+      "reason": "Undergraduate pathway without its own bachelor award"
+    },
+    {
+      "officialName": "Vantage One: Arts",
+      "url": "https://you.ubc.ca/ubc_programs/vantage-one-arts",
+      "reason": "Undergraduate pathway without its own bachelor award"
+    },
+    {
+      "officialName": "Vantage One: Science",
+      "url": "https://you.ubc.ca/ubc_programs/vantage-one-science",
+      "reason": "Undergraduate pathway without its own bachelor award"
+    }
+  ],
+  "unresolved": []
+}

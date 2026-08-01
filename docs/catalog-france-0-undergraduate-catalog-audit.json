@@ -1,0 +1,71 @@
+{
+  "schoolId": "catalog-france-0",
+  "schoolName": "École Polytechnique",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.polytechnique.edu/en/education/programmes",
+  "expectedDomains": [
+    "polytechnique.edu",
+    "programmes.polytechnique.edu"
+  ],
+  "catalogAcademicYear": "2026 live official directory",
+  "platform": "École Polytechnique official Programs directory",
+  "discoveredCount": 6,
+  "verifiedCount": 1,
+  "excludedCount": 5,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "The official directory presents this separately from the Bachelor and requires a prior selective/preparatory route; it is not a Bachelor award identity.": 1,
+    "Graduate master programme, outside the undergraduate Bachelor denominator.": 1,
+    "Doctoral programme, outside the undergraduate denominator.": 1,
+    "Executive postgraduate programme, outside the undergraduate denominator.": 1,
+    "Executive and professional education portfolio, not an undergraduate award.": 1
+  },
+  "methodology": "Exhausted every one of the six top-level entries in the official Programs directory. Retained the single entry explicitly headed Bachelor of Science; assigned every other directory entry an explicit level/type exclusion.",
+  "note": "6 directory entries = 1 verified Bachelor award + 5 explicit non-Bachelor exclusions + 0 unresolved. The Bachelor is the same École Polytechnique-delivered award excluded from the separately modelled IP Paris alliance record.",
+  "sourceUrls": [
+    "https://www.polytechnique.edu/en/education/programmes",
+    "https://programmes.polytechnique.edu/en/bachelor/bachelor-of-science",
+    "https://programmes.polytechnique.edu/en/ingenieur-polytechnicien-program/ingenieur-polytechnicien-program",
+    "https://programmes.polytechnique.edu/en/master/master-of-science-technology",
+    "https://programmes.polytechnique.edu/en/phd-program",
+    "https://programmes.polytechnique.edu/en/executive-master",
+    "https://exed.polytechnique.edu"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Science",
+      "degreeType": "Three-year undergraduate Bachelor of Science",
+      "programUrl": "https://programmes.polytechnique.edu/en/bachelor/bachelor-of-science"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Ingénieur polytechnicien program",
+      "url": "https://programmes.polytechnique.edu/en/ingenieur-polytechnicien-program/ingenieur-polytechnicien-program",
+      "reason": "The official directory presents this separately from the Bachelor and requires a prior selective/preparatory route; it is not a Bachelor award identity."
+    },
+    {
+      "officialName": "Master of Science & Technology",
+      "url": "https://programmes.polytechnique.edu/en/master/master-of-science-technology",
+      "reason": "Graduate master programme, outside the undergraduate Bachelor denominator."
+    },
+    {
+      "officialName": "PHD Program",
+      "url": "https://programmes.polytechnique.edu/en/phd-program",
+      "reason": "Doctoral programme, outside the undergraduate denominator."
+    },
+    {
+      "officialName": "Executive Master",
+      "url": "https://programmes.polytechnique.edu/en/executive-master",
+      "reason": "Executive postgraduate programme, outside the undergraduate denominator."
+    },
+    {
+      "officialName": "Executive Education",
+      "url": "https://exed.polytechnique.edu",
+      "reason": "Executive and professional education portfolio, not an undergraduate award."
+    }
+  ],
+  "unresolved": []
+}

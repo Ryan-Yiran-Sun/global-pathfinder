@@ -1,0 +1,25 @@
+{
+  "methodology": "Platform-level adapter registry. One extractor is shared by institutions using the same public catalog/detail-page contract; saved successful pages are imported before unresolved URLs are fetched.",
+  "platforms": [
+    {
+      "id": "courseleaf",
+      "capabilities": ["complete catalog", "degree requirements", "program URL"],
+      "feeStrategy": "Use the institution's official tuition schedule only when it resolves to the exact program or a formally documented tuition category; do not attach an institution average to a missing program fee."
+    },
+    {
+      "id": "official-api",
+      "capabilities": ["pagination", "complete result reconciliation", "stable program IDs"],
+      "feeStrategy": "Prefer fee fields returned by the same official API; otherwise join a separate exact-program evidence adapter by canonical URL."
+    },
+    {
+      "id": "drupal-study-finder",
+      "capabilities": ["filtered undergraduate views", "detail-page international tabs", "official non-publication state"],
+      "feeStrategy": "Store fixed, range, indicative, variable or official-not-published states from the international panel only."
+    },
+    {
+      "id": "ucas-and-institution-course-pages",
+      "capabilities": ["course identity", "UCAS code", "institution detail page"],
+      "feeStrategy": "UCAS and the university page are separate evidence scopes. Exact international tuition and requirements remain tied to the institution's course page and intake year."
+    }
+  ]
+}

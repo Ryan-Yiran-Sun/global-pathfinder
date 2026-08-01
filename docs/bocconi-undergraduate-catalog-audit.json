@@ -1,0 +1,96 @@
+{
+  "schoolId": "bocconi",
+  "schoolName": "Bocconi University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.unibocconi.it/en/programs/bachelor-science-programs",
+  "expectedDomains": [
+    "unibocconi.it"
+  ],
+  "catalogAcademicYear": "Live official catalogue checked 2026-07-31",
+  "platform": "Bocconi official complete Bachelor and high-school-entry Law directory",
+  "discoveredCount": 11,
+  "verifiedCount": 10,
+  "excludedCount": 1,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Five-year Integrated Master of Science in Law; open to high-school applicants but not a bachelor degree identity.": 1
+  },
+  "methodology": "Parsed all nine direct programme rows in the official Bachelor tables, separately reconciled the same page’s explicit two-program high-school-entry Law statement, retained the Bachelor in Global Law and explicitly excluded the five-year Integrated Master rather than misclassifying it as a bachelor.",
+  "note": "11 official undergraduate-entry degree rows = 10 verified bachelor identities + 1 explicit integrated-master exclusion + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.unibocconi.it/en/programs/bachelor-science-programs",
+    "https://www.unibocconi.it/en/programs/bachelor-science/economics",
+    "https://www.unibocconi.it/en/programs/bachelor-science/finance",
+    "https://www.unibocconi.it/en/programs/bachelor-science/international-politics-and-government",
+    "https://www.unibocconi.it/en/programs/bachelor-science/management",
+    "https://www.unibocconi.it/en/programs/bachelor-science/management-and-computer-science",
+    "https://www.unibocconi.it/en/programs/bachelor-science/management-arts-and-cultures",
+    "https://www.unibocconi.it/en/programs/bachelor-science/mathematical-and-computing-sciences-artificial-intelligence",
+    "https://www.unibocconi.it/en/programs/bachelor-science/world-bachelor-business",
+    "https://www.unibocconi.it/it/corsi-di-studio/lauree-triennali/economia-aziendale",
+    "https://www.unibocconi.it/en/programs/law/bachelor-global-law",
+    "https://www.unibocconi.it/it/corsi-di-studio/giurisprudenza/laurea-magistrale-giurisprudenza"
+  ],
+  "records": [
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unibocconi.it/en/programs/bachelor-science/economics"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unibocconi.it/en/programs/bachelor-science/finance"
+    },
+    {
+      "officialName": "International Politics and Government",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unibocconi.it/en/programs/bachelor-science/international-politics-and-government"
+    },
+    {
+      "officialName": "Management",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unibocconi.it/en/programs/bachelor-science/management"
+    },
+    {
+      "officialName": "Management and Computer Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unibocconi.it/en/programs/bachelor-science/management-and-computer-science"
+    },
+    {
+      "officialName": "Management for the Arts and Cultures",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unibocconi.it/en/programs/bachelor-science/management-arts-and-cultures"
+    },
+    {
+      "officialName": "Mathematical and Computing Sciences for Artificial Intelligence",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unibocconi.it/en/programs/bachelor-science/mathematical-and-computing-sciences-artificial-intelligence"
+    },
+    {
+      "officialName": "World Bachelor in Business",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unibocconi.it/en/programs/bachelor-science/world-bachelor-business"
+    },
+    {
+      "officialName": "Economia aziendale",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.unibocconi.it/it/corsi-di-studio/lauree-triennali/economia-aziendale"
+    },
+    {
+      "officialName": "Bachelor in Global Law",
+      "degreeType": "Bachelor in Global Law",
+      "programUrl": "https://www.unibocconi.it/en/programs/law/bachelor-global-law"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Integrated Master of Science in Law (Laurea magistrale in Giurisprudenza)",
+      "url": "https://www.unibocconi.it/it/corsi-di-studio/giurisprudenza/laurea-magistrale-giurisprudenza",
+      "reason": "Five-year Integrated Master of Science in Law; open to high-school applicants but not a bachelor degree identity."
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,111 @@
+{
+  "schoolId": "catalog-japan-20",
+  "schoolName": "Ochanomizu University",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.ocha.ac.jp/education/index.html",
+  "expectedDomains": [
+    "ocha.ac.jp"
+  ],
+  "catalogAcademicYear": "Current undergraduate organisation checked 2026-07-30; 2027 admissions guides published 2026-07-29",
+  "platform": "Official Japanese bachelor organisation hierarchy",
+  "discoveredCount": 16,
+  "verifiedCount": 14,
+  "excludedCount": 2,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "The current official undergraduate-organisation page explicitly states that recruitment ended in academic year 2023; it is not a current first-year bachelor choice.": 1,
+    "The current official structure lists this as an interdisciplinary programme within the faculty, not as a separate first-year department/application identity.": 1
+  },
+  "methodology": "Counted every current department shown under the four undergraduate faculties as a first-year bachelor application identity. The Human-Environmental Sciences department is explicitly marked as having ended recruitment in academic year 2023 and is excluded. Global Studies for Inter-Cultural Cooperation is an interdisciplinary programme/ring within the Faculty of Letters and Education rather than a separate first-year department. Human Life Studies subcourses, the Dance Education specialisation and other later curricular choices are not duplicated as first-year identities. Third-year transfer routes are excluded from the first-year denominator.",
+  "note": "All 16 entries on the official bachelor-organisation list were reconciled to 14 exact bachelor programme identities and 2 explicit non-award route exclusion. Direct review of the current official undergraduate-organisation page and the 2027 undergraduate application-guide publication page.",
+  "sourceUrls": [
+    "https://www.ocha.ac.jp/education/index.html"
+  ],
+  "records": [
+    {
+      "officialName": "Department of Humanities",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.li.ocha.ac.jp/ug/hum/index.html"
+    },
+    {
+      "officialName": "Department of Languages and Culture",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.li.ocha.ac.jp/ug/llc/index.html"
+    },
+    {
+      "officialName": "Department of Human and Social Sciences",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.li.ocha.ac.jp/ug/hss/index.html"
+    },
+    {
+      "officialName": "Department of Performing Arts",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.li.ocha.ac.jp/ug/geijutsu/index.html"
+    },
+    {
+      "officialName": "Department of Mathematics",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.sci.ocha.ac.jp/ug/math/index.html"
+    },
+    {
+      "officialName": "Department of Physics",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.sci.ocha.ac.jp/ug/phc/index.html"
+    },
+    {
+      "officialName": "Department of Chemistry",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.sci.ocha.ac.jp/ug/chemhp/index.html"
+    },
+    {
+      "officialName": "Department of Biology",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.sci.ocha.ac.jp/ug/bios/index.html"
+    },
+    {
+      "officialName": "Department of Information Sciences",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.sci.ocha.ac.jp/ug/is/index.html"
+    },
+    {
+      "officialName": "Department of Food and Nutritional Sciences",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.hles.ocha.ac.jp/ug/food/index.html"
+    },
+    {
+      "officialName": "Department of Human Life Studies",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.hles.ocha.ac.jp/ug/humanlife/index.html"
+    },
+    {
+      "officialName": "Department of Psychology",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.hles.ocha.ac.jp/ug/psy/index.html"
+    },
+    {
+      "officialName": "Department of Human-Centered Engineering",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.te.ocha.ac.jp/ug/eng/index.html"
+    },
+    {
+      "officialName": "Department of Culture and Information Engineering",
+      "degreeType": "Undergraduate bachelor department",
+      "programUrl": "https://www.te.ocha.ac.jp/ug/cul_eng/index.html"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Department of Human-Environmental Sciences (recruitment ended in academic year 2023)",
+      "url": "https://www.hles.ocha.ac.jp/ug/eng/index.html",
+      "reason": "The current official undergraduate-organisation page explicitly states that recruitment ended in academic year 2023; it is not a current first-year bachelor choice."
+    },
+    {
+      "officialName": "Global Studies for Inter-Cultural Cooperation",
+      "url": "https://www.li.ocha.ac.jp/ug/global/index.html",
+      "reason": "The current official structure lists this as an interdisciplinary programme within the faculty, not as a separate first-year department/application identity."
+    }
+  ],
+  "unresolved": []
+}

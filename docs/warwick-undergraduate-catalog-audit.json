@@ -1,0 +1,1203 @@
+{
+  "schoolId": "warwick",
+  "schoolName": "University of Warwick",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://warwick.ac.uk/study/undergraduate/courses/",
+  "expectedDomains": [
+    "warwick.ac.uk"
+  ],
+  "catalogAcademicYear": "2027 entry",
+  "platform": "Warwick SiteBuilder2 official data-entry API",
+  "discoveredCount": 196,
+  "verifiedCount": 192,
+  "excludedCount": 4,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official editorial record explicitly tagged Visibility: Hidden; not a public 2027 course option.": 4
+  },
+  "methodology": "Consumed Warwick’s public SiteBuilder2 JSON endpoint referenced by its own 2027 course-search JavaScript. Reconciled every returned item: retained all 192 public course cards and excluded all 4 records explicitly tagged Visibility: Hidden.",
+  "note": "196 official API items = 192 verified public undergraduate course identities + 4 explicit hidden-record exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://warwick.ac.uk/study/undergraduate/courses/",
+    "https://sitebuilder.warwick.ac.uk/sitebuilder2/api/dataentry/entries.json?page=%2Fstudy%2Fundergraduate%2Fcourses%2Fcourse-list",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-accounting-finance",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-accounting-finance-foundation-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-accounting-finance-placement-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-ancient-history-classical-archaeology",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-ancient-history-classical-archaeology-part-time",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-ancient-history-classical-archaeology-study-in-europe",
+    "https://warwick.ac.uk/study/undergraduate/courses/beng-automotive-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/meng-automotive-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-biochemistry",
+    "https://warwick.ac.uk/study/undergraduate/courses/mbio-biochemistry",
+    "https://warwick.ac.uk/study/undergraduate/courses/mbio-biochemistry-industrial-placement",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-biochemistry-placement-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-biological-sciences",
+    "https://warwick.ac.uk/study/undergraduate/courses/mbio-biological-sciences",
+    "https://warwick.ac.uk/study/undergraduate/courses/mbio-biological-sciences-industrial-placement",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-biological-sciences-placement-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/mbio-biomedical-sciences",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-biomedical-sciences",
+    "https://warwick.ac.uk/study/undergraduate/courses/mbio-biomedical-sciences-industrial-placement",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-biomedical-sciences-placement-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/mbio-biomedical-sciences-industrial-placement",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-biomedical-sciences-placement-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/beng-biomedical-systems-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/meng-biomedical-systems-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-business-management",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-business-management-foundation-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-business-management-marketing",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-business-management-marketing-placement-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-business-management-placement-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-chemistry",
+    "https://warwick.ac.uk/study/undergraduate/courses/mchem-chemistry",
+    "https://warwick.ac.uk/study/undergraduate/courses/mchem-chemistry-industrial-placement",
+    "https://warwick.ac.uk/study/undergraduate/courses/mchem-chemistry-international-placement",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-chemistry-medicinal",
+    "https://warwick.ac.uk/study/undergraduate/courses/mchem-chemistry-medicinal",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-child-and-family-mental-health",
+    "https://warwick.ac.uk/study/undergraduate/courses/beng-civil-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/meng-civil-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-classical-civilisation",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-classical-civilisation-part-time",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-classical-civilisation-study-in-europe",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-classics-ancient-greek-study-in-europe",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-classics-english",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-classics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-classics-part-time",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-classics-latin-study-in-europe",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-computer-science",
+    "https://warwick.ac.uk/study/undergraduate/courses/meng-computer-science",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-computer-science-business",
+    "https://warwick.ac.uk/study/undergraduate/courses/beng-computer-systems-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/meng-computer-systems-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-counselling-psychotherapeutic-relationship",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-cyber-security",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-data-science",
+    "https://warwick.ac.uk/study/undergraduate/courses/msci-data-science",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-design-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-design-for-sustainable-innovation",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-digital-futures-artificial-intelligence-society",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-discrete-mathematics",
+    "https://warwick.ac.uk/study/undergraduate/courses/meng-discrete-mathematics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-early-childhood",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-economics-management",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-economics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-bsc-economics-politics-international-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-bsc-economics-psychology-philosophy",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-economic-studies-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-education",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-education-studies-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/beng-electrical-electronic-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/meng-electrical-electronic-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/beng-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/beng-engineering-business-management",
+    "https://warwick.ac.uk/study/undergraduate/courses/meng-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-english-classical-civilisation",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-english-cultural-studies-part-time",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-english-french",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-english-german",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-english-hispanic-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-english-history",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-english-italian",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-english-theatre-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-english-language-linguistics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-english-literature-creative-writing",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-english-literature",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-film-literature",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-film-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-french-economics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-french-history",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-french-theatre-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-french-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-german-economics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-german-history",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-german-theatre",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-german-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-global-politics",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-global-sustainable-development-business-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-health-medical-sciences",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-hispanic-studies-economics",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-hispanic-studies-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-hispanic-studies-history",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-hispanic-studies-theatre-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-hispanic-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-history-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-history-italian",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-history-philosophy",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-history-politics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-history-sociology",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-history",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-history-art",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-history-art-italian",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-history-part-time",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-human-social-political-sciences",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-integrated-natural-sciences",
+    "https://warwick.ac.uk/study/undergraduate/courses/msci-integrated-natural-sciences",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-international-business-management",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-international-business-management-foundation-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-international-business-management-marketing",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-italian-classics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-italian-economics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-italian-theatre-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-italian-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/llb-law-4-years",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-law-sociology",
+    "https://warwick.ac.uk/study/undergraduate/courses/llb-law",
+    "https://warwick.ac.uk/study/undergraduate/courses/llb-law-french",
+    "https://warwick.ac.uk/study/undergraduate/courses/llb-law-german",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-law-humanities",
+    "https://warwick.ac.uk/study/undergraduate/courses/llb-law-study-abroad-english",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-liberal-arts-sciences",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-liberal-arts",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-life-sciences-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-linguistics-with-modern-language-intercalated-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/beng-manufacturing-mechanical-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/meng-manufacturing-mechanical-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-bsc-mathematics-philosophy",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-mathematics-physics",
+    "https://warwick.ac.uk/study/undergraduate/courses/mmathphys-mathematics-physics",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-mathematics-statistics",
+    "https://warwick.ac.uk/study/undergraduate/courses/mmathstat-mathematics-statistics",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-mathematics",
+    "https://warwick.ac.uk/study/undergraduate/courses/mmath-mathematics",
+    "https://warwick.ac.uk/study/undergraduate/courses/beng-mechanical-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/meng-mechanical-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-media-creative",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-modern-languages-economics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-modern-languages-and-linguistics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-modern-languages",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-modern-languages-with-linguistics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-modern-languages-translation-transcultural-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-morse",
+    "https://warwick.ac.uk/study/undergraduate/courses/mmorse-morse",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-neuroscience",
+    "https://warwick.ac.uk/study/undergraduate/courses/mbio-neuroscience",
+    "https://warwick.ac.uk/study/undergraduate/courses/mbio-neuroscience-industrial-placement",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-neuroscience-placement-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-philosophy-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-philosophy-literature",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-philosophy-politics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-philosophy",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-philosophy-literature-classics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-bsc-philosophy-politics-economics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-philosophy-psychology",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-physics",
+    "https://warwick.ac.uk/study/undergraduate/courses/mphys-physics",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-physics-astrophysics",
+    "https://warwick.ac.uk/study/undergraduate/courses/mphys-physics-astrophysics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies-chinese",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-sociology",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-politics",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies-french",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies-german",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-politics-international-studies-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies-hispanic-studies",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies-italian",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-philosophy-law",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-professional-and-intercultural-communication-intercalated-year",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-psychology-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-psychology",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-psychology-education",
+    "https://warwick.ac.uk/study/undergraduate/courses/bsc-psychology-linguistics",
+    "https://warwick.ac.uk/study/undergraduate/courses/beng-robotics-engineering-artificial-intelligence",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-social-sciences-with-data-science",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-social-work",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-sociology-criminology",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-sociology-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-sociology",
+    "https://warwick.ac.uk/study/undergraduate/courses/beng-systems-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/meng-systems-engineering",
+    "https://warwick.ac.uk/study/undergraduate/courses/basc-theatre-performance-studies-global-sustainable-development",
+    "https://warwick.ac.uk/study/undergraduate/courses/ba-theatre-performance-studies"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting and Finance BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-accounting-finance"
+    },
+    {
+      "officialName": "Accounting and Finance (with Foundation Year) BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-accounting-finance-foundation-year"
+    },
+    {
+      "officialName": "Accounting and Finance with Placement Year BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-accounting-finance-placement-year"
+    },
+    {
+      "officialName": "Ancient History and Classical Archaeology BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-ancient-history-classical-archaeology"
+    },
+    {
+      "officialName": "Ancient History and Classical Archaeology (BA) Part-time",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-ancient-history-classical-archaeology-part-time"
+    },
+    {
+      "officialName": "Ancient History and Classical Archaeology with Study in Europe BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-ancient-history-classical-archaeology-study-in-europe"
+    },
+    {
+      "officialName": "Automotive Engineering BEng",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/beng-automotive-engineering"
+    },
+    {
+      "officialName": "Automotive Engineering MEng",
+      "degreeType": "Master of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/meng-automotive-engineering"
+    },
+    {
+      "officialName": "Biochemistry BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-biochemistry"
+    },
+    {
+      "officialName": "Biochemistry MBio",
+      "degreeType": "Master of Bioscience",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mbio-biochemistry"
+    },
+    {
+      "officialName": "Biochemistry with Industrial Placement MBio",
+      "degreeType": "Master of Bioscience",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mbio-biochemistry-industrial-placement"
+    },
+    {
+      "officialName": "Biochemistry with Placement Year BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-biochemistry-placement-year"
+    },
+    {
+      "officialName": "Biological Sciences BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-biological-sciences"
+    },
+    {
+      "officialName": "Biological Sciences MBio",
+      "degreeType": "Master of Bioscience",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mbio-biological-sciences"
+    },
+    {
+      "officialName": "Biological Sciences with Industrial Placement MBio",
+      "degreeType": "Master of Bioscience",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mbio-biological-sciences-industrial-placement"
+    },
+    {
+      "officialName": "Biological Sciences with Placement Year BSc",
+      "degreeType": "Master of Bioscience",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-biological-sciences-placement-year"
+    },
+    {
+      "officialName": "Biomedical Science MBio",
+      "degreeType": "Master of Bioscience",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mbio-biomedical-sciences"
+    },
+    {
+      "officialName": "Biomedical Sciences BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-biomedical-sciences"
+    },
+    {
+      "officialName": "Biomedical Sciences with Industrial Placement MBio",
+      "degreeType": "Master of Bioscience",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mbio-biomedical-sciences-industrial-placement"
+    },
+    {
+      "officialName": "Biomedical Sciences with Placement Year BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-biomedical-sciences-placement-year"
+    },
+    {
+      "officialName": "Biomedical Science with Industrial Placement MBio",
+      "degreeType": "Master of Bioscience",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mbio-biomedical-sciences-industrial-placement"
+    },
+    {
+      "officialName": "Biomedical Science with Placement Year BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-biomedical-sciences-placement-year"
+    },
+    {
+      "officialName": "Biomedical Systems Engineering BEng",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/beng-biomedical-systems-engineering"
+    },
+    {
+      "officialName": "Biomedical Systems Engineering MEng",
+      "degreeType": "Master of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/meng-biomedical-systems-engineering"
+    },
+    {
+      "officialName": "Business and Management BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-business-management"
+    },
+    {
+      "officialName": "Business and Management (with Foundation Year) BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-business-management-foundation-year"
+    },
+    {
+      "officialName": "Business and Management with Marketing BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-business-management-marketing"
+    },
+    {
+      "officialName": "Business and Management with Marketing with Placement Year BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-business-management-marketing-placement-year"
+    },
+    {
+      "officialName": "Business and Management with Placement Year BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-business-management-placement-year"
+    },
+    {
+      "officialName": "Chemistry BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-chemistry"
+    },
+    {
+      "officialName": "Chemistry MChem",
+      "degreeType": "Master of Chemistry",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mchem-chemistry"
+    },
+    {
+      "officialName": "Chemistry with Industrial Placement MChem",
+      "degreeType": "Master of Chemistry",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mchem-chemistry-industrial-placement"
+    },
+    {
+      "officialName": "Chemistry with International Placement MChem",
+      "degreeType": "Master of Chemistry",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mchem-chemistry-international-placement"
+    },
+    {
+      "officialName": "Chemistry with Medicinal Chemistry BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-chemistry-medicinal"
+    },
+    {
+      "officialName": "Chemistry with Medicinal Chemistry MChem",
+      "degreeType": "Master of Chemistry",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mchem-chemistry-medicinal"
+    },
+    {
+      "officialName": "Child and Family: Mental Health BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-child-and-family-mental-health"
+    },
+    {
+      "officialName": "Civil Engineering BEng",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/beng-civil-engineering"
+    },
+    {
+      "officialName": "Civil Engineering MEng",
+      "degreeType": "Master of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/meng-civil-engineering"
+    },
+    {
+      "officialName": "Classical Civilisation BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-classical-civilisation"
+    },
+    {
+      "officialName": "Classical Civilisation (BA) Part-time",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-classical-civilisation-part-time"
+    },
+    {
+      "officialName": "Classical Civilisation with Study in Europe BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-classical-civilisation-study-in-europe"
+    },
+    {
+      "officialName": "Classics (Ancient Greek) with Study in Europe BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-classics-ancient-greek-study-in-europe"
+    },
+    {
+      "officialName": "Classics and English BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-classics-english"
+    },
+    {
+      "officialName": "Classics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-classics"
+    },
+    {
+      "officialName": "Classics (BA) Part-time",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-classics-part-time"
+    },
+    {
+      "officialName": "Classics (Latin) with Study in Europe BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-classics-latin-study-in-europe"
+    },
+    {
+      "officialName": "Computer Science BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-computer-science"
+    },
+    {
+      "officialName": "Computer Science MEng",
+      "degreeType": "Master of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/meng-computer-science"
+    },
+    {
+      "officialName": "Computer Science with Business Studies BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-computer-science-business"
+    },
+    {
+      "officialName": "Computer Systems Engineering BEng",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/beng-computer-systems-engineering"
+    },
+    {
+      "officialName": "Computer Systems Engineering MEng",
+      "degreeType": "Master of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/meng-computer-systems-engineering"
+    },
+    {
+      "officialName": "Counselling and the Psychotherapeutic Relationship BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-counselling-psychotherapeutic-relationship"
+    },
+    {
+      "officialName": "Cyber Security BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-cyber-security"
+    },
+    {
+      "officialName": "Data Science BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-data-science"
+    },
+    {
+      "officialName": "Data Science MSci",
+      "degreeType": "Master of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/msci-data-science"
+    },
+    {
+      "officialName": "Design and Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-design-global-sustainable-development"
+    },
+    {
+      "officialName": "Design for Sustainable Innovation BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-design-for-sustainable-innovation"
+    },
+    {
+      "officialName": "Digital Futures, Artificial Intelligence and Society BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-digital-futures-artificial-intelligence-society"
+    },
+    {
+      "officialName": "Discrete Mathematics BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-discrete-mathematics"
+    },
+    {
+      "officialName": "Discrete Mathematics MEng",
+      "degreeType": "Master of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/meng-discrete-mathematics"
+    },
+    {
+      "officialName": "Early Childhood BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-early-childhood"
+    },
+    {
+      "officialName": "Economics and Management BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-economics-management"
+    },
+    {
+      "officialName": "Economics BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-economics"
+    },
+    {
+      "officialName": "Economics, Politics and International Studies BSc/BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-bsc-economics-politics-international-studies"
+    },
+    {
+      "officialName": "Economics, Psychology and Philosophy (EPP) BA/BSc",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-bsc-economics-psychology-philosophy"
+    },
+    {
+      "officialName": "Economic Studies and Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-economic-studies-global-sustainable-development"
+    },
+    {
+      "officialName": "Education BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-education"
+    },
+    {
+      "officialName": "Education Studies and Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-education-studies-global-sustainable-development"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering BEng",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/beng-electrical-electronic-engineering"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering MEng",
+      "degreeType": "Master of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/meng-electrical-electronic-engineering"
+    },
+    {
+      "officialName": "Engineering BEng",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/beng-engineering"
+    },
+    {
+      "officialName": "Engineering Business Management BEng",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/beng-engineering-business-management"
+    },
+    {
+      "officialName": "Engineering MEng",
+      "degreeType": "Master of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/meng-engineering"
+    },
+    {
+      "officialName": "English and Classical Civilisation BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-english-classical-civilisation"
+    },
+    {
+      "officialName": "English and Cultural Studies part-time BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-english-cultural-studies-part-time"
+    },
+    {
+      "officialName": "English and French BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-english-french"
+    },
+    {
+      "officialName": "English and German BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-english-german"
+    },
+    {
+      "officialName": "English and Hispanic Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-english-hispanic-studies"
+    },
+    {
+      "officialName": "English and History BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-english-history"
+    },
+    {
+      "officialName": "English and Italian BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-english-italian"
+    },
+    {
+      "officialName": "English and Theatre Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-english-theatre-studies"
+    },
+    {
+      "officialName": "English Language and Linguistics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-english-language-linguistics"
+    },
+    {
+      "officialName": "English Literature and Creative Writing BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-english-literature-creative-writing"
+    },
+    {
+      "officialName": "English Literature BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-english-literature"
+    },
+    {
+      "officialName": "Film and Literature BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-film-literature"
+    },
+    {
+      "officialName": "Film Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-film-studies"
+    },
+    {
+      "officialName": "French and Economics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-french-economics"
+    },
+    {
+      "officialName": "French and History BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-french-history"
+    },
+    {
+      "officialName": "French and Theatre Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-french-theatre-studies"
+    },
+    {
+      "officialName": "French Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-french-studies"
+    },
+    {
+      "officialName": "German and Economics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-german-economics"
+    },
+    {
+      "officialName": "German and History BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-german-history"
+    },
+    {
+      "officialName": "German and Theatre Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-german-theatre"
+    },
+    {
+      "officialName": "German Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-german-studies"
+    },
+    {
+      "officialName": "Global Politics with Integrated Year Abroad in Brussels BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-global-politics"
+    },
+    {
+      "officialName": "Global Sustainable Development and Business Studies BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-global-sustainable-development-business-studies"
+    },
+    {
+      "officialName": "Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-global-sustainable-development"
+    },
+    {
+      "officialName": "Health and Medical Sciences BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-health-medical-sciences"
+    },
+    {
+      "officialName": "Hispanic Studies and Economics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-hispanic-studies-economics"
+    },
+    {
+      "officialName": "Hispanic Studies and Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-hispanic-studies-global-sustainable-development"
+    },
+    {
+      "officialName": "Hispanic Studies and History BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-hispanic-studies-history"
+    },
+    {
+      "officialName": "Hispanic Studies and Theatre Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-hispanic-studies-theatre-studies"
+    },
+    {
+      "officialName": "Hispanic Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-hispanic-studies"
+    },
+    {
+      "officialName": "History and Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-history-global-sustainable-development"
+    },
+    {
+      "officialName": "History and Italian BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-history-italian"
+    },
+    {
+      "officialName": "History and Philosophy BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-history-philosophy"
+    },
+    {
+      "officialName": "History and Politics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-history-politics"
+    },
+    {
+      "officialName": "History and Sociology BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-history-sociology"
+    },
+    {
+      "officialName": "History BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-history"
+    },
+    {
+      "officialName": "History of Art BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-history-art"
+    },
+    {
+      "officialName": "History of Art with Italian BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-history-art-italian"
+    },
+    {
+      "officialName": "History part time BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-history-part-time"
+    },
+    {
+      "officialName": "Human, Social and Political Sciences BA",
+      "degreeType": "Bachelor of Law",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-human-social-political-sciences"
+    },
+    {
+      "officialName": "Integrated Natural Sciences BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-integrated-natural-sciences"
+    },
+    {
+      "officialName": "Integrated Natural Sciences MSci",
+      "degreeType": "Master of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/msci-integrated-natural-sciences"
+    },
+    {
+      "officialName": "International Business and Management BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-international-business-management"
+    },
+    {
+      "officialName": "International Business and Management (with Foundation Year) BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-international-business-management-foundation-year"
+    },
+    {
+      "officialName": "International Business and Management with Marketing BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-international-business-management-marketing"
+    },
+    {
+      "officialName": "Italian and Classics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-italian-classics"
+    },
+    {
+      "officialName": "Italian and Economics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-italian-economics"
+    },
+    {
+      "officialName": "Italian and Theatre Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-italian-theatre-studies"
+    },
+    {
+      "officialName": "Italian Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-italian-studies"
+    },
+    {
+      "officialName": "Law (4 Year) LLB",
+      "degreeType": "Bachelor of Law",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/llb-law-4-years"
+    },
+    {
+      "officialName": "Law and Sociology BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-law-sociology"
+    },
+    {
+      "officialName": "Law LLB",
+      "degreeType": "Bachelor of Law",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/llb-law"
+    },
+    {
+      "officialName": "Law with French LLB",
+      "degreeType": "Bachelor of Law",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/llb-law-french"
+    },
+    {
+      "officialName": "Law with German LLB",
+      "degreeType": "Bachelor of Law",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/llb-law-german"
+    },
+    {
+      "officialName": "Law with Humanities BA",
+      "degreeType": "Bachelor of Law",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-law-humanities"
+    },
+    {
+      "officialName": "Law with Study Abroad in English LLB",
+      "degreeType": "Bachelor of Law",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/llb-law-study-abroad-english"
+    },
+    {
+      "officialName": "Liberal Arts and Sciences BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-liberal-arts-sciences"
+    },
+    {
+      "officialName": "Liberal Arts BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-liberal-arts"
+    },
+    {
+      "officialName": "Life Sciences and Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-life-sciences-global-sustainable-development"
+    },
+    {
+      "officialName": "Linguistics with Modern Language BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-linguistics-with-modern-language-intercalated-year"
+    },
+    {
+      "officialName": "Manufacturing and Mechanical Engineering BEng",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/beng-manufacturing-mechanical-engineering"
+    },
+    {
+      "officialName": "Manufacturing and Mechanical Engineering MEng",
+      "degreeType": "Master of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/meng-manufacturing-mechanical-engineering"
+    },
+    {
+      "officialName": "Mathematics and Philosophy BA/BSc",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-bsc-mathematics-philosophy"
+    },
+    {
+      "officialName": "Mathematics and Physics BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-mathematics-physics"
+    },
+    {
+      "officialName": "Mathematics and Physics MMathPhys",
+      "degreeType": "Master of Mathematics and Physics",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mmathphys-mathematics-physics"
+    },
+    {
+      "officialName": "Mathematics and Statistics BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-mathematics-statistics"
+    },
+    {
+      "officialName": "Mathematics and Statistics MMathStat",
+      "degreeType": "Master of Mathematics and Statistics",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mmathstat-mathematics-statistics"
+    },
+    {
+      "officialName": "Mathematics BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-mathematics"
+    },
+    {
+      "officialName": "Mathematics MMath",
+      "degreeType": "Master of Mathematics",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mmath-mathematics"
+    },
+    {
+      "officialName": "Mechanical Engineering BEng",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/beng-mechanical-engineering"
+    },
+    {
+      "officialName": "Mechanical Engineering MEng",
+      "degreeType": "Master of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/meng-mechanical-engineering"
+    },
+    {
+      "officialName": "Media and Creative Industries BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-media-creative"
+    },
+    {
+      "officialName": "Modern Languages and Economics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-modern-languages-economics"
+    },
+    {
+      "officialName": "Modern Languages and Linguistics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-modern-languages-and-linguistics"
+    },
+    {
+      "officialName": "Modern Languages BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-modern-languages"
+    },
+    {
+      "officialName": "Modern Languages with Linguistics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-modern-languages-with-linguistics"
+    },
+    {
+      "officialName": "Modern Languages with Translation and Transcultural Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-modern-languages-translation-transcultural-studies"
+    },
+    {
+      "officialName": "MORSE BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-morse"
+    },
+    {
+      "officialName": "MORSE MMORSE",
+      "degreeType": "Master of Mathematics, Operational Research, Statistics and Economics",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mmorse-morse"
+    },
+    {
+      "officialName": "Neuroscience BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-neuroscience"
+    },
+    {
+      "officialName": "Neuroscience MBio",
+      "degreeType": "Master of Bioscience",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mbio-neuroscience"
+    },
+    {
+      "officialName": "Neuroscience with Industrial Placement MBio",
+      "degreeType": "Master of Bioscience",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mbio-neuroscience-industrial-placement"
+    },
+    {
+      "officialName": "Neuroscience with Placement Year BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-neuroscience-placement-year"
+    },
+    {
+      "officialName": "Philosophy and Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-philosophy-global-sustainable-development"
+    },
+    {
+      "officialName": "Philosophy and Literature BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-philosophy-literature"
+    },
+    {
+      "officialName": "Philosophy and Politics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-philosophy-politics"
+    },
+    {
+      "officialName": "Philosophy BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-philosophy"
+    },
+    {
+      "officialName": "Philosophy, English Literature and Classics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-philosophy-literature-classics"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics (PPE) BA/BSc",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-bsc-philosophy-politics-economics"
+    },
+    {
+      "officialName": "Philosophy with Psychology BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-philosophy-psychology"
+    },
+    {
+      "officialName": "Physics BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-physics"
+    },
+    {
+      "officialName": "Physics MPhys",
+      "degreeType": "Master of Physics",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mphys-physics"
+    },
+    {
+      "officialName": "Physics with Astrophysics BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-physics-astrophysics"
+    },
+    {
+      "officialName": "Physics with Astrophysics MPhys",
+      "degreeType": "Master of Physics",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/mphys-physics-astrophysics"
+    },
+    {
+      "officialName": "Politics and International Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies"
+    },
+    {
+      "officialName": "Politics and International Studies with Chinese BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies-chinese"
+    },
+    {
+      "officialName": "Politics and Sociology BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-sociology"
+    },
+    {
+      "officialName": "Politics BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-politics"
+    },
+    {
+      "officialName": "Politics, International Studies and French BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies-french"
+    },
+    {
+      "officialName": "Politics, International Studies and German BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies-german"
+    },
+    {
+      "officialName": "Politics, International Studies and Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-politics-international-studies-global-sustainable-development"
+    },
+    {
+      "officialName": "Politics, International Studies and Hispanic Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies-hispanic-studies"
+    },
+    {
+      "officialName": "Politics, International Studies and Italian BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-international-studies-italian"
+    },
+    {
+      "officialName": "Politics, Philosophy and Law (PPL) BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-politics-philosophy-law"
+    },
+    {
+      "officialName": "Professional and Intercultural Communication BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-professional-and-intercultural-communication-intercalated-year"
+    },
+    {
+      "officialName": "Psychology and Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-psychology-global-sustainable-development"
+    },
+    {
+      "officialName": "Psychology BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-psychology"
+    },
+    {
+      "officialName": "Psychology with Education BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-psychology-education"
+    },
+    {
+      "officialName": "Psychology with Linguistics BSc",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/bsc-psychology-linguistics"
+    },
+    {
+      "officialName": "Robotics Engineering with Artificial Intelligence BEng",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/beng-robotics-engineering-artificial-intelligence"
+    },
+    {
+      "officialName": "Social Sciences with Data Science BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-social-sciences-with-data-science"
+    },
+    {
+      "officialName": "Social Work Degree Apprenticeship BA",
+      "degreeType": "BA",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-social-work"
+    },
+    {
+      "officialName": "Sociology and Criminology BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-sociology-criminology"
+    },
+    {
+      "officialName": "Sociology and Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-sociology-global-sustainable-development"
+    },
+    {
+      "officialName": "Sociology BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-sociology"
+    },
+    {
+      "officialName": "Systems Engineering BEng",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/beng-systems-engineering"
+    },
+    {
+      "officialName": "Systems Engineering MEng",
+      "degreeType": "Master of Engineering",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/meng-systems-engineering"
+    },
+    {
+      "officialName": "Theatre and Performance Studies and Global Sustainable Development BASc",
+      "degreeType": "Bachelor of Arts and Sciences",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/basc-theatre-performance-studies-global-sustainable-development"
+    },
+    {
+      "officialName": "Theatre and Performance Studies BA",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://warwick.ac.uk/study/undergraduate/courses/ba-theatre-performance-studies"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "AA - You can hide course cards from the search using the Visibility: Hidden tag",
+      "url": "https://sitebuilder.warwick.ac.uk/sitebuilder2/api/dataentry/entries.json?page=%2Fstudy%2Fundergraduate%2Fcourses%2Fcourse-list",
+      "reason": "Official editorial record explicitly tagged Visibility: Hidden; not a public 2027 course option."
+    },
+    {
+      "officialName": "Early Childhood BA (top-up)",
+      "url": "https://sitebuilder.warwick.ac.uk/sitebuilder2/api/dataentry/entries.json?page=%2Fstudy%2Fundergraduate%2Fcourses%2Fcourse-list",
+      "reason": "Official editorial record explicitly tagged Visibility: Hidden; not a public 2027 course option."
+    },
+    {
+      "officialName": "French Studies BA part-time",
+      "url": "https://sitebuilder.warwick.ac.uk/sitebuilder2/api/dataentry/entries.json?page=%2Fstudy%2Fundergraduate%2Fcourses%2Fcourse-list",
+      "reason": "Official editorial record explicitly tagged Visibility: Hidden; not a public 2027 course option."
+    },
+    {
+      "officialName": "Modern Languages, Business and Management BA",
+      "url": "https://sitebuilder.warwick.ac.uk/sitebuilder2/api/dataentry/entries.json?page=%2Fstudy%2Fundergraduate%2Fcourses%2Fcourse-list",
+      "reason": "Official editorial record explicitly tagged Visibility: Hidden; not a public 2027 course option."
+    }
+  ],
+  "unresolved": []
+}

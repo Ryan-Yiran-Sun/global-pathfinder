@@ -1,0 +1,5 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import { parseMilanExactEvidence } from '../scripts/adapters/milan-exact-program-fields'
+test('teaching language alone is not an applicant language threshold',()=>{const parsed=parseMilanExactEvidence('<h2>Requisiti richiesti</h2><p>Il corso è erogato in inglese.</p><h2>Altre informazioni</h2>');assert.equal(parsed.languageThreshold,'');assert.equal(parsed.explicitTest,false)})
+test('explicit test, B1 threshold, dates and variable fees are retained',()=>{const parsed=parseMilanExactEvidence('<h2>Ammissione e immatricolazione</h2><p>Domanda di ammissione: dal 12/03/2026 al 28/05/2026.</p><h2>Requisiti e conoscenze richieste</h2><p>È obbligatorio sostenere il TOLC-E. È richiesta la conoscenza della lingua inglese di livello B1.</p><h2>Altre informazioni</h2><h2>Costi e agevolazioni</h2><p>Le tasse universitarie sono composte da due rate e sono calcolate in base all’ISEE e al Paese di provenienza.</p><h2>Iscrizione a tempo parziale</h2>');assert.equal(parsed.explicitTest,true);assert.match(parsed.languageThreshold,/B1/);assert.equal(parsed.dates.length,1);assert.equal(parsed.variableFee,true)})

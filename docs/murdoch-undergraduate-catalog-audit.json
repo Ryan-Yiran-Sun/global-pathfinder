@@ -1,0 +1,925 @@
+{
+  "schoolId": "catalog-australia-22",
+  "schoolName": "Murdoch University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://search.murdoch.edu.au/?collection=mu-course-search&tab=courses",
+  "expectedDomains": [
+    "search.murdoch.edu.au",
+    "murdoch.edu.au"
+  ],
+  "catalogAcademicYear": "Live official Course Search checked 2026-07-31",
+  "platform": "Murdoch official interactive Course Search Undergraduate filter",
+  "discoveredCount": 149,
+  "verifiedCount": 145,
+  "excludedCount": 4,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official Undergraduate filter identity is a Diploma, not a bachelor-bearing degree or major.": 1,
+    "Official Undergraduate filter explicitly labels this as Graduate Entry, outside school-leaver undergraduate-entry scope.": 1,
+    "The official finder repeats this exact title and URL on two result positions; retained once and this second presentation is explicitly excluded from the identity set.": 2
+  },
+  "methodology": "Selected Courses then the official Undergraduate study-level filter in the normal browser interface, traversed all eight result pages, retained every exact visible title and official URL, and reconciled the published 149-result denominator. Two exact duplicate presentations were retained once and explicitly excluded; Diploma and Graduate Entry rows are explicit scope exclusions.",
+  "note": "149 published Undergraduate results = 145 verified school-leaver bachelor/major identities + 4 explicit exclusions (including 2 duplicate presentations) + 0 unresolved.",
+  "sourceUrls": [
+    "https://search.murdoch.edu.au/?collection=mu-course-search&tab=courses",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-intba",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-mosc",
+    "https://www.murdoch.edu.au/course/undergraduate/b1395",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-cps",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-phla",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-busi",
+    "https://www.murdoch.edu.au/course/undergraduate/b1389",
+    "https://www.murdoch.edu.au/course/undergraduate/b1399",
+    "https://www.murdoch.edu.au/course/undergraduate/b1343",
+    "https://www.murdoch.edu.au/course/undergraduate/b1367",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-ikp",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-fctx",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-hpe",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-mams",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-jrn",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-asns",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-phtx",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-aia",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-poli",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-ht",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-ds",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-bevs",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-fc",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-iada",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-sus",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-esm",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-cwb",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-pht",
+    "https://www.murdoch.edu.au/course/undergraduate/a1004",
+    "https://www.murdoch.edu.au/course/undergraduate/b1424",
+    "https://www.murdoch.edu.au/course/undergraduate/b1432",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-buis",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-genb",
+    "https://www.murdoch.edu.au/course/undergraduate/b1421",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-pt",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-cams",
+    "https://www.murdoch.edu.au/course/undergraduate/b1411",
+    "https://www.murdoch.edu.au/course/undergraduate/b1368",
+    "https://www.murdoch.edu.au/course/undergraduate/b1404",
+    "https://www.murdoch.edu.au/course/undergraduate/b1356",
+    "https://www.murdoch.edu.au/course/undergraduate/b1402",
+    "https://www.murdoch.edu.au/course/undergraduate/b1426",
+    "https://www.murdoch.edu.au/course/undergraduate/b1346",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-mb",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-ei",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-crib",
+    "https://www.murdoch.edu.au/course/undergraduate/b1410",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-ins",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-fbio",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-ecs",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-phs",
+    "https://www.murdoch.edu.au/course/undergraduate/b1345",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-scp",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-gecs",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-gt",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-jpna",
+    "https://www.murdoch.edu.au/course/undergraduate/b1365",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-miim",
+    "https://www.murdoch.edu.au/course/undergraduate/b1353",
+    "https://www.murdoch.edu.au/course/undergraduate/b1409",
+    "https://www.murdoch.edu.au/course/undergraduate/b1366",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-eree",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-anh",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-bmed",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-amst",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-cfs",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-fbm",
+    "https://www.murdoch.edu.au/course/undergraduate/b1369",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-bnka",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-icae",
+    "https://www.murdoch.edu.au/course/undergraduate/b1418",
+    "https://www.murdoch.edu.au/course/undergraduate/b1419",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-hsta",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-socy",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-ft",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-fbtx",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-gmad",
+    "https://www.murdoch.edu.au/course/undergraduate/b1422",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-legs",
+    "https://www.murdoch.edu.au/course/undergraduate/b1414",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-gsd",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-bhbs",
+    "https://www.murdoch.edu.au/course/undergraduate/b1433",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-cmda",
+    "https://www.murdoch.edu.au/course/undergraduate/b1363",
+    "https://www.murdoch.edu.au/course/undergraduate/b1400",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-sc",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-snd",
+    "https://www.murdoch.edu.au/course/undergraduate/b1362",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-eeng",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-htma",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-csf",
+    "https://www.murdoch.edu.au/course/undergraduate/b1430",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-hrmg",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-cyps",
+    "https://www.murdoch.edu.au/course/undergraduate/b1370",
+    "https://www.murdoch.edu.au/course/undergraduate/b1416",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-gph",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-inda",
+    "https://www.murdoch.edu.au/course/undergraduate/b1360",
+    "https://www.murdoch.edu.au/course/undergraduate/b1374",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-cmsc",
+    "https://www.murdoch.edu.au/course/undergraduate/b1420",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-ste",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-tcs",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-eess",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-dcm",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-thcp",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-acct",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-masc",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-bnut",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-toea",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-ecw",
+    "https://www.murdoch.edu.au/course/undergraduate/b1390",
+    "https://www.murdoch.edu.au/course/undergraduate/b1431",
+    "https://www.murdoch.edu.au/course/undergraduate/b1427",
+    "https://www.murdoch.edu.au/course/undergraduate/b1413",
+    "https://www.murdoch.edu.au/course/undergraduate/b1344",
+    "https://www.murdoch.edu.au/course/undergraduate/b1415",
+    "https://www.murdoch.edu.au/course/undergraduate/b1342",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-crop",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-fbtc",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-phy",
+    "https://www.murdoch.edu.au/course/undergraduate/b1408",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-fina",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-chs",
+    "https://www.murdoch.edu.au/course/undergraduate/b1394",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-finv",
+    "https://www.murdoch.edu.au/course/undergraduate/b1348",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-blwa",
+    "https://www.murdoch.edu.au/course/undergraduate/b1425",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-che",
+    "https://www.murdoch.edu.au/course/undergraduate/b1393",
+    "https://www.murdoch.edu.au/course/undergraduate/b1417",
+    "https://www.murdoch.edu.au/course/undergraduate/b1391",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-hrma",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-pssc",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-mgta",
+    "https://www.murdoch.edu.au/course/undergraduate/b1406",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-ans",
+    "https://www.murdoch.edu.au/course/undergraduate/b1429",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-mkta",
+    "https://www.murdoch.edu.au/course/undergraduate/b1340",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-hum",
+    "https://www.murdoch.edu.au/course/undergraduate/mj-cls",
+    "https://www.murdoch.edu.au/course/undergraduate/b1405",
+    "https://www.murdoch.edu.au/course/undergraduate/b1398"
+  ],
+  "records": [
+    {
+      "officialName": "International Business",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-intba"
+    },
+    {
+      "officialName": "Movement Science",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-mosc"
+    },
+    {
+      "officialName": "Bachelor of Laws",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1395"
+    },
+    {
+      "officialName": "Crop and Pasture Science",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-cps"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-phla"
+    },
+    {
+      "officialName": "Business Intelligence",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-busi"
+    },
+    {
+      "officialName": "Bachelor of Food Science and Nutrition",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1389"
+    },
+    {
+      "officialName": "Bachelor of Science (Environmental and Conservation Sciences)",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1399"
+    },
+    {
+      "officialName": "Bachelor of Creative Media",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1343"
+    },
+    {
+      "officialName": "Bachelor of Business",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1367"
+    },
+    {
+      "officialName": "Indigenous Knowledges and Practices",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-ikp"
+    },
+    {
+      "officialName": "Forensic Chemistry and Toxicology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-fctx"
+    },
+    {
+      "officialName": "Health and Physical Education",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-hpe"
+    },
+    {
+      "officialName": "Mathematics Major Teaching Area",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-mams"
+    },
+    {
+      "officialName": "Journalism and Content Production",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-jrn"
+    },
+    {
+      "officialName": "Asian Studies",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-asns"
+    },
+    {
+      "officialName": "Pharmacology and Toxicology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-phtx"
+    },
+    {
+      "officialName": "Artificial Intelligence and Autonomous Systems",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-aia"
+    },
+    {
+      "officialName": "Politics and International Studies",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-poli"
+    },
+    {
+      "officialName": "History (HASS) Teaching",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-ht"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-ds"
+    },
+    {
+      "officialName": "Biology and Environmental Science Major Teaching Area",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-bevs"
+    },
+    {
+      "officialName": "Forensic Chemistry",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-fc"
+    },
+    {
+      "officialName": "International Aid and Development",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-iada"
+    },
+    {
+      "officialName": "Sustainable Development",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-sus"
+    },
+    {
+      "officialName": "Environmental Science and Management",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-esm"
+    },
+    {
+      "officialName": "Conservation and Wildlife Biology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-cwb"
+    },
+    {
+      "officialName": "Photography",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-pht"
+    },
+    {
+      "officialName": "Bachelor of Applied Social Care",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1424"
+    },
+    {
+      "officialName": "Bachelor of Sport and Exercise Science / Bachelor of Business",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1432"
+    },
+    {
+      "officialName": "Business Information Systems",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-buis"
+    },
+    {
+      "officialName": "Genetics and Biotechnology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-genb"
+    },
+    {
+      "officialName": "Bachelor of Sport and Exercise Science / Master of High Performance Sport",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1421"
+    },
+    {
+      "officialName": "Politics (HASS) Teaching",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-pt"
+    },
+    {
+      "officialName": "Communication and Media Studies",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-cams"
+    },
+    {
+      "officialName": "Bachelor of Science (Physical Sciences)",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1411"
+    },
+    {
+      "officialName": "Bachelor of Education (Secondary Teaching)",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1368"
+    },
+    {
+      "officialName": "Bachelor of Education (Primary Teaching)",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1404"
+    },
+    {
+      "officialName": "Bachelor of Arts",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1356"
+    },
+    {
+      "officialName": "Bachelor of Science / Doctor of Veterinary Medicine",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1402"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science / Master of Infectious Disease Surveillance and Control",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1426"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Criminology",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1346"
+    },
+    {
+      "officialName": "Marine Biology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-mb"
+    },
+    {
+      "officialName": "Entrepreneurship and Innovation",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-ei"
+    },
+    {
+      "officialName": "Criminal Behaviour",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-crib"
+    },
+    {
+      "officialName": "Bachelor of Science (Mathematical Science)",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1410"
+    },
+    {
+      "officialName": "Internetworking and Network Security",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-ins"
+    },
+    {
+      "officialName": "Forensic Biology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-fbio"
+    },
+    {
+      "officialName": "Environment, Conflict and Security",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-ecs"
+    },
+    {
+      "officialName": "Physical Sciences Teaching Major",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-phs"
+    },
+    {
+      "officialName": "Bachelor of Criminology",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1345"
+    },
+    {
+      "officialName": "Screen Production",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-scp"
+    },
+    {
+      "officialName": "Geography and Business & Enterprise (HASS) Major Teaching Area",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-gecs"
+    },
+    {
+      "officialName": "Games Technology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-gt"
+    },
+    {
+      "officialName": "Japanese",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-jpna"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Global Security",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1365"
+    },
+    {
+      "officialName": "Microbiology and Immunology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-miim"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Communication",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1353"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1409"
+    },
+    {
+      "officialName": "Bachelor of Criminology / Bachelor of Global Security",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1366"
+    },
+    {
+      "officialName": "Electrical and Renewable Energy Engineering",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-eree"
+    },
+    {
+      "officialName": "Animal Health",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-anh"
+    },
+    {
+      "officialName": "Biomedicine",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-bmed"
+    },
+    {
+      "officialName": "Applied Mathematics and Statistics",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-amst"
+    },
+    {
+      "officialName": "Child and Family Studies",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-cfs"
+    },
+    {
+      "officialName": "Foundations of Business Management",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-fbm"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Business",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1369"
+    },
+    {
+      "officialName": "Banking",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-bnka"
+    },
+    {
+      "officialName": "Industrial Control and Automation Engineering",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-icae"
+    },
+    {
+      "officialName": "Bachelor of Forensic Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1418"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1419"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-hsta"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-socy"
+    },
+    {
+      "officialName": "FinTech",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-ft"
+    },
+    {
+      "officialName": "Forensic Biology and Toxicology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-fbtx"
+    },
+    {
+      "officialName": "Games Art and Design",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-gmad"
+    },
+    {
+      "officialName": "Bachelor of Health Science / Master of Clinical Chiropractic",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1422"
+    },
+    {
+      "officialName": "Legal Studies",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-legs"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Psychology",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1414"
+    },
+    {
+      "officialName": "Games Design and Development",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-gsd"
+    },
+    {
+      "officialName": "Biology and Human Biology Major Teaching Area",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-bhbs"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1433"
+    },
+    {
+      "officialName": "Community Development",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-cmda"
+    },
+    {
+      "officialName": "Bachelor of Global Security",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1363"
+    },
+    {
+      "officialName": "Bachelor of Sport and Exercise Science / Master of Clinical Exercise Physiology",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1400"
+    },
+    {
+      "officialName": "Strategic Communication",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-sc"
+    },
+    {
+      "officialName": "Sound Design",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-snd"
+    },
+    {
+      "officialName": "Bachelor of Criminology / Bachelor of Communication",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1362"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-eeng"
+    },
+    {
+      "officialName": "Hospitality and Tourism Management",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-htma"
+    },
+    {
+      "officialName": "Cyber Security and Forensics",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-csf"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Biomedical Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1430"
+    },
+    {
+      "officialName": "Human Resources Management (AHRI Accredited)",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-hrmg"
+    },
+    {
+      "officialName": "Cyberspace, Policy and Security",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-cyps"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Arts",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1370"
+    },
+    {
+      "officialName": "Bachelor of Psychology / Bachelor of Criminology",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1416"
+    },
+    {
+      "officialName": "Graphic Design",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-gph"
+    },
+    {
+      "officialName": "Indonesian",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-inda"
+    },
+    {
+      "officialName": "Bachelor of Criminology / Bachelor of Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1360"
+    },
+    {
+      "officialName": "Bachelor of Laboratory Medicine",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1374"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-cmsc"
+    },
+    {
+      "officialName": "Bachelor of Data Analytics",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1420"
+    },
+    {
+      "officialName": "Secondary Teaching English",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-ste"
+    },
+    {
+      "officialName": "Terrorism and Counterterrorism Studies",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-tcs"
+    },
+    {
+      "officialName": "Earth and Environmental Science Major Teaching Area",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-eess"
+    },
+    {
+      "officialName": "Digital Communication",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-dcm"
+    },
+    {
+      "officialName": "Theatre and Creative Production",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-thcp"
+    },
+    {
+      "officialName": "Accounting",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-acct"
+    },
+    {
+      "officialName": "Mathematics and Statistics",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-masc"
+    },
+    {
+      "officialName": "Biochemistry and Nutrition",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-bnut"
+    },
+    {
+      "officialName": "Tourism and Events",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-toea"
+    },
+    {
+      "officialName": "English and Creative Writing",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-ecw"
+    },
+    {
+      "officialName": "Bachelor of Information Technology",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1390"
+    },
+    {
+      "officialName": "Bachelor of Criminology / Bachelor of Forensic Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1431"
+    },
+    {
+      "officialName": "Bachelor of Food Science and Nutrition / Master of Food Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1427"
+    },
+    {
+      "officialName": "Bachelor of Psychology",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1413"
+    },
+    {
+      "officialName": "Bachelor of Communication / Bachelor of Creative Media",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1344"
+    },
+    {
+      "officialName": "Bachelor of Sport and Exercise Science / Bachelor of Psychology",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1415"
+    },
+    {
+      "officialName": "Bachelor of Communication",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1342"
+    },
+    {
+      "officialName": "Crop and Pasture Science",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-crop"
+    },
+    {
+      "officialName": "Forensic Biology and Toxicology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-fbtc"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-phy"
+    },
+    {
+      "officialName": "Bachelor of Engineering Technology",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1408"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-fina"
+    },
+    {
+      "officialName": "Chiropractic Science",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-chs"
+    },
+    {
+      "officialName": "Bachelor of Business / Bachelor of Entrepreneurship and Innovation",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1394"
+    },
+    {
+      "officialName": "Forensic Investigation",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-finv"
+    },
+    {
+      "officialName": "Bachelor of Sport and Exercise Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1348"
+    },
+    {
+      "officialName": "Business Law",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-blwa"
+    },
+    {
+      "officialName": "Bachelor of Forensic Science / Master of Forensic Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1425"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-che"
+    },
+    {
+      "officialName": "Bachelor of Agricultural Science / Bachelor of Business",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1393"
+    },
+    {
+      "officialName": "Bachelor of Nursing",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1417"
+    },
+    {
+      "officialName": "Bachelor of Agricultural Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1391"
+    },
+    {
+      "officialName": "Human Resources Management",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-hrma"
+    },
+    {
+      "officialName": "Psychological Science",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-pssc"
+    },
+    {
+      "officialName": "Management",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-mgta"
+    },
+    {
+      "officialName": "Bachelor of Education (Primary, 1-10 Health and Physical Education)",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1406"
+    },
+    {
+      "officialName": "Animal Science",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-ans"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Forensic Science",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1429"
+    },
+    {
+      "officialName": "Marketing",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-mkta"
+    },
+    {
+      "officialName": "Human Rights",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-hum"
+    },
+    {
+      "officialName": "Clinical Laboratory Science",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/mj-cls"
+    },
+    {
+      "officialName": "Bachelor of Education (Early Childhood and Primary Teaching)",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1405"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Information Technology",
+      "degreeType": "Bachelor-bearing course",
+      "programUrl": "https://www.murdoch.edu.au/course/undergraduate/b1398"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Diploma of Sport and Business",
+      "url": "https://www.murdoch.edu.au/course/undergraduate/a1004",
+      "reason": "Official Undergraduate filter identity is a Diploma, not a bachelor-bearing degree or major."
+    },
+    {
+      "officialName": "Bachelor of Laws (LLB) - Graduate Entry",
+      "url": "https://www.murdoch.edu.au/course/undergraduate/b1340",
+      "reason": "Official Undergraduate filter explicitly labels this as Graduate Entry, outside school-leaver undergraduate-entry scope."
+    },
+    {
+      "officialName": "Duplicate finder presentation 1: Bachelor of Education (Primary Teaching)",
+      "url": "https://www.murdoch.edu.au/course/undergraduate/b1404",
+      "reason": "The official finder repeats this exact title and URL on two result positions; retained once and this second presentation is explicitly excluded from the identity set."
+    },
+    {
+      "officialName": "Duplicate finder presentation 2: Bachelor of Arts",
+      "url": "https://www.murdoch.edu.au/course/undergraduate/b1356",
+      "reason": "The official finder repeats this exact title and URL on two result positions; retained once and this second presentation is explicitly excluded from the identity set."
+    }
+  ],
+  "unresolved": []
+}

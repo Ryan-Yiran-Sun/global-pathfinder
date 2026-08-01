@@ -1,0 +1,768 @@
+{
+  "schoolId": "catalog-canada-21",
+  "schoolName": "Ontario Tech University",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://ontariotechu.ca/programs/undergraduate/index.php",
+  "expectedDomains": [
+    "ontariotechu.ca"
+  ],
+  "catalogAcademicYear": "2026 live undergraduate and college-to-university transfer directory",
+  "platform": "Ontario Tech official programs.json rendered program finder",
+  "discoveredCount": 147,
+  "verifiedCount": 142,
+  "excludedCount": 5,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official directory marks this future program with an asterisk; the exact page states that ministry approval is pending, so it is not imported as an approved current bachelor identity": 2,
+    "Undergraduate diploma, not a bachelor degree identity": 2,
+    "One-semester pre-engineering transition program, not a bachelor degree identity": 1
+  },
+  "methodology": "Used the complete official program finder data response as the denominator (data-program-types 1,3), not navigation links. Every rendered row retains its exact official URL, route, description, award/delivery details and program-type marker. Accepted rows must print a bachelor award. Undergraduate diplomas, the one-semester Pre-Engineering transition route and asterisked programs whose exact page says ministry approval is pending are explicit exclusions. College-to-university transfer, bridge, GAS transfer and advanced-entry routes that award a bachelor degree remain exact, distinct program identities.",
+  "note": "147 official program-finder rows = 142 verified bachelor identities + 5 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://ontariotechu.ca/programs/undergraduate/index.php",
+    "https://ontariotechu.ca/programs/programs.json"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/business/accounting/index.php"
+    },
+    {
+      "officialName": "Adult Learning with Technology",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/adult-learning-with-technology/index.php"
+    },
+    {
+      "officialName": "Aerospace Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/aerospace-engineering/index.php"
+    },
+    {
+      "officialName": "Affective Science and Mental Health",
+      "degreeType": "Bachelor of Arts (Honours), Bachelor of Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/affective-science-and-mental-health/index.php"
+    },
+    {
+      "officialName": "Aging and Learning in an Era of Technology",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/aging-and-learning-in-an-era-of-technology/index.php"
+    },
+    {
+      "officialName": "Allied Health Sciences - Bridge",
+      "degreeType": "Bachelor of Allied Health Sciences (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/health-sciences-and-medicine/allied-health-sciences-bridge/index.php"
+    },
+    {
+      "officialName": "Alternative Dispute Resolution",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/alternative-dispute-resolution/index.php"
+    },
+    {
+      "officialName": "Applied Biotechnology",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/applied-biotechnology/index.php"
+    },
+    {
+      "officialName": "Applied Sociology",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/applied-sociology/index.php"
+    },
+    {
+      "officialName": "Artificial Intelligence (Computer Science)",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/computers-and-technology/artificial-intelligence-computer-science/index.php"
+    },
+    {
+      "officialName": "Artificial Intelligence for Business",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/business/artificial-intelligence-ai-for-business/index.php"
+    },
+    {
+      "officialName": "Artificial Intelligence for Professional Communicators",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/ai-for-professional-communicators/index.php"
+    },
+    {
+      "officialName": "Arts - General",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/arts-general/index.php"
+    },
+    {
+      "officialName": "Arts - General - Advanced Entry",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/arts-general-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Arts - General - GAS Transfer",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/arts-general-gas-transfer/index.php"
+    },
+    {
+      "officialName": "Astrophysics",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/astrophysics/index.php"
+    },
+    {
+      "officialName": "Automotive Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/automotive-engineering/index.php"
+    },
+    {
+      "officialName": "Biological Science",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/biological-science/index.php"
+    },
+    {
+      "officialName": "Biological Science - Advanced Entry",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/science/biological-science-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Biomechanics and Ergonomics",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/health-sciences-and-medicine/biomechanics-and-ergonomics/index.php"
+    },
+    {
+      "officialName": "Biomedical Science",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/biomedical-science/index.php"
+    },
+    {
+      "officialName": "Bruce Power Women in Nuclear Engineering Co-op Program",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/bruce-power-women-in-nuclear-engineering-co-op-program/index.php"
+    },
+    {
+      "officialName": "Business and Society",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/business-society/index.php"
+    },
+    {
+      "officialName": "Chemical Biology",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/chemical-biology/index.php"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/chemistry/index.php"
+    },
+    {
+      "officialName": "Cognitive and Brain Sciences",
+      "degreeType": "Bachelor of Arts (Honours), Bachelor of Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/cognitive-and-brain-sciences/index.php"
+    },
+    {
+      "officialName": "Commerce",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/business/commerce/index.php"
+    },
+    {
+      "officialName": "Commerce - Advanced Entry",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/business/commerce-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Commerce - Bridge",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/business/commerce-bridge/index.php"
+    },
+    {
+      "officialName": "Communication and Digital Media Studies",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/communication-and-digital-media-studies/index.php"
+    },
+    {
+      "officialName": "Communication and Digital Media Studies - Advanced Entry",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/communication-and-digital-media-studies-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Communication and Digital Media Studies - GAS Transfer",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/communication-and-digital-media-studies-gas-transfer/index.php"
+    },
+    {
+      "officialName": "Comprehensive Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/comprehensive-engineering/index.php"
+    },
+    {
+      "officialName": "Computational Physics",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/computational-physics/index.php"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/computers-and-technology/computer-science/index.php"
+    },
+    {
+      "officialName": "Computer Science - Advanced Entry",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/computers-and-technology/computer-science-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Concurrent Education",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/concurrent-education/index.php"
+    },
+    {
+      "officialName": "Creativity, Digital Arts and Entertainment Industries",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/creativity-digital-arts-entertainment-industries/index.php"
+    },
+    {
+      "officialName": "Criminal Justice",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/criminal-justice/index.php"
+    },
+    {
+      "officialName": "Criminology and Justice",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/criminology-and-justice/index.php"
+    },
+    {
+      "officialName": "Criminology and Justice - Advanced Entry",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/criminology-and-justice-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Criminology and Justice - Advanced Entry - Online",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/criminology-and-justice-advanced-entry-online/index.php"
+    },
+    {
+      "officialName": "Criminology and Justice - GAS Transfer",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/criminology-and-justice-gas-transfer/index.php"
+    },
+    {
+      "officialName": "Cybersecurity for Business",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/business/cybersecurity-for-business/index.php"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/computers-and-technology/data-science/index.php"
+    },
+    {
+      "officialName": "Developmental Psychological Science",
+      "degreeType": "Bachelor of Arts (Honours), Bachelor of Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/developmental-and-psychological-science/index.php"
+    },
+    {
+      "officialName": "Developmental Science and Learning",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/developmental-science-and-learning/index.php"
+    },
+    {
+      "officialName": "Digital Technologies",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/digital-technologies/index.php"
+    },
+    {
+      "officialName": "Early Childhood Studies",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/early-childhood-studies/index.php"
+    },
+    {
+      "officialName": "Economics (Commerce)",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/business/economics-commerce/index.php"
+    },
+    {
+      "officialName": "Economics (Political Science)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/economics-political-science/index.php"
+    },
+    {
+      "officialName": "Education, Consecutive, Intermediate/Senior",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/education-consecutive-intermediate-senior/index.php"
+    },
+    {
+      "officialName": "Education, Consecutive, Primary/Junior",
+      "degreeType": "Bachelor of Education",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/education-consecutive-primary-junior/index.php"
+    },
+    {
+      "officialName": "Educational Psychology",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/educational-psychology/index.php"
+    },
+    {
+      "officialName": "Educational Psychology - Advanced Entry",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/education/educational-psychology-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Educational Psychology - GAS Transfer",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/education/educational-psychology-gas-transfer/index.php"
+    },
+    {
+      "officialName": "Educational Studies",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/educational-studies/index.php"
+    },
+    {
+      "officialName": "Educational Studies - Advanced Entry",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/education/educational-studies-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Educational Studies - GAS Transfer",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/education/educational-studies-gas-transfer/index.php"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/electrical-engineering/index.php"
+    },
+    {
+      "officialName": "Energy Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/energy-engineering/index.php"
+    },
+    {
+      "officialName": "Entrepreneurship",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/business/entrepreneurship/index.php"
+    },
+    {
+      "officialName": "Environmental Biology",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/environmental-biology/index.php"
+    },
+    {
+      "officialName": "Equity, Diversity and Inclusion",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/equity-diversity-and-inclusion/index.php"
+    },
+    {
+      "officialName": "Exercise Science and Rehabilitation",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/health-sciences-and-medicine/exercise-science-and-rehabilitation/index.php"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/business/finance/index.php"
+    },
+    {
+      "officialName": "Forensic Psychology",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/forensic-psychology/index.php"
+    },
+    {
+      "officialName": "Forensic Psychology - Advanced Entry",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/forensic-psychology-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Forensic Psychology - GAS Transfer",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/forensic-psychology-gas-transfer/index.php"
+    },
+    {
+      "officialName": "Forensic Science",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/forensic-science/index.php"
+    },
+    {
+      "officialName": "Game Development and Interactive Media",
+      "degreeType": "Bachelor of Information Technology (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/computers-and-technology/information-technology-game-development-and-interactive-media/index.php"
+    },
+    {
+      "officialName": "Global Crime and Justice",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/global-crime-and-justice/index.php"
+    },
+    {
+      "officialName": "Global Studies",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/global-studies/index.php"
+    },
+    {
+      "officialName": "Health Administration",
+      "degreeType": "Bachelor of Health Administration (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/health-sciences-and-medicine/health-administration/index.php"
+    },
+    {
+      "officialName": "Health Sciences",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/health-sciences-and-medicine/health-sciences/index.php"
+    },
+    {
+      "officialName": "Human Health Science",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/health-sciences-and-medicine/human-health-science/index.php"
+    },
+    {
+      "officialName": "Human Rights and Advocacy",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/human-rights-and-advocacy/index.php"
+    },
+    {
+      "officialName": "Inclusive Educational Studies",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/inclusive-educational-studies/index.php"
+    },
+    {
+      "officialName": "Industrial Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/industrial-engineering/index.php"
+    },
+    {
+      "officialName": "Integrated Mathematics and Computer Science",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/computers-and-technology/integrated-math-and-comp-sci/index.php"
+    },
+    {
+      "officialName": "Interactive Computing",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/computers-and-technology/interactive-computing/index.php"
+    },
+    {
+      "officialName": "Internet of Things",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/internet-of-things/index.php"
+    },
+    {
+      "officialName": "Kinesiology",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/health-sciences-and-medicine/kinesiology/index.php"
+    },
+    {
+      "officialName": "Kinesiology - Bridge - Fitness and Health Promotion",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/health-sciences-and-medicine/kinesiology-bridge-fitness-and-health-promotion/index.php"
+    },
+    {
+      "officialName": "Kinesiology Advanced Entry - Fitness and Health Promotion",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/health-sciences-and-medicine/kinesiology-advanced-entry-fitness-and-health-promotion/index.php"
+    },
+    {
+      "officialName": "Kinesiology Advanced Entry - Massage",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/health-sciences-and-medicine/kinesiology-advanced-entry-massage/index.php"
+    },
+    {
+      "officialName": "Kinesiology Advanced Entry - OTA and PTA",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/health-sciences-and-medicine/kinesiology-advanced-entry-ota-and-pta/index.php"
+    },
+    {
+      "officialName": "Law, Technology and Society",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/law-technology-and-society/index.php"
+    },
+    {
+      "officialName": "Learning Sciences and Technology",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/learning-sciences-and-technology/index.php"
+    },
+    {
+      "officialName": "Legal Studies",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/legal-studies/index.php"
+    },
+    {
+      "officialName": "Legal Studies - Accelerated UK LLB pathway",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/legal-studies-accelerated-uk-llb-pathway/index.php"
+    },
+    {
+      "officialName": "Legal Studies - Advanced Entry",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/legal-studies-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Legal Studies - GAS Transfer",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/legal-studies-gas-transfer/index.php"
+    },
+    {
+      "officialName": "Manufacturing Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/manufacturing-engineering/index.php"
+    },
+    {
+      "officialName": "Manufacturing Engineering - Bridge",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/engineering/manufacturing-engineering-pathway/index.php"
+    },
+    {
+      "officialName": "Marine Biology",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/marine-biology/index.php"
+    },
+    {
+      "officialName": "Marketing",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/business/marketing/index.php"
+    },
+    {
+      "officialName": "Mathematics for Science and Industry",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/mathematics-for-science-and-industry/index.php"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/mechanical-engineering/index.php"
+    },
+    {
+      "officialName": "Mechatronics Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/mechatronics-engineering/index.php"
+    },
+    {
+      "officialName": "Medical Laboratory Science",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/health-sciences-and-medicine/medical-laboratory-science/index.php"
+    },
+    {
+      "officialName": "Medical Laboratory Science - Bridge",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/health-sciences-and-medicine/medical-laboratory-science-bridge/index.php"
+    },
+    {
+      "officialName": "Medical Laboratory Science - Northern Access Initiative",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/health-sciences-and-medicine/medical-laboratory-science-northern-access-initiative/index.php"
+    },
+    {
+      "officialName": "Mental Health and Special Education",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/mental-health-and-special-education/index.php"
+    },
+    {
+      "officialName": "Nanophysics",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/nanophysics/index.php"
+    },
+    {
+      "officialName": "Networking and Information Technology Security",
+      "degreeType": "Bachelor of Information Technology (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/computers-and-technology/information-technology-networking-and-information-technology-security/index.php"
+    },
+    {
+      "officialName": "Networking and Information Technology Security - Advanced Entry",
+      "degreeType": "Bachelor of Information Technology (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/computers-and-technology/networking-and-information-technology-security-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Neuroscience",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/neuroscience/index.php"
+    },
+    {
+      "officialName": "Nuclear Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/nuclear-engineering/index.php"
+    },
+    {
+      "officialName": "Nursing - Collaborative",
+      "degreeType": "Bachelor of Science in Nursing (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/health-sciences-and-medicine/nursing-collaborative/index.php"
+    },
+    {
+      "officialName": "Nursing - Post RPN (Advanced Entry)",
+      "degreeType": "Bachelor of Science in Nursing (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/health-sciences-and-medicine/nursing-post-rpn-oshawa/index.php"
+    },
+    {
+      "officialName": "Nursing - Second Entry",
+      "degreeType": "Bachelor of Science in Nursing (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/health-sciences-and-medicine/nursing-second-entry/index.php"
+    },
+    {
+      "officialName": "Organizational Behaviour and Human Resources Management",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/business/organizational-behaviour-and-human-resources-management/index.php"
+    },
+    {
+      "officialName": "Pharmaceutical Chemistry",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/pharmaceutical-chemistry/index.php"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/physics/index.php"
+    },
+    {
+      "officialName": "Policing in Society",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/policing-in-society/index.php"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/political-science/index.php"
+    },
+    {
+      "officialName": "Political Science - Advanced Entry",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/political-science-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Political Science - GAS Transfer",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/political-science-gas-transfer/index.php"
+    },
+    {
+      "officialName": "Psychology - Advanced Entry",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/psychology-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Psychology - GAS Transfer",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/psychology-gas-transfer/index.php"
+    },
+    {
+      "officialName": "Psychology (Bachelor of Arts)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/psychology-bachelor-of-arts/index.php"
+    },
+    {
+      "officialName": "Psychology (Bachelor of Science)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/psychology-bachelor-of-science/index.php"
+    },
+    {
+      "officialName": "Public Health",
+      "degreeType": "Bachelor of Health Science (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/health-sciences-and-medicine/public-health/index.php"
+    },
+    {
+      "officialName": "Railway Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/railway-engineering/index.php"
+    },
+    {
+      "officialName": "Science, Technology and Society",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/science-technology-and-society/index.php"
+    },
+    {
+      "officialName": "Smart Grid",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/smart-grid/index.php"
+    },
+    {
+      "officialName": "Social Innovation and Entrepreneurship",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/social-innovation-and-entrepreneurship/index.php"
+    },
+    {
+      "officialName": "Society, Technology and Human Values",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/society-technology-and-human-values/index.php"
+    },
+    {
+      "officialName": "Sociology, Technology and Innovation",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/sociology-technology-and-innovation/index.php"
+    },
+    {
+      "officialName": "Sociology, Technology and Innovation - Advanced entry",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/college-to-university-transfer/social-science-and-humanities/sociology-technology-and-innovation-advanced-entry/index.php"
+    },
+    {
+      "officialName": "Software Development",
+      "degreeType": "Bachelor of Science (Honours), Bachelor of Science and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/computers-and-technology/software-development/index.php"
+    },
+    {
+      "officialName": "Software Engineering",
+      "degreeType": "Bachelor of Engineering (Honours), Bachelor of Engineering and Management (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/engineering/software-engineering/index.php"
+    },
+    {
+      "officialName": "Special Education",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/education/special-education/index.php"
+    },
+    {
+      "officialName": "Strategic Communication, Social Media and Society",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/strategic-comms-social-media-society/index.php"
+    },
+    {
+      "officialName": "Sustainability",
+      "degreeType": "Bachelor of Arts and Science (Hons)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/science/sustainability/index.php"
+    },
+    {
+      "officialName": "Technology Management (Bachelor of Commerce)",
+      "degreeType": "Bachelor of Commerce (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/business/technology-management-bcom/index.php"
+    },
+    {
+      "officialName": "Technology Management (Bachelor of Information Technology)",
+      "degreeType": "Bachelor of Information Technology (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/computers-and-technology/technology-management-bit/index.php"
+    },
+    {
+      "officialName": "Victimology and Victim Studies",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/victimology-and-victim-studies/index.php"
+    },
+    {
+      "officialName": "Video Games, Creative Industries and Society (Bachelor of Arts)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/video-games-creative-industries-and-society-ba/index.php"
+    },
+    {
+      "officialName": "Video Games, Creative Industries and Society (Bachelor of Information Technology)",
+      "degreeType": "Bachelor of Information Technology (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/computers-and-technology/video-games-creative-industries-and-society-bit/index.php"
+    },
+    {
+      "officialName": "Youth, Crime and Justice",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/youth-crime-and-justice/index.php"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Business Analytics and Artificial Intelligence",
+      "url": "https://ontariotechu.ca/programs/undergraduate/business/business-analytics-and-artificial-intelligence/index.php",
+      "reason": "Official directory marks this future program with an asterisk; the exact page states that ministry approval is pending, so it is not imported as an approved current bachelor identity"
+    },
+    {
+      "officialName": "Artificial Intelligence Engineering",
+      "url": "https://ontariotechu.ca/programs/undergraduate/engineering/artificial-intelligence-engineering/index.php",
+      "reason": "Official directory marks this future program with an asterisk; the exact page states that ministry approval is pending, so it is not imported as an approved current bachelor identity"
+    },
+    {
+      "officialName": "Facilitating Adult Learning with Technology - Undergraduate Diploma",
+      "url": "https://ontariotechu.ca/programs/college-to-university-transfer/education/facilitating-adult-learning-with-technology-diploma/index.php",
+      "reason": "Undergraduate diploma, not a bachelor degree identity"
+    },
+    {
+      "officialName": "Pre-Engineering",
+      "url": "https://ontariotechu.ca/programs/undergraduate/engineering/pre-engineering/index.php",
+      "reason": "One-semester pre-engineering transition program, not a bachelor degree identity"
+    },
+    {
+      "officialName": "Public Policy - Undergraduate Diploma",
+      "url": "https://ontariotechu.ca/programs/undergraduate/social-science-and-humanities/public-policy-undergraduate-diploma/index.php",
+      "reason": "Undergraduate diploma, not a bachelor degree identity"
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,2708 @@
+{
+  "schoolId": "catalog-united-states-45",
+  "schoolName": "University of Colorado Boulder",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://catalog.colorado.edu/programs-a-z/",
+  "expectedDomains": [
+    "catalog.colorado.edu"
+  ],
+  "catalogAcademicYear": "2026-27",
+  "platform": "CourseLeaf courseleaf-filter-major",
+  "discoveredCount": 535,
+  "verifiedCount": 86,
+  "excludedCount": 449,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Graduate or other non-major catalog row": 318,
+    "Certificate": 45,
+    "Minor": 85,
+    "Post-baccalaureate program": 1
+  },
+  "methodology": "Parsed the complete official CourseLeaf courseleaf-filter-major enumeration, asserted its named table/filter boundary and classified every official row. Exact undergraduate majors are accepted; every other row has an explicit exclusion reason; missing links or unknown undergraduate row shapes remain unresolved.",
+  "note": "535 official rows reconciled as 86 exact undergraduate identities plus 449 explicit exclusions and 0 unresolved.",
+  "sourceUrls": [
+    "https://catalog.colorado.edu/programs-a-z/"
+  ],
+  "records": [
+    {
+      "officialName": "Aerospace Engineering Sciences - Bachelor of Science (BSAE)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/aerospace-engineering-sciences/aerospace-engineering-science-bachelor-science-bsae"
+    },
+    {
+      "officialName": "Anthropology - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/anthropology/anthropology-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Applied Computer Science - Post-Baccalaureate Bachelor of Science (BSACS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/computer-science/applied-computer-science-post-baccalaureate-bachelor-science-bsacs"
+    },
+    {
+      "officialName": "Applied Mathematics - Bachelor of Science (BSAM)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/applied-mathematics/applied-mathematics-bachelor-science-bsam"
+    },
+    {
+      "officialName": "Architectural Engineering - Bachelor of Science (BSARE)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/civil-environmental-architectural-engineering/architectural-engineering-bachelor-science-bsare"
+    },
+    {
+      "officialName": "Art History - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/art-art-history/art-history-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Art Practices - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/art-art-history/art-practices-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Art Practices - Bachelor of Fine Arts (BFA)",
+      "degreeType": "Bachelor of Fine Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/art-art-history/art-practices-bachelor-fine-arts-bfa"
+    },
+    {
+      "officialName": "Asian Studies - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/asian-studies/asian-studies-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Astrophysical and Planetary Sciences - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/astrophysical-planetary-sciences/astrophysical-planetary-sciences-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Astrophysical and Planetary Sciences - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/astrophysical-planetary-sciences/astrophysical-planetary-sciences-bachelor-science-bs"
+    },
+    {
+      "officialName": "Atmospheric and Oceanic Sciences - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/atmospheric-oceanic-sciences/atmospheric-oceanic-sciences-bachelor-science-bs"
+    },
+    {
+      "officialName": "Biochemistry - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/biochemistry/biochemistry-bachelor-science-bs"
+    },
+    {
+      "officialName": "Biological Engineering - Bachelor of Science (BSBE)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/chemical-biological-engineering/biological-engineering-bachelor-science-bsbe"
+    },
+    {
+      "officialName": "Biomedical Engineering - Bachelor of Science (BSBM)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/biomedical-engineering/biomedical-engineering-bachelor-science-bsbm"
+    },
+    {
+      "officialName": "Business Administration - Bachelor of Science (BSBA)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/business/programs-study/business-administration/business-administration-bachelor-science-bsba"
+    },
+    {
+      "officialName": "Chemical Engineering - Bachelor of Science (BSCHE)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/chemical-biological-engineering/chemical-engineering-bachelor-science-bsche"
+    },
+    {
+      "officialName": "Chemistry - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/chemistry/chemistry-bachelor-science-bs"
+    },
+    {
+      "officialName": "Chinese - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/asian-languages-civilizations/chinese-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Cinema Studies - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/cinema-studies-moving-image-arts/cinema-studies-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Cinema Studies and Moving Image Arts - Bachelor of Fine Arts (BFA)",
+      "degreeType": "Bachelor of Fine Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/cinema-studies-moving-image-arts/cinema-studies-moving-image-arts-bachelor-fine-arts-bfa"
+    },
+    {
+      "officialName": "Civil Engineering - Bachelor of Science (BSCV)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/civil-environmental-architectural-engineering/civil-engineering-bachelor-science-bscv"
+    },
+    {
+      "officialName": "Classics - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/classics/classics-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Communication - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/communication/communication-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Computer Science - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/computer-science/computer-science-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Computer Science - Bachelor of Science (BSCS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/computer-science/computer-science-bachelor-science-bscs"
+    },
+    {
+      "officialName": "Creative Technology and Design - Bachelor of Science (BSCTD)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/creative-technology-design/creative-technology-design-bachelor-science-bsctd"
+    },
+    {
+      "officialName": "Dance - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/theatre-dance/dance-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Dance - Bachelor of Fine Arts (BFA)",
+      "degreeType": "Bachelor of Fine Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/theatre-dance/dance-bachelor-fine-arts-bfa"
+    },
+    {
+      "officialName": "Distributed Studies Program",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/distributed-studies-program"
+    },
+    {
+      "officialName": "Earth Science - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/earth-science/earth-science-bachelor-science-bs"
+    },
+    {
+      "officialName": "Ecology and Evolutionary Biology - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/ecology-evolutionary-biology/ecology-evolutionary-biology-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Economics - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/economics/economics-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Education Studies - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/education/programs-study/education-studies-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Electrical Engineering - Bachelor of Science (BSEE)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/electrical-computer-energy-engineering/electrical-engineering-bachelor-science-bsee"
+    },
+    {
+      "officialName": "Electrical and Computer Engineering - Bachelor of Science (BSEC)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/electrical-computer-energy-engineering/electrical-computer-engineering-bachelor-science-bsec"
+    },
+    {
+      "officialName": "Elementary Education - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/education/programs-study/elementary-education-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Engineering Physics - Bachelor of Science (BSEP)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/engineering-physics/engineering-physics-bachelor-science-bsep"
+    },
+    {
+      "officialName": "English - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/english/english-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Environmental Engineering - Bachelor of Science (BSEV)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/civil-environmental-architectural-engineering/environmental-engineering-bachelor-science-bsev"
+    },
+    {
+      "officialName": "Environmental Studies - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/environmental-studies/environmental-studies-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Ethnic Studies - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/ethnic-studies/ethnic-studies-bachelor-arts-ba"
+    },
+    {
+      "officialName": "French - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/french-italian/french-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Geography - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/geography/geography-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Geography - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/geography/geography-bachelor-science-bs"
+    },
+    {
+      "officialName": "German Studies - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/germanic-slavic-languages-literatures/german-studies-bachelor-arts-ba"
+    },
+    {
+      "officialName": "History - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/history/history-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Humanities - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/humanities/humanities-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Information Science - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/information-science/information-science-bachelor-science-bs"
+    },
+    {
+      "officialName": "Integrated Business and Engineering - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/business/programs-study/business-administration/integrated-business-engineering-bachelor-science-bs"
+    },
+    {
+      "officialName": "Integrated Design Engineering - Bachelor of Science (BSIDE)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/integrated-design-engineering/integrated-design-engineering-bside"
+    },
+    {
+      "officialName": "Integrative Physiology - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/integrative-physiology/integrative-physiology-bachelor-science-bs"
+    },
+    {
+      "officialName": "International Affairs - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/international-affairs/international-affairs-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Italian - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/french-italian/italian-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Japanese - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/asian-languages-civilizations/japanese-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Jewish Studies - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/jewish-studies/jewish-studies-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Journalism - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/journalism/journalism-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Leadership and Community Engagement - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/education/programs-study/leadership-community-engagement-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Linguistics - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/linguistics/linguistics-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Mathematics - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/mathematics/mathematics-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Mathematics - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/mathematics/mathematics-bachelor-science-bs"
+    },
+    {
+      "officialName": "Mechanical Engineering - Bachelor of Science (BSME)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/mechanical-engineering/mechanical-engineering-bachelor-science-bsme"
+    },
+    {
+      "officialName": "Media Production - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/critical-media-practices/media-production-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Media Studies - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/media-studies/media-studies-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Middle and High School Teaching - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/education/programs-study/middle-high-school-teaching-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Molecular, Cellular and Developmental Biology - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/molecular-cellular-developmental-biology/molecular-cellular-developmental-biology-bachelor-science-bs"
+    },
+    {
+      "officialName": "Music - Bachelor of Arts in Music (BAMus)",
+      "degreeType": "Bachelor of Arts in Music ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/music/programs-study/music/music-bachelor-arts-music-bamus"
+    },
+    {
+      "officialName": "Music - Bachelor of Music (BMus)",
+      "degreeType": "Bachelor of Music ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/music/programs-study/music/music-bachelor-music-bmus"
+    },
+    {
+      "officialName": "Neuroscience - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/psychology-neuroscience/neuroscience-bachelor-science-bs"
+    },
+    {
+      "officialName": "Philosophy - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/philosophy/philosophy-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Physics - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/physics/physics-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Physics - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/physics/physics-bachelor-science-bs"
+    },
+    {
+      "officialName": "Political Science - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/political-science/political-science-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Psychology - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/psychology-neuroscience/psychology-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Public Health - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/public-health/public-health-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Religious Studies - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/religious-studies/religious-studies-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Russian, East European and Eurasian Studies - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/germanic-slavic-languages-literatures/russian-east-european-eurasian-studies-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Sociology - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/sociology/sociology-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Spanish - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/spanish-portuguese/spanish-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Speech, Language and Hearing Sciences - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/speech-language-hearing-sciences/speech-language-hearing-sciences-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Statistics and Data Science - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/applied-mathematics/statistics-data-science-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Statistics and Data Science - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/applied-mathematics/statistics-data-science-bachelor-science-bs"
+    },
+    {
+      "officialName": "Strategic Communication - Bachelor of Science (BS)",
+      "degreeType": "Bachelor of Science ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/advertising-public-relations-design/strategic-communication-bachelor-science-bs"
+    },
+    {
+      "officialName": "Theatre - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/theatre-dance/theatre-bachelor-arts-ba"
+    },
+    {
+      "officialName": "Theatre - Bachelor of Fine Arts (BFA)",
+      "degreeType": "Bachelor of Fine Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/theatre-dance/theatre-bachelor-fine-arts-bfa"
+    },
+    {
+      "officialName": "Women and Gender Studies - Bachelor of Arts (BA)",
+      "degreeType": "Bachelor of Arts ",
+      "programUrl": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/women-gender-studies/women-gender-studies-bachelor-arts-ba"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Accounting - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/accounting-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Actuarial Studies and Quantitative Finance - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/actuarial-studies-quantitative-finance/actuarial-studies-quantitative-finance-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Advanced Mechanics and Failure Analysis - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/mechanical-engineering/advanced-mechanics-failure-analysis-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Aerospace Engineering Management - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-management/engineering-management-aerospace-industry-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Aerospace Engineering Sciences - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/aerospace-engineering-sciences/aerospace-engineering-sciences-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Aerospace Engineering Sciences - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/aerospace-engineering-sciences/aerospace-engineering-sciences-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Aerospace Engineering Sciences - Professional Master of Science (MSAES)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/aerospace-engineering-sciences/aerospace-engineering-sciences-professional-master-science-msaes",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "American Indian Law - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/law/programs-study/american-indian-law-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "American Sign Language & Deaf Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/linguistics/american-sign-language-deaf-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Animals and Society - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/sociology/animals-society-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Anthropology - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/anthropology/anthropology-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Anthropology - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/anthropology/anthropology-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Anthropology - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/anthropology/anthropology-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Applied Mathematics - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/applied-mathematics/applied-mathematics-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Applied Mathematics - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/applied-mathematics/applied-mathematics-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Applied Mathematics - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/applied-mathematics/applied-mathematics-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Applied Mathematics - Professional Master of Science (MSAM)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/applied-mathematics/applied-mathematics-professional-master-science-msam",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Applied Public Writing - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/applied-public-writing-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Applied Shakespeare - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/theatre-dance/applied-shakespeare-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Arabic - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/asian-languages-civilizations/arabic-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Architectural Engineering - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/architectural-engineering/architectural-engineering-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Architectural Engineering - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/architectural-engineering/architectural-engineering-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Architectural Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/civil-environmental-architectural-engineering/architectural-engineering-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Architectural Engineering - Professional Master of Science (MSAE)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/architectural-engineering/architectural-engineering-professional-master-science-msae",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Architectural Lighting - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-applied-science/architectural-lighting-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Architectural Lighting Design Process - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/architectural-lighting-design-process-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Architecture - Bachelor of Environmental Design (BEV)",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/environmental-design/architecture-bachelor-environmental-design-bev",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Arctic Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/geography/arctic-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Arduino - Design and Implementation Fundamentals - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/arduino-design-implementation-fundamentals-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Art History - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/art-art-history/art-history-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Art History - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/art-art-history/art-history-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Art Practices - Master of Fine Arts (MFA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/art-art-history/art-practices-master-fine-arts-mfa",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Art Practices - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/art-art-history/art-practices-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Art and Social Change - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/french-italian/art-social-change-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Artificial Intelligence - Graduate Certificate (Online)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/computer-science/artificial-intelligence-graduate-certificate-online",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Artificial Intelligence - Master of Science (MSAI)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/computer-science/artificial-intelligence-master-science-msai",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Artificial Intelligence - Master of Science (MSAI) Online",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/computer-science/artificial-intelligence-master-science-msai-online",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Artist Diploma: Chamber Music Performance - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/music/programs-study/music/artist-diploma-chamber-music-performance-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Artist Diploma: Opera and Solo Vocal Performance - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/music/programs-study/music/artist-diploma-opera-solo-vocal-performance-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Artist Diploma: Orchestral Performance - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/music/programs-study/music/artist-diploma-orchestral-performance-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Artist Diploma: Solo Instrumental Performance - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/music/programs-study/music/artist-diploma-solo-instrumental-performance-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Artist Diploma: String Quartet Performance - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/music/programs-study/music/artist-diploma-string-quartet-performance-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Artist Diploma: Vocal Coaching - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/music/programs-study/music/artist-diploma-vocal-coaching-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Arts Administration - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/arts-administration-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Arts of the Americas - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/art-art-history/arts-americas-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Asian Languages and Civilizations - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/asian-languages-civilizations/asian-languages-civilizations-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Asian Languages and Civilizations - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/asian-languages-civilizations/asian-languages-civilizations-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Asian Studies - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/asian-studies/asian-studies-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Asian Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/asian-studies/asian-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Astrodynamics and Satellite Navigation Systems - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/aerospace-engineering-sciences/astrodynamics-satellite-navigation-systems-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Astrophysical and Planetary Sciences - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/astrophysical-planetary-sciences/astrophysical-planetary-sciences-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Astrophysical and Planetary Sciences - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/astrophysical-planetary-sciences/astrophysical-planetary-sciences-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Astrophysical and Planetary Sciences - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/astrophysical-planetary-sciences/astrophysical-planetary-sciences-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Asynchronous Teaching & Course Design: Foundations - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/asynchronous-teaching-course-design-foundations-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Atmospheric and Oceanic Sciences - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/atmospheric-oceanic-sciences/atmospheric-oceanic-sciences-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Atmospheric and Oceanic Sciences - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/atmospheric-oceanic-sciences/atmospheric-oceanic-sciences-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Atmospheric and Oceanic Sciences - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/atmospheric-oceanic-sciences/atmospheric-oceanic-sciences-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Atmospheric and Oceanic Sciences - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/atmospheric-oceanic-sciences/atmospheric-oceanic-sciences-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Audiology - Doctor of Audiology (AuD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/speech-language-hearing-sciences/audiology-doctor-audiology-aud",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Behavioral Genetics - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/behavioral-genetics/behavioral-genetics-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Best Practices for Teaching with Canvas - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/best-practices-teaching-canvas-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Biochemistry - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/biochemistry/biochemistry-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Biochemistry - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/biochemistry/biochemistry-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Biochemistry - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/biochemistry/biochemistry-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Biological Engineering - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/chemical-engineering/biological-engineering-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Biological Engineering - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/chemical-engineering/biological-engineering-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Biological Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/chemical-biological-engineering/biological-engineering-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Biomedical Engineering - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/biomedical-engineering/biomedical-engineering-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Biomedical Engineering - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/mechanical-engineering/biomedical-engineering-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Biomedical Engineering - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/biomedical-engineering/biomedical-engineering-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Biomedical Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/biomedical-engineering/biomedical-engineering-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "British and Irish Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/british-irish-studies/british-irish-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Building Resilient Communities Through Outdoor Recreation - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/environmental-studies/outdoor-recreation-economy-master-science-ms/building-resilient-communities-outdoor-recreation-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Business - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/business/programs-study/business-administration/business-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Business Administration - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/business-administration/business-administration-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Business Administration - Master of Business Administration (MBA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/business-administration/business-administration-master-business-administration-mba",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Business Analytic Methods - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/business-analytic-methods-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Business Analytics - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/business-analytics-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Business Analytics - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/business-analytics-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Business Leadership - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/business/programs-study/business-administration/business-leadership-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Canvas Course Design Mastery - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/canvas-course-design-mastery-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Care, Health and Resilience - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/sociology/care-health-resilience-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Caregiving and Collaborative Problem Solving - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/caregiving-collaborative-problem-solving-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Central and East European Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/central-east-european-studies/central-east-european-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Chemical Engineering - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/chemical-engineering/chemical-engineering-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Chemical Engineering - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/chemical-engineering/chemical-engineering-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Chemical Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/chemical-biological-engineering/chemical-engineering-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Chemical Physics - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/chemistry/chemical-physics-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Chemistry - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/chemistry/chemistry-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Chemistry - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/chemistry/chemistry-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Chemistry - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/chemistry/chemistry-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Chinese - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/asian-languages-civilizations/chinese-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Cinema Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/cinema-studies-moving-image-arts/cinema-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Civil Engineering - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/civil-engineering/civil-engineering-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Civil Engineering - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/civil-engineering/civil-engineering-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Civil Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/civil-environmental-architectural-engineering/civil-engineering-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Civil Engineering - Professional Master of Science (MSCVE)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/civil-engineering/civil-engineering-professional-master-science-mscve",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Civil Rights and Racial Justice - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/law/programs-study/civil-rights-racial-justice-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Classics - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/classics/classics-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Classics - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/classics/classics-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Classics - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/classics/classics-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Climate Action for Business - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/climate-action-business-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Climate Justice Leadership Ally - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/climate-justice-leadership-ally-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Cognitive Science - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/cognitive-science/cognitive-science-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Cognitive Science - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/cognitive-science/cognitive-science-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Cognitive Science - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/cognitive-science/cognitive-science-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "College Teaching - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/college-teaching-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "College Teaching in Practice - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/college-teaching-practice-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Communication - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/communication/communication-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Communication - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/communication/communication-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Communication - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/communication/communication-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Computational Biology - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/computer-science/computational-biology-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Computational Linguistics, Analytics, Search and Informatics - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/computational-linguistics-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Computer Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/electrical-computer-energy-engineering/computer-engineering-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Computer Science - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/computer-science/computer-science-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Computer Science - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/computer-science/computer-science-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Computer Science - Master of Science (MS) Online",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/computer-science/computer-science-master-science-ms-online",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Computer Science - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/computer-science/computer-science-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Computer Science - Professional Master of Science (MSCPS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/computer-science/computer-science-professional-master-science-mscps",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Corporate Communication - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/advertising-public-relations-media-design/corporate-communication-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Creative Technology and Design - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/creative-technology-design/creative-technology-design-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Creative Technology and Design - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/creative-technology-design/creative-technology-design-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Creative Technology and Design - Professional Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/creative-technology-design/creative-technology-design-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Creative Writing - Master of Fine Arts (MFA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/english/creative-writing-master-fine-arts-mfa",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Creative Writing - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/english/creative-writing-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Critical Dialogic Pedagogy - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/critical-dialogic-pedagogy-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Critical Ethnic Studies - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/ethnic-studies/critical-ethnic-studies-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Critical Ethnic Studies - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/ethnic-studies/critical-ethnic-studies-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Critical Sport Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/ethnic-studies/critical-sport-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Critical Theory - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/germanic-slavic-languages-literatures/critical-theory-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Cultivating Compassion and Dignity in Ourselves and Our Schools - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/teacher-leadership/cultivating-compassion-dignity-ourselves-our-schools-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Cultivating Inclusivity and Belonging - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/cultivating-inclusivity-belonging-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Culture, Language and Social Practice - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/linguistics/culture-language-social-practice-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Curriculum and Instruction - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/curriculum-instruction/education-curriculum-instruction-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Dance - Master of Fine Arts (MFA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/theatre-dance/dance-master-fine-arts-mfa",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Dance - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/theatre-dance/dance-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Data Science - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/data-science/data-science-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Data Science - Graduate Certificate (Online)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/data-science/data-science-graduate-certificate-online",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Data Science - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/data-science/data-science-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Data Science - Master of Science (MS) Online",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/data-science/data-science-master-science-ms-online",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Data Science - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/information-science/data-science-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Data Science Statistics - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/applied-mathematics/data-science-statistics-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Design Technologies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/creative-technology-design/design-technologies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Design for the Circular Economy - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-management/design-circular-economy-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Design for the Circular Economy - Graduate Certificate (Online)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-management/engineering-management-master-engineering-me-online/design-circular-economy-graduate-certificate-online",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Designing and Executing Social Innovations - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/designing-executing-social-innovations-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Designing for Learning: Inquiry-Based Pedagogy for K–12 Educators - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/teacher-leadership/designing-learning-inquiry-based-pedagogy-for-k-12-educators-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Development Studies - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/geography/development-studies-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Digital Humanities - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/digital-humanities-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Earth Data Analytics - Foundations - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/earth-data-analytics-foundations-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Earth Science - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/earth-science/earth-science-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Earth Science - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/earth-science/earth-science-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Earth Science - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/earth-science/earth-science-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Ecology and Evolutionary Biology - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/ecology-evolutionary-biology/ecology-evolutionary-biology-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Ecology and Evolutionary Biology - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/ecology-evolutionary-biology/ecology-evolutionary-biology-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Ecology and Evolutionary Biology - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/ecology-evolutionary-biology/ecology-evolutionary-biology-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Economics - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/economics/economics-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Economics - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/economics/economics-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Economics - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/economics/economics-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Education - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/education-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Education - Equity, Bilingualism and Biliteracy - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/educational-equity-cultural-diversity/equity-bilingualism-biliteracy-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Education - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/education/programs-study/education-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Educational Foundations, Policy and Practice - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/educational-foundations-policy-practice/educational-foundations-policy-practice-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Electrical & Computer Engineering - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/electrical-computer-and-energy-engineering/electrical-computer-engineering-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Electrical & Computer Engineering - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/electrical-computer-and-energy-engineering/electrical-computer-engineering-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Electrical & Computer Engineering - Master of Science (MSECE) Online",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/electrical-computer-and-energy-engineering/electrical-computer-engineering-master-science-online-msece",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Electrical & Computer Engineering - Professional Master of Science (MSECE)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/electrical-computer-and-energy-engineering/electrical-computer-engineering-professional-master-science-msece",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Electrical Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/electrical-computer-energy-engineering/electrical-engineering-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Embedded Systems Engineering - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-applied-science/embedded-systems-engineering-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Emergent Technologies and Media Art Practices - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/critical-media-practices/emergent-technologies-media-art-practices-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Emergent Technologies and Media Arts Practices - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/critical-media-practices/emergent-technologies-media-arts-practices-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Energy Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/mechanical-engineering/energy-engineering-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Engineering Education - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-applied-science/engineering-education-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Engineering Entrepreneurship - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/engineering-management/engineering-entrepreneurship-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Engineering Innovation and Entrepreneurship - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-management/innovation-entrepreneurship-engineering-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Engineering Leadership - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/engineering-applied-science/engineering-leadership-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Engineering Management - Graduate Certificate (Online)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-management/engineering-management-master-engineering-me-online/engineering-management-graduate-certificate-online",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Engineering Management - Master of Engineering (ME)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-management/engineering-management-master-engineering-me",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Engineering Management - Master of Engineering (ME) Online",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-management/engineering-management-master-engineering-me-online",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Engineering Management - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/engineering-management/engineering-management-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Engineering, Ethics and Society - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/engineering-ethics-society/engineering-ethics-society-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "English - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/english/english-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "English - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/english/english-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "English - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/english/english-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Entrepreneurial Law - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/law/programs-study/entrepreneurial-law-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Entrepreneurial Startup Skills - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/entrepreneurial-startup-skills-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Entrepreneurial Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/business/programs-study/business-administration/entrepreneurial-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Environment - Master of the Environment (MENV)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/environmental-studies/environment-master-environment-menv",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Environmental Engineering - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/environmental-engineering/environmental-engineering-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Environmental Engineering - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/environmental-engineering/environmental-engineering-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Environmental Engineering - Professional Master of Science (MSENV)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/environmental-engineering/environmental-engineering-professional-master-science-msenv",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Environmental Justice - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/environmental-justice-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Environmental Planning - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/environmental-design/environmental-planning-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Environmental Products of Design - Bachelor of Environmental Design (BEV)",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/environmental-design/environmental-products-design-bachelor-environmental-design-bev",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Environmental Studies - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/environmental-studies/environmental-studies-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Environmental Studies - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/environmental-studies/environmental-studies-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Environmental Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/environmental-studies/environmental-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Environmental, Natural Resources and Energy Law - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/law/programs-study/environmental-natural-resources-energy-law-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Equitable Approaches to Community-Engaged Research - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/equitable-approaches-community-engaged-research-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Equity-Oriented Partnerships - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/equity-oriented-partnerships-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Ethnic Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/ethnic-studies/ethnic-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "European Union Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/international-affairs/european-union-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Executive Engineering Leadership - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-management/executive-engineering-leadership-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Finance - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/finance-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Food Engineering - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/mechanical-engineering/food-engineering-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Foundations in Compassion & Mindfulness - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/foundations-compassion-mindfulness-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Foundations in High-Performance Computing - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/foundations-high-performance-computing-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Foundations in Research Skills for Community College Students - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/foundations-research-skills-community-college-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Foundations in Science Communication for Community College - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/foundations-science-communication-community-college-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Foundations in Sustainable Leadership - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/foundations-sustainable-leadership-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Foundations of Integrated Water Resources Management for WaSH Professionals - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/foundations-iwrm-wash-professionals-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Foundations of Western Civilization - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/western-civilization-studies/foundations-western-civilization-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "French - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/french-italian/french-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "French - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/french-italian/french-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "French - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/french-italian/french-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Future Faculty Development - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/future-faculty-development-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "GIS and Computational Science - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/geography/gis-computational-science-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Gender and Sexuality Studies - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/women-gender-studies/gender-sexuality-studies-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "General Lab Skills - Basics - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/general-lab-skills-basics-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "General Lab Skills - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/general-lab-skills-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Geography - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/geography/geography-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Geography - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/geography/geography-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Geography - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/geography/geography-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Geophysics - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/earth-science/geophysics-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Geophysics - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/earth-science/geophysics-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "German Studies - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/germanic-slavic-languages-literatures/german-studies-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "German Studies - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/germanic-slavic-languages-literatures/german-studies-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "German Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/germanic-slavic-languages-literatures/german-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Girls on Rock: Science, Art and Wilderness Skills - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/girls-rock-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Global Business - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/business/programs-study/business-administration/global-business-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Global Engineering - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/civil-engineering/global-engineering-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Global Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/civil-environmental-architectural-engineering/global-engineering-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Global Entrepreneurship Skills - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/global-entrepreneurship-skills-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Global Environmental Affairs - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/international-affairs/global-environmental-affairs-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Global Gender and Sexuality Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/women-gender-studies/global-gender-sexuality-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Graduate Teacher Licensure",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/graduate-teacher-licensure",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Health Law and Policy - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/law/programs-study/health-law-policy-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Healthcare Analytics - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/healthcare-analytics-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Hebrew and Israel Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/jewish-studies/hebrew-israel-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Higher Education - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/educational-foundations-policy-practice/higher-education-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Hindi/Urdu - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/asian-languages-civilizations/hindi-urdu-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Hip-Hop Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/theatre-dance/hip-hop-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Hip-Hop Studies - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/theatre-dance/hip-hop-studies-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "History - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/history/history-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "History - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/history/history-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "History - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/history/history-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Human Language Technology - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/cognitive-science/human-language-technology-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Humanities - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/humanities/humanities-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Hydrologic Sciences - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/hydrologic-sciences-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Hydrology - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/geography/hydrology-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Hypersonics - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/aerospace-engineering-sciences/hypersonics-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Inclusive Research Mentoring - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/inclusive-research-mentoring-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Inclusive and Special Education - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/teacher-leadership/inclusive-special-education-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Inclusivity and Belonging in the Outdoor Recreation Economy - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/environmental-studies/outdoor-recreation-economy-master-science-ms/inclusivity-belonging-outdoor-recreation-economy-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Information Science - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/information-science/information-science-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Information Science - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/information-science/information-science-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Information Science - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/information-science/information-science-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Innovating Happiness - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/innovating-happiness-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Innovation & Entrepreneurship Initiative - HSNVC - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/innovation-entreprenership-initiative-hsnvc-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Integrated Project Delivery for Construction - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/integrated-project-delivery-construction-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Integrative Physiology - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/integrative-physiology/integrative-physiology-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Integrative Physiology - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/integrative-physiology/integrative-physiology-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Interdisciplinary Climate Science - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/climate-studies/interdisciplinary-climate-studies-minor",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Interdisciplinary Documentary Media Practices - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/critical-media-practices/interdisciplinary-documentary-media-practices-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Interdisciplinary Documentary Media Practices - Master of Fine Arts (MFA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/critical-media-practices/interdisciplinary-documentary-media-practices-master-fine-arts-mfa",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Interdisciplinary Honors Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/honors/interdisciplinary-honors-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Interdisciplinary Quantitative Biology - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/interdisciplinary-quantitative-biology-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "International Affairs - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/international-affairs-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "International Affairs - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/international-affairs/international-affairs-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "International Law - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/law/programs-study/international-law-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "International Media - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/cross-college-programs/international-media-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Introduction to Environmental Data Science - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/introduction-environmental-data-science-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Introduction to UAS for Atmospheric Science - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/introduction-uas-atmospheric-science-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Introduction to the Outdoor Recreation Economy - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/environmental-studies/outdoor-recreation-economy-master-science-ms/introduction-outdoor-recreation-economy-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Italian - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/french-italian/italian-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Japanese - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/asian-languages-civilizations/japanese-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Jewish Studies - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/jewish-studies/jewish-studies-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Jewish Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/jewish-studies/jewish-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Journalism - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/journalism/journalism-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Journalism - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/journalism/journalism-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Just & Equitable Teaching - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/just-equitable-teaching-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Juvenile and Family Law - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/law/programs-study/juvenile-family-law-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Korean Language and Culture - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/asian-languages-civilizations/korean-language-culture-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "LASP ASTRO Academy - Development - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/lasp-astro-academy-development-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "LASP ASTRO Academy - Operations - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/lasp-astro-academy-operations-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "LASP ASTRO Academy - Research - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/lasp-astro-academy-research-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Landscape Architecture - Bachelor of Environmental Design (BEV)",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/environmental-design/landscape-architecture-bachelor-environmental-design-bev",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Latin American and Latinx Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/latin-american-latinx-studies/latin-american-latinx-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Law - Juris Doctor of Laws (JD)",
+      "url": "https://catalog.colorado.edu/law/programs-study/law-juris-doctor-laws-jd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Law - Master of Laws (LLM)",
+      "url": "https://catalog.colorado.edu/law/programs-study/law-master-laws-llm",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Law - Master of Studies in Law (MSL)",
+      "url": "https://catalog.colorado.edu/law/programs-study/law-master-studies-law-msl",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Leadership Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/education/programs-study/leadership-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Leading a Sustainable Business in the Outdoor Recreation Industry - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/environmental-studies/outdoor-recreation-economy-master-science-ms/leading-sustainable-business-outdoor-recreation-industry-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Leading for Change in Science Assessment Practice - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/teacher-leadership/leading-change-science-assessment-practice-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Learning Sciences and Human Development - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/educational-learning-sciences-human-development/education-learning-sciences-human-development-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Lighting Design - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/engineering-applied-science/lighting-design-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Linguistics - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/linguistics/linguistics-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Linguistics - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/linguistics/linguistics-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Linguistics - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/linguistics/linguistics-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Marketing Analytics - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/marketing-analytics-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Marketing Analytics - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/marketing-analytics-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Materials Science & Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/materials-science-engineering/materials-science-engineering-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Materials Science and Engineering - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/materials-science-engineering/materials-science-engineering-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Materials Science and Engineering - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/materials-science-engineering/materials-science-engineering-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Mathematics - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/mathematics/mathematics-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Mathematics - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/mathematics/mathematics-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Mathematics - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/mathematics/mathematics-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Mechanical Design and Product Development - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/mechanical-engineering/mechanical-design-product-development-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Mechanical Engineering - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/mechanical-engineering/mechanical-engineering-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Mechanical Engineering - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/mechanical-engineering/mechanical-engineering-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Mechanical Engineering - Professional Master of Science (MSME)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/mechanical-engineering/mechanical-engineering-professional-master-science-msme",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Media Production - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/critical-media-practices/media-production-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Media Research and Practice - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/media-studies/media-research-practice-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Media Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/media-studies/media-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Media and Public Engagement - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/media-studies/media-public-engagement-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Medieval and Early Modern Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/medieval-early-modern-studies/medieval-early-modern-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Molecular Biophysics - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/biochemistry/molecular-biophysics-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Molecular, Cellular and Developmental Biology - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/molecular-cellular-developmental-biology/molecular-cellular-developmental-biology-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Molecular, Cellular and Developmental Biology - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/molecular-cellular-developmental-biology/molecular-cellular-developmental-biology-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Molecular, Cellular and Developmental Biology - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/molecular-cellular-developmental-biology/molecular-cellular-developmental-biology-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Museology - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/museum-field-studies/museology-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Museum and Field Studies - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/museum-field-studies/museum-field-studies-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Music - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/music/programs-study/music/music-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Music - Master of Music (MMus)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/music/programs-study/music/music-master-music-mmus",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Music - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/music/programs-study/music/music-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Music Education - Bachelor of Music Education (BMUE)",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/music/programs-study/music-education/music-education-bachelor-music-education-bmue",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Music Education - Master of Music Education (MMUE)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/music/programs-study/music-education/music-education-master-music-education-mmue",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Music Entrepreneurship - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/music/programs-study/music/music-entrepreneurship-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Music Technology - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/music/programs-study/music/music-technology-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Music Theory - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/music/programs-study/music/music-theory-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Music Theory - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/music/programs-study/music/music-theory-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Musical Arts - Doctor of Musical Arts (DMA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/music/programs-study/musical-arts/musical-arts-doctor-musical-arts-dma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Native American and Indigenous Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/cross-college-programs/native-american-indigenous-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Native American and Indigenous Studies - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/native-american-indigenous-studies-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Network Engineering - Master of Science (MSNE)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/computer-science/network-engineering-master-science-msne",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Neuroscience - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/psychology-neuroscience/neuroscience-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Neurosciences and Behavior - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/psychology-neuroscience/neurosciences-behavior-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Newton Leadership Fellow - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/newton-leadership-fellowship-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Nordic Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/germanic-slavic-languages-literatures/nordic-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Oceanography - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/atmospheric-oceanic-sciences/oceanography-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Online Teaching Academy - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/online-teaching-academy-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Operations and Information Management - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/business/programs-study/business-administration/operations-information-management-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Organizational Leadership - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/organizational-leadership-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Outdoor Recreation Economy - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/environmental-studies/outdoor-recreation-economy-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Peace, Conflict and Security - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/peace-conflict-studies/peace-conflict-security-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Pedagogy and Wellness in the Classroom - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/pedagogy-wellness-classroom-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Personal Financial Planning - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/business/programs-study/business-administration/personal-financial-planning-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Philosophy - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/philosophy/philosophy-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Philosophy - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/philosophy/philosophy-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Philosophy - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/philosophy/philosophy-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Photometry and Optics for Architectural Lighting - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/photometry-optics-architectural-lighting-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Physics - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/physics/physics-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Physics - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/physics/physics-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Physics - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/physics/physics-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Political Science - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/political-science/political-science-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Political Science - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/political-science/political-science-doctor-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Political Science - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/political-science/political-science-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Population Studies - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/geography/population-studies-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Portuguese - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/spanish-portuguese/portuguese-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Power Electronics - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-applied-science/power-electronics-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Principles of College Teaching - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/principles-college-teaching-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Project Leadership Skills for Quantum Workers - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/project-leadership-skills-quantum-workers-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Project Management - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-management/project-management-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Psychology - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/psychology-neuroscience/psychology-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Psychology - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/psychology-neuroscience/psychology-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Public Health - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/public-health/public-health-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Public Lands and Natural Resources Policy - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/environmental-studies/outdoor-recreation-economy-master-science-ms/public-lands-natural-resources-policy-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Quantitative Methods for Behavioral Sciences - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/quantitative-methods-behavioral-sciences-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Quantum Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/electrical-computer-energy-engineering/quantum-engineering-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Quantum Literacy - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/quantum-literacy-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Queer and Trans Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/women-gender-studies/queer-trans-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Radio Frequency Engineering for Aerospace - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/aerospace-engineering-sciences/radio-frequency-engineering-aerospace-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Real Estate - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/real-estate-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Religious Studies - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/religious-studies/religious-studies-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Religious Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/religious-studies/religious-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Remote Sensing - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/aerospace-engineering-sciences/remote-sensing-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Research Communication & Presentation - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/research-communication-presentation-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Research Data Foundations - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/research-data-foundations-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Robotics - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-applied-science/robotics-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Robotics - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/engineering-applied-science/robotics-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Russian, East European and Eurasian Studies - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/germanic-slavic-languages-literatures/russian-east-european-eurasian-studies-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Russian, East European and Eurasian Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/germanic-slavic-languages-literatures/russian-east-european-eurasian-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "STEM Education - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/education/programs-study/stem-education-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "STEM Program Management & Leadership - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/stem-program-management-leadership-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Satellite System Design - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/satellite-system-design-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Science Communication and Outreach Skills - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/science-communication-outreach-skills-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Science Discovery - Informal STEM Education - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/science-discovery-informal-stem-education-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Science Discovery - STEM Research Methods - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/science-discovery-stem-research-methods-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Signals and Systems - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/electrical-computer-energy-engineering/signals-systems-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Singing Health Specialist - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/music/programs-study/music/singing-health-specialist-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Social Innovation - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/sociology/social-innovation-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Social Innovation - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/social-innovation-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Social Justice - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/social-justice/social-justice-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Social Responsibility and Ethics - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/business/programs-study/business-administration/social-responsibility-ethics-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Social and Emotional Learning - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/teacher-leadership/teacher-social-emotional-learning-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Sociology - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/sociology/sociology-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Sociology - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/sociology/sociology-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Sociology - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/sociology/sociology-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Solving Societal Problems - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/solving-societal-problems-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Space - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/cross-college-programs/space-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Space Domain Awareness - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/aerospace-engineering-sciences/space-domain-awareness-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Space Weather and Applications - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/space-weather-applications-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Spanish - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/spanish-portuguese/spanish-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Spanish - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/spanish-portuguese/spanish-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Spanish - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/spanish-portuguese/spanish-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Speech, Language and Hearing Sciences - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/speech-language-hearing-sciences/speech-language-hearing-sciences-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Speech, Language and Hearing Sciences - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/speech-language-hearing-sciences/speech-language-hearing-sciences-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Speech, Language and Hearing Sciences - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/speech-language-hearing-sciences/speech-language-hearing-sciences-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Speech-Language Pathology Assistant - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/speech-language-hearing-sciences/speech-language-pathology-assistant-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Sports Media - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/sports-media/sports-media-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Statistics - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/applied-mathematics/statistics-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Strategic Communication Design - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/communication-media-design-information/programs-study/advertising-public-relations-media-design/strategic-communication-design-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Supply Chain Analytics - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/supply-chain-analytics-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Supply Chain Analytics - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/supply-chain-analytics-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Supply Chain Foundations - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/supply-chain-foundations-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Sustainability Engineering - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/civil-environmental-architectural-engineering/sustainability-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Sustainability Innovation - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/sustainability-innovation-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Sustainable Business - Master of Science (MSSB)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/sustainable-business-master-science-mssb",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Sustainable Engineering - Master of Science (MSSE)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/civil-engineering/sustainable-engineering-master-science-msse",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Sustainable Engineering Process Design - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/chemical-biological-engineering/sustainable-engineering-process-design-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Sustainable Planning and Urban Design - Bachelor of Environmental Design (BEV)",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/communication-media-design-information/programs-study/environmental-design/sustainable-planning-urban-design-bachelor-environmental-design-bev",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Tax Emphasis - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/law/programs-study/tax-emphasis-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Taxation - Master of Science (MS)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/business/programs-study/taxation-master-science-ms",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Teacher Leadership - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/teacher-leadership/teacher-leadership-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Teacher Licensure Program (Post-Baccalaureate & Undergraduate Teacher Licensure)",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/education/programs-study/teacher-licensure-program",
+      "reason": "Post-baccalaureate program"
+    },
+    {
+      "officialName": "Teachers Leading Change - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/teacher-leadership/teachers-leading-change-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Teaching Culturally and Linguistically Diverse Students - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/education/programs-study/teacher-leadership/teaching-culturally-linguistically-diverse-students-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Teaching English to Speakers of Other Languages - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/linguistics/teaching-english-speakers-other-languages-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Teaching English to Speakers of Other Languages - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/linguistics/teaching-english-speakers-other-languages-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Teaching International Students - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/teaching-international-students-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Tech Frontiers - Data Science - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/tech-frontiers-data-science-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Tech Frontiers - Machine Learning - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/tech-frontiers-machine-learning-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "The CHANGE Collective - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/change-collective-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Theatre - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/theatre-dance/theatre-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Theatre and Performance Studies - Doctor of Philosophy (PhD)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/theatre-dance/theatre-doctor-philosophy-phd",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Theatre and Performance Studies - Master of Arts (MA)",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/theatre-dance/theatre-master-arts-ma",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Tibetan and Himalayan Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/asian-studies/tibetan-himalayan-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Transfer Advocate - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/transfer-advocate-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Universal Design for Learning - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/universal-design-learning-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "User Experience - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/engineering-applied-science/programs-study/creative-technology-design/user-experience-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Values-Based Leadership - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/values-based-leadership-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Water Engineering and Management - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/water-engineering-management-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Western American Studies - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/western-american-studies/western-american-studies-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Women and Gender Studies - Graduate Certificate",
+      "url": "https://catalog.colorado.edu/graduate/colleges-schools/arts-sciences/programs-study/women-gender-studies/women-gender-studies-graduate-certificate",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Women and Gender Studies - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/women-gender-studies/women-gender-studies-minor",
+      "reason": "Minor"
+    },
+    {
+      "officialName": "Workforce Readiness for Quantum Professionals - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/workforce-readiness-quantum-professionals-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Workplace Skills for Student Employees - Micro-credential",
+      "url": "https://catalog.colorado.edu/microcredential-programs/programs-study/workplace-skills-student-employees-microcredential",
+      "reason": "Graduate or other non-major catalog row"
+    },
+    {
+      "officialName": "Writing - Certificate",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/writing-rhetoric-program/writing-certificate",
+      "reason": "Certificate"
+    },
+    {
+      "officialName": "Writing and Public Engagement - Minor",
+      "url": "https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/english/writing-public-engagement-minor",
+      "reason": "Minor"
+    }
+  ],
+  "unresolved": []
+}

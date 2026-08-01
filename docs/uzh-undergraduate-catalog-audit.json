@@ -1,0 +1,552 @@
+{
+  "schoolId": "catalog-switzerland-1",
+  "schoolName": "University of Zurich",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.uzh.ch/en/studies/programs/bachelor.html",
+  "expectedDomains": [
+    "uzh.ch"
+  ],
+  "catalogAcademicYear": "Live official directory checked 2026-07-30",
+  "platform": "UZH server-rendered structured Bachelor programme directory",
+  "discoveredCount": 92,
+  "verifiedCount": 62,
+  "excludedCount": 30,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme.": 30
+  },
+  "methodology": "Parsed all official programme cards and their structured Typ metadata. Retained every Mono or Major route as a degree-forming Bachelor identity, explicitly excluded all Minor-only routes, and did not duplicate a page that offers both Major and Minor study modes.",
+  "note": "92 official Bachelor-directory cards = 62 exact degree-forming programmes + 30 minor-only exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.uzh.ch/en/studies/programs/bachelor.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/Angewandte-Mathematik-und-Machine-Learning.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/archeologies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/astronomy_astrophysics.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/Bachelor-Sustainabilty.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/BAES.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/business.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/biblical_studies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/biochemistry.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/biodiversity.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/biology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/biomedicine.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/chemistry.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/chiropractic_medicine.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/comparative_language_science.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/computerlinguistics_language_technology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/german_language_literature.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/english_language_literature.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/earth_system_science.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/education_science.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/ethnology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/scientific_discipline_pedagogics_psychology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/film_studies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/finance.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/french_language_literature_studies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/geography.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/history.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/greek_philology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/medicine.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/spanish_portuguese_language_literature_studies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/indology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/informatics_sciences.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/italian_language_literature.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/japanology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/communication_media_studies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/art_history.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/latin_philology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/training_teachers_sek1.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/mathematics.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/musicology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/near-and-middle-eastern-studies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/eastern_european_studies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/philosophy.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/physics.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/political_science.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/popular_cultures.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/psychology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/law.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/religious_studies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/Religious-Studies-and-Theology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/sinology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/scandinavian-studies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/slavic_linguistics_and_literary_studies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/software_systems.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/social_studies.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/spatial_data_science.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/theology.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/comparative_romance_linguistics.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/veterinary_medicine.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/economics.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/business_chemistry.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/information_systems.html",
+    "https://www.uzh.ch/en/studies/programs/bachelor/dentistry.html"
+  ],
+  "records": [
+    {
+      "officialName": "Angewandte Mathematik und Machine Learning",
+      "degreeType": "Bachelor Mono / Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/Angewandte-Mathematik-und-Machine-Learning.html"
+    },
+    {
+      "officialName": "Archäologien",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/archeologies.html"
+    },
+    {
+      "officialName": "Astronomie und Astrophysik",
+      "degreeType": "Bachelor Mono / Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/astronomy_astrophysics.html"
+    },
+    {
+      "officialName": "Bachelor in Sustainability (BASUS)",
+      "degreeType": "Bachelor Mono",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/Bachelor-Sustainabilty.html"
+    },
+    {
+      "officialName": "Bachelor of Arts in European Studies (BAES)",
+      "degreeType": "Bachelor Mono",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/BAES.html"
+    },
+    {
+      "officialName": "Betriebswirtschaftslehre",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/business.html"
+    },
+    {
+      "officialName": "Bibelwissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/biblical_studies.html"
+    },
+    {
+      "officialName": "Biochemie",
+      "degreeType": "Bachelor Mono",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/biochemistry.html"
+    },
+    {
+      "officialName": "Biodiversität",
+      "degreeType": "Bachelor Major / Mono",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/biodiversity.html"
+    },
+    {
+      "officialName": "Biologie",
+      "degreeType": "Bachelor Mono / Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/biology.html"
+    },
+    {
+      "officialName": "Biomedizin",
+      "degreeType": "Bachelor Mono / Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/biomedicine.html"
+    },
+    {
+      "officialName": "Chemie",
+      "degreeType": "Bachelor Mono / Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/chemistry.html"
+    },
+    {
+      "officialName": "Chiropraktische Medizin",
+      "degreeType": "Bachelor Mono",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/chiropractic_medicine.html"
+    },
+    {
+      "officialName": "Comparative Linguistics",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/comparative_language_science.html"
+    },
+    {
+      "officialName": "Computerlinguistik und Sprachtechnologie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/computerlinguistics_language_technology.html"
+    },
+    {
+      "officialName": "Deutsche Sprach- & Literaturwissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/german_language_literature.html"
+    },
+    {
+      "officialName": "English Literature and Linguistics",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/english_language_literature.html"
+    },
+    {
+      "officialName": "Erdsystemwissenschaften",
+      "degreeType": "Bachelor Mono",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/earth_system_science.html"
+    },
+    {
+      "officialName": "Erziehungswissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/education_science.html"
+    },
+    {
+      "officialName": "Ethnologie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/ethnology.html"
+    },
+    {
+      "officialName": "Fachwissenschaft Pädagogik und Psychologie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/scientific_discipline_pedagogics_psychology.html"
+    },
+    {
+      "officialName": "Filmwissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/film_studies.html"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/finance.html"
+    },
+    {
+      "officialName": "Französische Sprach- und Literaturwissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/french_language_literature_studies.html"
+    },
+    {
+      "officialName": "Geographie",
+      "degreeType": "Bachelor Mono / Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/geography.html"
+    },
+    {
+      "officialName": "Geschichte",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/history.html"
+    },
+    {
+      "officialName": "Griechische Philologie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/greek_philology.html"
+    },
+    {
+      "officialName": "Humanmedizin",
+      "degreeType": "Bachelor Mono",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/medicine.html"
+    },
+    {
+      "officialName": "Iberoromanische Sprach- und Literaturwissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/spanish_portuguese_language_literature_studies.html"
+    },
+    {
+      "officialName": "Indologie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/indology.html"
+    },
+    {
+      "officialName": "Informatik mit Naturwissenschaften",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/informatics_sciences.html"
+    },
+    {
+      "officialName": "Italienische Sprach- und Literaturwissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/italian_language_literature.html"
+    },
+    {
+      "officialName": "Japanologie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/japanology.html"
+    },
+    {
+      "officialName": "Kommunikationswissenschaft und Medienforschung",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/communication_media_studies.html"
+    },
+    {
+      "officialName": "Kunstgeschichte",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/art_history.html"
+    },
+    {
+      "officialName": "Lateinische Philologie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/latin_philology.html"
+    },
+    {
+      "officialName": "Lehrer:innen Sekundarstufe I",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/training_teachers_sek1.html"
+    },
+    {
+      "officialName": "Mathematik",
+      "degreeType": "Bachelor Mono / Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/mathematics.html"
+    },
+    {
+      "officialName": "Musikwissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/musicology.html"
+    },
+    {
+      "officialName": "Near and Middle Eastern Studies",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/near-and-middle-eastern-studies.html"
+    },
+    {
+      "officialName": "Osteuropastudien",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/eastern_european_studies.html"
+    },
+    {
+      "officialName": "Philosophie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/philosophy.html"
+    },
+    {
+      "officialName": "Physik",
+      "degreeType": "Bachelor Mono / Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/physics.html"
+    },
+    {
+      "officialName": "Politikwissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/political_science.html"
+    },
+    {
+      "officialName": "Populäre Kulturen",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/popular_cultures.html"
+    },
+    {
+      "officialName": "Psychologie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/psychology.html"
+    },
+    {
+      "officialName": "Rechtswissenschaft",
+      "degreeType": "Bachelor Mono",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/law.html"
+    },
+    {
+      "officialName": "Religionswissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/religious_studies.html"
+    },
+    {
+      "officialName": "Religious Studies and Theology",
+      "degreeType": "Bachelor Mono / Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/Religious-Studies-and-Theology.html"
+    },
+    {
+      "officialName": "Sinologie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/sinology.html"
+    },
+    {
+      "officialName": "Skandinavistik",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/scandinavian-studies.html"
+    },
+    {
+      "officialName": "Slavische Sprach- und Literaturwissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/slavic_linguistics_and_literary_studies.html"
+    },
+    {
+      "officialName": "Softwaresysteme",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/software_systems.html"
+    },
+    {
+      "officialName": "Soziologie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/social_studies.html"
+    },
+    {
+      "officialName": "Spatial Data Science",
+      "degreeType": "Bachelor Mono",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/spatial_data_science.html"
+    },
+    {
+      "officialName": "Theologie",
+      "degreeType": "Bachelor Mono / Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/theology.html"
+    },
+    {
+      "officialName": "Vergleichende Romanische Sprachwissenschaft",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/comparative_romance_linguistics.html"
+    },
+    {
+      "officialName": "Veterinärmedizin",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/veterinary_medicine.html"
+    },
+    {
+      "officialName": "Volkswirtschaftslehre",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/economics.html"
+    },
+    {
+      "officialName": "Wirtschaftschemie",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/business_chemistry.html"
+    },
+    {
+      "officialName": "Wirtschaftsinformatik",
+      "degreeType": "Bachelor Major",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/information_systems.html"
+    },
+    {
+      "officialName": "Zahnmedizin",
+      "degreeType": "Bachelor Mono",
+      "programUrl": "https://www.uzh.ch/en/studies/programs/bachelor/dentistry.html"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Allgemeine und Vergleichende Literaturwissenschaft",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/general_comparative_literary_studies.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Allgemeine Wirtschaftswissenschaften",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/general_business_economics.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Altertumswissenschaften",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/classics.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Angewandte Wahrscheinlichkeit und Statistik",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/applied_probability_statistics.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Antike Religionsgeschichte",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/religions_ancient_world.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Artificial Intelligence",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/artificial_intelligence.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Astronomie und Astrobiologie",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/astronomy_astrobiology.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Astrophysik",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/astrophysics.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Bioinformatics",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/bioinformatics.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Christentumsgeschichte",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/history_christianity.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Crystallography",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/crystallography.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Computational Science",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/data_analytics_natural_science.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Digital Humanities und Text Mining",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/digital_humanities_text_mining.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Ethik",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/ethics.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Ethik und Gesellschaft",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/ethics_society.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Geschichte der Neuzeit",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/modern_history.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Geschichte, Gesellschaft, Politik",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/history_society_politics.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Hebräische Sprache und Literatur",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/hebrew_language_lterature.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Hermeneutik",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/hermeneutics.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Human Centered Computing",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/human_centered_computing.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Informatik",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/informatics.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Interdisziplinäre Archäologische Wissenschaften",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/interdisciplinary_archaeological_sciences.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Kulturelle Kontexte",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/cultural_contexts.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Kunstgeschichte Ostasiens",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/art_history_east_asia.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Lehrdiplom für Maturitätsschulen",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/training_teachers_maturaschools.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Neuroinformatik",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/neuroinformatics.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Rätoromanische Sprach- und Literaturwissenschaft",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/romansh_linguistics_and_literary_studies.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Systematisch-Praktische Theologie",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/systematic_practical_theology.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Umweltwissenschaften",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/environmental_science.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    },
+    {
+      "officialName": "Vergleichende Germanische Sprachwissenschaft",
+      "url": "https://www.uzh.ch/en/studies/programs/bachelor/comparative_german_linguistics.html",
+      "reason": "Official structured type is Minor only; it cannot serve as the student’s degree-forming Bachelor programme."
+    }
+  ],
+  "unresolved": []
+}

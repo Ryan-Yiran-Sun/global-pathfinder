@@ -1,0 +1,824 @@
+{
+  "schoolId": "catalog-canada-12",
+  "schoolName": "Carleton University",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://admissions.carleton.ca/wp-json/wp/v2/adm-programs?per_page=100&_fields=id,link,slug,title,type,degrees,majors,faculty,class_list&_envelope=1",
+  "expectedDomains": [
+    "carleton.ca"
+  ],
+  "catalogAcademicYear": "Current official undergraduate admissions program directory checked 2026-07-30",
+  "platform": "Official WordPress REST program collection with X-WP-Total denominator",
+  "discoveredCount": 132,
+  "verifiedCount": 130,
+  "excludedCount": 2,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Exploratory first-year gateway; students transition into a degree program rather than earning a Gateway bachelor credential.": 1,
+    "Undeclared entry route; not a named bachelor program identity.": 1
+  },
+  "methodology": "Used the official public WordPress REST collection with _envelope=1, fetched and merged all 2 declared page(s), asserted HTTP 200, stable X-WP-Total/X-WP-TotalPages, response length and unique post IDs, then accounted for every official program post. Institution-specific classification relies on official path/title labels and, where available, the official degree taxonomy or exact credential page evidence.",
+  "note": "132 official program posts = 130 verified bachelor identities + 2 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://admissions.carleton.ca/wp-json/wp/v2/adm-programs?per_page=100&_fields=id,link,slug,title,type,degrees,majors,faculty,class_list&_envelope=1",
+    "https://admissions.carleton.ca/wp-json/wp/v2/degrees?per_page=100&_fields=id,name,slug,count&_envelope=1",
+    "https://admissions.carleton.ca/programs/gateway-life-sciences-or-physical-sciences",
+    "https://admissions.carleton.ca/programs/bachelor-of-entrepreneurship",
+    "https://admissions.carleton.ca/programs/systems-security-engineering",
+    "https://admissions.carleton.ca/programs/sustainable-energy-engineering",
+    "https://admissions.carleton.ca/programs/sustainable-electrical-power-engineering",
+    "https://admissions.carleton.ca/programs/humanities-and-biology",
+    "https://admissions.carleton.ca/programs/user-experience-and-user-interfaces-ux-ui",
+    "https://admissions.carleton.ca/programs/earth-sciences-in-vertebrate-paleontology-and-paleoecology",
+    "https://admissions.carleton.ca/programs/psycholinguistics-and-communication-differences",
+    "https://admissions.carleton.ca/programs/general-studies-online",
+    "https://admissions.carleton.ca/programs/data-science",
+    "https://admissions.carleton.ca/programs/bachelor-of-cybersecurity",
+    "https://admissions.carleton.ca/programs/mechatronics-engineering",
+    "https://admissions.carleton.ca/programs/bachelor-of-accounting",
+    "https://admissions.carleton.ca/programs/nursing",
+    "https://admissions.carleton.ca/programs/business-analytics",
+    "https://admissions.carleton.ca/programs/ai-and-machine-learning",
+    "https://admissions.carleton.ca/programs/linguistics-bsc",
+    "https://admissions.carleton.ca/programs/global-religions-identity-and-community",
+    "https://admissions.carleton.ca/programs/media-production-design",
+    "https://admissions.carleton.ca/programs/global-genders-sexualities",
+    "https://admissions.carleton.ca/programs/global-inequalities-social-change",
+    "https://admissions.carleton.ca/programs/indigenous-studies",
+    "https://admissions.carleton.ca/programs/global-media-and-communication",
+    "https://admissions.carleton.ca/programs/communication-media-studies",
+    "https://admissions.carleton.ca/programs/information-resource-management-irm",
+    "https://admissions.carleton.ca/programs/international-economic-policy",
+    "https://admissions.carleton.ca/programs/globalization-culture-power",
+    "https://admissions.carleton.ca/programs/globalization-environment",
+    "https://admissions.carleton.ca/programs/global-politics",
+    "https://admissions.carleton.ca/programs/global-law-social-justice",
+    "https://admissions.carleton.ca/programs/global-development",
+    "https://admissions.carleton.ca/programs/europe-russia-world",
+    "https://admissions.carleton.ca/programs/africa-globalization",
+    "https://admissions.carleton.ca/programs/global-transnational-history",
+    "https://admissions.carleton.ca/programs/global-international-studies",
+    "https://admissions.carleton.ca/programs/journalism-humanities",
+    "https://admissions.carleton.ca/programs/disability-chronic-illness",
+    "https://admissions.carleton.ca/programs/health-throughout-lifespan",
+    "https://admissions.carleton.ca/programs/environment-health",
+    "https://admissions.carleton.ca/programs/global-health",
+    "https://admissions.carleton.ca/programs/biomedical-sciences",
+    "https://admissions.carleton.ca/programs/health-sciences",
+    "https://admissions.carleton.ca/programs/geomatics-bsc",
+    "https://admissions.carleton.ca/programs/actuarial-science",
+    "https://admissions.carleton.ca/programs/network-technology-net",
+    "https://admissions.carleton.ca/programs/womens-and-gender-studies",
+    "https://admissions.carleton.ca/programs/undeclared",
+    "https://admissions.carleton.ca/programs/supply-chain-management",
+    "https://admissions.carleton.ca/programs/statistics",
+    "https://admissions.carleton.ca/programs/software-engineering-computer-science",
+    "https://admissions.carleton.ca/programs/software-engineering-beng",
+    "https://admissions.carleton.ca/programs/sociology",
+    "https://admissions.carleton.ca/programs/religion",
+    "https://admissions.carleton.ca/programs/psychology-bsc",
+    "https://admissions.carleton.ca/programs/psychology-ba",
+    "https://admissions.carleton.ca/programs/political-science",
+    "https://admissions.carleton.ca/programs/physics",
+    "https://admissions.carleton.ca/programs/philosophy",
+    "https://admissions.carleton.ca/programs/neuroscience-and-mental-health",
+    "https://admissions.carleton.ca/programs/music-ba",
+    "https://admissions.carleton.ca/programs/mechanical-engineering",
+    "https://admissions.carleton.ca/programs/mathematics-3",
+    "https://admissions.carleton.ca/programs/marketing",
+    "https://admissions.carleton.ca/programs/management-and-business-systems",
+    "https://admissions.carleton.ca/programs/management",
+    "https://admissions.carleton.ca/programs/linguistics",
+    "https://admissions.carleton.ca/programs/law-ba",
+    "https://admissions.carleton.ca/programs/international-business-bcomm",
+    "https://admissions.carleton.ca/programs/interactive-multimedia-and-design-imd",
+    "https://admissions.carleton.ca/programs/information-systems",
+    "https://admissions.carleton.ca/programs/human-rights-ba",
+    "https://admissions.carleton.ca/programs/history-and-theory-of-architecture",
+    "https://admissions.carleton.ca/programs/history",
+    "https://admissions.carleton.ca/programs/greek-and-roman-studies",
+    "https://admissions.carleton.ca/programs/geomatics",
+    "https://admissions.carleton.ca/programs/physical-geography",
+    "https://admissions.carleton.ca/programs/geography-ba",
+    "https://admissions.carleton.ca/programs/french",
+    "https://admissions.carleton.ca/programs/finance",
+    "https://admissions.carleton.ca/programs/film-studies",
+    "https://admissions.carleton.ca/programs/european-and-russian-studies",
+    "https://admissions.carleton.ca/programs/environmental-studies",
+    "https://admissions.carleton.ca/programs/environmental-science",
+    "https://admissions.carleton.ca/programs/environmental-engineering",
+    "https://admissions.carleton.ca/programs/entrepreneurship",
+    "https://admissions.carleton.ca/programs/english",
+    "https://admissions.carleton.ca/programs/engineering-physics",
+    "https://admissions.carleton.ca/programs/electrical-engineering",
+    "https://admissions.carleton.ca/programs/economics",
+    "https://admissions.carleton.ca/programs/earth-sciences",
+    "https://admissions.carleton.ca/programs/criminology-and-criminal-justice",
+    "https://admissions.carleton.ca/programs/computer-systems-engineering",
+    "https://admissions.carleton.ca/programs/computer-game-development",
+    "https://admissions.carleton.ca/programs/cybersecurity",
+    "https://admissions.carleton.ca/programs/computational-and-applied-mathematics-and-statistics",
+    "https://admissions.carleton.ca/programs/telecommunications-engineering",
+    "https://admissions.carleton.ca/programs/civil-engineering",
+    "https://admissions.carleton.ca/programs/childhood-and-youth-studies",
+    "https://admissions.carleton.ca/programs/chemistry",
+    "https://admissions.carleton.ca/programs/biotechnology",
+    "https://admissions.carleton.ca/programs/biomedical-and-mechanical-engineering",
+    "https://admissions.carleton.ca/programs/biomedical-and-electrical-engineering",
+    "https://admissions.carleton.ca/programs/biology-bsc",
+    "https://admissions.carleton.ca/programs/biology-ba",
+    "https://admissions.carleton.ca/programs/bioinformatics",
+    "https://admissions.carleton.ca/programs/biochemistry",
+    "https://admissions.carleton.ca/programs/art-history",
+    "https://admissions.carleton.ca/programs/architectural-conservation-and-sustainability-engineering",
+    "https://admissions.carleton.ca/programs/applied-linguistics-and-discourse-studies",
+    "https://admissions.carleton.ca/programs/anthropology",
+    "https://admissions.carleton.ca/programs/algorithms",
+    "https://admissions.carleton.ca/programs/accounting",
+    "https://admissions.carleton.ca/programs/aerospace-engineering",
+    "https://admissions.carleton.ca/programs/applied-physics",
+    "https://admissions.carleton.ca/programs/african-studies",
+    "https://admissions.carleton.ca/programs/architectural-studies",
+    "https://admissions.carleton.ca/programs/arts",
+    "https://admissions.carleton.ca/programs/cognitive-science",
+    "https://admissions.carleton.ca/programs/commerce",
+    "https://admissions.carleton.ca/programs/computer-science",
+    "https://admissions.carleton.ca/programs/engineering",
+    "https://admissions.carleton.ca/programs/humanities",
+    "https://admissions.carleton.ca/programs/industrial-design",
+    "https://admissions.carleton.ca/programs/information-technology",
+    "https://admissions.carleton.ca/programs/international-business",
+    "https://admissions.carleton.ca/programs/journalism",
+    "https://admissions.carleton.ca/programs/mathematics",
+    "https://admissions.carleton.ca/programs/music-bmus",
+    "https://admissions.carleton.ca/programs/public-affairs-and-policy-management",
+    "https://admissions.carleton.ca/programs/science",
+    "https://admissions.carleton.ca/programs/social-work"
+  ],
+  "records": [
+    {
+      "officialName": "Entrepreneurship (BEnt)",
+      "degreeType": "Bachelor of Entrepreneurship",
+      "programUrl": "https://admissions.carleton.ca/programs/bachelor-of-entrepreneurship"
+    },
+    {
+      "officialName": "Systems Security Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/systems-security-engineering"
+    },
+    {
+      "officialName": "Sustainable Energy Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/sustainable-energy-engineering"
+    },
+    {
+      "officialName": "Sustainable Electrical Power Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/sustainable-electrical-power-engineering"
+    },
+    {
+      "officialName": "Humanities and Biology",
+      "degreeType": "Bachelor of Humanities",
+      "programUrl": "https://admissions.carleton.ca/programs/humanities-and-biology"
+    },
+    {
+      "officialName": "User Experience and User Interfaces (UX/UI)",
+      "degreeType": "Bachelor of Computer Science",
+      "programUrl": "https://admissions.carleton.ca/programs/user-experience-and-user-interfaces-ux-ui"
+    },
+    {
+      "officialName": "Earth Sciences in Vertebrate Paleontology and Paleoecology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/earth-sciences-in-vertebrate-paleontology-and-paleoecology"
+    },
+    {
+      "officialName": "Psycholinguistics and Communication Differences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/psycholinguistics-and-communication-differences"
+    },
+    {
+      "officialName": "General Studies (Online)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/general-studies-online"
+    },
+    {
+      "officialName": "Data Science (BDS)",
+      "degreeType": "Bachelor of Data Science",
+      "programUrl": "https://admissions.carleton.ca/programs/data-science"
+    },
+    {
+      "officialName": "Cybersecurity (BCyber)",
+      "degreeType": "Bachelor of Cybersecurity",
+      "programUrl": "https://admissions.carleton.ca/programs/bachelor-of-cybersecurity"
+    },
+    {
+      "officialName": "Mechatronics Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/mechatronics-engineering"
+    },
+    {
+      "officialName": "Accounting (BAcc)",
+      "degreeType": "Bachelor of Accounting",
+      "programUrl": "https://admissions.carleton.ca/programs/bachelor-of-accounting"
+    },
+    {
+      "officialName": "Nursing (BScN)",
+      "degreeType": "Bachelor of Nursing",
+      "programUrl": "https://admissions.carleton.ca/programs/nursing"
+    },
+    {
+      "officialName": "Business Analytics",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://admissions.carleton.ca/programs/business-analytics"
+    },
+    {
+      "officialName": "Artificial Intelligence and Machine Learning",
+      "degreeType": "Bachelor of Computer Science",
+      "programUrl": "https://admissions.carleton.ca/programs/ai-and-machine-learning"
+    },
+    {
+      "officialName": "Linguistics (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/linguistics-bsc"
+    },
+    {
+      "officialName": "Global Religions: Identity and Community",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/global-religions-identity-and-community"
+    },
+    {
+      "officialName": "Media Production and Design (BMPD)",
+      "degreeType": "Bachelor of Media Production and Design",
+      "programUrl": "https://admissions.carleton.ca/programs/media-production-design"
+    },
+    {
+      "officialName": "Global Genders and Sexualities",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/global-genders-sexualities"
+    },
+    {
+      "officialName": "Global Inequalities and Social Change",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/global-inequalities-social-change"
+    },
+    {
+      "officialName": "Indigenous Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/indigenous-studies"
+    },
+    {
+      "officialName": "Global Media and Communication",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/global-media-and-communication"
+    },
+    {
+      "officialName": "Communication and Media Studies (BCoMS)",
+      "degreeType": "Bachelor of Communication and Media Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/communication-media-studies"
+    },
+    {
+      "officialName": "Information Resource Management (IRM)",
+      "degreeType": "Bachelor of Information Technology",
+      "programUrl": "https://admissions.carleton.ca/programs/information-resource-management-irm"
+    },
+    {
+      "officialName": "International Economic Policy",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/international-economic-policy"
+    },
+    {
+      "officialName": "Globalization, Culture, and Power",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/globalization-culture-power"
+    },
+    {
+      "officialName": "Globalization and the Environment",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/globalization-environment"
+    },
+    {
+      "officialName": "Global Politics",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/global-politics"
+    },
+    {
+      "officialName": "Global Law and Social Justice",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/global-law-social-justice"
+    },
+    {
+      "officialName": "Global Development",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/global-development"
+    },
+    {
+      "officialName": "Europe and Russia in the World",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/europe-russia-world"
+    },
+    {
+      "officialName": "Africa and Globalization",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/africa-globalization"
+    },
+    {
+      "officialName": "Global and Transnational History",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/global-transnational-history"
+    },
+    {
+      "officialName": "Global and International Studies (BGInS)",
+      "degreeType": "Bachelor of Global and International Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/global-international-studies"
+    },
+    {
+      "officialName": "Journalism and Humanities (BJHum)",
+      "degreeType": "Bachelor of Journalism and Humanities",
+      "programUrl": "https://admissions.carleton.ca/programs/journalism-humanities"
+    },
+    {
+      "officialName": "Disability and Chronic Illness",
+      "degreeType": "Bachelor of Health Sciences",
+      "programUrl": "https://admissions.carleton.ca/programs/disability-chronic-illness"
+    },
+    {
+      "officialName": "Health Throughout the Lifespan",
+      "degreeType": "Bachelor of Health Sciences",
+      "programUrl": "https://admissions.carleton.ca/programs/health-throughout-lifespan"
+    },
+    {
+      "officialName": "Environment and Health",
+      "degreeType": "Bachelor of Health Sciences",
+      "programUrl": "https://admissions.carleton.ca/programs/environment-health"
+    },
+    {
+      "officialName": "Global Health",
+      "degreeType": "Bachelor of Health Sciences",
+      "programUrl": "https://admissions.carleton.ca/programs/global-health"
+    },
+    {
+      "officialName": "Biomedical Sciences",
+      "degreeType": "Bachelor of Health Sciences",
+      "programUrl": "https://admissions.carleton.ca/programs/biomedical-sciences"
+    },
+    {
+      "officialName": "Health Sciences (BHSc)",
+      "degreeType": "Bachelor of Health Sciences",
+      "programUrl": "https://admissions.carleton.ca/programs/health-sciences"
+    },
+    {
+      "officialName": "Geomatics (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/geomatics-bsc"
+    },
+    {
+      "officialName": "Actuarial Science",
+      "degreeType": "Bachelor of Mathematics",
+      "programUrl": "https://admissions.carleton.ca/programs/actuarial-science"
+    },
+    {
+      "officialName": "Network Technology (NET)",
+      "degreeType": "Bachelor of Information Technology",
+      "programUrl": "https://admissions.carleton.ca/programs/network-technology-net"
+    },
+    {
+      "officialName": "Women’s and Gender Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/womens-and-gender-studies"
+    },
+    {
+      "officialName": "Supply Chain Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://admissions.carleton.ca/programs/supply-chain-management"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor of Mathematics",
+      "programUrl": "https://admissions.carleton.ca/programs/statistics"
+    },
+    {
+      "officialName": "Software Engineering (Computer Science)",
+      "degreeType": "Bachelor of Computer Science",
+      "programUrl": "https://admissions.carleton.ca/programs/software-engineering-computer-science"
+    },
+    {
+      "officialName": "Software Engineering (BEng)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/software-engineering-beng"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/sociology"
+    },
+    {
+      "officialName": "Religion",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/religion"
+    },
+    {
+      "officialName": "Psychology (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/psychology-bsc"
+    },
+    {
+      "officialName": "Psychology (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/psychology-ba"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/political-science"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/physics"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/philosophy"
+    },
+    {
+      "officialName": "Neuroscience and Mental Health",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/neuroscience-and-mental-health"
+    },
+    {
+      "officialName": "Music (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/music-ba"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/mechanical-engineering"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor of Mathematics",
+      "programUrl": "https://admissions.carleton.ca/programs/mathematics-3"
+    },
+    {
+      "officialName": "Marketing",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://admissions.carleton.ca/programs/marketing"
+    },
+    {
+      "officialName": "Management and Business Systems",
+      "degreeType": "Bachelor of Computer Science",
+      "programUrl": "https://admissions.carleton.ca/programs/management-and-business-systems"
+    },
+    {
+      "officialName": "Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://admissions.carleton.ca/programs/management"
+    },
+    {
+      "officialName": "Linguistics (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/linguistics"
+    },
+    {
+      "officialName": "Law (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/law-ba"
+    },
+    {
+      "officialName": "International Business (BCom)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://admissions.carleton.ca/programs/international-business-bcomm"
+    },
+    {
+      "officialName": "Interactive Multimedia and Design (IMD)",
+      "degreeType": "Bachelor of Information Technology",
+      "programUrl": "https://admissions.carleton.ca/programs/interactive-multimedia-and-design-imd"
+    },
+    {
+      "officialName": "Information Systems",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://admissions.carleton.ca/programs/information-systems"
+    },
+    {
+      "officialName": "Human Rights and Social Justice (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/human-rights-ba"
+    },
+    {
+      "officialName": "History and Theory of Architecture",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/history-and-theory-of-architecture"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/history"
+    },
+    {
+      "officialName": "Greek and Roman Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/greek-and-roman-studies"
+    },
+    {
+      "officialName": "Geomatics (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/geomatics"
+    },
+    {
+      "officialName": "Physical Geography",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/physical-geography"
+    },
+    {
+      "officialName": "Geography (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/geography-ba"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/french"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://admissions.carleton.ca/programs/finance"
+    },
+    {
+      "officialName": "Film Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/film-studies"
+    },
+    {
+      "officialName": "European and Russian Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/european-and-russian-studies"
+    },
+    {
+      "officialName": "Environmental and Climate Change Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/environmental-studies"
+    },
+    {
+      "officialName": "Environmental Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/environmental-science"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/environmental-engineering"
+    },
+    {
+      "officialName": "Entrepreneurship (BCom)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://admissions.carleton.ca/programs/entrepreneurship"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/english"
+    },
+    {
+      "officialName": "Engineering Physics",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/engineering-physics"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/electrical-engineering"
+    },
+    {
+      "officialName": "Economics (BEcon)",
+      "degreeType": "Bachelor of Economics",
+      "programUrl": "https://admissions.carleton.ca/programs/economics"
+    },
+    {
+      "officialName": "Earth Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/earth-sciences"
+    },
+    {
+      "officialName": "Criminology and Criminal Justice",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/criminology-and-criminal-justice"
+    },
+    {
+      "officialName": "Computer Systems Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/computer-systems-engineering"
+    },
+    {
+      "officialName": "Computer Game Development",
+      "degreeType": "Bachelor of Computer Science",
+      "programUrl": "https://admissions.carleton.ca/programs/computer-game-development"
+    },
+    {
+      "officialName": "Cybersecurity (BCS)",
+      "degreeType": "Bachelor of Computer Science",
+      "programUrl": "https://admissions.carleton.ca/programs/cybersecurity"
+    },
+    {
+      "officialName": "Computational and Applied Mathematics and Statistics",
+      "degreeType": "Bachelor of Mathematics",
+      "programUrl": "https://admissions.carleton.ca/programs/computational-and-applied-mathematics-and-statistics"
+    },
+    {
+      "officialName": "Telecommunications Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/telecommunications-engineering"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/civil-engineering"
+    },
+    {
+      "officialName": "Childhood and Youth Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/childhood-and-youth-studies"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/chemistry"
+    },
+    {
+      "officialName": "Biotechnology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/biotechnology"
+    },
+    {
+      "officialName": "Biomedical and Mechanical Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/biomedical-and-mechanical-engineering"
+    },
+    {
+      "officialName": "Biomedical and Electrical Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/biomedical-and-electrical-engineering"
+    },
+    {
+      "officialName": "Biology (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/biology-bsc"
+    },
+    {
+      "officialName": "Biology (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/biology-ba"
+    },
+    {
+      "officialName": "Bioinformatics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/bioinformatics"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/biochemistry"
+    },
+    {
+      "officialName": "Art History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/art-history"
+    },
+    {
+      "officialName": "Architectural Conservation and Sustainability Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/architectural-conservation-and-sustainability-engineering"
+    },
+    {
+      "officialName": "Applied Linguistics and Discourse Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/applied-linguistics-and-discourse-studies"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/anthropology"
+    },
+    {
+      "officialName": "Algorithms",
+      "degreeType": "Bachelor of Computer Science",
+      "programUrl": "https://admissions.carleton.ca/programs/algorithms"
+    },
+    {
+      "officialName": "Accounting (BCom)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://admissions.carleton.ca/programs/accounting"
+    },
+    {
+      "officialName": "Aerospace Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/aerospace-engineering"
+    },
+    {
+      "officialName": "Applied Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/applied-physics"
+    },
+    {
+      "officialName": "African Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/african-studies"
+    },
+    {
+      "officialName": "Architectural Studies (BAS)",
+      "degreeType": "Bachelor of Architectural Studies",
+      "programUrl": "https://admissions.carleton.ca/programs/architectural-studies"
+    },
+    {
+      "officialName": "Arts (BA)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://admissions.carleton.ca/programs/arts"
+    },
+    {
+      "officialName": "Cognitive Science (BCogSc)",
+      "degreeType": "Bachelor of Cognitive Science",
+      "programUrl": "https://admissions.carleton.ca/programs/cognitive-science"
+    },
+    {
+      "officialName": "Commerce (Business) (BCom)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://admissions.carleton.ca/programs/commerce"
+    },
+    {
+      "officialName": "Computer Science (BCS)",
+      "degreeType": "Bachelor of Computer Science",
+      "programUrl": "https://admissions.carleton.ca/programs/computer-science"
+    },
+    {
+      "officialName": "Engineering (BEng)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://admissions.carleton.ca/programs/engineering"
+    },
+    {
+      "officialName": "Humanities (Great Books) (includes HUMS-Biology) (BHum)",
+      "degreeType": "Bachelor of Humanities",
+      "programUrl": "https://admissions.carleton.ca/programs/humanities"
+    },
+    {
+      "officialName": "Industrial Design (BID)",
+      "degreeType": "Bachelor of Industrial Design",
+      "programUrl": "https://admissions.carleton.ca/programs/industrial-design"
+    },
+    {
+      "officialName": "Information Technology (BIT)",
+      "degreeType": "Bachelor of Information Technology",
+      "programUrl": "https://admissions.carleton.ca/programs/information-technology"
+    },
+    {
+      "officialName": "International Business (BIB)",
+      "degreeType": "Bachelor of International Business",
+      "programUrl": "https://admissions.carleton.ca/programs/international-business"
+    },
+    {
+      "officialName": "Journalism (BJ)",
+      "degreeType": "Bachelor of Journalism",
+      "programUrl": "https://admissions.carleton.ca/programs/journalism"
+    },
+    {
+      "officialName": "Mathematics (BMath)",
+      "degreeType": "Bachelor of Mathematics",
+      "programUrl": "https://admissions.carleton.ca/programs/mathematics"
+    },
+    {
+      "officialName": "Music (BMus)",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://admissions.carleton.ca/programs/music-bmus"
+    },
+    {
+      "officialName": "Public Affairs and Policy Management (BPAPM)",
+      "degreeType": "Bachelor of Public Affairs and Policy Management",
+      "programUrl": "https://admissions.carleton.ca/programs/public-affairs-and-policy-management"
+    },
+    {
+      "officialName": "Science (BSc)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://admissions.carleton.ca/programs/science"
+    },
+    {
+      "officialName": "Social Work (BSW)",
+      "degreeType": "Bachelor of Social Work",
+      "programUrl": "https://admissions.carleton.ca/programs/social-work"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Gateway (Life Sciences or Physical Sciences)",
+      "url": "https://admissions.carleton.ca/programs/gateway-life-sciences-or-physical-sciences",
+      "reason": "Exploratory first-year gateway; students transition into a degree program rather than earning a Gateway bachelor credential."
+    },
+    {
+      "officialName": "Undeclared",
+      "url": "https://admissions.carleton.ca/programs/undeclared",
+      "reason": "Undeclared entry route; not a named bachelor program identity."
+    }
+  ],
+  "unresolved": []
+}

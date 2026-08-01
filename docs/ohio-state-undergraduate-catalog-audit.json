@@ -1,0 +1,1217 @@
+{
+  "schoolId": "catalog-united-states-23",
+  "schoolName": "Ohio State University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://undergrad.osu.edu/majors-and-academics/majors",
+  "expectedDomains": [
+    "undergrad.osu.edu"
+  ],
+  "catalogAcademicYear": "Live official admissions directory checked 2026-07-31",
+  "platform": "Ohio State official complete Majors and degrees JSON API",
+  "discoveredCount": 197,
+  "verifiedCount": 163,
+  "excludedCount": 34,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official directory classifies the route as the AS associate degree, outside bachelor scope.": 6,
+    "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity.": 12,
+    "Official directory classifies the route as the AAS associate degree, outside bachelor scope.": 7,
+    "Official detail identifies an ATI associate-degree/certificate 1+3 route; the exact page does not establish a distinct bachelor identity.": 1,
+    "Official detail describes a post-baccalaureate professional doctorate requiring a bachelor degree, outside undergraduate bachelor scope.": 2,
+    "Official detail identifies a pre-professional academic interest, not a bachelor major.": 6
+  },
+  "methodology": "Captured the complete official majors API response used by the admissions directory, asserted 197 unique numeric identities, retained explicit bachelor awards and four blank-label pages independently confirmed by exact official detail text, and explicitly excluded associate awards, exploration/undecided routes, pre-professional interests and post-baccalaureate professional doctorates.",
+  "note": "197 official directory rows = 163 verified bachelor or bachelor-completion identities + 34 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://undergrad.osu.edu/majors-and-academics/majors",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/1",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/2",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/3",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/4",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/223",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/5",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/7",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/234",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/8",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/253",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/233",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/303",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/224",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/372",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/11",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/370",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/12",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/232",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/277",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/14",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/15",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/16",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/17",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/18",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/304",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/295",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/20",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/195",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/189",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/344",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/24",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/26",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/27",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/190",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/247",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/200",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/207",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/29",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/30",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/299",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/31",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/33",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/373",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/34",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/35",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/36",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/262",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/37",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/38",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/39",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/208",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/40",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/170",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/41",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/209",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/43",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/329",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/44",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/242",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/73",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/49",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/330",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/268",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/353",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/298",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/297",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/269",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/149",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/270",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/50",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/51",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/349",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/53",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/54",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/371",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/249",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/300",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/56",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/57",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/58",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/59",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/60",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/368",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/171",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/64",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/65",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/66",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/67",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/68",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/357",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/69",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/70",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/351",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/194",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/71",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/75",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/213",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/254",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/76",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/301",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/78",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/346",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/80",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/81",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/231",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/265",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/82",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/83",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/84",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/85",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/87",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/45",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/88",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/46",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/89",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/90",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/91",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/92",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/340",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/93",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/95",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/96",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/97",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/367",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/99",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/100",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/103",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/104",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/106",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/107",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/343",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/109",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/111",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/113",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/114",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/337",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/347",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/348",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/163",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/165",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/166",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/167",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/168",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/119",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/271",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/116",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/241",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/173",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/118",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/192",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/122",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/342",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/174",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/124",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/263",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/127",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/220",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/129",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/132",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/133",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/134",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/130",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/135",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/136",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/274",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/137",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/294",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/196",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/338",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/139",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/140",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/302",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/141",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/264",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/143",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/309",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/146",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/147",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/148",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/151",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/152",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/341",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/156",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/222",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/333",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/336",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/335",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/257",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/258",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/334",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/252",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/47",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/158",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/159",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/160",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/331",
+    "https://undergrad.osu.edu/majors-and-academics/majors/detail/161"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/1"
+    },
+    {
+      "officialName": "Actuarial Science",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/2"
+    },
+    {
+      "officialName": "Aerospace Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/3"
+    },
+    {
+      "officialName": "African American and African Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/4"
+    },
+    {
+      "officialName": "Agribusiness and Applied Economics",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/5"
+    },
+    {
+      "officialName": "Agricultural Communication",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/7"
+    },
+    {
+      "officialName": "Agricultural Systems Management",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/8"
+    },
+    {
+      "officialName": "Agriscience Education",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/303"
+    },
+    {
+      "officialName": "American Sign Language (ASL): Applied Communication and Community Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/372"
+    },
+    {
+      "officialName": "Ancient History and Classics",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/11"
+    },
+    {
+      "officialName": "Animal Sciences",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/12"
+    },
+    {
+      "officialName": "Anthropological Sciences",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/277"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/14"
+    },
+    {
+      "officialName": "Arabic",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/15"
+    },
+    {
+      "officialName": "Architecture",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/16"
+    },
+    {
+      "officialName": "Art",
+      "degreeType": "BA, BFA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/17"
+    },
+    {
+      "officialName": "Art Education",
+      "degreeType": "BAE",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/18"
+    },
+    {
+      "officialName": "Arts Management",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/295"
+    },
+    {
+      "officialName": "Astronomy and Astrophysics",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/20"
+    },
+    {
+      "officialName": "Atmospheric Sciences",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/195"
+    },
+    {
+      "officialName": "Aviation",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/189"
+    },
+    {
+      "officialName": "Aviation Management",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/344"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/24"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/26"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/27"
+    },
+    {
+      "officialName": "Biomedical Science",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/190"
+    },
+    {
+      "officialName": "Business Management",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/200"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/29"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/30"
+    },
+    {
+      "officialName": "Child and Youth Studies",
+      "degreeType": "BSEd",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/299"
+    },
+    {
+      "officialName": "Chinese",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/31"
+    },
+    {
+      "officialName": "City and Regional Planning",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/33"
+    },
+    {
+      "officialName": "Civics, Law and Leadership",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/373"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/34"
+    },
+    {
+      "officialName": "Classics",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/35"
+    },
+    {
+      "officialName": "Communication",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/36"
+    },
+    {
+      "officialName": "Community Leadership",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/262"
+    },
+    {
+      "officialName": "Comparative Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/37"
+    },
+    {
+      "officialName": "Computer and Information Science",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/38"
+    },
+    {
+      "officialName": "Computer Science and Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/39"
+    },
+    {
+      "officialName": "Construction Systems Management",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/40"
+    },
+    {
+      "officialName": "Consumer and Family Financial Services",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/170"
+    },
+    {
+      "officialName": "Criminology and Criminal Justice Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/41"
+    },
+    {
+      "officialName": "Dance",
+      "degreeType": "BFA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/43"
+    },
+    {
+      "officialName": "Data Analytics",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/329"
+    },
+    {
+      "officialName": "Dental Hygiene",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/44"
+    },
+    {
+      "officialName": "Dental Hygiene (baccalaureate completion program)",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/242"
+    },
+    {
+      "officialName": "Earth Sciences",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/73"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/49"
+    },
+    {
+      "officialName": "Economics – Business",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/330"
+    },
+    {
+      "officialName": "Education – Integrated Language Arts/English Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/268"
+    },
+    {
+      "officialName": "Education – Integrated Social Studies",
+      "degreeType": "BSEd",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/353"
+    },
+    {
+      "officialName": "Education – Middle Childhood Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/298"
+    },
+    {
+      "officialName": "Education – Primary Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/297"
+    },
+    {
+      "officialName": "Education – Science and Mathematics Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/269"
+    },
+    {
+      "officialName": "Education – Special Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/149"
+    },
+    {
+      "officialName": "Education – Teaching English to Speakers of Other Languages",
+      "degreeType": "BSEd",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/270"
+    },
+    {
+      "officialName": "Electrical and Computer Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/50"
+    },
+    {
+      "officialName": "Engineering Physics",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/51"
+    },
+    {
+      "officialName": "Engineering Technology",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/349"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/53"
+    },
+    {
+      "officialName": "Entomology",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/54"
+    },
+    {
+      "officialName": "Environment, Economy, Development and Sustainability",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/300"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/56"
+    },
+    {
+      "officialName": "Environmental Policy and Decision Making",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/57"
+    },
+    {
+      "officialName": "Environmental Science",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/58"
+    },
+    {
+      "officialName": "Evolution and Ecology",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/59"
+    },
+    {
+      "officialName": "Exercise Science Education",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/60"
+    },
+    {
+      "officialName": "Experiential Media Design",
+      "degreeType": "BSD",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/368"
+    },
+    {
+      "officialName": "Fashion and Retail Studies",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/171"
+    },
+    {
+      "officialName": "Film Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/64"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/65"
+    },
+    {
+      "officialName": "Food Business Management",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/66"
+    },
+    {
+      "officialName": "Food Science and Technology",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/67"
+    },
+    {
+      "officialName": "Food, Agricultural and Biological Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/68"
+    },
+    {
+      "officialName": "Forensic Anthropology",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/357"
+    },
+    {
+      "officialName": "Forestry, Fisheries and Wildlife",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/69"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/70"
+    },
+    {
+      "officialName": "French and Francophone Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/351"
+    },
+    {
+      "officialName": "Geographic Information Science",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/194"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/71"
+    },
+    {
+      "officialName": "German",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/75"
+    },
+    {
+      "officialName": "Health Information Management and Systems",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/76"
+    },
+    {
+      "officialName": "Health Promotion, Nutrition and Exercise Science",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/301"
+    },
+    {
+      "officialName": "Health Sciences",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/78"
+    },
+    {
+      "officialName": "Hebrew and Jewish Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/346"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/80"
+    },
+    {
+      "officialName": "History of Art",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/81"
+    },
+    {
+      "officialName": "Horticulture and Crop Science",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/265"
+    },
+    {
+      "officialName": "Hospitality Management",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/82"
+    },
+    {
+      "officialName": "Human Development and Family Science",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/83"
+    },
+    {
+      "officialName": "Human Nutrition",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/84"
+    },
+    {
+      "officialName": "Human Resources",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/85"
+    },
+    {
+      "officialName": "Industrial and Systems Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/87"
+    },
+    {
+      "officialName": "Industrial Design",
+      "degreeType": "BSD",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/45"
+    },
+    {
+      "officialName": "Information Systems",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/88"
+    },
+    {
+      "officialName": "Interior Design",
+      "degreeType": "BSD",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/46"
+    },
+    {
+      "officialName": "International Business",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/89"
+    },
+    {
+      "officialName": "International Studies",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/90"
+    },
+    {
+      "officialName": "Islamic Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/91"
+    },
+    {
+      "officialName": "Italian",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/92"
+    },
+    {
+      "officialName": "Italian Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/340"
+    },
+    {
+      "officialName": "Japanese",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/93"
+    },
+    {
+      "officialName": "Journalism",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/95"
+    },
+    {
+      "officialName": "Korean",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/96"
+    },
+    {
+      "officialName": "Landscape Architecture",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/97"
+    },
+    {
+      "officialName": "Leadership",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/367"
+    },
+    {
+      "officialName": "Linguistics",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/99"
+    },
+    {
+      "officialName": "Logistics Management",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/100"
+    },
+    {
+      "officialName": "Marketing",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/103"
+    },
+    {
+      "officialName": "Materials Science and Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/104"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/106"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/107"
+    },
+    {
+      "officialName": "Medical Anthropology",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/343"
+    },
+    {
+      "officialName": "Medical Laboratory Science",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/109"
+    },
+    {
+      "officialName": "Microbiology",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/111"
+    },
+    {
+      "officialName": "Modern Greek",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/113"
+    },
+    {
+      "officialName": "Molecular Genetics",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/114"
+    },
+    {
+      "officialName": "Moving-Image Production",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/337"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/347"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/348"
+    },
+    {
+      "officialName": "Music – Education",
+      "degreeType": "BME",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/163"
+    },
+    {
+      "officialName": "Music – Jazz Studies",
+      "degreeType": "BM",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/165"
+    },
+    {
+      "officialName": "Music – Performance (orchestral instruments)",
+      "degreeType": "BM",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/166"
+    },
+    {
+      "officialName": "Music – Performance (piano)",
+      "degreeType": "BM",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/167"
+    },
+    {
+      "officialName": "Music – Performance (voice)",
+      "degreeType": "BM",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/168"
+    },
+    {
+      "officialName": "Natural Resource Management",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/119"
+    },
+    {
+      "officialName": "Neuroscience",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/271"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/116"
+    },
+    {
+      "officialName": "Nursing (RN to BSN)",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/241"
+    },
+    {
+      "officialName": "Operations Management",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/118"
+    },
+    {
+      "officialName": "Pharmaceutical Sciences",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/192"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/122"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/342"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/124"
+    },
+    {
+      "officialName": "Plant Pathology",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/263"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/127"
+    },
+    {
+      "officialName": "Professional Golf Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/136"
+    },
+    {
+      "officialName": "Professional Golf Management 1 + 3",
+      "degreeType": "1+3 bachelor pathway",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/274"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/137"
+    },
+    {
+      "officialName": "Public Health",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/294"
+    },
+    {
+      "officialName": "Public Management, Leadership and Policy",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/196"
+    },
+    {
+      "officialName": "Public Policy Analysis",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/338"
+    },
+    {
+      "officialName": "Radiologic Sciences and Therapy",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/139"
+    },
+    {
+      "officialName": "Real Estate and Urban Analysis",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/140"
+    },
+    {
+      "officialName": "Religious Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/302"
+    },
+    {
+      "officialName": "Respiratory Therapy",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/141"
+    },
+    {
+      "officialName": "Romance Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/264"
+    },
+    {
+      "officialName": "Russian",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/143"
+    },
+    {
+      "officialName": "Social Sciences Air Transportation",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/309"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/146"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/147"
+    },
+    {
+      "officialName": "Spanish",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/148"
+    },
+    {
+      "officialName": "Speech and Hearing Science",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/151"
+    },
+    {
+      "officialName": "Sport Industry",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/152"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/341"
+    },
+    {
+      "officialName": "Theatre",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/156"
+    },
+    {
+      "officialName": "Visual Communication Design",
+      "degreeType": "BSD",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/47"
+    },
+    {
+      "officialName": "Welding Engineering",
+      "degreeType": "BS",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/158"
+    },
+    {
+      "officialName": "Women's, Gender and Sexuality Studies",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/159"
+    },
+    {
+      "officialName": "World Literatures",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/160"
+    },
+    {
+      "officialName": "World Politics",
+      "degreeType": "BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/331"
+    },
+    {
+      "officialName": "Zoology",
+      "degreeType": "BS, BA",
+      "programUrl": "https://undergrad.osu.edu/majors-and-academics/majors/detail/161"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Agribusiness",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/223",
+      "reason": "Official directory classifies the route as the AS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Agricultural Communication",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/234",
+      "reason": "Official directory classifies the route as the AS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Agriculture, Exploring",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/253",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    },
+    {
+      "officialName": "Agriscience Education",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/233",
+      "reason": "Official directory classifies the route as the AS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Agronomy",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/224",
+      "reason": "Official directory classifies the route as the AS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Animal Production and Management",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/370",
+      "reason": "Official directory classifies the route as the AAS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Animal Sciences",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/232",
+      "reason": "Official directory classifies the route as the AS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Arts and Sciences, Undecided",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/304",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    },
+    {
+      "officialName": "Business Administration, Undecided",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/247",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    },
+    {
+      "officialName": "Business Management",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/207",
+      "reason": "Official directory classifies the route as the AAS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Construction Management",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/208",
+      "reason": "Official directory classifies the route as the AAS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Crop Management and Soil Conservation",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/209",
+      "reason": "Official directory classifies the route as the AAS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Entomology 1 + 3",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/371",
+      "reason": "Official detail identifies an ATI associate-degree/certificate 1+3 route; the exact page does not establish a distinct bachelor identity."
+    },
+    {
+      "officialName": "Environment and Natural Resources, Undecided",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/249",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    },
+    {
+      "officialName": "Greenhouse and Nursery Management",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/213",
+      "reason": "Official directory classifies the route as the AAS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Health and Rehabilitation Sciences, Undecided",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/254",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    },
+    {
+      "officialName": "Horticultural Science",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/231",
+      "reason": "Official directory classifies the route as the AS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Occupational Therapy",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/173",
+      "reason": "Official detail describes a post-baccalaureate professional doctorate requiring a bachelor degree, outside undergraduate bachelor scope."
+    },
+    {
+      "officialName": "Physical Therapy",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/174",
+      "reason": "Official detail describes a post-baccalaureate professional doctorate requiring a bachelor degree, outside undergraduate bachelor scope."
+    },
+    {
+      "officialName": "Power and Hydraulic Engineering Technologies",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/220",
+      "reason": "Official directory classifies the route as the AAS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "Pre-Dentistry",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/129",
+      "reason": "Official detail identifies a pre-professional academic interest, not a bachelor major."
+    },
+    {
+      "officialName": "Pre-Law",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/132",
+      "reason": "Official detail identifies a pre-professional academic interest, not a bachelor major."
+    },
+    {
+      "officialName": "Pre-Medicine",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/133",
+      "reason": "Official detail identifies a pre-professional academic interest, not a bachelor major."
+    },
+    {
+      "officialName": "Pre-Optometry",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/134",
+      "reason": "Official detail identifies a pre-professional academic interest, not a bachelor major."
+    },
+    {
+      "officialName": "Pre-Pharmacy",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/130",
+      "reason": "Official detail identifies a pre-professional academic interest, not a bachelor major."
+    },
+    {
+      "officialName": "Pre-Veterinary Medicine",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/135",
+      "reason": "Official detail identifies a pre-professional academic interest, not a bachelor major."
+    },
+    {
+      "officialName": "Turfgrass Management",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/222",
+      "reason": "Official directory classifies the route as the AAS associate degree, outside bachelor scope."
+    },
+    {
+      "officialName": "University Exploration – Arts, Innovation and Creativity Exploration",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/333",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    },
+    {
+      "officialName": "University Exploration – Behavior, Culture and Context Exploration",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/336",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    },
+    {
+      "officialName": "University Exploration – Education and Public Service Exploration",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/335",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    },
+    {
+      "officialName": "University Exploration – Health and Human Services Exploration",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/257",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    },
+    {
+      "officialName": "University Exploration – Management and Industry Exploration",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/258",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    },
+    {
+      "officialName": "University Exploration – Science, Technology and Environment Exploration",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/334",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    },
+    {
+      "officialName": "University Exploration – Undecided/Exploring",
+      "url": "https://undergrad.osu.edu/majors-and-academics/majors/detail/252",
+      "reason": "Official detail identifies an exploration or undecided entry pathway rather than a completed bachelor major identity."
+    }
+  ],
+  "unresolved": []
+}

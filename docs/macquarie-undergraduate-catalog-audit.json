@@ -1,0 +1,914 @@
+{
+  "schoolId": "macquarie",
+  "schoolName": "Macquarie University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://coursehandbook.mq.edu.au/search?ct=course&siteYear=2026",
+  "expectedDomains": [
+    "coursehandbook.mq.edu.au"
+  ],
+  "catalogAcademicYear": "Macquarie University Handbook 2026",
+  "platform": "Macquarie CourseLoop complete official Handbook search",
+  "discoveredCount": 176,
+  "verifiedCount": 47,
+  "excludedCount": 129,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official 2026 course is classified Pathway": 13,
+    "Undergraduate Diploma award without a Bachelor degree": 1,
+    "Official 2026 course is classified Postgraduate": 111,
+    "Official 2026 course is classified Research Master": 4
+  },
+  "methodology": "Reproduced the official CourseLoop Handbook course search in deterministic 100-row pages until all 1484 published cross-edition results were collected, isolated every unique /2026/courses/ identity, asserted the resulting 176-course edition denominator, retained every row explicitly classified Undergraduate whose title awards a Bachelor degree, and assigned an explicit exclusion to the Undergraduate diploma and every postgraduate course.",
+  "note": "176 complete official 2026 Handbook course identities = 47 verified Bachelor identities + 129 diploma or non-undergraduate exclusions + 0 unresolved. The partially published 2027 edition is not substituted for the complete 2026 edition.",
+  "sourceUrls": [
+    "https://coursehandbook.mq.edu.au/search?ct=course&siteYear=2026",
+    "https://coursehandbook.mq.edu.au/api/search/search-academic-items"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Actuarial Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000117"
+    },
+    {
+      "officialName": "Bachelor of Actuarial Studies with Professional Practice (Honours)",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000118"
+    },
+    {
+      "officialName": "Bachelor of Applied Finance",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000017"
+    },
+    {
+      "officialName": "Bachelor of Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000004"
+    },
+    {
+      "officialName": "Bachelor of Arts (OUA)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000233"
+    },
+    {
+      "officialName": "Bachelor of Biodiversity and Conservation",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000001"
+    },
+    {
+      "officialName": "Bachelor of Business",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000389"
+    },
+    {
+      "officialName": "Bachelor of Business Analytics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000016"
+    },
+    {
+      "officialName": "Bachelor of Chiropractic Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000005"
+    },
+    {
+      "officialName": "Bachelor of Clinical Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000020"
+    },
+    {
+      "officialName": "Bachelor of Commerce",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000130"
+    },
+    {
+      "officialName": "Bachelor of Criminology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000421"
+    },
+    {
+      "officialName": "Bachelor of Criminology (OUA)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000448"
+    },
+    {
+      "officialName": "Bachelor of Cyber Security",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000102"
+    },
+    {
+      "officialName": "Bachelor of Economics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000119"
+    },
+    {
+      "officialName": "Bachelor of Education (Early Childhood and Primary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000426"
+    },
+    {
+      "officialName": "Bachelor of Education (Early Childhood)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000425"
+    },
+    {
+      "officialName": "Bachelor of Education (Primary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000423"
+    },
+    {
+      "officialName": "Bachelor of Education (Secondary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000424"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000133"
+    },
+    {
+      "officialName": "Bachelor of Environment",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000003"
+    },
+    {
+      "officialName": "Bachelor of Environment (NMJI)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000464"
+    },
+    {
+      "officialName": "Bachelor of Exercise and Sports Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000371"
+    },
+    {
+      "officialName": "Bachelor of Game Design and Development",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000006"
+    },
+    {
+      "officialName": "Bachelor of Health Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000432"
+    },
+    {
+      "officialName": "Bachelor of History",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000454"
+    },
+    {
+      "officialName": "Bachelor of History (OUA)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000455"
+    },
+    {
+      "officialName": "Bachelor of Information Technology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000105"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (NMJI)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000463"
+    },
+    {
+      "officialName": "Bachelor of International Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000458"
+    },
+    {
+      "officialName": "Bachelor of Laws",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000132"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours)",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000195"
+    },
+    {
+      "officialName": "Bachelor of Marketing and Media",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000021"
+    },
+    {
+      "officialName": "Bachelor of Media and Communications",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000030"
+    },
+    {
+      "officialName": "Bachelor of Medical Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000131"
+    },
+    {
+      "officialName": "Bachelor of Planning",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000008"
+    },
+    {
+      "officialName": "Bachelor of Professional Accounting",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000014"
+    },
+    {
+      "officialName": "Bachelor of Psychological Sciences (Honours)",
+      "degreeType": "Bachelor honours degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000396"
+    },
+    {
+      "officialName": "Bachelor of Psychology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000009"
+    },
+    {
+      "officialName": "Bachelor of Psychology (OUA)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000234"
+    },
+    {
+      "officialName": "Bachelor of Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000352"
+    },
+    {
+      "officialName": "Bachelor of Science (NMJI)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000462"
+    },
+    {
+      "officialName": "Bachelor of Science (OUA)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000353"
+    },
+    {
+      "officialName": "Bachelor of Security Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000015"
+    },
+    {
+      "officialName": "Bachelor of Security Studies  (OUA)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000235"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000422"
+    },
+    {
+      "officialName": "Bachelor of Speech and Hearing Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://coursehandbook.mq.edu.au/2026/courses/C000103"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Diploma of Arts Media and Communications",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000128",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "Diploma of Business",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000375",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "Diploma of Business Analytics",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000369",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "Diploma of Commerce",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000135",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "Diploma of Engineering",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000146",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "Diploma of Health Sciences",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000445",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "Diploma of Health Sciences (OUA)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000435",
+      "reason": "Undergraduate Diploma award without a Bachelor degree"
+    },
+    {
+      "officialName": "Diploma of Information Technology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000136",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "Diploma of Marketing and Media",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000370",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "Doctor of Medicine",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000076",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Doctor of Physiotherapy",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000077",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Accounting Practice",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000380",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Applied Psychological Science",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000084",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Business Administration",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000387",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Clinical Trial Operations",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000390",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Commerce",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000137",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Conservation Biology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000051",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Disability Studies",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000086",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Editing and Electronic Publishing",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000088",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Educational Studies",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000144",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Environment",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000072",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Finance",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000145",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Finance (OUA)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000331",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Financial Integrity Law",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000429",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Hearing Sciences",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000022",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Information Technology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000346",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Laws",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000073",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Lymphoedema Management",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000391",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Musculoskeletal Science",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000418",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Physical Health",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000025",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Research in Arts",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000410",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Research in Business",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000411",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Research in Medicine, Health and Human Sciences",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000414",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Research in Science and Engineering",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000405",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Strategic Policy",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000460",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of Strategic Policy (OUA)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000461",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Certificate of TESOL",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000055",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Accounting Practice",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000381",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Applied Finance",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000152",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Applied Linguistics and TESOL",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000056",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Auslan-English Interpreting",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000153",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Biostatistics",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000057",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Biotechnology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000028",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Business Administration",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000388",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Clinical Psychological Science",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000154",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Commerce",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000155",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Conservation Biology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000058",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Environment",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000069",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Health Sciences",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000041",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Information Technology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000110",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Musculoskeletal Health",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000420",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Neuropsychological Science",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000158",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Organisational Behaviour",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000159",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Physical Health",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000039",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Public Health",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000160",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Research in Arts",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000409",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Research in Business",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000412",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Research in Medicine, Health and Human Sciences",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000415",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Research in Science and Engineering",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000406",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Graduate Diploma of Translating and Interpreting",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000161",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Intensive Program",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000150",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "Juris Doctor",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000075",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Accounting",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000061",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Actuarial Practice",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000163",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Applied Economics",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000062",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Applied Finance",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000120",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Applied Linguistics and TESOL",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000037",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Banking and Finance",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000101",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Biotechnology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000036",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Business Administration",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000166",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Business Analytics",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000180",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Chiropractic",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000034",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Clinical Audiology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000099",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Clinical Neuropsychology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000032",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Clinical Psychology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000031",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Commerce",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000121",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Conference Interpreting",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000167",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Conservation Biology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000063",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Creative Industries",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000171",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Creative Writing",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000064",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Creative Writing (OUA)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000320",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Criminology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000450",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Criminology (OUA)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000453",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Data Science",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000082",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Disability Studies",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000169",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Education",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000449",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Education (NMJI)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000475",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Engineering (Professional)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000447",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Engineering (Professional) in Civil and Construction Engineering",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000398",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Engineering (Professional) in Environmental Engineering",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000399",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Engineering (Professional) in Mechanical Engineering",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000397",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Engineering (Professional) in Mechatronics and Automation Engineering",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000401",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Engineering (Professional) in Renewable Energy and Electrical Engineering",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000400",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Engineering Management",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000177",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Environment",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000023",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Information Systems Management",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000124",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Information Technology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000404",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Information Technology (NMJI)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000476",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Information Technology in Artificial Intelligence",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000372",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Information Technology in Cyber Security",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000125",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Intelligence",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000451",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Intelligence (OUA)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000459",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of International Business",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000070",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of International Relations",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000179",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Laws",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000184",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Management",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000097",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Marketing",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000049",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Media and Communications",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000186",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Organisational Psychology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000048",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Professional Accounting",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000083",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Professional Psychology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000187",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Public Health",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000170",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Research in Arts",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000408",
+      "reason": "Official 2026 course is classified Research Master"
+    },
+    {
+      "officialName": "Master of Research in Business",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000413",
+      "reason": "Official 2026 course is classified Research Master"
+    },
+    {
+      "officialName": "Master of Research in Medicine, Health and Human Sciences",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000416",
+      "reason": "Official 2026 course is classified Research Master"
+    },
+    {
+      "officialName": "Master of Research in Science and Engineering",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000403",
+      "reason": "Official 2026 course is classified Research Master"
+    },
+    {
+      "officialName": "Master of Speech and Language Pathology",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000026",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Strategy and Security",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000456",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Strategy and Security (OUA)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000457",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Sustainable Development",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000078",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Teaching (Birth to Five Years)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000143",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Teaching (Primary)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000190",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Teaching (Secondary)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000191",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Translation and Interpreting Studies",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000192",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Master of Translation and Interpreting Studies (Advanced)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000193",
+      "reason": "Official 2026 course is classified Postgraduate"
+    },
+    {
+      "officialName": "Masters Qualifying Program (Accelerated)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000442",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "Masters Qualifying Program (Standard)",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000441",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "Standard Foundation Program",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000211",
+      "reason": "Official 2026 course is classified Pathway"
+    },
+    {
+      "officialName": "UniReady",
+      "url": "https://coursehandbook.mq.edu.au/2026/courses/C000440",
+      "reason": "Official 2026 course is classified Pathway"
+    }
+  ],
+  "unresolved": []
+}

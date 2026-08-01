@@ -1,0 +1,415 @@
+{
+  "schoolId": "catalog-united-states-41",
+  "schoolName": "Colorado School of Mines",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.mines.edu/academics/wp-json/wp/v2/program?per_page=100&_fields=id,link,slug,title,type&_envelope=1",
+  "expectedDomains": [
+    "mines.edu"
+  ],
+  "catalogAcademicYear": "Current official Academics program directory checked 2026-07-30",
+  "platform": "Official WordPress REST program collection with X-WP-Total denominator",
+  "discoveredCount": 64,
+  "verifiedCount": 21,
+  "excludedCount": 43,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Undergraduate minor; not a standalone bachelor application identity.": 43
+  },
+  "methodology": "Used the official public WordPress REST collection with _envelope=1, fetched and merged all 1 declared page(s), asserted HTTP 200, stable X-WP-Total/X-WP-TotalPages, response length and unique post IDs, then accounted for every official program post. Institution-specific classification relies on official path/title labels and, where available, the official degree taxonomy or exact credential page evidence.",
+  "note": "64 official program posts = 21 verified bachelor identities + 43 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.mines.edu/academics/wp-json/wp/v2/program?per_page=100&_fields=id,link,slug,title,type&_envelope=1",
+    "https://www.mines.edu/academics/program/quantum-systems-engineering/",
+    "https://www.mines.edu/academics/program/quantum-systems-engineering",
+    "https://www.mines.edu/academics/program/petroleum-engineering-degree",
+    "https://www.mines.edu/academics/program/minor-underground-construction-and-tunneling-idm",
+    "https://www.mines.edu/academics/program/minor-teaching-idm",
+    "https://www.mines.edu/academics/program/minor-space-and-planetary-science-and-engineering-idm",
+    "https://www.mines.edu/academics/program/minor-operations-research-idm",
+    "https://www.mines.edu/academics/program/minor-honors-program-in-public-affairs-idm",
+    "https://www.mines.edu/academics/program/minor-energy-idm",
+    "https://www.mines.edu/academics/program/minor-biology-idm",
+    "https://www.mines.edu/academics/program/minor-physics",
+    "https://www.mines.edu/academics/program/minor-engineering-physics",
+    "https://www.mines.edu/academics/program/minor-petroleum-data-analytics",
+    "https://www.mines.edu/academics/program/minor-petroleum-engineering",
+    "https://www.mines.edu/academics/program/minor-space-mining",
+    "https://www.mines.edu/academics/program/minor-explosive-engineering",
+    "https://www.mines.edu/academics/program/minor-mining-engineering",
+    "https://www.mines.edu/academics/program/minor-metallurgical-and-materials-engineering",
+    "https://www.mines.edu/academics/program/minor-aerospace-engineering",
+    "https://www.mines.edu/academics/program/minor-additive-manufacturing",
+    "https://www.mines.edu/academics/program/minor-biomechanical-engineering",
+    "https://www.mines.edu/academics/program/minor-mechanical-engineering",
+    "https://www.mines.edu/academics/program/minor-individualized-undergrad-minor",
+    "https://www.mines.edu/academics/program/minor-music-audio-engineering-recording-arts",
+    "https://www.mines.edu/academics/program/minor-global-politics-and-society",
+    "https://www.mines.edu/academics/program/minor-environment-and-sustainability-studies",
+    "https://www.mines.edu/academics/program/minor-culture-creativity-and-communication",
+    "https://www.mines.edu/academics/program/minor-geophysics-geophysical-engineering",
+    "https://www.mines.edu/academics/program/minor-geological-engineering",
+    "https://www.mines.edu/academics/program/minor-electrical-engineering",
+    "https://www.mines.edu/academics/program/minor-leadership-in-social-responsibility",
+    "https://www.mines.edu/academics/program/minor-engineering-for-community-development",
+    "https://www.mines.edu/academics/program/minor-business-and-entrepreneurship",
+    "https://www.mines.edu/academics/program/minor-economics",
+    "https://www.mines.edu/academics/program/minor-robotics-and-intelligent-systems",
+    "https://www.mines.edu/academics/program/minor-data-science",
+    "https://www.mines.edu/academics/program/minor-computer-engineering",
+    "https://www.mines.edu/academics/program/minor-computer-science",
+    "https://www.mines.edu/academics/program/minor-chemistry",
+    "https://www.mines.edu/academics/program/minor-water-sustainability",
+    "https://www.mines.edu/academics/program/minor-structural-engineering",
+    "https://www.mines.edu/academics/program/minor-biomedical-engineering",
+    "https://www.mines.edu/academics/program/minor-mathematical-sciences",
+    "https://www.mines.edu/academics/program/minor-statistics",
+    "https://www.mines.edu/academics/program/minor-computational-and-applied-mathematics",
+    "https://www.mines.edu/academics/program/ceramic-engineering",
+    "https://www.mines.edu/academics/program/construction-engineering-degree-colorado-school-of-mines",
+    "https://www.mines.edu/academics/program/quantum-engineering-undergraduate-minor",
+    "https://www.mines.edu/academics/program/bachelors-quantitative-biosciences-and-engineering",
+    "https://www.mines.edu/academics/program/bachelors-business-engineering-and-management-science",
+    "https://www.mines.edu/academics/program/bachelors-biochemistry",
+    "https://www.mines.edu/academics/program/bachelors-chemistry",
+    "https://www.mines.edu/academics/program/mining-engineering",
+    "https://www.mines.edu/academics/program/metallurgical-materials-engineering",
+    "https://www.mines.edu/academics/program/mechanical-engineering-degree",
+    "https://www.mines.edu/academics/program/geophysical-engineering",
+    "https://www.mines.edu/academics/program/geological-engineering",
+    "https://www.mines.edu/academics/program/bachelors-environmental-engineering",
+    "https://www.mines.edu/academics/program/engineering-physics",
+    "https://www.mines.edu/academics/program/bachelors-design-engineering",
+    "https://www.mines.edu/academics/program/bachelors-electrical-engineering",
+    "https://www.mines.edu/academics/program/computer-science-bachelors",
+    "https://www.mines.edu/academics/program/bachelors-civil-engineering",
+    "https://www.mines.edu/academics/program/bachelors-applied-mathematics-and-statistics",
+    "https://www.mines.edu/academics/program/bachelors-chemical-engineering"
+  ],
+  "records": [
+    {
+      "officialName": "Quantum Systems Engineering",
+      "degreeType": "Bachelor of Science in Quantum Systems Engineering",
+      "programUrl": "https://www.mines.edu/academics/program/quantum-systems-engineering"
+    },
+    {
+      "officialName": "Petroleum Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/petroleum-engineering-degree"
+    },
+    {
+      "officialName": "Ceramic Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/ceramic-engineering"
+    },
+    {
+      "officialName": "Construction Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/construction-engineering-degree-colorado-school-of-mines"
+    },
+    {
+      "officialName": "Quantitative Biosciences and Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/bachelors-quantitative-biosciences-and-engineering"
+    },
+    {
+      "officialName": "Business Engineering and Management Science Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/bachelors-business-engineering-and-management-science"
+    },
+    {
+      "officialName": "Biochemistry Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/bachelors-biochemistry"
+    },
+    {
+      "officialName": "Chemistry Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/bachelors-chemistry"
+    },
+    {
+      "officialName": "Mining Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/mining-engineering"
+    },
+    {
+      "officialName": "Metallurgical and Materials Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/metallurgical-materials-engineering"
+    },
+    {
+      "officialName": "Mechanical Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/mechanical-engineering-degree"
+    },
+    {
+      "officialName": "Geophysical Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/geophysical-engineering"
+    },
+    {
+      "officialName": "Geological Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/geological-engineering"
+    },
+    {
+      "officialName": "Environmental Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/bachelors-environmental-engineering"
+    },
+    {
+      "officialName": "Engineering Physics Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/engineering-physics"
+    },
+    {
+      "officialName": "Design Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/bachelors-design-engineering"
+    },
+    {
+      "officialName": "Electrical Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/bachelors-electrical-engineering"
+    },
+    {
+      "officialName": "Computer Science Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/computer-science-bachelors"
+    },
+    {
+      "officialName": "Civil Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/bachelors-civil-engineering"
+    },
+    {
+      "officialName": "Applied Mathematics & Statistics Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/bachelors-applied-mathematics-and-statistics"
+    },
+    {
+      "officialName": "Chemical Engineering Major",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.mines.edu/academics/program/bachelors-chemical-engineering"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Underground Construction and Tunneling Minor",
+      "url": "https://www.mines.edu/academics/program/minor-underground-construction-and-tunneling-idm",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Teaching Minor",
+      "url": "https://www.mines.edu/academics/program/minor-teaching-idm",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Space and Planetary Science and Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-space-and-planetary-science-and-engineering-idm",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Operations Research Minor",
+      "url": "https://www.mines.edu/academics/program/minor-operations-research-idm",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Guy T. McBride, Jr. Honors Program in Public Affairs Minor",
+      "url": "https://www.mines.edu/academics/program/minor-honors-program-in-public-affairs-idm",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Energy Minor",
+      "url": "https://www.mines.edu/academics/program/minor-energy-idm",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Biology Minor",
+      "url": "https://www.mines.edu/academics/program/minor-biology-idm",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Physics Minor",
+      "url": "https://www.mines.edu/academics/program/minor-physics",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Engineering Physics Minor",
+      "url": "https://www.mines.edu/academics/program/minor-engineering-physics",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Petroleum Data Analytics Minor",
+      "url": "https://www.mines.edu/academics/program/minor-petroleum-data-analytics",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Petroleum Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-petroleum-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Space Mining Minor",
+      "url": "https://www.mines.edu/academics/program/minor-space-mining",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Explosive Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-explosive-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Mining Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-mining-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Metallurgical and Materials Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-metallurgical-and-materials-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Aerospace Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-aerospace-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Additive Manufacturing Minor",
+      "url": "https://www.mines.edu/academics/program/minor-additive-manufacturing",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Biomechanical Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-biomechanical-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Mechanical Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-mechanical-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Individualized Undergraduate Minor (HASS)",
+      "url": "https://www.mines.edu/academics/program/minor-individualized-undergrad-minor",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Music, Audio Engineering, and the Recording Arts Minor",
+      "url": "https://www.mines.edu/academics/program/minor-music-audio-engineering-recording-arts",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Global Politics and Society Minor",
+      "url": "https://www.mines.edu/academics/program/minor-global-politics-and-society",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Environment and Sustainability Studies Minor",
+      "url": "https://www.mines.edu/academics/program/minor-environment-and-sustainability-studies",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Culture, Creativity, and Communication Minor",
+      "url": "https://www.mines.edu/academics/program/minor-culture-creativity-and-communication",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Geophysics/Geophysical Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-geophysics-geophysical-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Geological Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-geological-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Electrical Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-electrical-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Leadership in Social Responsibility Minor",
+      "url": "https://www.mines.edu/academics/program/minor-leadership-in-social-responsibility",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Engineering for Community Development Minor",
+      "url": "https://www.mines.edu/academics/program/minor-engineering-for-community-development",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Business and Entrepreneurship Minor",
+      "url": "https://www.mines.edu/academics/program/minor-business-and-entrepreneurship",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Economics Minor",
+      "url": "https://www.mines.edu/academics/program/minor-economics",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Robotics and Intelligent Systems Minor",
+      "url": "https://www.mines.edu/academics/program/minor-robotics-and-intelligent-systems",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Data Science Minor",
+      "url": "https://www.mines.edu/academics/program/minor-data-science",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Computer Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-computer-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Computer Science Minor",
+      "url": "https://www.mines.edu/academics/program/minor-computer-science",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Chemistry Minor",
+      "url": "https://www.mines.edu/academics/program/minor-chemistry",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Water Sustainability Minor",
+      "url": "https://www.mines.edu/academics/program/minor-water-sustainability",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Structural Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-structural-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Chemical/Biomedical Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/minor-biomedical-engineering",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Mathematical Sciences Minor",
+      "url": "https://www.mines.edu/academics/program/minor-mathematical-sciences",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Statistics Minor",
+      "url": "https://www.mines.edu/academics/program/minor-statistics",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Computational and Applied Mathematics Minor",
+      "url": "https://www.mines.edu/academics/program/minor-computational-and-applied-mathematics",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Quantum Engineering Minor",
+      "url": "https://www.mines.edu/academics/program/quantum-engineering-undergraduate-minor",
+      "reason": "Undergraduate minor; not a standalone bachelor application identity."
+    }
+  ],
+  "unresolved": []
+}

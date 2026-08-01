@@ -1,0 +1,35 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import requirements from '../src/data/program-requirement-evidence.verified.json'
+
+test('Science Tokyo closes all 115 exact field slots without crossing its three admissions-route boundaries',()=>{
+  const records=requirements.records.filter(record=>record.schoolId==='catalog-japan-7')
+  const coverage=requirements.coverage.find(record=>record.schoolId==='catalog-japan-7')
+  const unresolved=requirements.unresolved.filter(record=>record.schoolId==='catalog-japan-7')
+  assert.equal(records.length,115)
+  assert.equal(new Set(records.map(record=>record.canonicalProgramKey)).size,23)
+  assert.ok([...new Set(records.map(record=>record.canonicalProgramKey))].every(key=>records.filter(record=>record.canonicalProgramKey===key).length===5))
+  const gsep=records.filter(record=>record.officialName==='Transdisciplinary Science and Engineering')
+  assert.equal(gsep.length,5)
+  assert.match(gsep.find(record=>record.field==='language')?.detail||'',/There is no minimum score/)
+  assert.match(gsep.find(record=>record.field==='application-rounds')?.detail||'',/12–21 August 2026/)
+  const science=records.filter(record=>record.sourceUrl.includes('/undergraduate/guideline'))
+  assert.equal(science.length,80)
+  assert.ok(science.every(record=>record.status==='official-not-published'))
+  assert.ok(science.every(record=>/mid-October 2026/.test(record.detail)))
+  const medicine=records.filter(record=>record.officialName==='School of Medicine')
+  assert.match(medicine.find(record=>record.field==='subject-prerequisites')?.detail||'',/Mathematics Course 2/)
+  assert.match(medicine.find(record=>record.field==='portfolio-interview')?.detail||'',/individual interview/)
+  assert.match(medicine.find(record=>record.field==='application-rounds')?.detail||'',/4–8 January 2027/)
+  const nursing=records.filter(record=>record.officialName==='School of Health Care Sciences — Nursing Sciences')
+  assert.match(nursing.find(record=>record.field==='subject-prerequisites')?.detail||'',/Mathematics Course 1/)
+  assert.match(nursing.find(record=>record.field==='portfolio-interview')?.detail||'',/essay/i)
+  assert.ok(records.filter(record=>medicalNames.has(record.officialName)).every(record=>!/There is no minimum score/.test(record.detail)))
+  assert.equal(unresolved.length,0)
+  assert.equal(coverage?.catalogProgramCount,23)
+  assert.equal(coverage?.evidenceCount,115)
+  assert.equal(coverage?.unresolvedCount,0)
+  assert.equal(coverage?.status,'complete')
+})
+
+const medicalNames=new Set(['School of Medicine','School of Health Care Sciences — Nursing Sciences','School of Health Care Sciences — Medical Technology','School of Dentistry','Course for Oral Health Care Sciences','Course for Oral Health Engineering'])

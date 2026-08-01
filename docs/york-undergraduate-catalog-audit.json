@@ -1,0 +1,1102 @@
+{
+  "schoolId": "catalog-canada-5",
+  "schoolName": "York University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://futurestudents.yorku.ca/program-search",
+  "expectedDomains": [
+    "yorku.ca"
+  ],
+  "catalogAcademicYear": "Live official directory checked 2026-07-31",
+  "platform": "York Drupal complete undergraduate program search",
+  "discoveredCount": 188,
+  "verifiedCount": 131,
+  "excludedCount": 57,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official undergraduate certificate; not a bachelor degree identity.": 56,
+    "Official directory row is not a named undergraduate bachelor program.": 1
+  },
+  "methodology": "Read the complete server-rendered official program-search result set, retained every Undergraduate Program row as an exact application identity, explicitly excluded every Undergraduate Certificate and the empty navigation row, and asserted the full published page denominator.",
+  "note": "188 official rows = 131 verified undergraduate programs + 57 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://futurestudents.yorku.ca/program-search",
+    "https://futurestudents.yorku.ca/program/actuarial-science",
+    "https://futurestudents.yorku.ca/program/african-studies",
+    "https://futurestudents.yorku.ca/program/anthropology",
+    "https://futurestudents.yorku.ca/program/applied-mathematics",
+    "https://futurestudents.yorku.ca/program/education",
+    "https://futurestudents.yorku.ca/program/bachelor-of-education-french",
+    "https://futurestudents.yorku.ca/program/biochemistry",
+    "https://futurestudents.yorku.ca/program/biology/science",
+    "https://futurestudents.yorku.ca/program/biology/glendon",
+    "https://futurestudents.yorku.ca/program/biomedical-science",
+    "https://futurestudents.yorku.ca/program/biotechnology",
+    "https://futurestudents.yorku.ca/program/business-society",
+    "https://futurestudents.yorku.ca/program/business-administration",
+    "https://futurestudents.yorku.ca/program/business-economics/laps",
+    "https://futurestudents.yorku.ca/program/business-economics/glendon",
+    "https://futurestudents.yorku.ca/program/chemistry",
+    "https://futurestudents.yorku.ca/program/children-childhood-youth",
+    "https://futurestudents.yorku.ca/program/cities-regions-planning",
+    "https://futurestudents.yorku.ca/program/civil-engineering",
+    "https://futurestudents.yorku.ca/program/cognitive-science",
+    "https://futurestudents.yorku.ca/program/commerce",
+    "https://futurestudents.yorku.ca/program/commerce-qualification-year",
+    "https://futurestudents.yorku.ca/program/communication-studies",
+    "https://futurestudents.yorku.ca/program/communication-social-media-and-public-relations",
+    "https://futurestudents.yorku.ca/program/communications",
+    "https://futurestudents.yorku.ca/program/computer-engineering",
+    "https://futurestudents.yorku.ca/program/computer-science",
+    "https://futurestudents.yorku.ca/program/computer-science-for-software-development",
+    "https://futurestudents.yorku.ca/program/creative-technologies",
+    "https://futurestudents.yorku.ca/program/creative-writing",
+    "https://futurestudents.yorku.ca/program/criminology",
+    "https://futurestudents.yorku.ca/program/criminology-qualification-year",
+    "https://futurestudents.yorku.ca/program/computer-security",
+    "https://futurestudents.yorku.ca/program/dance",
+    "https://futurestudents.yorku.ca/program/data-science",
+    "https://futurestudents.yorku.ca/program/design",
+    "https://futurestudents.yorku.ca/program/digital-media/lassonde",
+    "https://futurestudents.yorku.ca/program/digital-media/ampd",
+    "https://futurestudents.yorku.ca/program/digital-technologies",
+    "https://futurestudents.yorku.ca/program/disaster-emergency-management",
+    "https://futurestudents.yorku.ca/program/earth-atmospheric-science",
+    "https://futurestudents.yorku.ca/program/economics/laps",
+    "https://futurestudents.yorku.ca/program/economics/glendon",
+    "https://futurestudents.yorku.ca/program/economics-qualification-year",
+    "https://futurestudents.yorku.ca/program/educational-studies",
+    "https://futurestudents.yorku.ca/program/electrical-engineering",
+    "https://futurestudents.yorku.ca/program/engineering",
+    "https://futurestudents.yorku.ca/program/engineering-intl-development-studies",
+    "https://futurestudents.yorku.ca/program/english",
+    "https://futurestudents.yorku.ca/program/english-professional-writing",
+    "https://futurestudents.yorku.ca/program/entrepreneurship-and-innovation",
+    "https://futurestudents.yorku.ca/program/environmental-arts-justice",
+    "https://futurestudents.yorku.ca/program/environmental-science",
+    "https://futurestudents.yorku.ca/program/philosophy/glendon",
+    "https://futurestudents.yorku.ca/program/cinema-media-production",
+    "https://futurestudents.yorku.ca/program/cinema-media-arts",
+    "https://futurestudents.yorku.ca/program/financial-business-economics",
+    "https://futurestudents.yorku.ca/program/financial-technologies",
+    "https://futurestudents.yorku.ca/program/first-year-engineering-core",
+    "https://futurestudents.yorku.ca/program/first-year-exploration/glendon",
+    "https://futurestudents.yorku.ca/program/first-year-science",
+    "https://futurestudents.yorku.ca/program/french-studies/laps",
+    "https://futurestudents.yorku.ca/program/french-studies/glendon",
+    "https://futurestudents.yorku.ca/program/gender-sexuality-womens-studies/laps",
+    "https://futurestudents.yorku.ca/program/geomatic-engineering",
+    "https://futurestudents.yorku.ca/program/global-geography",
+    "https://futurestudents.yorku.ca/program/global-health",
+    "https://futurestudents.yorku.ca/program/global-work-labour-studies",
+    "https://futurestudents.yorku.ca/program/health-society",
+    "https://futurestudents.yorku.ca/program/health-policy-management-digital-health",
+    "https://futurestudents.yorku.ca/program/health-studies",
+    "https://futurestudents.yorku.ca/program/history/laps",
+    "https://futurestudents.yorku.ca/program/human-resources-management",
+    "https://futurestudents.yorku.ca/program/human-rights-equity-studies",
+    "https://futurestudents.yorku.ca/program/humanities",
+    "https://futurestudents.yorku.ca/program/indigenous-studies",
+    "https://futurestudents.yorku.ca/program/individualized-studies/laps",
+    "https://futurestudents.yorku.ca/program/information-technology",
+    "https://futurestudents.yorku.ca/program/integrative-arts",
+    "https://futurestudents.yorku.ca/program/social-science",
+    "https://futurestudents.yorku.ca/program/international-development-studies",
+    "https://futurestudents.yorku.ca/program/international-studies-business-administration",
+    "https://futurestudents.yorku.ca/program/international-studies",
+    "https://futurestudents.yorku.ca/program/kinesiology-health-science",
+    "https://futurestudents.yorku.ca/program/law-society",
+    "https://futurestudents.yorku.ca/program/law-society-qualification-year",
+    "https://futurestudents.yorku.ca/program/law",
+    "https://futurestudents.yorku.ca/program/linguistics",
+    "https://futurestudents.yorku.ca/program/linguistics-language-studies",
+    "https://futurestudents.yorku.ca/program/mathematics/science",
+    "https://futurestudents.yorku.ca/program/mathematics/glendon",
+    "https://futurestudents.yorku.ca/program/mathematics-education",
+    "https://futurestudents.yorku.ca/program/mechanical-engineering",
+    "https://futurestudents.yorku.ca/program/mechatronics-engineering",
+    "https://futurestudents.yorku.ca/program/media-arts",
+    "https://futurestudents.yorku.ca/program/music",
+    "https://futurestudents.yorku.ca/program/neuroscience",
+    "https://futurestudents.yorku.ca/program/hh/nursing",
+    "https://futurestudents.yorku.ca/program/nursing",
+    "https://futurestudents.yorku.ca/program/nursing-ien",
+    "https://futurestudents.yorku.ca/program/nursing-second-entry",
+    "https://futurestudents.yorku.ca/program/philosophy/laps",
+    "https://futurestudents.yorku.ca/program/philosophy-of-law",
+    "https://futurestudents.yorku.ca/program/physics-astronomy",
+    "https://futurestudents.yorku.ca/program/political-science/laps",
+    "https://futurestudents.yorku.ca/program/political-science/glendon",
+    "https://futurestudents.yorku.ca/program/translation-studies",
+    "https://futurestudents.yorku.ca/program/professional-writing",
+    "https://futurestudents.yorku.ca/program/psychology/health",
+    "https://futurestudents.yorku.ca/program/psychology/glendon",
+    "https://futurestudents.yorku.ca/program/public-administration",
+    "https://futurestudents.yorku.ca/program/science-technology-and-society",
+    "https://futurestudents.yorku.ca/program/screenwriting",
+    "https://futurestudents.yorku.ca/program/social-work",
+    "https://futurestudents.yorku.ca/program/social-work-post-degree",
+    "https://futurestudents.yorku.ca/program/sociology/laps",
+    "https://futurestudents.yorku.ca/program/software-engineering",
+    "https://futurestudents.yorku.ca/program/space-engineering",
+    "https://futurestudents.yorku.ca/program/speech-language-sciences",
+    "https://futurestudents.yorku.ca/program/sport-management",
+    "https://futurestudents.yorku.ca/program/statistics",
+    "https://futurestudents.yorku.ca/program/sustainable-environmental-management",
+    "https://futurestudents.yorku.ca/program/theatre-acting-performance",
+    "https://futurestudents.yorku.ca/program/theatre-performance-creation",
+    "https://futurestudents.yorku.ca/program/theatre-production-design",
+    "https://futurestudents.yorku.ca/program/theatre",
+    "https://futurestudents.yorku.ca/program/undecided-major",
+    "https://futurestudents.yorku.ca/program/undeclared-major",
+    "https://futurestudents.yorku.ca/program/undeclared/euc",
+    "https://futurestudents.yorku.ca/program/art-history",
+    "https://futurestudents.yorku.ca/program/visual-arts"
+  ],
+  "records": [
+    {
+      "officialName": "Actuarial Science",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/actuarial-science"
+    },
+    {
+      "officialName": "African Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/african-studies"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/anthropology"
+    },
+    {
+      "officialName": "Applied Mathematics",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/applied-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Education (BEd.)",
+      "degreeType": "BEd",
+      "programUrl": "https://futurestudents.yorku.ca/program/education"
+    },
+    {
+      "officialName": "Bachelor of Education (French)",
+      "degreeType": "BEd",
+      "programUrl": "https://futurestudents.yorku.ca/program/bachelor-of-education-french"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/biochemistry"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/biology/science"
+    },
+    {
+      "officialName": "Biology / Biologie",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/biology/glendon"
+    },
+    {
+      "officialName": "Biomedical Science",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/biomedical-science"
+    },
+    {
+      "officialName": "Biotechnology",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/biotechnology"
+    },
+    {
+      "officialName": "Business & Society",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/business-society"
+    },
+    {
+      "officialName": "Business Administration",
+      "degreeType": "BBA",
+      "programUrl": "https://futurestudents.yorku.ca/program/business-administration"
+    },
+    {
+      "officialName": "Business Economics",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/business-economics/laps"
+    },
+    {
+      "officialName": "Business Economics / Économie et commerce",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/business-economics/glendon"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/chemistry"
+    },
+    {
+      "officialName": "Children, Childhood and Youth",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/children-childhood-youth"
+    },
+    {
+      "officialName": "Cities, Regions, Planning",
+      "degreeType": "BES",
+      "programUrl": "https://futurestudents.yorku.ca/program/cities-regions-planning"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://futurestudents.yorku.ca/program/civil-engineering"
+    },
+    {
+      "officialName": "Cognitive Science",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/cognitive-science"
+    },
+    {
+      "officialName": "Commerce",
+      "degreeType": "BCom",
+      "programUrl": "https://futurestudents.yorku.ca/program/commerce"
+    },
+    {
+      "officialName": "Commerce Qualification Year",
+      "degreeType": "BCom",
+      "programUrl": "https://futurestudents.yorku.ca/program/commerce-qualification-year"
+    },
+    {
+      "officialName": "Communication & Media Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/communication-studies"
+    },
+    {
+      "officialName": "Communication, Social Media & Public Relations",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/communication-social-media-and-public-relations"
+    },
+    {
+      "officialName": "Communications / Communications",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/communications"
+    },
+    {
+      "officialName": "Computer Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://futurestudents.yorku.ca/program/computer-engineering"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/computer-science"
+    },
+    {
+      "officialName": "Computer Science for Software Development",
+      "degreeType": "BASc",
+      "programUrl": "https://futurestudents.yorku.ca/program/computer-science-for-software-development"
+    },
+    {
+      "officialName": "Creative Technologies",
+      "degreeType": "BFA",
+      "programUrl": "https://futurestudents.yorku.ca/program/creative-technologies"
+    },
+    {
+      "officialName": "Creative Writing",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/creative-writing"
+    },
+    {
+      "officialName": "Criminology",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/criminology"
+    },
+    {
+      "officialName": "Criminology Qualification year",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/criminology-qualification-year"
+    },
+    {
+      "officialName": "Cybersecurity",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/computer-security"
+    },
+    {
+      "officialName": "Dance",
+      "degreeType": "BFA",
+      "programUrl": "https://futurestudents.yorku.ca/program/dance"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/data-science"
+    },
+    {
+      "officialName": "Design",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://futurestudents.yorku.ca/program/design"
+    },
+    {
+      "officialName": "Digital Media",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/digital-media/lassonde"
+    },
+    {
+      "officialName": "Digital Media",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/digital-media/ampd"
+    },
+    {
+      "officialName": "Digital Technologies",
+      "degreeType": "BASc",
+      "programUrl": "https://futurestudents.yorku.ca/program/digital-technologies"
+    },
+    {
+      "officialName": "Disaster & Emergency Management",
+      "degreeType": "BDEM",
+      "programUrl": "https://futurestudents.yorku.ca/program/disaster-emergency-management"
+    },
+    {
+      "officialName": "Earth & Atmospheric Science",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/earth-atmospheric-science"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/economics/laps"
+    },
+    {
+      "officialName": "Economics / Science économique",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/economics/glendon"
+    },
+    {
+      "officialName": "Economics Qualification Year",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/economics-qualification-year"
+    },
+    {
+      "officialName": "Educational Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/educational-studies"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://futurestudents.yorku.ca/program/electrical-engineering"
+    },
+    {
+      "officialName": "Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://futurestudents.yorku.ca/program/engineering"
+    },
+    {
+      "officialName": "Engineering & International Development Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/engineering-intl-development-studies"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/english"
+    },
+    {
+      "officialName": "English & Professional Writing",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/english-professional-writing"
+    },
+    {
+      "officialName": "Entrepreneurship and Innovation",
+      "degreeType": "BCom",
+      "programUrl": "https://futurestudents.yorku.ca/program/entrepreneurship-and-innovation"
+    },
+    {
+      "officialName": "Environmental Arts and Justice",
+      "degreeType": "BES",
+      "programUrl": "https://futurestudents.yorku.ca/program/environmental-arts-justice"
+    },
+    {
+      "officialName": "Environmental Science",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/environmental-science"
+    },
+    {
+      "officialName": "Ethics and Political Philosophy / Éthique et philosophie politique",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/philosophy/glendon"
+    },
+    {
+      "officialName": "Film Production",
+      "degreeType": "BFA",
+      "programUrl": "https://futurestudents.yorku.ca/program/cinema-media-production"
+    },
+    {
+      "officialName": "Film Studies and Creative Media Industries",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/cinema-media-arts"
+    },
+    {
+      "officialName": "Financial & Business Economics",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/financial-business-economics"
+    },
+    {
+      "officialName": "Financial Technologies",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/financial-technologies"
+    },
+    {
+      "officialName": "First Year Engineering Core Program",
+      "degreeType": "BEng",
+      "programUrl": "https://futurestudents.yorku.ca/program/first-year-engineering-core"
+    },
+    {
+      "officialName": "First Year Exploration / Première année exploratoire",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/first-year-exploration/glendon"
+    },
+    {
+      "officialName": "First Year Science Program",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/first-year-science"
+    },
+    {
+      "officialName": "French Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/french-studies/laps"
+    },
+    {
+      "officialName": "French Studies / Études françaises",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/french-studies/glendon"
+    },
+    {
+      "officialName": "Gender, Sexuality and Women's Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/gender-sexuality-womens-studies/laps"
+    },
+    {
+      "officialName": "Geomatics Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://futurestudents.yorku.ca/program/geomatic-engineering"
+    },
+    {
+      "officialName": "Global Geography",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/global-geography"
+    },
+    {
+      "officialName": "Global Health",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/global-health"
+    },
+    {
+      "officialName": "Global Work & Labour Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/global-work-labour-studies"
+    },
+    {
+      "officialName": "Health & Society",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/health-society"
+    },
+    {
+      "officialName": "Health Policy, Management & Digital Health",
+      "degreeType": "BHS",
+      "programUrl": "https://futurestudents.yorku.ca/program/health-policy-management-digital-health"
+    },
+    {
+      "officialName": "Health Studies",
+      "degreeType": "BHS",
+      "programUrl": "https://futurestudents.yorku.ca/program/health-studies"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/history/laps"
+    },
+    {
+      "officialName": "Human Resource Management",
+      "degreeType": "BHRM",
+      "programUrl": "https://futurestudents.yorku.ca/program/human-resources-management"
+    },
+    {
+      "officialName": "Human Rights & Equity Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/human-rights-equity-studies"
+    },
+    {
+      "officialName": "Humanities",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/humanities"
+    },
+    {
+      "officialName": "Indigenous Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/indigenous-studies"
+    },
+    {
+      "officialName": "Individualized Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/individualized-studies/laps"
+    },
+    {
+      "officialName": "Information Technology",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/information-technology"
+    },
+    {
+      "officialName": "Integrative Arts",
+      "degreeType": "BFA",
+      "programUrl": "https://futurestudents.yorku.ca/program/integrative-arts"
+    },
+    {
+      "officialName": "Interdisciplinary Social Science",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/social-science"
+    },
+    {
+      "officialName": "International Development Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/international-development-studies"
+    },
+    {
+      "officialName": "International Studies & Business Administration / Études internationales et administration des affaires",
+      "degreeType": "iBA",
+      "programUrl": "https://futurestudents.yorku.ca/program/international-studies-business-administration"
+    },
+    {
+      "officialName": "International Studies / Études internationales",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/international-studies"
+    },
+    {
+      "officialName": "Kinesiology & Health Science",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/kinesiology-health-science"
+    },
+    {
+      "officialName": "Law & Society",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/law-society"
+    },
+    {
+      "officialName": "Law & Society Qualification year",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/law-society-qualification-year"
+    },
+    {
+      "officialName": "Law - Juris Doctor",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://futurestudents.yorku.ca/program/law"
+    },
+    {
+      "officialName": "Linguistics",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/linguistics"
+    },
+    {
+      "officialName": "Linguistics, Language and Society / Linguistique et sciences du langage",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/linguistics-language-studies"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/mathematics/science"
+    },
+    {
+      "officialName": "Mathematics and its Applications / Mathématique et ses applications",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/mathematics/glendon"
+    },
+    {
+      "officialName": "Mathematics for Education",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/mathematics-education"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://futurestudents.yorku.ca/program/mechanical-engineering"
+    },
+    {
+      "officialName": "Mechatronics Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://futurestudents.yorku.ca/program/mechatronics-engineering"
+    },
+    {
+      "officialName": "Media Arts",
+      "degreeType": "BFA",
+      "programUrl": "https://futurestudents.yorku.ca/program/media-arts"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/music"
+    },
+    {
+      "officialName": "Neuroscience",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/neuroscience"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://futurestudents.yorku.ca/program/hh/nursing"
+    },
+    {
+      "officialName": "Nursing: 4-Year Direct Entry Nursing",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://futurestudents.yorku.ca/program/nursing"
+    },
+    {
+      "officialName": "Nursing: Post-RN for Internationally Educated Nurses",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://futurestudents.yorku.ca/program/nursing-ien"
+    },
+    {
+      "officialName": "Nursing: Second Entry",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://futurestudents.yorku.ca/program/nursing-second-entry"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/philosophy/laps"
+    },
+    {
+      "officialName": "Philosophy of Law",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/philosophy-of-law"
+    },
+    {
+      "officialName": "Physics & Astronomy",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/physics-astronomy"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/political-science/laps"
+    },
+    {
+      "officialName": "Political Science / Science politique",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/political-science/glendon"
+    },
+    {
+      "officialName": "Professional Translation / Traduction professionnelle",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/translation-studies"
+    },
+    {
+      "officialName": "Professional Writing",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/professional-writing"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/psychology/health"
+    },
+    {
+      "officialName": "Psychology / Psychologie",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/psychology/glendon"
+    },
+    {
+      "officialName": "Public Administration",
+      "degreeType": "BPA",
+      "programUrl": "https://futurestudents.yorku.ca/program/public-administration"
+    },
+    {
+      "officialName": "Science, Technology and Society",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/science-technology-and-society"
+    },
+    {
+      "officialName": "Screenwriting & Creative Producing",
+      "degreeType": "BFA",
+      "programUrl": "https://futurestudents.yorku.ca/program/screenwriting"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "BSW",
+      "programUrl": "https://futurestudents.yorku.ca/program/social-work"
+    },
+    {
+      "officialName": "Social Work - BSW (Post-degree)",
+      "degreeType": "BSW",
+      "programUrl": "https://futurestudents.yorku.ca/program/social-work-post-degree"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/sociology/laps"
+    },
+    {
+      "officialName": "Software Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://futurestudents.yorku.ca/program/software-engineering"
+    },
+    {
+      "officialName": "Space Engineering",
+      "degreeType": "BEng",
+      "programUrl": "https://futurestudents.yorku.ca/program/space-engineering"
+    },
+    {
+      "officialName": "Speech and Language Sciences",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/speech-language-sciences"
+    },
+    {
+      "officialName": "Sport Management",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://futurestudents.yorku.ca/program/sport-management"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/statistics"
+    },
+    {
+      "officialName": "Sustainable Environmental Management",
+      "degreeType": "BES",
+      "programUrl": "https://futurestudents.yorku.ca/program/sustainable-environmental-management"
+    },
+    {
+      "officialName": "Theatre (Acting & Performance)",
+      "degreeType": "BFA",
+      "programUrl": "https://futurestudents.yorku.ca/program/theatre-acting-performance"
+    },
+    {
+      "officialName": "Theatre (Performance Creation)",
+      "degreeType": "BFA",
+      "programUrl": "https://futurestudents.yorku.ca/program/theatre-performance-creation"
+    },
+    {
+      "officialName": "Theatre (Production & Design)",
+      "degreeType": "BFA",
+      "programUrl": "https://futurestudents.yorku.ca/program/theatre-production-design"
+    },
+    {
+      "officialName": "Theatre Studies",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/theatre"
+    },
+    {
+      "officialName": "Undecided Major",
+      "degreeType": "BSc",
+      "programUrl": "https://futurestudents.yorku.ca/program/undecided-major"
+    },
+    {
+      "officialName": "Undeclared Major",
+      "degreeType": "Undergraduate bachelor degree",
+      "programUrl": "https://futurestudents.yorku.ca/program/undeclared-major"
+    },
+    {
+      "officialName": "Undeclared Major",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/undeclared/euc"
+    },
+    {
+      "officialName": "Visual Arts - Art History",
+      "degreeType": "BA",
+      "programUrl": "https://futurestudents.yorku.ca/program/art-history"
+    },
+    {
+      "officialName": "Visual Arts - Studio",
+      "degreeType": "BFA",
+      "programUrl": "https://futurestudents.yorku.ca/program/visual-arts"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Accounting",
+      "url": "https://futurestudents.yorku.ca/program/certificates/accounting",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Actuarial Science",
+      "url": "https://futurestudents.yorku.ca/program/certificates/actuarial-science",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Advocacy & Public Engagement",
+      "url": "https://futurestudents.yorku.ca/program/certificates/advocacy-and-public-engagement",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Anti-Racist Research & Practice",
+      "url": "https://futurestudents.yorku.ca/program/certificates/anti-racist-research-practice",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Athletic Therapy",
+      "url": "https://futurestudents.yorku.ca/program/certificates/athletic-therapy",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Black Canadian Studies",
+      "url": "https://futurestudents.yorku.ca/program/certificates/black-canadian-studies",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Canadian Business for Internationally Educated Professionals",
+      "url": "https://futurestudents.yorku.ca/program/certificates/canadian-business-for-internationally-educated-professionals",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Certificate of Proficiency in Chinese Language",
+      "url": "https://futurestudents.yorku.ca/program/certificates/language/head",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Certificate of Proficiency in French",
+      "url": "https://futurestudents.yorku.ca/program/certificates/language/head",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Certificate of Proficiency in German Language",
+      "url": "https://futurestudents.yorku.ca/program/certificates/language/head",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Certificate of Proficiency in Italian Language",
+      "url": "https://futurestudents.yorku.ca/program/certificates/language/head",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Certificate of Proficiency in Japanese Language",
+      "url": "https://futurestudents.yorku.ca/program/certificates/language/head",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Certificate of Proficiency in Modern Greek Language",
+      "url": "https://futurestudents.yorku.ca/program/certificates/language/head",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Certificate of Proficiency in Modern Hebrew Language",
+      "url": "https://futurestudents.yorku.ca/program/certificates/language/head",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Certificate of Proficiency in Modern Korean Language",
+      "url": "https://futurestudents.yorku.ca/program/certificates/language/head",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Certificate of Proficiency in Portuguese Language",
+      "url": "https://futurestudents.yorku.ca/program/certificates/language/head",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Certificate of Proficiency in Spanish Language",
+      "url": "https://futurestudents.yorku.ca/program/certificates/language/head",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Children's Literature",
+      "url": "https://futurestudents.yorku.ca/program/certificates/childrens-literature",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Climate Solutions and Sustainable Energy",
+      "url": "https://futurestudents.yorku.ca/program/certificates/climate-solutions-and-sustainable-energy",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Cross-Disciplinary Certificate in Public History",
+      "url": "https://futurestudents.yorku.ca/program/certificates/public-history",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Cultural and Artistic Practice for Environmental and Social Justice",
+      "url": "https://futurestudents.yorku.ca/program/certificates/community-arts-practice",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Culture, Medicine & Health",
+      "url": "https://futurestudents.yorku.ca/program/certificates/culture-medicine-and-health",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Digital Health",
+      "url": "https://futurestudents.yorku.ca/program/certificates/digital-health",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Discipline of Teaching English as an International Language (D-TEIL)",
+      "url": "https://futurestudents.yorku.ca/program/certificates/dteil",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Emergency Management",
+      "url": "https://futurestudents.yorku.ca/program/certificates/emergency-management",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Financial Planning",
+      "url": "https://futurestudents.yorku.ca/program/certificates/financial-planning",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Fitness Assessment & Exercise Counselling",
+      "url": "https://futurestudents.yorku.ca/program/certificates/fitness-exercise-counselling",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Gender & Women's Studies",
+      "url": "https://futurestudents.yorku.ca/program/certificates/womens-studies",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Geomatics: Geographic Information Systems and Remote Sensing",
+      "url": "https://futurestudents.yorku.ca/program/certificates/geographic-information-systems",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Health Services Financial Management",
+      "url": "https://futurestudents.yorku.ca/program/certificates/health-services-financial-management",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Hebrew & Jewish Studies: Advanced",
+      "url": "https://futurestudents.yorku.ca/program/certificates/hebrew-jewish-studies",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Human Resource Management",
+      "url": "https://futurestudents.yorku.ca/program/certificates/human-resources-management",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Human Resource Management for Internationally Educated Professionals",
+      "url": "https://futurestudents.yorku.ca/program/certificates/human-resources-management-for-internationally-educated-professionals",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Indigenous Studies",
+      "url": "https://futurestudents.yorku.ca/program/certificates/indigenous-studies-certificate",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Information Technology Auditing & Assurance",
+      "url": "https://futurestudents.yorku.ca/program/certificates/information-technology-auditing-assurance",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Information Technology for Internationally Educated Professionals",
+      "url": "https://futurestudents.yorku.ca/program/certificates/information-technology-for-internationally-educated-professionals",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Investment Management",
+      "url": "https://futurestudents.yorku.ca/program/certificates/investment-management",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Jewish Studies",
+      "url": "https://futurestudents.yorku.ca/program/certificates/jewish-studies",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Language Proficiency",
+      "url": "https://futurestudents.yorku.ca/program/certificates/language",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Law & Social Thought / Droit et pensée sociale",
+      "url": "https://futurestudents.yorku.ca/program/certificates/law-social-thought",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Law & Society",
+      "url": "https://futurestudents.yorku.ca/program/certificates/law-society",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Logistics",
+      "url": "https://futurestudents.yorku.ca/program/certificates/logistics",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Management",
+      "url": "https://futurestudents.yorku.ca/program/certificates/management",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Marketing",
+      "url": "https://futurestudents.yorku.ca/program/certificates/marketing",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Meteorology",
+      "url": "https://futurestudents.yorku.ca/program/certificates/meteorology",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Practical Ethics",
+      "url": "https://futurestudents.yorku.ca/program/certificates/practical-ethics",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Proficiency in Spanish for Business and Professional Communication",
+      "url": "https://futurestudents.yorku.ca/program/certificates/proficiency-in-spanish",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Public Administration & Law",
+      "url": "https://futurestudents.yorku.ca/program/certificates/public-administration-and-law",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Public Policy Analysis",
+      "url": "https://futurestudents.yorku.ca/program/certificates/public-policy-analysis",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Refugee & Migration Studies",
+      "url": "https://futurestudents.yorku.ca/program/certificates/refugee-and-migration-studies",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Refugee & Migration Studies / Études sur la migration et sur les réfugiés",
+      "url": "https://futurestudents.yorku.ca/program/certificates/refugee-migration-studies",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Rehabilitation Services",
+      "url": "https://futurestudents.yorku.ca/program/certificates/rehabilitation-services",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Sexuality Studies",
+      "url": "https://futurestudents.yorku.ca/program/certificates/sexuality-studies",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Spanish-English Translation / Traducción ingles-espanõl",
+      "url": "https://futurestudents.yorku.ca/program/certificates/spanish-english",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Teaching English to Speakers of Other Languages",
+      "url": "https://futurestudents.yorku.ca/program/certificates/tesol",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Technical & Professional Communication",
+      "url": "https://futurestudents.yorku.ca/program/certificates/technical-professional-writing",
+      "reason": "Official undergraduate certificate; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Empty directory navigation row",
+      "url": "https://futurestudents.yorku.ca",
+      "reason": "Official directory row is not a named undergraduate bachelor program."
+    }
+  ],
+  "unresolved": []
+}

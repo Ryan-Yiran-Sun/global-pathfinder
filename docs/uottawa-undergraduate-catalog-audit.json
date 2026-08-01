@@ -1,0 +1,2422 @@
+{
+  "schoolId": "catalog-canada-4",
+  "schoolName": "University of Ottawa",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://catalogue.uottawa.ca/en/undergrad/",
+  "expectedDomains": [
+    "catalogue.uottawa.ca"
+  ],
+  "catalogAcademicYear": "Live official catalogue checked 2026-07-31",
+  "platform": "CourseLeaf complete Undergraduate Programs index",
+  "discoveredCount": 398,
+  "verifiedCount": 268,
+  "excludedCount": 130,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity.": 69,
+    "Official certificate is not a standalone bachelor or first-degree programme identity.": 10,
+    "Official law route requires prior university legal or undergraduate study and is not a direct school-leaver programme identity.": 7,
+    "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity.": 35,
+    "Official MD route requires prior university study and is not a direct school-leaver undergraduate-entry identity.": 9
+  },
+  "methodology": "Parsed every row in uOttawa's institution-wide official Undergraduate Programs A–Z. Retained named bachelor, combined bachelor/master, first-degree professional and formal major pathways. Explicitly classified minors, microprograms, non-bachelor certificates and prior-university-entry MD/JD routes rather than silently omitting them.",
+  "note": "398 official catalogue rows = 268 verified undergraduate degree/major identities + 130 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://catalogue.uottawa.ca/en/undergrad/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-advanced-english-second-language/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-advanced-french-second-language/",
+    "https://catalogue.uottawa.ca/en/undergrad/ba-specialise-bidisciplinaire-communication-lettres-francaises/",
+    "https://catalogue.uottawa.ca/en/undergrad/ba-specialise-lettres-francaises/",
+    "https://catalogue.uottawa.ca/en/undergrad/ba-specialise-lettres-francaises-baccalaureat-education/",
+    "https://catalogue.uottawa.ca/en/undergrad/bsc-specialise-sciences-baccalaureat-education-cycles-intermediaire-superieur/",
+    "https://catalogue.uottawa.ca/en/undergrad/baccalaureat-specialise-sciences-activite-physique-education-coaching-formation-enseignement-cycles-intermediaire-superieur/",
+    "https://catalogue.uottawa.ca/en/undergrad/baccalaureat-specialise-sciences-activite-physique-education-coaching-formation-enseignement-cycles-moyen-intermediaire/",
+    "https://catalogue.uottawa.ca/en/undergrad/baccalaureat-specialise-sciences-activite-physique-education-coaching-formation-enseignement-cycles-primaire-moyen/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-arts-interdisciplinary-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-arts-interdisciplinary-studies-online/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-fine-arts-bfa/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-fine-arts-acting/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-multidisciplinary-design-experiential-learning/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-music/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-music-honours-bachelor-science-major/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-science-double-minor/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-science-major/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-science-minor/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-social-sciences-interdisciplinary-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-social-sciences-major/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-social-sciences/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-social-sciences-double-minor/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-social-sciences-minor/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-biomedical-mechanical-engineering/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-biomedical-mechanical-engineering-bsc-computing-technology/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-chemical-engineering/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-chemical-engineering-bsc-computing-technology/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-chemical-engineering-engineering-management-entrepreneurship-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-chemical-engineering-environmental-engineering-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-civil-engineering/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-civil-engineering-bsc-computing-technology/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-civil-engineering-engineering-management-entrepreneurship-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-civil-engineering-environmental-water-resources-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-civil-engineering-structural-geotechnical-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-computer-engineering/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-computer-engineering-engineering-management-entrepreneurship-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-electrical-engineering/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-electrical-engineering-bsc-computing-technology/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-electrical-engineering-engineering-management-entrepreneurship-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-mechanical-engineering/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-mechanical-engineering-bsc-computing-technology/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-mechanical-engineering-engineering-management-entrepreneurship-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-multidisciplinary-design-engineering/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-software-engineering/",
+    "https://catalogue.uottawa.ca/en/undergrad/basc-software-engineering-engineering-management-entrepreneurship-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/certificat-redaction-professionnelle-edition/",
+    "https://catalogue.uottawa.ca/en/undergrad/certificat-baccalaureat-education-education-technologique/",
+    "https://catalogue.uottawa.ca/en/undergrad/certificate-creative-writing/",
+    "https://catalogue.uottawa.ca/en/undergrad/certificate-francophone-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/certificate-human-resource-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/certificate-indigenous-laws/",
+    "https://catalogue.uottawa.ca/en/undergrad/certificate-law/",
+    "https://catalogue.uottawa.ca/en/undergrad/certificate-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/certificate-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/certificate-professional-writing/",
+    "https://catalogue.uottawa.ca/en/undergrad/certificate-translation-english-french/",
+    "https://catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-cycles-intermediaire-superieur/",
+    "https://catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-cycles-moyen-intermediaire/",
+    "https://catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-cycles-primaire-moyen/",
+    "https://catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-mode-alternatif-bed-a-temps-partiel-cycles-moyen-intermediaire/",
+    "https://catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-mode-alternatif-bed-a-temps-partiel-cycles-primaire-moyen/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-communication/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-english/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-environmental-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-environmental-studies-bilingual-program/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-ethics-political-philosophy/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-french-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-frenchenglish-translation/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-frenchenglish-translation-two-years/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-frenchspanishenglish-translation/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-frenchspanishenglish-translation-two-years/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-geography/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-greek-roman-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-history/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-linguistics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-music/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-philosophy/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-psychology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-religious-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-second-language-teaching-english-second-language/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-second-language-teaching-french-second-language/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-spanish/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-ba-theatre/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-global-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-accounting/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-accounting-master-science-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-business-analytics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-business-analytics-master-science-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-business-technology-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-business-technology-management-master-science-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-entrepreneurship/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-entrepreneurship-master-science-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-finance/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-finance-master-science-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-healthcare-analytics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-healthcare-analytics-master-science-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-human-resource-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-human-resource-management-master-science-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-international-management-master-science-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-management-master-science-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-marketing/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-marketing-master-science-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-international-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-juris-doctor/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-accounting/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-accounting-master-science-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-international-dual-degree/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-digital-journalism/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-integrative-health-biosciences-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-population-and-public-health-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-technologies-and-innovation-in-healthcare-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-master-health-sciences-audiology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-master-health-sciences-occupational-therapy/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-master-health-sciences-physiotherapy/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-master-health-sciences-speech-language-pathology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-physical-activity-education-coaching-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-physical-activity-education-coaching-studies-social-issues-sports-physical-activity-leisure-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-recreation-sport-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-recreation-sport-management-studies-social-issues-sports-physical-activity-leisure-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-studies-social-issues-sports-physical-activity-leisure-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-master-health-sciences-occupational-therapy/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-master-health-sciences-physiotherapy/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-integrated-food-sciences/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-multidisciplinary-design-experiential-learning/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-public-relations/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-food-sciences/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-food-sciences-food-technology-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-food-sciences-nutrition-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-food-sciences-master-science-nutrition-food-biosciences/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-human-kinetics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-human-kinetics-kinesiology-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-science-human-kinetics-master-health-sciences-occupational-therapy/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-science-human-kinetics-master-health-sciences-physiotherapy/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-science-nursing/",
+    "https://catalogue.uottawa.ca/en/undergrad/bachelor-science-nursing-second-entry-program/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-nursing-bridging-pathway/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-nutrition-dietetics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-science-translational-molecular-medicine/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-science-translational-molecular-medicine-doctorate-philosophy-biochemistry/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-science-translational-molecular-medicine-master-science-biochemistry/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-nursing/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biochemistry/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biochemistry-option-chemical-biology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biochemistry-option-microbiology-immunology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biochemistry-option-synthetic-biology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biochemistry-biotechnology-basc-chemical-engineering-biotechnology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biology-cellularmolecular-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biology-ecology-evolution-behaviour-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biomedical-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biomedical-scienceoption-biostatistics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biomedical-scienceoption-cellular-molecular-medicine/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biomedical-scienceoption-neuroscience/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biopharmaceutical-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-chemistry/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-chemistryoption-ecochemistry/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-chemistryoption-advanced-materials/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-computer-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-computer-science-bsc-mathematics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-computer-science-data-science-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-computer-science-management-entrepreneurship-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-environmentalgeology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-environmental-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-financial-mathematics-economics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-geology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-geologyphysics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biology-animal-physiology-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biology-plant-science-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-mathematics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-ophthalmic-medical-technology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-physics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-physics-option-biological-physics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-physics-option-photonics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-physicsbasc-electrical-engineering/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-physicsmathematics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-psychology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-statistics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-anthropology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-anthropology-iels/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-conflict-studies-human-rights/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-conflict-studies-human-rights-iels/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-conflict-studies-human-rights-master-arts-security-defence-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-criminology/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-economics/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-economics-public-policy/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-environmental-economics-public-policy/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-international-development-globalization/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-international-development-globalization-iels/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-international-economics-development/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-international-studies-modern-languages/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-international-studies-modern-languages-iels/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-political-science-juris-doctor-jd/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-public-administration/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-public-administration-master-arts-public-administration/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-social-work-iels/",
+    "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-sociology/",
+    "https://catalogue.uottawa.ca/en/undergrad/indigenous-teacher-education-program-certificate-bed-primary-junior-division/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-ba-communication-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-ba-communication-sociology/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-ba-history-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-ba-philosophy-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-ba-psychology-linguistics/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsc-computer-science-mathematics/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsc-mathematics-economics/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-anthropology-sociology/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-anthropology-sociology-iels/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-communication-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-communication-sociology/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-criminology-feminist-gender-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-economics-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-feminist-gender-studies-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-feminist-gender-studies-sociology/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-history-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-mathematics-economics/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-philosophy-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-public-administration-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/joint-lllmba-program/",
+    "https://catalogue.uottawa.ca/en/undergrad/juris-doctor-jd/",
+    "https://catalogue.uottawa.ca/en/undergrad/juris-doctor-jd-american-university-washington-college-law-michigan-state-university-college-law-incoming/",
+    "https://catalogue.uottawa.ca/en/undergrad/juris-doctor-jd-american-university-washington-college-law-michigan-state-university-college-law-outgoing/",
+    "https://catalogue.uottawa.ca/en/undergrad/juris-doctor-jd-master-arts-international-affairs-carleton-university/",
+    "https://catalogue.uottawa.ca/en/undergrad/juris-doctor-jd-master-business-administration/",
+    "https://catalogue.uottawa.ca/en/undergrad/licentiate-law-lll/",
+    "https://catalogue.uottawa.ca/en/undergrad/licentiate-law-lll-honours-bsocsc-international-development-globalization/",
+    "https://catalogue.uottawa.ca/en/undergrad/majeure-lettres-francaises/",
+    "https://catalogue.uottawa.ca/en/undergrad/majeure-lettres-francaises-baccalaureat-education/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-african-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-anthropology/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-arabic-language-culture/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-history-arts/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-biochemistry/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-biology/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-chemistry/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-communication/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-computer-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-criminology/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-economics/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-english/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-english-second-language-esl/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-environmental-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-environmental-studies-bilingual-program/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-ethics-political-philosophy/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-feminist-gender-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-french-second-language-fls/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-french-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-geography/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-geology/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-german-language-culture/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-greek-roman-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-history/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-aboriginal-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-italian-language-culture/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-life-sciences/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-linguistics/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-mathematics/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-medieval-renaissance-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-music-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-philosophy/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-physical-geography-geomatics/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-physics/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-psychology/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-public-administration/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-religious-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-russian-language-culture/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-second-language-teaching-english-second-language/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-second-language-teaching-french-second-language/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-sociology/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-spanish/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-statistics/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-theatre/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-visual-arts/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-world-cinemas/",
+    "https://catalogue.uottawa.ca/en/undergrad/major-world-language-culture/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-african-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-aging-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-animal-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-anthropocene/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-arts-administration/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-biomanufacturing/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-business-sports-analytics/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-business-sustainability/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-capital-markets/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-creative-writing/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-development-indigenous-family-childhood-services-foundations-practice/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-digital-cultures/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-end-of-life-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-english-second-language/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-entrepreneurship/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-entrepreneurship-creativity-social-innovation/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-environmental-economics-public-policy/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-food-nutrition-health/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-french-ancient-literatures/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-french-second-language/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-geomatics/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-greek-philosophy/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-international-economics-development/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-introduction-nutrition-sciences/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-management-consulting/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-mindfulness-contemplative-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-real-estate-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-research/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-science-communication/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-science-education/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-science-entrepreneurship/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-science-policy/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-urban-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-vered-jewish-canadian-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/microprogram-work-intergrated-learning/",
+    "https://catalogue.uottawa.ca/en/undergrad/mineure-ecriture-style/",
+    "https://catalogue.uottawa.ca/en/undergrad/mineure-lettres-francaises/",
+    "https://catalogue.uottawa.ca/en/undergrad/mineure-redaction-professionnelle-edition/",
+    "https://catalogue.uottawa.ca/en/undergrad/mineure-traduction-vers-francais/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-african-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-animal-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-anthropology/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-applied-ethics/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-arabic-language-culture/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-history-art/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-asian-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-biochemistry/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-biology/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-biophysics/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-canadian-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-celtic-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-chemistry/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-communication/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-computer-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-computer-science-scientists/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-conflict-studies-and-human-rights/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-creative-writing/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-criminology/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-digital-humanities/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-economics/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-english/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-english-second-language-esl/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-entrepreneurship/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-environmental-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-environmental-studies-bilingual-program/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-feminist-gender-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-francophone-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-french-second-language-fls/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-geography/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-geology/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-geomatics-spatial-analysis/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-german-language-culture/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-greek-roman-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-health-sciences/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-history/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-aboriginal-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-italian-language-culture/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-latin-american-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-law/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-life-sciences/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-linguistics/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-management/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-mathematics/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-medieval-renaissance-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-music/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-philosophy/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-physics/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-political-science/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-professional-writing/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-psychology/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-public-administration/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-religious-studies/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-russian-language-culture/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-social-impact/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-social-work/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-sociology/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-spanish/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-statistics/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-studies-social-issues-sports-physical-activity-leisure/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-theatre/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-translation-english/",
+    "https://catalogue.uottawa.ca/en/undergrad/minor-world-cinemas/",
+    "https://catalogue.uottawa.ca/en/undergrad/national-program-jdlll-cml/",
+    "https://catalogue.uottawa.ca/en/undergrad/national-program-jdlll-drc/",
+    "https://catalogue.uottawa.ca/en/undergrad/programme-droit-canadien-juris-doctor-jd-licence-droit-lll/",
+    "https://catalogue.uottawa.ca/en/undergrad/teacher-education-intermediate-senior-division/",
+    "https://catalogue.uottawa.ca/en/undergrad/teacher-education-junior-intermediate-division/",
+    "https://catalogue.uottawa.ca/en/undergrad/teacher-education-primary-junior-division/",
+    "https://catalogue.uottawa.ca/en/undergrad/undergraduate-doctor-pharmacy/",
+    "https://catalogue.uottawa.ca/en/undergrad/undergraduate-medical-education-md-program/",
+    "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-biochemistry-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-biochemistry-specialization-human-molecular-genetics-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-biology-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-cellular-molecular-medicine-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-cellular-molecular-medicine-specialization-human-molecular-genetics-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-microbiology-immunology-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-neuroscience-option/",
+    "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-neuroscience-specialization-human-molecular-genetics-option/"
+  ],
+  "records": [
+    {
+      "officialName": "B.A. spécialisé bidisciplinaire en communication et lettres françaises",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/ba-specialise-bidisciplinaire-communication-lettres-francaises/"
+    },
+    {
+      "officialName": "B.A. spécialisé Lettres françaises",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/ba-specialise-lettres-francaises/"
+    },
+    {
+      "officialName": "B.A. spécialisé Lettres françaises et Baccalauréat en éducation",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/ba-specialise-lettres-francaises-baccalaureat-education/"
+    },
+    {
+      "officialName": "B.Sc. spécialisé Sciences et Baccalauréat en éducation - Cycles intermédiaire/supérieur",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bsc-specialise-sciences-baccalaureat-education-cycles-intermediaire-superieur/"
+    },
+    {
+      "officialName": "Baccalauréat spécialisé en sciences de l'activité physique - éducation et coaching et Formation à l'enseignement - cycles intermédiaire/supérieur",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/baccalaureat-specialise-sciences-activite-physique-education-coaching-formation-enseignement-cycles-intermediaire-superieur/"
+    },
+    {
+      "officialName": "Baccalauréat spécialisé en sciences de l'activité physique - éducation et coaching et Formation à l'enseignement - cycles moyen/intermédiaire",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/baccalaureat-specialise-sciences-activite-physique-education-coaching-formation-enseignement-cycles-moyen-intermediaire/"
+    },
+    {
+      "officialName": "Baccalauréat spécialisé en sciences de l'activité physique - éducation et coaching et Formation à l'enseignement - cycles primaire/moyen",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/baccalaureat-specialise-sciences-activite-physique-education-coaching-formation-enseignement-cycles-primaire-moyen/"
+    },
+    {
+      "officialName": "Bachelor of Arts Interdisciplinary Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-arts-interdisciplinary-studies/"
+    },
+    {
+      "officialName": "Bachelor of Arts Interdisciplinary Studies (online) (Coming in 2027)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-arts-interdisciplinary-studies-online/"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts (BFA)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-fine-arts-bfa/"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts in Acting",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-fine-arts-acting/"
+    },
+    {
+      "officialName": "Bachelor of Multidisciplinary Design - Experiential Learning",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-multidisciplinary-design-experiential-learning/"
+    },
+    {
+      "officialName": "Bachelor of Music (BMUS)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-music/"
+    },
+    {
+      "officialName": "Bachelor of Music and Honours Bachelor of Science with Major",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-music-honours-bachelor-science-major/"
+    },
+    {
+      "officialName": "Bachelor of Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-science/"
+    },
+    {
+      "officialName": "Bachelor of Science with Double Minor",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-science-double-minor/"
+    },
+    {
+      "officialName": "Bachelor of Science with Major",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-science-major/"
+    },
+    {
+      "officialName": "Bachelor of Science with Minor",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-science-minor/"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences in Interdisciplinary Studies",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-social-sciences-interdisciplinary-studies/"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences in Interdisciplinary Studies",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-social-sciences-major/"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences in Interdisciplinary Studies",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-social-sciences/"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences with double Minor",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-social-sciences-double-minor/"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences with Minor",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-social-sciences-minor/"
+    },
+    {
+      "officialName": "BASc Biomedical Mechanical Engineering",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-biomedical-mechanical-engineering/"
+    },
+    {
+      "officialName": "BASc Biomedical Mechanical Engineering and BSc Computing Technology",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-biomedical-mechanical-engineering-bsc-computing-technology/"
+    },
+    {
+      "officialName": "BASc Chemical Engineering",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-chemical-engineering/"
+    },
+    {
+      "officialName": "BASc Chemical Engineering and BSc Computing Technology",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-chemical-engineering-bsc-computing-technology/"
+    },
+    {
+      "officialName": "BASc Chemical Engineering, Engineering Management and Entrepreneurship Option",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-chemical-engineering-engineering-management-entrepreneurship-option/"
+    },
+    {
+      "officialName": "BASc Chemical Engineering, Environmental Engineering Option",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-chemical-engineering-environmental-engineering-option/"
+    },
+    {
+      "officialName": "BASc Civil Engineering",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-civil-engineering/"
+    },
+    {
+      "officialName": "BASc Civil Engineering and BSc Computing Technology",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-civil-engineering-bsc-computing-technology/"
+    },
+    {
+      "officialName": "BASc Civil Engineering, Engineering Management and Entrepreneurship Option",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-civil-engineering-engineering-management-entrepreneurship-option/"
+    },
+    {
+      "officialName": "BASc Civil Engineering, Environmental and Water Resources Option",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-civil-engineering-environmental-water-resources-option/"
+    },
+    {
+      "officialName": "BASc Civil Engineering, Structural and Geotechnical Option",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-civil-engineering-structural-geotechnical-option/"
+    },
+    {
+      "officialName": "BASc Computer Engineering",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-computer-engineering/"
+    },
+    {
+      "officialName": "BASc Computer Engineering, Engineering Management and Entrepreneurship Option",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-computer-engineering-engineering-management-entrepreneurship-option/"
+    },
+    {
+      "officialName": "BASc Electrical Engineering",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-electrical-engineering/"
+    },
+    {
+      "officialName": "BASc Electrical Engineering and BSc Computing Technology",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-electrical-engineering-bsc-computing-technology/"
+    },
+    {
+      "officialName": "BASc Electrical Engineering, Engineering Management and Entrepreneurship Option",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-electrical-engineering-engineering-management-entrepreneurship-option/"
+    },
+    {
+      "officialName": "BASc Mechanical Engineering",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-mechanical-engineering/"
+    },
+    {
+      "officialName": "BASc Mechanical Engineering and BSc Computing Technology",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-mechanical-engineering-bsc-computing-technology/"
+    },
+    {
+      "officialName": "BASc Mechanical Engineering, Engineering Management and Entrepreneurship Option",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-mechanical-engineering-engineering-management-entrepreneurship-option/"
+    },
+    {
+      "officialName": "BASc Multidisciplinary Design Engineering",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-multidisciplinary-design-engineering/"
+    },
+    {
+      "officialName": "BASc Software Engineering",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-software-engineering/"
+    },
+    {
+      "officialName": "BASc Software Engineering, Engineering Management and Entrepreneurship Option",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/basc-software-engineering-engineering-management-entrepreneurship-option/"
+    },
+    {
+      "officialName": "Certificat/Baccalauréat en éducation - Éducation technologique",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/certificat-baccalaureat-education-education-technologique/"
+    },
+    {
+      "officialName": "Formation à l'enseignement - Cycles intermédiaire/supérieur",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-cycles-intermediaire-superieur/"
+    },
+    {
+      "officialName": "Formation à l'enseignement - Cycles moyen/intermédiaire",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-cycles-moyen-intermediaire/"
+    },
+    {
+      "officialName": "Formation à l'enseignement - Cycles primaire/moyen",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-cycles-primaire-moyen/"
+    },
+    {
+      "officialName": "Formation à l'enseignement en mode alternatif - B.Éd. (à temps partiel) - Cycles moyen/intermédiaire",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-mode-alternatif-bed-a-temps-partiel-cycles-moyen-intermediaire/"
+    },
+    {
+      "officialName": "Formation à l'enseignement en mode alternatif - B.Éd. (à temps partiel) - Cycles primaire/moyen",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-mode-alternatif-bed-a-temps-partiel-cycles-primaire-moyen/"
+    },
+    {
+      "officialName": "Honours BA Communication",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-communication/"
+    },
+    {
+      "officialName": "Honours BA English",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-english/"
+    },
+    {
+      "officialName": "Honours BA Environmental Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-environmental-studies/"
+    },
+    {
+      "officialName": "Honours BA Environmental Studies (Bilingual Program)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-environmental-studies-bilingual-program/"
+    },
+    {
+      "officialName": "Honours BA Ethics and Political Philosophy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-ethics-political-philosophy/"
+    },
+    {
+      "officialName": "Honours BA French Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-french-studies/"
+    },
+    {
+      "officialName": "Honours BA French-English Translation",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-frenchenglish-translation/"
+    },
+    {
+      "officialName": "Honours BA French-English Translation (two years)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-frenchenglish-translation-two-years/"
+    },
+    {
+      "officialName": "Honours BA French-Spanish-English Translation",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-frenchspanishenglish-translation/"
+    },
+    {
+      "officialName": "Honours BA French-Spanish-English Translation (two years)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-frenchspanishenglish-translation-two-years/"
+    },
+    {
+      "officialName": "Honours BA Geography",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-geography/"
+    },
+    {
+      "officialName": "Honours BA Greek and Roman Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-greek-roman-studies/"
+    },
+    {
+      "officialName": "Honours BA History",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-history/"
+    },
+    {
+      "officialName": "Honours BA Linguistics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-linguistics/"
+    },
+    {
+      "officialName": "Honours BA Music",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-music/"
+    },
+    {
+      "officialName": "Honours BA Philosophy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-philosophy/"
+    },
+    {
+      "officialName": "Honours BA Psychology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-psychology/"
+    },
+    {
+      "officialName": "Honours BA Religious Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-religious-studies/"
+    },
+    {
+      "officialName": "Honours BA Second Language Teaching - Teaching English as a Second Language (ESL)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-second-language-teaching-english-second-language/"
+    },
+    {
+      "officialName": "Honours BA Second Language Teaching - Teaching French as a Second Language (FLS)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-second-language-teaching-french-second-language/"
+    },
+    {
+      "officialName": "Honours BA Spanish",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-spanish/"
+    },
+    {
+      "officialName": "Honours BA Theatre",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-ba-theatre/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Global Management)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-global-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Accounting)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-accounting/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Accounting) and Master of Science in Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-accounting-master-science-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Business Analytics)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-business-analytics/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Business Analytics) and Master of Science in Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-business-analytics-master-science-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Business Technology Management)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-business-technology-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Business Technology Management) and Master of Science in Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-business-technology-management-master-science-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Entrepreneurship)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-entrepreneurship/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Entrepreneurship) and Master of Science in Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-entrepreneurship-master-science-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Finance)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-finance/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Finance) and Master of Science in Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-finance-master-science-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Healthcare Analytics)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-healthcare-analytics/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Healthcare Analytics) and Master of Science in Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-healthcare-analytics-master-science-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Human Resource Management)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-human-resource-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Human Resource Management) and Master of Science in Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-human-resource-management-master-science-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in International Management) and Master of Science in Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-international-management-master-science-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Management)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Management) and Master of Science in Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-management-master-science-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Marketing)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-marketing/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option in Marketing) and Master of Science in Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-marketing-master-science-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce (Option International Management)",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-option-international-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce and Juris Doctor",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-juris-doctor/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce in Accounting",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-accounting/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce in Accounting and Master of Science in Management",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-accounting-master-science-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Commerce – International Dual Degree",
+      "degreeType": "Bachelor of Commerce",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-commerce-international-dual-degree/"
+    },
+    {
+      "officialName": "Honours Bachelor of Digital Journalism",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-digital-journalism/"
+    },
+    {
+      "officialName": "Honours Bachelor of Health Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences/"
+    },
+    {
+      "officialName": "Honours Bachelor of Health Sciences - Option Integrative Health Biosciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-integrative-health-biosciences-option/"
+    },
+    {
+      "officialName": "Honours Bachelor of Health Sciences - Population and Public Health Option",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-population-and-public-health-option/"
+    },
+    {
+      "officialName": "Honours Bachelor of Health Sciences - Technologies and Innovation in Healthcare Option",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-technologies-and-innovation-in-healthcare-option/"
+    },
+    {
+      "officialName": "Honours Bachelor of Health Sciences and Master of Health Sciences Audiology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-master-health-sciences-audiology/"
+    },
+    {
+      "officialName": "Honours Bachelor of Health Sciences and Master of Health Sciences Occupational Therapy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-master-health-sciences-occupational-therapy/"
+    },
+    {
+      "officialName": "Honours Bachelor of Health Sciences and Master of Health Sciences Physiotherapy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-master-health-sciences-physiotherapy/"
+    },
+    {
+      "officialName": "Honours Bachelor of Health Sciences and Master of Health Sciences Speech-Language Pathology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-health-sciences-master-health-sciences-speech-language-pathology/"
+    },
+    {
+      "officialName": "Honours Bachelor of Human Kinetics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics/"
+    },
+    {
+      "officialName": "Honours Bachelor of Human Kinetics - Education and Coaching",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-physical-activity-education-coaching-option/"
+    },
+    {
+      "officialName": "Honours Bachelor of Human Kinetics - Education and Coaching - Studies of Social Issues in Sport, Physical Activity and Leisure Option",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-physical-activity-education-coaching-studies-social-issues-sports-physical-activity-leisure-option/"
+    },
+    {
+      "officialName": "Honours Bachelor of Human Kinetics - Recreation and Sport Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-recreation-sport-management/"
+    },
+    {
+      "officialName": "Honours Bachelor of Human Kinetics - Recreation and Sport Management - Studies of Social Issues in Sport, Physical Activity and Leisure Option",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-recreation-sport-management-studies-social-issues-sports-physical-activity-leisure-option/"
+    },
+    {
+      "officialName": "Honours Bachelor of Human Kinetics - Studies of Social Issues in Sport, Physical Activity and Leisure Option",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-studies-social-issues-sports-physical-activity-leisure-option/"
+    },
+    {
+      "officialName": "Honours Bachelor of Human Kinetics and Master of Health Sciences Occupational Therapy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-master-health-sciences-occupational-therapy/"
+    },
+    {
+      "officialName": "Honours Bachelor of Human Kinetics and Master of Health Sciences Physiotherapy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-human-kinetics-master-health-sciences-physiotherapy/"
+    },
+    {
+      "officialName": "Honours Bachelor of Integrated Food Sciences in partnership with Le Cordon Bleu",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-integrated-food-sciences/"
+    },
+    {
+      "officialName": "Honours Bachelor of Multidisciplinary Design – Experiential Learning",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-multidisciplinary-design-experiential-learning/"
+    },
+    {
+      "officialName": "Honours Bachelor of Public Relations",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-public-relations/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Food Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-food-sciences/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Food Sciences - Food Technology Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-food-sciences-food-technology-option/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Food Sciences - Nutrition Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-food-sciences-nutrition-option/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Food Sciences and Master of Science Nutrition and Food Biosciences (Coming Soon)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-food-sciences-master-science-nutrition-food-biosciences/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Human Kinetics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-human-kinetics/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Human Kinetics - Applied Studies in Kinesiology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-human-kinetics-kinesiology-option/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Human Kinetics and Master of Health Sciences Occupational Therapy",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-science-human-kinetics-master-health-sciences-occupational-therapy/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Human Kinetics and Master of Health Sciences Physiotherapy",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-science-human-kinetics-master-health-sciences-physiotherapy/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Nursing",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-science-nursing/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Nursing - Second Entry Program",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/bachelor-science-nursing-second-entry-program/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Nursing – Bridging Pathway",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-nursing-bridging-pathway/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Nutrition and Dietetics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-nutrition-dietetics/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Translational and Molecular Medicine",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-science-translational-molecular-medicine/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Translational and Molecular Medicine and Doctorate of Philosophy",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-science-translational-molecular-medicine-doctorate-philosophy-biochemistry/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science in Translational and Molecular Medicine and Master of Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bachelor-science-translational-molecular-medicine-master-science-biochemistry/"
+    },
+    {
+      "officialName": "Honours Bachelor of Science Nursing",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-nursing/"
+    },
+    {
+      "officialName": "Honours BSc Biochemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biochemistry/"
+    },
+    {
+      "officialName": "Honours BSc Biochemistry - Chemical Biology Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biochemistry-option-chemical-biology/"
+    },
+    {
+      "officialName": "Honours BSc Biochemistry - Microbiology and Immunology Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biochemistry-option-microbiology-immunology/"
+    },
+    {
+      "officialName": "Honours BSc Biochemistry - Synthetic Biology Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biochemistry-option-synthetic-biology/"
+    },
+    {
+      "officialName": "Honours BSc Biochemistry and BASc Chemical Engineering (Biotechnology)",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biochemistry-biotechnology-basc-chemical-engineering-biotechnology/"
+    },
+    {
+      "officialName": "Honours BSc Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biology/"
+    },
+    {
+      "officialName": "Honours BSc Biology - Cellular Molecular Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biology-cellularmolecular-option/"
+    },
+    {
+      "officialName": "Honours BSc Biology - Ecology, Evolution, Behaviour Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biology-ecology-evolution-behaviour-option/"
+    },
+    {
+      "officialName": "Honours BSc Biomedical Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biomedical-science/"
+    },
+    {
+      "officialName": "Honours BSc Biomedical Science - Biostatistics Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biomedical-scienceoption-biostatistics/"
+    },
+    {
+      "officialName": "Honours BSc Biomedical Science - Cellular and Molecular Medicine Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biomedical-scienceoption-cellular-molecular-medicine/"
+    },
+    {
+      "officialName": "Honours BSc Biomedical Science - Neuroscience Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biomedical-scienceoption-neuroscience/"
+    },
+    {
+      "officialName": "Honours BSc Biopharmaceutical Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biopharmaceutical-science/"
+    },
+    {
+      "officialName": "Honours BSc Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-chemistry/"
+    },
+    {
+      "officialName": "Honours BSc Chemistry - EcoChemistry Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-chemistryoption-ecochemistry/"
+    },
+    {
+      "officialName": "Honours BSc Chemistry - Option Advanced Materials",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-chemistryoption-advanced-materials/"
+    },
+    {
+      "officialName": "Honours BSc Computer Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-computer-science/"
+    },
+    {
+      "officialName": "Honours BSc Computer Science and BSc Mathematics (Data Science)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-computer-science-bsc-mathematics/"
+    },
+    {
+      "officialName": "Honours BSc Computer Science, Data Science Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-computer-science-data-science-option/"
+    },
+    {
+      "officialName": "Honours BSc Computer Science, Management and Entrepreneurship Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-computer-science-management-entrepreneurship-option/"
+    },
+    {
+      "officialName": "Honours BSc Environmental Geoscience",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-environmentalgeology/"
+    },
+    {
+      "officialName": "Honours BSc Environmental Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-environmental-science/"
+    },
+    {
+      "officialName": "Honours BSc Financial Mathematics and Economics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-financial-mathematics-economics/"
+    },
+    {
+      "officialName": "Honours BSc Geology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-geology/"
+    },
+    {
+      "officialName": "Honours BSc Geology-Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-geologyphysics/"
+    },
+    {
+      "officialName": "Honours BSc in Biology - Animal Physiology Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biology-animal-physiology-option/"
+    },
+    {
+      "officialName": "Honours BSc in Biology - Plant Science Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-biology-plant-science-option/"
+    },
+    {
+      "officialName": "Honours BSc Mathematics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-mathematics/"
+    },
+    {
+      "officialName": "Honours BSc Ophthalmic Medical Technology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-ophthalmic-medical-technology/"
+    },
+    {
+      "officialName": "Honours BSc Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-physics/"
+    },
+    {
+      "officialName": "Honours BSc Physics - Biological Physics Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-physics-option-biological-physics/"
+    },
+    {
+      "officialName": "Honours BSc Physics - Photonics Option",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-physics-option-photonics/"
+    },
+    {
+      "officialName": "Honours BSc Physics and BASc Electrical Engineering",
+      "degreeType": "Bachelor of Applied Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-physicsbasc-electrical-engineering/"
+    },
+    {
+      "officialName": "Honours BSc Physics-Mathematics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-physicsmathematics/"
+    },
+    {
+      "officialName": "Honours BSc Psychology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-psychology/"
+    },
+    {
+      "officialName": "Honours BSc Statistics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsc-statistics/"
+    },
+    {
+      "officialName": "Honours BSocSc Anthropology",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-anthropology/"
+    },
+    {
+      "officialName": "Honours BSocSc Anthropology - In-depth Experiential Learning Stream (IELS)",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-anthropology-iels/"
+    },
+    {
+      "officialName": "Honours BSocSc Conflict Studies and Human Rights",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-conflict-studies-human-rights/"
+    },
+    {
+      "officialName": "Honours BSocSc Conflict Studies and Human Rights - In-depth Experiential Learning Stream (IELS)",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-conflict-studies-human-rights-iels/"
+    },
+    {
+      "officialName": "Honours BSocSc Conflict Studies and Human Rights and Master of Arts in Security and Defence Studies",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-conflict-studies-human-rights-master-arts-security-defence-studies/"
+    },
+    {
+      "officialName": "Honours BSocSc Criminology",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-criminology/"
+    },
+    {
+      "officialName": "Honours BSocSc Economics",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-economics/"
+    },
+    {
+      "officialName": "Honours BSocSc Economics and Public Policy",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-economics-public-policy/"
+    },
+    {
+      "officialName": "Honours BSocSc Environmental Economics and Public Policy",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-environmental-economics-public-policy/"
+    },
+    {
+      "officialName": "Honours BSocSc International Development and Globalization",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-international-development-globalization/"
+    },
+    {
+      "officialName": "Honours BSocSc International Development and Globalization - In-depth Experiential Learning Stream (IELS)",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-international-development-globalization-iels/"
+    },
+    {
+      "officialName": "Honours BSocSc International Economics and Development",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-international-economics-development/"
+    },
+    {
+      "officialName": "Honours BSocSc International Studies and Modern Languages",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-international-studies-modern-languages/"
+    },
+    {
+      "officialName": "Honours BSocSc International Studies and Modern Languages – In-depth Experiential Learning Stream (IELS)",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-international-studies-modern-languages-iels/"
+    },
+    {
+      "officialName": "Honours BSocSc Political Science",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-political-science/"
+    },
+    {
+      "officialName": "Honours BSocSc Political Science and Juris Doctor (JD)",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-political-science-juris-doctor-jd/"
+    },
+    {
+      "officialName": "Honours BSocSc Public Administration",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-public-administration/"
+    },
+    {
+      "officialName": "Honours BSocSc Public Administration and Master of Arts Public Administration",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-public-administration-master-arts-public-administration/"
+    },
+    {
+      "officialName": "Honours BSocSc Social Work - In-depth Experiential Learning Stream (IELS)",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-social-work-iels/"
+    },
+    {
+      "officialName": "Honours BSocSc Sociology",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/honours-bsocsc-sociology/"
+    },
+    {
+      "officialName": "Indigenous Teacher Education Program - Certificate/BEd (Primary/Junior division)",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/indigenous-teacher-education-program-certificate-bed-primary-junior-division/"
+    },
+    {
+      "officialName": "Joint Honours BA in Communication and Political Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-ba-communication-political-science/"
+    },
+    {
+      "officialName": "Joint Honours BA in Communication and Sociology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-ba-communication-sociology/"
+    },
+    {
+      "officialName": "Joint Honours BA in History and Political Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-ba-history-political-science/"
+    },
+    {
+      "officialName": "Joint Honours BA in Philosophy and Political Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-ba-philosophy-political-science/"
+    },
+    {
+      "officialName": "Joint Honours BA in Psychology and Linguistics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-ba-psychology-linguistics/"
+    },
+    {
+      "officialName": "Joint Honours BSc in Computer Science and Mathematics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsc-computer-science-mathematics/"
+    },
+    {
+      "officialName": "Joint Honours BSc in Mathematics and Economics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsc-mathematics-economics/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in Anthropology and Sociology",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-anthropology-sociology/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in Anthropology and Sociology - In-depth Experiential Learning Stream (IELS)",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-anthropology-sociology-iels/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in Communication and Political Science",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-communication-political-science/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in Communication and Sociology",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-communication-sociology/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in Criminology and in Feminist and Gender Studies",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-criminology-feminist-gender-studies/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in Economics and Political Science",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-economics-political-science/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in Feminist and Gender Studies and in Political Science",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-feminist-gender-studies-political-science/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in Feminist and Gender Studies and in Sociology",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-feminist-gender-studies-sociology/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in History and Political Science",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-history-political-science/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in Mathematics and Economics",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-mathematics-economics/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in Philosophy and Political Science",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-philosophy-political-science/"
+    },
+    {
+      "officialName": "Joint Honours BSocSc in Public Administration and Political Science",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/joint-honours-bsocsc-public-administration-political-science/"
+    },
+    {
+      "officialName": "Licentiate in Law (LLL)",
+      "degreeType": "Licentiate in Law",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/licentiate-law-lll/"
+    },
+    {
+      "officialName": "Licentiate in Law (LLL) and Honours BSocSc in International Development and Globalization",
+      "degreeType": "Bachelor of Social Sciences",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/licentiate-law-lll-honours-bsocsc-international-development-globalization/"
+    },
+    {
+      "officialName": "Majeure en lettres françaises",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/majeure-lettres-francaises/"
+    },
+    {
+      "officialName": "Majeure en lettres françaises et Baccalauréat en éducation",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/majeure-lettres-francaises-baccalaureat-education/"
+    },
+    {
+      "officialName": "Major in African Studies",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-african-studies/"
+    },
+    {
+      "officialName": "Major in Anthropology",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-anthropology/"
+    },
+    {
+      "officialName": "Major in Arabic Language and Culture",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-arabic-language-culture/"
+    },
+    {
+      "officialName": "Major in Art History",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-history-arts/"
+    },
+    {
+      "officialName": "Major in Biochemistry",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-biochemistry/"
+    },
+    {
+      "officialName": "Major in Biology",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-biology/"
+    },
+    {
+      "officialName": "Major in Chemistry",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-chemistry/"
+    },
+    {
+      "officialName": "Major in Communication",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-communication/"
+    },
+    {
+      "officialName": "Major in Computer Science",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-computer-science/"
+    },
+    {
+      "officialName": "Major in Criminology",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-criminology/"
+    },
+    {
+      "officialName": "Major in Economics",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-economics/"
+    },
+    {
+      "officialName": "Major in English",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-english/"
+    },
+    {
+      "officialName": "Major in English as a Second Language (ESL)",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-english-second-language-esl/"
+    },
+    {
+      "officialName": "Major in Environmental Studies",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-environmental-studies/"
+    },
+    {
+      "officialName": "Major in Environmental Studies (Bilingual Program)",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-environmental-studies-bilingual-program/"
+    },
+    {
+      "officialName": "Major in Ethics and Political Philosophy",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-ethics-political-philosophy/"
+    },
+    {
+      "officialName": "Major in Feminist and Gender Studies",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-feminist-gender-studies/"
+    },
+    {
+      "officialName": "Major in French as a Second Language (FLS)",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-french-second-language-fls/"
+    },
+    {
+      "officialName": "Major in French Studies",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-french-studies/"
+    },
+    {
+      "officialName": "Major in Geography",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-geography/"
+    },
+    {
+      "officialName": "Major in Geology",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-geology/"
+    },
+    {
+      "officialName": "Major in German Language and Culture",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-german-language-culture/"
+    },
+    {
+      "officialName": "Major in Greek and Roman Studies",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-greek-roman-studies/"
+    },
+    {
+      "officialName": "Major in History",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-history/"
+    },
+    {
+      "officialName": "Major in Indigenous Studies",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-aboriginal-studies/"
+    },
+    {
+      "officialName": "Major in Italian Language and Culture",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-italian-language-culture/"
+    },
+    {
+      "officialName": "Major in Life Sciences",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-life-sciences/"
+    },
+    {
+      "officialName": "Major in Linguistics",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-linguistics/"
+    },
+    {
+      "officialName": "Major in Mathematics",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-mathematics/"
+    },
+    {
+      "officialName": "Major in Medieval and Renaissance Studies",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-medieval-renaissance-studies/"
+    },
+    {
+      "officialName": "Major in Music Studies",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-music-studies/"
+    },
+    {
+      "officialName": "Major in Philosophy",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-philosophy/"
+    },
+    {
+      "officialName": "Major in Physical Geography and Geomatics",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-physical-geography-geomatics/"
+    },
+    {
+      "officialName": "Major in Physics",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-physics/"
+    },
+    {
+      "officialName": "Major in Political Science",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-political-science/"
+    },
+    {
+      "officialName": "Major in Psychology",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-psychology/"
+    },
+    {
+      "officialName": "Major in Public Administration",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-public-administration/"
+    },
+    {
+      "officialName": "Major in Religious Studies",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-religious-studies/"
+    },
+    {
+      "officialName": "Major in Russian Language and Culture",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-russian-language-culture/"
+    },
+    {
+      "officialName": "Major in Second Language Teaching - Teaching English as a Second Language (ESL)",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-second-language-teaching-english-second-language/"
+    },
+    {
+      "officialName": "Major in Second Language Teaching - Teaching French as a Second Language (FLS)",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-second-language-teaching-french-second-language/"
+    },
+    {
+      "officialName": "Major in Sociology",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-sociology/"
+    },
+    {
+      "officialName": "Major in Spanish",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-spanish/"
+    },
+    {
+      "officialName": "Major in Statistics",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-statistics/"
+    },
+    {
+      "officialName": "Major in Theatre",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-theatre/"
+    },
+    {
+      "officialName": "Major in Visual Arts",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-visual-arts/"
+    },
+    {
+      "officialName": "Major in World Cinemas",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-world-cinemas/"
+    },
+    {
+      "officialName": "Major in World Languages and Cultures",
+      "degreeType": "Undergraduate major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/major-world-language-culture/"
+    },
+    {
+      "officialName": "National Program (LL.L.)",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/national-program-jdlll-drc/"
+    },
+    {
+      "officialName": "Programme de droit canadien – Juris Doctor (J.D.) et Licence en droit (LL.L.)",
+      "degreeType": "Licentiate in Law",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/programme-droit-canadien-juris-doctor-jd-licence-droit-lll/"
+    },
+    {
+      "officialName": "Teacher Education - Intermediate/Senior division",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/teacher-education-intermediate-senior-division/"
+    },
+    {
+      "officialName": "Teacher Education - Junior/Intermediate division",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/teacher-education-junior-intermediate-division/"
+    },
+    {
+      "officialName": "Teacher Education - Primary/Junior division",
+      "degreeType": "Undergraduate degree or major pathway",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/teacher-education-primary-junior-division/"
+    },
+    {
+      "officialName": "Undergraduate Doctor of Pharmacy (D.Pharm.)",
+      "degreeType": "Doctor of Pharmacy (first professional degree)",
+      "programUrl": "https://catalogue.uottawa.ca/en/undergrad/undergraduate-doctor-pharmacy/"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Advanced Minor in English as a Second Language (ESL)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-advanced-english-second-language/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Advanced Minor in French as a Second Language (FLS)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-advanced-french-second-language/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Certificat Rédaction professionnelle et édition",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/certificat-redaction-professionnelle-edition/",
+      "reason": "Official certificate is not a standalone bachelor or first-degree programme identity."
+    },
+    {
+      "officialName": "Certificate Creative Writing",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/certificate-creative-writing/",
+      "reason": "Official certificate is not a standalone bachelor or first-degree programme identity."
+    },
+    {
+      "officialName": "Certificate Francophone Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/certificate-francophone-studies/",
+      "reason": "Official certificate is not a standalone bachelor or first-degree programme identity."
+    },
+    {
+      "officialName": "Certificate Human Resource Management",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/certificate-human-resource-management/",
+      "reason": "Official certificate is not a standalone bachelor or first-degree programme identity."
+    },
+    {
+      "officialName": "Certificate Indigenous Laws",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/certificate-indigenous-laws/",
+      "reason": "Official certificate is not a standalone bachelor or first-degree programme identity."
+    },
+    {
+      "officialName": "Certificate Law",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/certificate-law/",
+      "reason": "Official certificate is not a standalone bachelor or first-degree programme identity."
+    },
+    {
+      "officialName": "Certificate Management",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/certificate-management/",
+      "reason": "Official certificate is not a standalone bachelor or first-degree programme identity."
+    },
+    {
+      "officialName": "Certificate Political Science",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/certificate-political-science/",
+      "reason": "Official certificate is not a standalone bachelor or first-degree programme identity."
+    },
+    {
+      "officialName": "Certificate Professional Writing",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/certificate-professional-writing/",
+      "reason": "Official certificate is not a standalone bachelor or first-degree programme identity."
+    },
+    {
+      "officialName": "Certificate translation English-French (Online)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/certificate-translation-english-french/",
+      "reason": "Official certificate is not a standalone bachelor or first-degree programme identity."
+    },
+    {
+      "officialName": "Joint Licenciate in Law (LLL) and Master of Business Administration (MBA)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/joint-lllmba-program/",
+      "reason": "Official law route requires prior university legal or undergraduate study and is not a direct school-leaver programme identity."
+    },
+    {
+      "officialName": "Juris Doctor (JD)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/juris-doctor-jd/",
+      "reason": "Official law route requires prior university legal or undergraduate study and is not a direct school-leaver programme identity."
+    },
+    {
+      "officialName": "Juris Doctor (JD) / American University, Washington College of Law or Michigan State University, College of Law) - Incoming",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/juris-doctor-jd-american-university-washington-college-law-michigan-state-university-college-law-incoming/",
+      "reason": "Official law route requires prior university legal or undergraduate study and is not a direct school-leaver programme identity."
+    },
+    {
+      "officialName": "Juris Doctor (JD) / American University, Washington College of Law or Michigan State University, College of Law) - Outgoing",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/juris-doctor-jd-american-university-washington-college-law-michigan-state-university-college-law-outgoing/",
+      "reason": "Official law route requires prior university legal or undergraduate study and is not a direct school-leaver programme identity."
+    },
+    {
+      "officialName": "Juris Doctor (JD) / Master of Arts (International Affairs) - Carleton University",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/juris-doctor-jd-master-arts-international-affairs-carleton-university/",
+      "reason": "Official law route requires prior university legal or undergraduate study and is not a direct school-leaver programme identity."
+    },
+    {
+      "officialName": "Juris Doctor (JD) / Master of Business Administration (MBA)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/juris-doctor-jd-master-business-administration/",
+      "reason": "Official law route requires prior university legal or undergraduate study and is not a direct school-leaver programme identity."
+    },
+    {
+      "officialName": "Microprogram African Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-african-studies/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Aging Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-aging-studies/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Animal Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-animal-studies/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Anthropocene (Undergraduate studies)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-anthropocene/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Arts Administration",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-arts-administration/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Biomanufacturing",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-biomanufacturing/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Business and Sports Analytics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-business-sports-analytics/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Business Sustainability",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-business-sustainability/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Capital Markets",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-capital-markets/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Creative Writing",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-creative-writing/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Development of Indigenous Family-Childhood Services — Foundations for Practice",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-development-indigenous-family-childhood-services-foundations-practice/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Digital Cultures",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-digital-cultures/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram End-of-Life Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-end-of-life-studies/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram English as a Second Language (ESL)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-english-second-language/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Entrepreneurship",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-entrepreneurship/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Entrepreneurship, Creativity, and Social Innovation",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-entrepreneurship-creativity-social-innovation/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Environmental Economics and Public Policy",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-environmental-economics-public-policy/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Food, Nutrition, and Health",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-food-nutrition-health/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram French and Ancient Literature",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-french-ancient-literatures/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram French as a Second Language (FLS)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-french-second-language/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Geomatics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-geomatics/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Greek Philosophy",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-greek-philosophy/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram International Economics and Development",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-international-economics-development/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Introduction to Nutrition Sciences",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-introduction-nutrition-sciences/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Management Consulting",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-management-consulting/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Mindfulness and Contemplative Science",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-mindfulness-contemplative-science/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Real Estate Management",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-real-estate-management/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Research",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-research/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Science Communication",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-science-communication/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Science Education",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-science-education/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Science Entrepreneurship",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-science-entrepreneurship/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Science Policy",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-science-policy/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Urban Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-urban-studies/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Vered Jewish Canadian Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-vered-jewish-canadian-studies/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Microprogram Work-Integrated Learning",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/microprogram-work-intergrated-learning/",
+      "reason": "Official undergraduate microprogram is a short embedded credential, not a standalone school-leaver degree identity."
+    },
+    {
+      "officialName": "Mineure en écriture et style",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/mineure-ecriture-style/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Mineure en lettres françaises",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/mineure-lettres-francaises/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Mineure en rédaction professionnelle et édition",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/mineure-redaction-professionnelle-edition/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Mineure en traduction vers le français",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/mineure-traduction-vers-francais/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in African Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-african-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Animal Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-animal-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Anthropology",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-anthropology/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Applied Ethics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-applied-ethics/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Arabic Language and Culture",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-arabic-language-culture/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Art History",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-history-art/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Asian Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-asian-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Biochemistry",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-biochemistry/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Biology",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-biology/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Biophysics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-biophysics/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Canadian Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-canadian-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Celtic Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-celtic-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Chemistry",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-chemistry/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Communication",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-communication/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Computer Science",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-computer-science/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Computer Science for Scientists",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-computer-science-scientists/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Conflict Studies and Human Rights",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-conflict-studies-and-human-rights/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Creative Writing",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-creative-writing/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Criminology",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-criminology/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Digital Cultures",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-digital-humanities/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Economics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-economics/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in English",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-english/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in English as a Second Language (ESL)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-english-second-language-esl/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Entrepreneurship",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-entrepreneurship/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Environmental Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-environmental-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Environmental Studies (Bilingual Program)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-environmental-studies-bilingual-program/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Feminist and Gender Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-feminist-gender-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Francophone Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-francophone-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in French as a Second Language (FLS)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-french-second-language-fls/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Geography",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-geography/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Geology",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-geology/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Geomatics and Spatial Analysis",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-geomatics-spatial-analysis/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in German Language and Culture",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-german-language-culture/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Greek and Roman Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-greek-roman-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Health Sciences",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-health-sciences/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in History",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-history/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Indigenous Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-aboriginal-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Italian Language and Culture",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-italian-language-culture/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Latin American Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-latin-american-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Law",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-law/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Life Sciences",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-life-sciences/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Linguistics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-linguistics/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Management",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-management/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Mathematics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-mathematics/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Medieval and Renaissance Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-medieval-renaissance-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Music",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-music/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Philosophy",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-philosophy/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Physics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-physics/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Political Science",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-political-science/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Professional Writing",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-professional-writing/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Psychology",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-psychology/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Public Administration",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-public-administration/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Religious Studies",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-religious-studies/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Russian Language and Culture",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-russian-language-culture/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Social Impact",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-social-impact/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Social Work",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-social-work/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Sociology",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-sociology/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Spanish",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-spanish/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Statistics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-statistics/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Studies of Social Issues in Sport, Physical Activity and Leisure",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-studies-social-issues-sports-physical-activity-leisure/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Theatre",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-theatre/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in Translation into English",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-translation-english/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "Minor in World Cinemas",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/minor-world-cinemas/",
+      "reason": "Official undergraduate catalogue component is a minor, not a standalone school-leaver degree or major identity."
+    },
+    {
+      "officialName": "National Program (JD)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/national-program-jdlll-cml/",
+      "reason": "Official law route requires prior university legal or undergraduate study and is not a direct school-leaver programme identity."
+    },
+    {
+      "officialName": "Undergraduate Medical Education (MD Program)",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/undergraduate-medical-education-md-program/",
+      "reason": "Official MD route requires prior university study and is not a direct school-leaver undergraduate-entry identity."
+    },
+    {
+      "officialName": "Undergraduate Medical Education (MD Program) and Doctorate in Philosophy Biochemistry",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-biochemistry-option/",
+      "reason": "Official MD route requires prior university study and is not a direct school-leaver undergraduate-entry identity."
+    },
+    {
+      "officialName": "Undergraduate Medical Education (MD Program) and Doctorate in Philosophy Biochemistry and Specialization Human and Molecular Genetics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-biochemistry-specialization-human-molecular-genetics-option/",
+      "reason": "Official MD route requires prior university study and is not a direct school-leaver undergraduate-entry identity."
+    },
+    {
+      "officialName": "Undergraduate Medical Education (MD Program) and Doctorate in Philosophy Biology",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-biology-option/",
+      "reason": "Official MD route requires prior university study and is not a direct school-leaver undergraduate-entry identity."
+    },
+    {
+      "officialName": "Undergraduate Medical Education (MD Program) and Doctorate in Philosophy Cellular and Molecular Medicine",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-cellular-molecular-medicine-option/",
+      "reason": "Official MD route requires prior university study and is not a direct school-leaver undergraduate-entry identity."
+    },
+    {
+      "officialName": "Undergraduate Medical Education (MD Program) and Doctorate in Philosophy Cellular and Molecular Medicine and Specialization Human and Molecular Genetics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-cellular-molecular-medicine-specialization-human-molecular-genetics-option/",
+      "reason": "Official MD route requires prior university study and is not a direct school-leaver undergraduate-entry identity."
+    },
+    {
+      "officialName": "Undergraduate Medical Education (MD Program) and Doctorate in Philosophy Microbiology and Immunology",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-microbiology-immunology-option/",
+      "reason": "Official MD route requires prior university study and is not a direct school-leaver undergraduate-entry identity."
+    },
+    {
+      "officialName": "Undergraduate Medical Education (MD Program) and Doctorate in Philosophy Neuroscience",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-neuroscience-option/",
+      "reason": "Official MD route requires prior university study and is not a direct school-leaver undergraduate-entry identity."
+    },
+    {
+      "officialName": "Undergraduate Medical Education (MD Program) and Doctorate in Philosophy Neuroscience and Specialization Human and Molecular Genetics",
+      "url": "https://catalogue.uottawa.ca/en/undergrad/combined-program-md-phd-neuroscience-specialization-human-molecular-genetics-option/",
+      "reason": "Official MD route requires prior university study and is not a direct school-leaver undergraduate-entry identity."
+    }
+  ],
+  "unresolved": []
+}

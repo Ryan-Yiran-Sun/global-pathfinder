@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import test from 'node:test';import stage from '../docs/staging/france-catalog-batch/catalog-france-4.sciences-core-catalog-reconciliation.json' with {type:'json'}
+test('Sorbonne Sciences official core directory preserves seven L1 portals and eight Licence mentions',()=>{assert.equal(stage.records.filter(x=>x.degreeType==='Licence L1 portal').length,7);assert.equal(stage.records.filter(x=>x.degreeType==='Licence').length,8);assert.equal(stage.discoveredCount,15)})

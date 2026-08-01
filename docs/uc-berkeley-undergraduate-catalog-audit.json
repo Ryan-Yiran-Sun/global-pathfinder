@@ -1,0 +1,1465 @@
+{
+  "schoolId": "catalog-united-states-7",
+  "schoolName": "University of California Berkeley",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://undergraduate.catalog.berkeley.edu/programs",
+  "expectedDomains": [
+    "undergraduate.catalog.berkeley.edu"
+  ],
+  "catalogAcademicYear": "UC Berkeley Undergraduate Catalog 2026-2027",
+  "platform": "Coursedog current Programs directory using official catalog filter and public read-only search API",
+  "discoveredCount": 239,
+  "verifiedCount": 114,
+  "excludedCount": 125,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity.": 124,
+    "Official current catalog row does not publish a bachelor-level credential.": 1
+  },
+  "methodology": "Parsed the official Coursedog catalog bootstrap to obtain the active catalog ID, effective-date range and institution-maintained program filter, then queried the same public read-only search endpoint used by the visible Programs page with a 50,000-row limit. Every unique programGroupId in the filtered current result is accounted for. Only rows with an explicit bachelor title or bachelor degree designation are retained; non-bachelor rows are explicitly excluded, and ambiguous undergraduate rows remain unresolved rather than guessed.",
+  "note": "239 official current filtered program rows = 114 verified bachelor identities + 125 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://undergraduate.catalog.berkeley.edu/programs",
+    "https://undergraduate.catalog.berkeley.edu/programs/16279U",
+    "https://undergraduate.catalog.berkeley.edu/programs/yKx5e1eCFAIJMGT5mAzC",
+    "https://undergraduate.catalog.berkeley.edu/programs/25014U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25045U",
+    "https://undergraduate.catalog.berkeley.edu/programs/253D2U",
+    "https://undergraduate.catalog.berkeley.edu/programs/252G3U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25063U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25072U",
+    "https://undergraduate.catalog.berkeley.edu/programs/19084U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25090U",
+    "https://undergraduate.catalog.berkeley.edu/programs/252C2U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25101U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16288U",
+    "https://undergraduate.catalog.berkeley.edu/programs/VzaVU2tVa3uyAmZWh9XJ",
+    "https://undergraduate.catalog.berkeley.edu/programs/162B3U",
+    "https://undergraduate.catalog.berkeley.edu/programs/70141U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25147U",
+    "https://undergraduate.catalog.berkeley.edu/programs/101A1U",
+    "https://undergraduate.catalog.berkeley.edu/programs/10294U",
+    "https://undergraduate.catalog.berkeley.edu/programs/102B5U",
+    "https://undergraduate.catalog.berkeley.edu/programs/102B4U",
+    "https://undergraduate.catalog.berkeley.edu/programs/10153U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25153U",
+    "https://undergraduate.catalog.berkeley.edu/programs/252G5U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25469U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16300U",
+    "https://undergraduate.catalog.berkeley.edu/programs/T47e1lSWqoKkDYD3zeRm",
+    "https://undergraduate.catalog.berkeley.edu/programs/25179U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25192U",
+    "https://undergraduate.catalog.berkeley.edu/programs/A5201U",
+    "https://undergraduate.catalog.berkeley.edu/programs/04206U",
+    "https://undergraduate.catalog.berkeley.edu/programs/252A1U",
+    "https://undergraduate.catalog.berkeley.edu/programs/A50AMU",
+    "https://undergraduate.catalog.berkeley.edu/programs/25236U",
+    "https://undergraduate.catalog.berkeley.edu/programs/252A4U",
+    "https://undergraduate.catalog.berkeley.edu/programs/252G8U",
+    "https://undergraduate.catalog.berkeley.edu/programs/252E1U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25246U",
+    "https://undergraduate.catalog.berkeley.edu/programs/z5SVnW3RWZv5syG4KuEY",
+    "https://undergraduate.catalog.berkeley.edu/programs/79249U",
+    "https://undergraduate.catalog.berkeley.edu/programs/162B6U",
+    "https://undergraduate.catalog.berkeley.edu/programs/162B9U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16306U",
+    "https://undergraduate.catalog.berkeley.edu/programs/R7GK397hLDIKdTjHeVoj",
+    "https://undergraduate.catalog.berkeley.edu/programs/16333U",
+    "https://undergraduate.catalog.berkeley.edu/programs/162C6U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16312U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16315U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25345U",
+    "https://undergraduate.catalog.berkeley.edu/programs/04779U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16384U",
+    "https://undergraduate.catalog.berkeley.edu/programs/160M0U",
+    "https://undergraduate.catalog.berkeley.edu/programs/04351U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25360U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25379U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25387U",
+    "https://undergraduate.catalog.berkeley.edu/programs/259A1U",
+    "https://undergraduate.catalog.berkeley.edu/programs/04746U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25396U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25408U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25492U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25414U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25625U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25429U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25430U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16324U",
+    "https://undergraduate.catalog.berkeley.edu/programs/W6MfSZuhUsGbItNWH6T8",
+    "https://undergraduate.catalog.berkeley.edu/programs/25975U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25628U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25479U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25470U",
+    "https://undergraduate.catalog.berkeley.edu/programs/250M1U",
+    "https://undergraduate.catalog.berkeley.edu/programs/19489U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25495U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25497U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25510U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16328U",
+    "https://undergraduate.catalog.berkeley.edu/programs/JHbdnKFVpcEq13grTsic",
+    "https://undergraduate.catalog.berkeley.edu/programs/162B7U",
+    "https://undergraduate.catalog.berkeley.edu/programs/162B8U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25540U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16330U",
+    "https://undergraduate.catalog.berkeley.edu/programs/Tqx3rktbkoWOvjBatqi1",
+    "https://undergraduate.catalog.berkeley.edu/programs/162C0U",
+    "https://undergraduate.catalog.berkeley.edu/programs/252A9U",
+    "https://undergraduate.catalog.berkeley.edu/programs/045A7U",
+    "https://undergraduate.catalog.berkeley.edu/programs/tOjk97DmMV1K3NLmM6uC",
+    "https://undergraduate.catalog.berkeley.edu/programs/04847U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25974U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25579U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25587U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25594U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16342U",
+    "https://undergraduate.catalog.berkeley.edu/programs/040KGU",
+    "https://undergraduate.catalog.berkeley.edu/programs/25651U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25666U",
+    "https://undergraduate.catalog.berkeley.edu/programs/252B2U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25699U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25780U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25789U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25807U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25834U",
+    "https://undergraduate.catalog.berkeley.edu/programs/lGbzq1dRlrsI9hRKhf4v",
+    "https://undergraduate.catalog.berkeley.edu/programs/25849U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25864U",
+    "https://undergraduate.catalog.berkeley.edu/programs/043A2U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25867U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25877U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25881U",
+    "https://undergraduate.catalog.berkeley.edu/programs/A5891U",
+    "https://undergraduate.catalog.berkeley.edu/programs/192D9U",
+    "https://undergraduate.catalog.berkeley.edu/programs/259A2U",
+    "https://undergraduate.catalog.berkeley.edu/programs/WcOMqISTJjhA3geDPyHD",
+    "https://undergraduate.catalog.berkeley.edu/programs/19912U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I159U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I074U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I160U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I162U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I075U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I087U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I029U",
+    "https://undergraduate.catalog.berkeley.edu/programs/19I021U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I154U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I076U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I069U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I131U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I010U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I150U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I033U",
+    "https://undergraduate.catalog.berkeley.edu/programs/10I008U",
+    "https://undergraduate.catalog.berkeley.edu/programs/10I009U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I170U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I034U",
+    "https://undergraduate.catalog.berkeley.edu/programs/19I022U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I158U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I169U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I175U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I124U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I011U",
+    "https://undergraduate.catalog.berkeley.edu/programs/04I001U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I089U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I037U",
+    "https://undergraduate.catalog.berkeley.edu/programs/A5I172U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I078U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I153U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I090U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I038U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I070U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I036U",
+    "https://undergraduate.catalog.berkeley.edu/programs/79I098U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I012U",
+    "https://undergraduate.catalog.berkeley.edu/programs/10I178U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I013U",
+    "https://undergraduate.catalog.berkeley.edu/programs/04I002U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I039U",
+    "https://undergraduate.catalog.berkeley.edu/programs/19I023U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I132U",
+    "https://undergraduate.catalog.berkeley.edu/programs/04I003U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I014U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I079U",
+    "https://undergraduate.catalog.berkeley.edu/programs/04I122U",
+    "https://undergraduate.catalog.berkeley.edu/programs/04I004U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I040U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I080U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I081U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I133U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I134U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I176U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I015U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I044U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I180U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I092U",
+    "https://undergraduate.catalog.berkeley.edu/programs/96I137U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I126U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I127U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I130U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I128U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I129U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I045U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I165U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I046U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I066U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I082U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I047U",
+    "https://undergraduate.catalog.berkeley.edu/programs/19I025U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I083U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I016U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I174U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I048U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I049U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I050U",
+    "https://undergraduate.catalog.berkeley.edu/programs/71I121U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I051U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I052U",
+    "https://undergraduate.catalog.berkeley.edu/programs/dacFCYznXfFet1QCRxAU",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I085U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I138U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I135U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I017U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I071U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I018U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I054U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I163U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I179U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I055U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I086U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I019U",
+    "https://undergraduate.catalog.berkeley.edu/programs/04I006U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I056U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I057U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I072U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I177U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I136U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I123U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I161U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I053U",
+    "https://undergraduate.catalog.berkeley.edu/programs/82I100U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I084U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I151U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I059U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I061U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I060U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I062U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I063U",
+    "https://undergraduate.catalog.berkeley.edu/programs/79I099U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I166U",
+    "https://undergraduate.catalog.berkeley.edu/programs/19I026U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I064U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I065U",
+    "https://undergraduate.catalog.berkeley.edu/programs/A5I173U",
+    "https://undergraduate.catalog.berkeley.edu/programs/16I020U",
+    "https://undergraduate.catalog.berkeley.edu/programs/04I155U",
+    "https://undergraduate.catalog.berkeley.edu/programs/07I171U",
+    "https://undergraduate.catalog.berkeley.edu/programs/19I027U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I152U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I067U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I125U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I167U",
+    "https://undergraduate.catalog.berkeley.edu/programs/25I068U"
+  ],
+  "records": [
+    {
+      "officialName": "Aerospace Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16279U"
+    },
+    {
+      "officialName": "Aerospace Engineering and Business Administration",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/yKx5e1eCFAIJMGT5mAzC"
+    },
+    {
+      "officialName": "African American Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25014U"
+    },
+    {
+      "officialName": "American Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25045U"
+    },
+    {
+      "officialName": "Analytics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/253D2U"
+    },
+    {
+      "officialName": "Ancient Greek and Roman Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/252G3U"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25063U"
+    },
+    {
+      "officialName": "Applied Mathematics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25072U"
+    },
+    {
+      "officialName": "Architecture",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/19084U"
+    },
+    {
+      "officialName": "Art",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25090U"
+    },
+    {
+      "officialName": "Asian American and Asian Diaspora Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/252C2U"
+    },
+    {
+      "officialName": "Astrophysics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25101U"
+    },
+    {
+      "officialName": "Bioengineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16288U"
+    },
+    {
+      "officialName": "Bioengineering and Business Administration",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/VzaVU2tVa3uyAmZWh9XJ"
+    },
+    {
+      "officialName": "Bioengineering/Materials Science and Engineering Joint Major",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/162B3U"
+    },
+    {
+      "officialName": "Business Administration",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/70141U"
+    },
+    {
+      "officialName": "Celtic Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25147U"
+    },
+    {
+      "officialName": "Chemical Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/101A1U"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/10294U"
+    },
+    {
+      "officialName": "Chemical Engineering/ Materials Science and Engineering Joint Major",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/102B5U"
+    },
+    {
+      "officialName": "Chemical Engineering/ Nuclear Engineering Joint Major",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/102B4U"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/10153U"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25153U"
+    },
+    {
+      "officialName": "Chicanx Latinx Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/252G5U"
+    },
+    {
+      "officialName": "Chinese Language and Culture",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25469U"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16300U"
+    },
+    {
+      "officialName": "Civil Engineering and Business Administration",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/T47e1lSWqoKkDYD3zeRm"
+    },
+    {
+      "officialName": "Cognitive Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25179U"
+    },
+    {
+      "officialName": "Comparative Literature",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25192U"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/A5201U"
+    },
+    {
+      "officialName": "Conservation and Resource Studies",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/04206U"
+    },
+    {
+      "officialName": "Dance and Performance Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/252A1U"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/A50AMU"
+    },
+    {
+      "officialName": "Dutch Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25236U"
+    },
+    {
+      "officialName": "Earth & Planetary Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/252A4U"
+    },
+    {
+      "officialName": "East Asian Humanities",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/252G8U"
+    },
+    {
+      "officialName": "East Asian Religion, Thought, and Culture",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/252E1U"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25246U"
+    },
+    {
+      "officialName": "Ecosystem Management and Forestry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/z5SVnW3RWZv5syG4KuEY"
+    },
+    {
+      "officialName": "Educational Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/79249U"
+    },
+    {
+      "officialName": "Electrical Engineering and Computer Science/Materials Science and Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/162B6U"
+    },
+    {
+      "officialName": "Electrical Engineering and Computer Science/Nuclear Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/162B9U"
+    },
+    {
+      "officialName": "Electrical Engineering and Computer Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16306U"
+    },
+    {
+      "officialName": "Electrical Engineering and Computer Sciences and Business Administration",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/R7GK397hLDIKdTjHeVoj"
+    },
+    {
+      "officialName": "Electrical and Computer Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16333U"
+    },
+    {
+      "officialName": "Energy Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/162C6U"
+    },
+    {
+      "officialName": "Engineering Math and Statistics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16312U"
+    },
+    {
+      "officialName": "Engineering Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16315U"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25345U"
+    },
+    {
+      "officialName": "Environmental Economics and Policy",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/04779U"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16384U"
+    },
+    {
+      "officialName": "Environmental Engineering Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/160M0U"
+    },
+    {
+      "officialName": "Environmental Sciences",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/04351U"
+    },
+    {
+      "officialName": "Ethnic Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25360U"
+    },
+    {
+      "officialName": "Film and Media",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25379U"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25387U"
+    },
+    {
+      "officialName": "Gender and Women's Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/259A1U"
+    },
+    {
+      "officialName": "Genetics and Plant Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/04746U"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25396U"
+    },
+    {
+      "officialName": "German",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25408U"
+    },
+    {
+      "officialName": "Global Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25492U"
+    },
+    {
+      "officialName": "Greek",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25414U"
+    },
+    {
+      "officialName": "Greek and Latin",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25625U"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25429U"
+    },
+    {
+      "officialName": "History of Art",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25430U"
+    },
+    {
+      "officialName": "Industrial Engineering and Operations Research",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16324U"
+    },
+    {
+      "officialName": "Industrial Engineering and Operations Research and Business",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/W6MfSZuhUsGbItNWH6T8"
+    },
+    {
+      "officialName": "Integrative Biology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25975U"
+    },
+    {
+      "officialName": "Interdisciplinary Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25628U"
+    },
+    {
+      "officialName": "Italian Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25479U"
+    },
+    {
+      "officialName": "Japanese Language and Culture",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25470U"
+    },
+    {
+      "officialName": "Korean Language and Culture",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/250M1U"
+    },
+    {
+      "officialName": "Landscape Architecture",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/19489U"
+    },
+    {
+      "officialName": "Latin",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25495U"
+    },
+    {
+      "officialName": "Legal Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25497U"
+    },
+    {
+      "officialName": "Linguistics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25510U"
+    },
+    {
+      "officialName": "Materials Science and Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16328U"
+    },
+    {
+      "officialName": "Materials Science and Engineering and Business Administration",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/JHbdnKFVpcEq13grTsic"
+    },
+    {
+      "officialName": "Materials Science and Engineering/Mechanical Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/162B7U"
+    },
+    {
+      "officialName": "Materials Science and Engineering/Nuclear Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/162B8U"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25540U"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16330U"
+    },
+    {
+      "officialName": "Mechanical Engineering and Business Administration",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/Tqx3rktbkoWOvjBatqi1"
+    },
+    {
+      "officialName": "Mechanical Engineering/Nuclear Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/162C0U"
+    },
+    {
+      "officialName": "Media Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/252A9U"
+    },
+    {
+      "officialName": "Microbial Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/045A7U"
+    },
+    {
+      "officialName": "Middle Eastern Languages and Cultures",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/tOjk97DmMV1K3NLmM6uC"
+    },
+    {
+      "officialName": "Molecular Environmental Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/04847U"
+    },
+    {
+      "officialName": "Molecular and Cell Biology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25974U"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25579U"
+    },
+    {
+      "officialName": "Native American Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25587U"
+    },
+    {
+      "officialName": "Neuroscience",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25594U"
+    },
+    {
+      "officialName": "Nuclear Engineering",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/16342U"
+    },
+    {
+      "officialName": "Nutrition and Metabolic Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/040KGU"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25651U"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25666U"
+    },
+    {
+      "officialName": "Political Economy",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/252B2U"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25699U"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25780U"
+    },
+    {
+      "officialName": "Public Health",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25789U"
+    },
+    {
+      "officialName": "Rhetoric",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25807U"
+    },
+    {
+      "officialName": "Scandinavian",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25834U"
+    },
+    {
+      "officialName": "Sciences Po/UC Berkeley (Dual Degree Program)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/lGbzq1dRlrsI9hRKhf4v"
+    },
+    {
+      "officialName": "Slavic Languages and Literatures",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25849U"
+    },
+    {
+      "officialName": "Social Welfare",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25864U"
+    },
+    {
+      "officialName": "Society and Environment",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/043A2U"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25867U"
+    },
+    {
+      "officialName": "South and Southeast Asian Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25877U"
+    },
+    {
+      "officialName": "Spanish and Portuguese",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/25881U"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/A5891U"
+    },
+    {
+      "officialName": "Sustainable Environmental Design",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/192D9U"
+    },
+    {
+      "officialName": "Theater & Performance Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/259A2U"
+    },
+    {
+      "officialName": "University of Hong Kong/UC Berkeley (Dual Degree Program)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/WcOMqISTJjhA3geDPyHD"
+    },
+    {
+      "officialName": "Urban Studies",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://undergraduate.catalog.berkeley.edu/programs/19912U"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Aerospace Engineering",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I159U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "African American Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I074U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "American Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I160U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Ancient Greek and Roman Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I162U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Anthropology",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I075U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Applied Language Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I087U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Arabic",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I029U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Architecture",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/19I021U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Armenian Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I154U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Asian American and Asian Diaspora Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I076U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Astrophysics",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I069U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Atmospheric Science",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I131U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Bioengineering",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I010U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Buddhist Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I150U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Celtic Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I033U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/10I008U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/10I009U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Chicanx Latinx Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I170U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Chinese Language",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I034U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "City and Regional Planning",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/19I022U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Climate Science",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I158U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Clinical & Counseling Psychology",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I169U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Cognitive Science and the Future of Tech",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I175U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Comparative Literature",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I124U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I011U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Conservation and Resource Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/04I001U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Creative Writing",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I089U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Dance and Performance Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I037U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Data Science",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/A5I172U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Demography",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I078U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Digital Humanities",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I153U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Disability Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I090U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Dutch Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I038U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Earth and Planetary Science",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I070U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Eastern European and Eurasian Languages and Cultures",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I036U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Education",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/79I098U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Electrical Engineering and Computer Science",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I012U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Electrochemistry",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/10I178U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Energy Engineering",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I013U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Energy and Resources",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/04I002U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "English",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I039U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Environmental Design and Urban Developing Countries",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/19I023U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Environmental Earth Science",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I132U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Environmental Economics and Policy",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/04I003U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I014U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Ethnic Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I079U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Food Systems",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/04I122U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Forestry and Natural Resources",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/04I004U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "French",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I040U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Gender and Women's Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I080U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Geography",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I081U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Geology",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I133U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Geophysics",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I134U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Geospatial Information Science and Technology",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I176U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Geosystems",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I015U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "German",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I044U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Global Digital Infrastructure",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I180U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Global Poverty & Practice",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I092U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Global Public Health",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/96I137U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Global Studies: Africa, North and Sub-Saharan",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I126U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Global Studies: Asia",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I127U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Global Studies: Europe and Russia",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I130U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Global Studies: The Americas",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I128U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Global Studies: The Middle East and North Africa",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I129U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Greek",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I045U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Health and Wellness",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I165U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Hebrew",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I046U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Hispanic Language and Linguistics",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I066U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "History",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I082U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "History of Art",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I047U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "History of the Built Environment",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/19I025U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Human Rights Interdisciplinary",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I083U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Industrial Engineering and Operations Research",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I016U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Israel Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I174U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Italian Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I048U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Japanese",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I049U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Jewish Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I050U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Journalism",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/71I121U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Korean",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I051U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Latin",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I052U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Life Science, Business, and Entrepreneurship",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/dacFCYznXfFet1QCRxAU",
+      "reason": "Official current catalog row does not publish a bachelor-level credential."
+    },
+    {
+      "officialName": "Linguistics",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I085U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Logic",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I138U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Marine Science",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I135U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Materials Science and Engineering",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I017U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I071U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I018U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Medieval Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I054U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Middle Eastern Languages & Cultures",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I163U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Modern Greek",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I179U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Music",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I055U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Native American Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I086U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Nuclear Engineering",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I019U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Nutritional Science",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/04I006U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Persian",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I056U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Philosophy",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I057U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I072U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Place, Community and Culture",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I177U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Planetary Science",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I136U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Political Economy",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I123U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Politics, Philosophy, & Law",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I161U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Portuguese Languages, Literatures & Cultures",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I053U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Public Policy",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/82I100U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Queer and Trans Praxis",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I084U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Race and the Law",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I151U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Rhetoric",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I059U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Russian Culture",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I061U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Russian Language",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I060U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Russian Literature",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I062U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Scandinavian",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I063U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Science and Math Education",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/79I099U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Science, Technology, and Society",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I166U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Social & Cultural Factors in Environmental Design",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/19I026U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "South & Southeast Asian Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I064U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Spanish Languages, Literatures and Cultures",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I065U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Statistics",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/A5I173U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Structural Engineering",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/16I020U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Sustainability",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/04I155U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Sustainable Business and Policy",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/07I171U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Sustainable Design",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/19I027U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "The Developing Child: Early Development & Learning Science",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I152U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Theater & Performance Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I067U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Tibetan",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I125U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Transnational Italian Studies",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I167U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Turkish",
+      "url": "https://undergraduate.catalog.berkeley.edu/programs/25I068U",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    }
+  ],
+  "unresolved": []
+}

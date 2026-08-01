@@ -1,0 +1,6 @@
+import assert from 'node:assert/strict'
+import { readFile } from 'node:fs/promises'
+import test from 'node:test'
+import { parseDepartmentRows } from '../scripts/adapters/durham-handbook-undergraduate-batch'
+test('Durham department parser reads exact programme code and name',()=>{assert.deepEqual(parseDepartmentRows('<li><a href="https://apps.dur.ac.uk/faculty.handbook/2026/UG/programme/Q300">English Studies BA</a></li>','English Studies'),[{code:'Q300',name:'English Studies BA',url:'https://apps.dur.ac.uk/faculty.handbook/2026/UG/programme/Q300',department:'English Studies'}])})
+test('Durham staged package closes catalog, fee and five-field invariants',async()=>{const p=JSON.parse(await readFile('docs/import-packages/durham-handbook-2026-2027.json','utf8'));const c=p.catalogs[0],cost=p.costs[0],req=p.requirements[0];assert.equal(c.discoveredCount,c.records.length+c.exclusions.length);assert.equal(c.unresolved.length,0);assert.equal(new Set(c.records.map((x:{canonicalProgramKey:string})=>x.canonicalProgramKey)).size,c.records.length);assert.equal(cost.records.length,c.records.length);assert.equal(req.records.length,c.records.length*5);assert.equal(cost.unresolved.length,0);assert.equal(req.unresolved.length,0)})

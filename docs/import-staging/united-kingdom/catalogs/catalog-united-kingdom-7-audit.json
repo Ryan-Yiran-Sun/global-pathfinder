@@ -1,0 +1,1931 @@
+{
+  "schoolId": "catalog-united-kingdom-7",
+  "schoolName": "University of Birmingham",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects",
+  "expectedDomains": [
+    "birmingham.ac.uk"
+  ],
+  "catalogAcademicYear": "2026 live official undergraduate directory",
+  "platform": "Official Contensis subject-area course-card directories",
+  "discoveredCount": 310,
+  "verifiedCount": 310,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Exhausted all 44 subject areas published by the official Undergraduate subject index, parsed every exact course card, deduplicated courses repeated across subject areas by canonical URL, and required every retained URL to publish an exact undergraduate page.",
+  "note": "411 displayed cards across 44 official subject pages reconcile to 310 unique exact undergraduate course identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/accounting-and-finance-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/aerospace-engineering-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/dentistry-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/drama-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/education-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-literature-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/global-environmental-change-and-sustainability-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/engineering-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/golf-management-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-of-art-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/human-sciences-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/liberal-arts-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/materials-science-and-engineering-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/music-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physiotherapy-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/pre-sessional-english-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-work-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/accounting-and-finance-courses/accounting-and-finance-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/accounting-and-finance-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/accounting-and-finance-courses/accounting-and-finance-with-business-analytics-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/accounting-and-finance-with-foundation-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/money-banking-and-finance-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/money-banking-and-finance-with-foundation-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/money-banking-and-finance-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/aerospace-engineering-courses/aerospace-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/aerospace-engineering-courses/aerospace-engineering-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/engineering-courses/engineering-physical-sciences-foundation-year",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-and-politics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-and-african-studies-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-and-classical-literature-and-civilisation-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-and-archaeology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-and-history-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-with-professional-placement-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-with-professional-placement-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biotechnology-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biotechnology-with-placement-year-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-with-an-international-year-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-with-study-in-continental-europe-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-with-an-international-year-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-with-study-in-continental-europe-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-with-business-management-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/business-management-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-with-year-in-industry-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-with-business-analytics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-with-business-analytics-and-year-in-industry-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-with-communications-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-with-comms-and-year-in-industry-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/business-management-with-economics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-industrial-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-industrial-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-international-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-international-industrial-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/energy-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/energy-engineering-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/energy-engineering-industrial-study-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/energy-engineering-industrial-study-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-industry-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-industry-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-study-abroad-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-modern-language-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-modern-language-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-medicinal-drug-discovery-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-medicinal-chemistry-drug-discovery-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-sustainability-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-sustainability-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-business-management-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-business-management-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-foundation-year",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/natural-sciences-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/natural-sciences-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-industrial-experience-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-industrial-year-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-international-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/engineering-courses/engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/engineering-courses/engineering-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/ancient-history-and-archaeology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/ancient-and-medieval-history-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/classical-literature-and-civilisation-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/ancient-history-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/archaeology-and-history-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/classics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/classical-literature-civilisation-and-philosophy-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/english-literature-and-classical-literature-civilisation-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/artificial-intelligence-ai-computer-science-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/artificial-intelligence-ai-computer-science-industry-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-industry-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-industry-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-study-abroad-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-study-abroad-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-software-engineering-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-software-engineering-industry-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/computer-engineering-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-computer-science-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-computer-science-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-computer-science-industrial-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-computer-science-industrial-msci",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/artificial-intelligence-and-computer-science-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/artificial-intelligence-and-computer-science-with-foundation-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/computer-science-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/computer-science-with-foundation-year-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/computer-science-and-software-engineering-meng",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/computer-science-and-software-engineering-with-foundation-year-meng",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/computer-engineering-beng",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/computer-engineering-with-foundation-year-beng",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/robotics-artificial-intelligence-ai-beng-dubai",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/robotics-and-artificial-intelligence-ai-foundation-year-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/dentistry-courses/dental-hygiene-and-therapy-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/dentistry-courses/dental-surgery-bds",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/drama-courses/drama-and-film-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/drama-courses/digital-media-and-creative-industries-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/drama-courses/drama-and-english-literature-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/drama-courses/drama-and-creative-writing-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/economics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/international-relations-with-economics-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/business-management-with-economics-with-foundation-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/economics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/economics-and-politics-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/economics-with-foundation-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/mathematical-economics-and-statistics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/education-courses/psychology-in-education-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/education-courses/education-and-sociology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/education-courses/education-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-industrial-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-industrial-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-industrial-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-industrial-meng",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/electronic-electrical-engineering",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/electronic-electrical-engineering-integrated-foundation-year-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/english-language-and-linguistics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/digital-media-and-communications-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/english-language-and-literature-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-and-linguistics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/english-language-and-philosophy-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-literature-courses/english-literature-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/english-literature-and-creative-writing-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/english-literature-and-film-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-literature-courses/english-literature-and-history-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-and-english-literature-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/film-and-creative-writing-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/film-and-television-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-of-art-courses/english-literature-and-history-of-art-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/english-literature-and-philosophy-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/environmental-change-and-sustainability-with-year-abroad-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/geography-earth-and-environmental-sciences-courses/sustainability-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/environmental-change-and-sustainability-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/environmental-change-and-sustainability-msci",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/geography-earth-and-environmental-sciences-courses/bsc-sustainability-with-integrated-foundation-year-dubai",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/environmental-science-with-international-research-placement-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/environmental-science-with-year-abroad-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-and-urban-and-regional-planning-with-year-abroad-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-with-year-abroad-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-and-physical-geography-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/environmental-and-engineering-geoscience-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/environmental-science-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/palaeontology-and-geology-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-and-physical-geography-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-and-physical-geography-with-an-international-year-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/golf-management-courses/applied-golf-management-studies-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/golf-management-courses/professional-golf-studies-fdsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/history-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/history-and-politics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-and-history-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-of-art-courses/history-and-history-of-art-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/history-and-philosophy-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/history-and-theology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-of-art-courses/history-of-art-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-and-history-of-art-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/human-sciences-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/human-sciences-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-llb",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-with-criminology-llb",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/international-law-and-globalisation-llb",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-with-business-studies-llb",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/llb-for-graduates",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/philosophy-politics-and-law-ba",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/law-courses/bachelor-commercial-law",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/law-courses/bachelor-of-commercial-law-with-integrated-foundation-year-bcl",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/liberal-arts-courses/liberal-arts-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/materials-science-and-engineering-courses/materials-science-and-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/materials-science-and-engineering-courses/materials-science-and-engineering-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/materials-science-and-engineering-courses/materials-science-engineering-industrial-experience-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-industry-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-international-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-continental-europe-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematical-sciences-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-statistics-data-science-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/theoretical-physics-applied-mathematics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/theoretical-physics-applied-mathematics-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-business-management-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-business-management-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/music-courses/mathematics-and-music-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/mathematics-and-philosophy-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-automotive-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-automotive-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-industrial-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-industrial-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-year-abroad-meng",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-beng",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-with-foundation-year-beng",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-biomedical-beng",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-biomedical-foundation-year-beng",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-meng",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-with-foundation-year-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/medical-humanities-intercalated-degree",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/bsc-midwifery",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/midwifery-bsc-degree-apprenticeship",
+    "https://www.birmingham.ac.uk/undergraduate/courses/med/biomedical-science.aspx",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/biomedical-science-courses/biomedical-science-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/biomedical-science-courses/biomedical-science-bsc-with-integrated-foundation-year",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/biomedical-science-courses/biomedical-science-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/clinical-anatomy-msci-intercalated-degree",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/clinical-science-msci-intercalated-degree",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/health-management-and-leadership-msci-intercalated-degree",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-with-digital-communications-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-and-music-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-with-translation-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/spanish-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-and-german-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-and-italian-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-and-portuguese-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-and-russian-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-and-spanish-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/german-and-italian-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/german-and-russian-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/german-and-spanish-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/spanish-and-italian-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/spanish-and-portuguese-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/spanish-and-russian-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-with-french-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-with-german-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-with-spanish-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/music-courses/music-bmus",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/philosophy-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-philosophy-and-economics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-philosophy-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/politics-and-philosophy-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/philosophy-religion-and-ethics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/philosophy-and-sociology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/politics-religion-and-philosophy-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-international-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-international-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-astrophysics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-astrophysics-international-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-astrophysics-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-particle-physics-cosmology-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-particle-physics-cosmology-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-data-science-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-data-science-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-medical-physics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-medical-physics-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/theoretical-physics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/theoretical-physics-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physiotherapy-courses/physiotherapy-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-international-relations-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-development-and-politics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-and-development-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/international-relations-with-economics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-sociology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-social-policy-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-development-and-politics-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-and-development-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-international-relations-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-sociology-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-social-policy-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/pre-sessional-english-courses/english-for-academic-purposes",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/psychology-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/psychology-with-year-abroad-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/human-neuroscience-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/psychology-and-religion-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/psychology-and-psychological-practice-msci",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/psychology-courses/psychology-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/psychology-courses/psychology-bsc-integrated-foundation-year",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/psychology-courses/psychology-with-business-management-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/psychology-courses/psychology-with-business-management-bsc-integrated",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/business-management-with-psychology-bsc",
+    "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/business-management-with-psychology-with-foundation-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/sociology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/criminology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/policy-politics-and-economics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/ba-social-sciences",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-and-criminology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-and-sociology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/sociology-and-criminology-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/policy-politics-economics-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/sociology-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/sociology-and-criminology-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-and-criminology-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/criminology-with-year-abroad-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-work-courses/social-work-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-sciences-with-business",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-coaching-sciences-and-business-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-exercise-and-health-sciences-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-pe-and-coaching-science-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/theology-and-religion-ba"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting and Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/accounting-and-finance-courses/accounting-and-finance-bsc"
+    },
+    {
+      "officialName": "Accounting and Finance (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/accounting-and-finance-bsc"
+    },
+    {
+      "officialName": "Accounting and Finance with Business Analytics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/accounting-and-finance-courses/accounting-and-finance-with-business-analytics-bsc"
+    },
+    {
+      "officialName": "Accounting and Finance with Integrated Foundation Year (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/accounting-and-finance-with-foundation-bsc"
+    },
+    {
+      "officialName": "Money, Banking and Finance (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/money-banking-and-finance-bsc"
+    },
+    {
+      "officialName": "Money, Banking and Finance with Integrated Foundation Year (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/money-banking-and-finance-with-foundation-bsc"
+    },
+    {
+      "officialName": "Money, Banking and Finance BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/money-banking-and-finance-bsc"
+    },
+    {
+      "officialName": "Aerospace Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/aerospace-engineering-courses/aerospace-engineering-beng"
+    },
+    {
+      "officialName": "Aerospace Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/aerospace-engineering-courses/aerospace-engineering-meng"
+    },
+    {
+      "officialName": "Engineering and Physical Sciences Foundation Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/engineering-courses/engineering-physical-sciences-foundation-year"
+    },
+    {
+      "officialName": "Social Anthropology BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-ba"
+    },
+    {
+      "officialName": "Social Anthropology and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-and-politics-ba"
+    },
+    {
+      "officialName": "Social Anthropology and African Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-and-african-studies-ba"
+    },
+    {
+      "officialName": "Social Anthropology and Classical Literature and Civilisation BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-and-classical-literature-and-civilisation-ba"
+    },
+    {
+      "officialName": "Social Anthropology and Archaeology BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-and-archaeology-ba"
+    },
+    {
+      "officialName": "Social Anthropology and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-and-history-ba"
+    },
+    {
+      "officialName": "Biochemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-bsc"
+    },
+    {
+      "officialName": "Biochemistry with Professional Placement MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-with-professional-placement-msci"
+    },
+    {
+      "officialName": "Biological Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-bsc"
+    },
+    {
+      "officialName": "Biological Sciences with Professional Placement MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-with-professional-placement-msci"
+    },
+    {
+      "officialName": "Biotechnology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biotechnology-bsc"
+    },
+    {
+      "officialName": "Biotechnology with Placement Year MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biotechnology-with-placement-year-msci"
+    },
+    {
+      "officialName": "Biochemistry with an International Year BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-with-an-international-year-bsc"
+    },
+    {
+      "officialName": "Biochemistry with Study in Continental Europe BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-with-study-in-continental-europe-bsc"
+    },
+    {
+      "officialName": "Biological Sciences with an International Year BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-with-an-international-year-bsc"
+    },
+    {
+      "officialName": "Biological Sciences with Study in Continental Europe BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-with-study-in-continental-europe-bsc"
+    },
+    {
+      "officialName": "Modern Languages with Business Management BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-with-business-management-ba"
+    },
+    {
+      "officialName": "Business Management BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc"
+    },
+    {
+      "officialName": "Business Management (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/business-management-bsc"
+    },
+    {
+      "officialName": "Business Management with Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-with-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Business Management with Business Analytics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-with-business-analytics-bsc"
+    },
+    {
+      "officialName": "Business Management with Business Analytics and Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-with-business-analytics-and-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Business Management with Communications BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-with-communications-bsc"
+    },
+    {
+      "officialName": "BSc Business Management with Communications and Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-with-comms-and-year-in-industry-bsc"
+    },
+    {
+      "officialName": "Business Management with Economics (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/business-management-with-economics-bsc"
+    },
+    {
+      "officialName": "Chemical Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-beng"
+    },
+    {
+      "officialName": "Chemical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-meng"
+    },
+    {
+      "officialName": "Chemical Engineering with Industrial Study MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-industrial-meng"
+    },
+    {
+      "officialName": "Chemical Engineering with Industrial Study BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Chemical Engineering (International Study) MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-international-meng"
+    },
+    {
+      "officialName": "Chemical Engineering with International and Industrial Study MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-international-industrial-meng"
+    },
+    {
+      "officialName": "Energy Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/energy-engineering-beng"
+    },
+    {
+      "officialName": "Energy Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/energy-engineering-meng"
+    },
+    {
+      "officialName": "Energy Engineering with Industrial Study BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/energy-engineering-industrial-study-beng"
+    },
+    {
+      "officialName": "Energy Engineering with Industrial Study MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/energy-engineering-industrial-study-meng"
+    },
+    {
+      "officialName": "Chemistry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-bsc"
+    },
+    {
+      "officialName": "Chemistry MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-msci"
+    },
+    {
+      "officialName": "Chemistry with a Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-industry-bsc"
+    },
+    {
+      "officialName": "Chemistry with a Year in Industry MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-industry-msci"
+    },
+    {
+      "officialName": "Chemistry with Study Abroad MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-study-abroad-msci"
+    },
+    {
+      "officialName": "Chemistry with a Modern Language BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-modern-language-bsc"
+    },
+    {
+      "officialName": "Chemistry with a Modern Language MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-modern-language-msci"
+    },
+    {
+      "officialName": "Chemistry with Medicinal Chemistry and Drug Discovery BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-medicinal-drug-discovery-bsc"
+    },
+    {
+      "officialName": "Chemistry with Medicinal Chemistry and Drug Discovery MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-medicinal-chemistry-drug-discovery-msci"
+    },
+    {
+      "officialName": "Chemistry with Sustainability BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-sustainability-bsc"
+    },
+    {
+      "officialName": "Chemistry with Sustainability MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-sustainability-msci"
+    },
+    {
+      "officialName": "Chemistry with Business Management BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-business-management-bsc"
+    },
+    {
+      "officialName": "Chemistry with Business Management MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-business-management-msci"
+    },
+    {
+      "officialName": "Chemistry with Foundation Year BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-foundation-year"
+    },
+    {
+      "officialName": "Natural Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/natural-sciences-bsc"
+    },
+    {
+      "officialName": "Natural Sciences MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/natural-sciences-msci"
+    },
+    {
+      "officialName": "Civil Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-beng"
+    },
+    {
+      "officialName": "Civil Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-meng"
+    },
+    {
+      "officialName": "Civil Engineering with Industrial Experience MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-industrial-experience-meng"
+    },
+    {
+      "officialName": "Civil Engineering with Industrial Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-industrial-year-meng"
+    },
+    {
+      "officialName": "Civil Engineering with International Study MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-international-meng"
+    },
+    {
+      "officialName": "Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/engineering-courses/engineering-beng"
+    },
+    {
+      "officialName": "Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/engineering-courses/engineering-meng"
+    },
+    {
+      "officialName": "Ancient History and Archaeology BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/ancient-history-and-archaeology-ba"
+    },
+    {
+      "officialName": "Ancient and Medieval History BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/ancient-and-medieval-history-ba"
+    },
+    {
+      "officialName": "Classical Literature and Civilisation BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/classical-literature-and-civilisation-ba"
+    },
+    {
+      "officialName": "Ancient History BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/ancient-history-ba"
+    },
+    {
+      "officialName": "Archaeology and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/archaeology-and-history-ba"
+    },
+    {
+      "officialName": "Classics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/classics-ba"
+    },
+    {
+      "officialName": "Classical Literature & Civilisation and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/classical-literature-civilisation-and-philosophy-ba"
+    },
+    {
+      "officialName": "English Literature and Classical Literature & Civilisation BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/english-literature-and-classical-literature-civilisation-ba"
+    },
+    {
+      "officialName": "Artificial Intelligence (AI) and Computer Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/artificial-intelligence-ai-computer-science-bsc"
+    },
+    {
+      "officialName": "Artificial Intelligence (AI) and Computer Science with a Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/artificial-intelligence-ai-computer-science-industry-bsc"
+    },
+    {
+      "officialName": "Computer Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc"
+    },
+    {
+      "officialName": "Computer Science MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-msci"
+    },
+    {
+      "officialName": "Computer Science with a Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-industry-bsc"
+    },
+    {
+      "officialName": "Computer Science with a Year in Industry MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-industry-msci"
+    },
+    {
+      "officialName": "Computer Science with Study Abroad BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-study-abroad-bsc"
+    },
+    {
+      "officialName": "Computer Science with Study Abroad MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-study-abroad-msci"
+    },
+    {
+      "officialName": "Computer Science/Software Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-software-engineering-meng"
+    },
+    {
+      "officialName": "Computer Science/Software Engineering with a Year in Industry MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-software-engineering-industry-meng"
+    },
+    {
+      "officialName": "Computer Engineering BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/computer-engineering-bsc"
+    },
+    {
+      "officialName": "Mathematics and Computer Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-computer-science-bsc"
+    },
+    {
+      "officialName": "Mathematics and Computer Science MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-computer-science-msci"
+    },
+    {
+      "officialName": "Mathematics and Computer Science with Industrial Year BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-computer-science-industrial-bsc"
+    },
+    {
+      "officialName": "Mathematics and Computer Science with Industrial Year MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-computer-science-industrial-msci"
+    },
+    {
+      "officialName": "Artificial Intelligence (AI) and Computer Science (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/artificial-intelligence-and-computer-science-bsc"
+    },
+    {
+      "officialName": "Artificial Intelligence (AI) and Computer Science with Integrated Foundation Year (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/artificial-intelligence-and-computer-science-with-foundation-bsc"
+    },
+    {
+      "officialName": "Computer Science (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/computer-science-bsc"
+    },
+    {
+      "officialName": "Computer Science with Integrated Foundation Year (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/computer-science-with-foundation-year-bsc"
+    },
+    {
+      "officialName": "Computer Science and Software Engineering (Dubai) MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/computer-science-and-software-engineering-meng"
+    },
+    {
+      "officialName": "Computer Science and Software Engineering with Integrated Foundation Year (Dubai) MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/computer-science-and-software-engineering-with-foundation-year-meng"
+    },
+    {
+      "officialName": "Computer Engineering (Dubai) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/computer-engineering-beng"
+    },
+    {
+      "officialName": "Computer Engineering with Integrated Foundation Year (Dubai) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/computer-engineering-with-foundation-year-beng"
+    },
+    {
+      "officialName": "Robotics and Artificial Intelligence (AI) (Dubai) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/robotics-artificial-intelligence-ai-beng-dubai"
+    },
+    {
+      "officialName": "Robotics and Artificial Intelligence (AI) with Integrated Foundation Year (Dubai) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/robotics-and-artificial-intelligence-ai-foundation-year-beng"
+    },
+    {
+      "officialName": "Dental Hygiene and Therapy BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/dentistry-courses/dental-hygiene-and-therapy-bsc"
+    },
+    {
+      "officialName": "Dental Surgery BDS",
+      "degreeType": "BDS",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/dentistry-courses/dental-surgery-bds"
+    },
+    {
+      "officialName": "Drama and Film BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/drama-courses/drama-and-film-ba"
+    },
+    {
+      "officialName": "Digital Media and Creative Industries BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/drama-courses/digital-media-and-creative-industries-ba"
+    },
+    {
+      "officialName": "Drama and English Literature BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/drama-courses/drama-and-english-literature-ba"
+    },
+    {
+      "officialName": "Drama and Creative Writing BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/drama-courses/drama-and-creative-writing-ba"
+    },
+    {
+      "officialName": "Economics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/economics-ba"
+    },
+    {
+      "officialName": "International Relations with Economics with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/international-relations-with-economics-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Business Management with Economics with Integrated Foundation Year (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/business-management-with-economics-with-foundation-bsc"
+    },
+    {
+      "officialName": "Economics (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/economics-bsc"
+    },
+    {
+      "officialName": "Economics and Politics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/economics-and-politics-bsc"
+    },
+    {
+      "officialName": "Economics with Integrated Foundation Year (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/economics-with-foundation-bsc"
+    },
+    {
+      "officialName": "Mathematical Economics and Statistics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/mathematical-economics-and-statistics-bsc"
+    },
+    {
+      "officialName": "Psychology in Education BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/education-courses/psychology-in-education-bsc"
+    },
+    {
+      "officialName": "Education and Sociology BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/education-courses/education-and-sociology-ba"
+    },
+    {
+      "officialName": "Education BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/education-courses/education-ba"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-beng"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-meng"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering with Industrial Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering with Industrial Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-industrial-meng"
+    },
+    {
+      "officialName": "Mechatronic and Robotic Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-beng"
+    },
+    {
+      "officialName": "Mechatronic and Robotic Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-meng"
+    },
+    {
+      "officialName": "Mechatronic and Robotic Engineering with Industrial Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Mechatronic and Robotic Engineering with Industrial Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-industrial-meng"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering (Dubai) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/electronic-electrical-engineering"
+    },
+    {
+      "officialName": "Electronic and Electrical Engineering with Integrated Foundation Year (Dubai) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/electronic-electrical-engineering-integrated-foundation-year-beng"
+    },
+    {
+      "officialName": "English Language and Linguistics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/english-language-and-linguistics-ba"
+    },
+    {
+      "officialName": "Digital Media and Communications BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/digital-media-and-communications-ba"
+    },
+    {
+      "officialName": "English Language and Literature BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/english-language-and-literature-ba"
+    },
+    {
+      "officialName": "Modern Languages and Linguistics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-and-linguistics-ba"
+    },
+    {
+      "officialName": "English Language and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/english-language-and-philosophy-ba"
+    },
+    {
+      "officialName": "English Literature BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-literature-courses/english-literature-ba"
+    },
+    {
+      "officialName": "English Literature and Creative Writing BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/english-literature-and-creative-writing-ba"
+    },
+    {
+      "officialName": "English Literature and Film BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/english-literature-and-film-ba"
+    },
+    {
+      "officialName": "English Literature and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-literature-courses/english-literature-and-history-ba"
+    },
+    {
+      "officialName": "Modern Languages and English Literature BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-and-english-literature-ba"
+    },
+    {
+      "officialName": "Film and Creative Writing BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/film-and-creative-writing-ba"
+    },
+    {
+      "officialName": "Film and Television BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/film-and-television-ba"
+    },
+    {
+      "officialName": "English Literature and History of Art BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-of-art-courses/english-literature-and-history-of-art-ba"
+    },
+    {
+      "officialName": "English Literature and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/english-literature-and-philosophy-ba"
+    },
+    {
+      "officialName": "Environmental Change and Sustainability with Year Abroad BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/environmental-change-and-sustainability-with-year-abroad-bsc"
+    },
+    {
+      "officialName": "Sustainability (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/geography-earth-and-environmental-sciences-courses/sustainability-bsc"
+    },
+    {
+      "officialName": "Environmental Change and Sustainability BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/environmental-change-and-sustainability-bsc"
+    },
+    {
+      "officialName": "Environmental Change and Sustainability MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/environmental-change-and-sustainability-msci"
+    },
+    {
+      "officialName": "Sustainability with Integrated Foundation Year (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/geography-earth-and-environmental-sciences-courses/bsc-sustainability-with-integrated-foundation-year-dubai"
+    },
+    {
+      "officialName": "Geography with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Environmental Science with International Research Placement BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/environmental-science-with-international-research-placement-bsc"
+    },
+    {
+      "officialName": "Environmental Science with Year Abroad BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/environmental-science-with-year-abroad-bsc"
+    },
+    {
+      "officialName": "Geography and Urban and Regional Planning with Year Abroad BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-and-urban-and-regional-planning-with-year-abroad-bsc"
+    },
+    {
+      "officialName": "Geography with Year Abroad BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-with-year-abroad-bsc"
+    },
+    {
+      "officialName": "Geology and Physical Geography BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-and-physical-geography-bsc"
+    },
+    {
+      "officialName": "Environmental and Engineering Geoscience BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/environmental-and-engineering-geoscience-bsc"
+    },
+    {
+      "officialName": "Environmental Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/environmental-science-bsc"
+    },
+    {
+      "officialName": "Palaeontology and Geology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/palaeontology-and-geology-bsc"
+    },
+    {
+      "officialName": "Geology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-bsc"
+    },
+    {
+      "officialName": "Geology MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-msci"
+    },
+    {
+      "officialName": "Geology and Physical Geography MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-and-physical-geography-msci"
+    },
+    {
+      "officialName": "Geology and Physical Geography with an International Year MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-and-physical-geography-with-an-international-year-msci"
+    },
+    {
+      "officialName": "Applied Golf Management Studies BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/golf-management-courses/applied-golf-management-studies-bsc"
+    },
+    {
+      "officialName": "Professional Golf Studies",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/golf-management-courses/professional-golf-studies-fdsc"
+    },
+    {
+      "officialName": "History BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/history-ba"
+    },
+    {
+      "officialName": "History and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/history-and-politics-ba"
+    },
+    {
+      "officialName": "Modern Languages and History BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-and-history-ba"
+    },
+    {
+      "officialName": "History and History of Art BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-of-art-courses/history-and-history-of-art-ba"
+    },
+    {
+      "officialName": "History and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/history-and-philosophy-ba"
+    },
+    {
+      "officialName": "History and Theology BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/history-and-theology-ba"
+    },
+    {
+      "officialName": "History of Art BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-of-art-courses/history-of-art-ba"
+    },
+    {
+      "officialName": "Modern Languages and History of Art BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-and-history-of-art-ba"
+    },
+    {
+      "officialName": "Human Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/human-sciences-bsc"
+    },
+    {
+      "officialName": "Human Sciences MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/human-sciences-msci"
+    },
+    {
+      "officialName": "Law LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-llb"
+    },
+    {
+      "officialName": "Law with Criminology LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-with-criminology-llb"
+    },
+    {
+      "officialName": "International Law and Globalisation LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/international-law-and-globalisation-llb"
+    },
+    {
+      "officialName": "Law with Business Studies LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-with-business-studies-llb"
+    },
+    {
+      "officialName": "LLB for Graduates LLB",
+      "degreeType": "LLB",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/llb-for-graduates"
+    },
+    {
+      "officialName": "Philosophy, Politics and Law BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/philosophy-politics-and-law-ba"
+    },
+    {
+      "officialName": "Bachelor of Commercial Law (Dubai) BCL",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/law-courses/bachelor-commercial-law"
+    },
+    {
+      "officialName": "Bachelor of Commercial Law with Integrated Foundation Year (Dubai) BCL",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/law-courses/bachelor-of-commercial-law-with-integrated-foundation-year-bcl"
+    },
+    {
+      "officialName": "Liberal Arts BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/liberal-arts-courses/liberal-arts-ba"
+    },
+    {
+      "officialName": "Materials Science and Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/materials-science-and-engineering-courses/materials-science-and-engineering-beng"
+    },
+    {
+      "officialName": "Materials Science and Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/materials-science-and-engineering-courses/materials-science-and-engineering-meng"
+    },
+    {
+      "officialName": "Materials Science and Engineering with Industrial Experience MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/materials-science-and-engineering-courses/materials-science-engineering-industrial-experience-meng"
+    },
+    {
+      "officialName": "Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-bsc"
+    },
+    {
+      "officialName": "Mathematics with a Year in Industry BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-industry-bsc"
+    },
+    {
+      "officialName": "Mathematics with an International Year BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-international-bsc"
+    },
+    {
+      "officialName": "Mathematics with Study in Continental Europe BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-continental-europe-bsc"
+    },
+    {
+      "officialName": "Mathematics MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-msci"
+    },
+    {
+      "officialName": "Mathematical Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematical-sciences-bsc"
+    },
+    {
+      "officialName": "Mathematics, Statistics and Data Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-statistics-data-science-bsc"
+    },
+    {
+      "officialName": "Theoretical Physics and Applied Mathematics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/theoretical-physics-applied-mathematics-bsc"
+    },
+    {
+      "officialName": "Theoretical Physics and Applied Mathematics MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/theoretical-physics-applied-mathematics-msci"
+    },
+    {
+      "officialName": "Mathematics with Business Management BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-business-management-bsc"
+    },
+    {
+      "officialName": "Mathematics with Business Management MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-business-management-msci"
+    },
+    {
+      "officialName": "Mathematics and Music BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/music-courses/mathematics-and-music-ba"
+    },
+    {
+      "officialName": "Mathematics and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/mathematics-and-philosophy-ba"
+    },
+    {
+      "officialName": "Mechanical Engineering BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering (Automotive) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-automotive-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering (Automotive) MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-automotive-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering with Industrial Year BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-industrial-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering with Industrial Year MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-industrial-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering with a Year Abroad MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-year-abroad-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering (Dubai) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering with Integrated Foundation Year (Dubai) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-with-foundation-year-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering (Biomedical) (Dubai) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-biomedical-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering (Biomedical) with Integrated Foundation Year (Dubai) BEng",
+      "degreeType": "BEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-biomedical-foundation-year-beng"
+    },
+    {
+      "officialName": "Mechanical Engineering (Dubai) MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-meng"
+    },
+    {
+      "officialName": "Mechanical Engineering with Integrated Foundation Year (Dubai) MEng",
+      "degreeType": "MEng",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-with-foundation-year-meng"
+    },
+    {
+      "officialName": "Medical Humanities (Intercalated degree) BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/medical-humanities-intercalated-degree"
+    },
+    {
+      "officialName": "Midwifery BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/bsc-midwifery"
+    },
+    {
+      "officialName": "Midwifery Degree Apprenticeship BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/midwifery-bsc-degree-apprenticeship"
+    },
+    {
+      "officialName": "Biomedical Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/undergraduate/courses/med/biomedical-science.aspx"
+    },
+    {
+      "officialName": "Biomedical Sciences (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/biomedical-science-courses/biomedical-science-bsc"
+    },
+    {
+      "officialName": "Biomedical Sciences with Integrated Foundation Year (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/biomedical-science-courses/biomedical-science-bsc-with-integrated-foundation-year"
+    },
+    {
+      "officialName": "Biomedical Sciences (Dubai) MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/biomedical-science-courses/biomedical-science-msci"
+    },
+    {
+      "officialName": "Clinical Anatomy (Intercalated degree) MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/clinical-anatomy-msci-intercalated-degree"
+    },
+    {
+      "officialName": "Medical Sciences (Intercalated degree) MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/clinical-science-msci-intercalated-degree"
+    },
+    {
+      "officialName": "Health Management and Leadership (Intercalated Degree) MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/health-management-and-leadership-msci-intercalated-degree"
+    },
+    {
+      "officialName": "Modern Languages BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-ba"
+    },
+    {
+      "officialName": "Modern Languages with Digital Communications BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-with-digital-communications-ba"
+    },
+    {
+      "officialName": "Modern Languages and Music BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-and-music-ba"
+    },
+    {
+      "officialName": "Modern Languages with Translation Studies BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-with-translation-ba"
+    },
+    {
+      "officialName": "French BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-ba"
+    },
+    {
+      "officialName": "Spanish BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/spanish-ba"
+    },
+    {
+      "officialName": "French and German BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-and-german-ba"
+    },
+    {
+      "officialName": "French and Italian BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-and-italian-ba"
+    },
+    {
+      "officialName": "French and Portuguese BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-and-portuguese-ba"
+    },
+    {
+      "officialName": "French and Russian BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-and-russian-ba"
+    },
+    {
+      "officialName": "French and Spanish BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/french-and-spanish-ba"
+    },
+    {
+      "officialName": "German and Italian BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/german-and-italian-ba"
+    },
+    {
+      "officialName": "German and Russian BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/german-and-russian-ba"
+    },
+    {
+      "officialName": "German and Spanish BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/german-and-spanish-ba"
+    },
+    {
+      "officialName": "Spanish and Italian BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/spanish-and-italian-ba"
+    },
+    {
+      "officialName": "Spanish and Portuguese BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/spanish-and-portuguese-ba"
+    },
+    {
+      "officialName": "Spanish and Russian BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/spanish-and-russian-ba"
+    },
+    {
+      "officialName": "International Relations with French BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-with-french-ba"
+    },
+    {
+      "officialName": "Undergraduate Politics, International Relations and Development courses",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-with-german-ba"
+    },
+    {
+      "officialName": "International Relations with Spanish BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-with-spanish-ba"
+    },
+    {
+      "officialName": "Music BMus",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/music-courses/music-bmus"
+    },
+    {
+      "officialName": "Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/philosophy-ba"
+    },
+    {
+      "officialName": "Politics, Philosophy and Economics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-philosophy-and-economics-ba"
+    },
+    {
+      "officialName": "Politics and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-philosophy-ba"
+    },
+    {
+      "officialName": "Politics and Philosophy with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/politics-and-philosophy-year-abroad-ba"
+    },
+    {
+      "officialName": "Philosophy, Religion and Ethics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/philosophy-religion-and-ethics-ba"
+    },
+    {
+      "officialName": "Philosophy and Sociology BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/philosophy-and-sociology-ba"
+    },
+    {
+      "officialName": "Politics, Religion and Philosophy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/politics-religion-and-philosophy-ba"
+    },
+    {
+      "officialName": "Physics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-bsc"
+    },
+    {
+      "officialName": "Physics MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-msci"
+    },
+    {
+      "officialName": "Physics (International Study) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-international-bsc"
+    },
+    {
+      "officialName": "Physics (International Study) MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-international-msci"
+    },
+    {
+      "officialName": "Physics and Astrophysics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-astrophysics-bsc"
+    },
+    {
+      "officialName": "Physics and Astrophysics (International Study) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-astrophysics-international-bsc"
+    },
+    {
+      "officialName": "Physics and Astrophysics MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-astrophysics-msci"
+    },
+    {
+      "officialName": "Physics with Particle Physics and Cosmology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-particle-physics-cosmology-bsc"
+    },
+    {
+      "officialName": "Physics with Particle Physics and Cosmology MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-particle-physics-cosmology-msci"
+    },
+    {
+      "officialName": "Physics with Data Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-data-science-bsc"
+    },
+    {
+      "officialName": "Physics with Data Science MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-data-science-msci"
+    },
+    {
+      "officialName": "Physics with Medical Physics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-medical-physics-bsc"
+    },
+    {
+      "officialName": "Physics with Medical Physics MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-medical-physics-msci"
+    },
+    {
+      "officialName": "Theoretical Physics BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/theoretical-physics-bsc"
+    },
+    {
+      "officialName": "Theoretical Physics MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/theoretical-physics-msci"
+    },
+    {
+      "officialName": "Physiotherapy MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physiotherapy-courses/physiotherapy-msci"
+    },
+    {
+      "officialName": "Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-ba"
+    },
+    {
+      "officialName": "International Relations BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-ba"
+    },
+    {
+      "officialName": "Politics and International Relations BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-international-relations-ba"
+    },
+    {
+      "officialName": "International Development and Politics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-development-and-politics-ba"
+    },
+    {
+      "officialName": "International Relations and Development BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-and-development-ba"
+    },
+    {
+      "officialName": "International Relations with Economics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/international-relations-with-economics-ba"
+    },
+    {
+      "officialName": "Politics and Sociology BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-sociology-ba"
+    },
+    {
+      "officialName": "Politics and Social Policy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-social-policy-ba"
+    },
+    {
+      "officialName": "International Development and Politics with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-development-and-politics-with-year-abroad-ba"
+    },
+    {
+      "officialName": "International Relations and Development with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-and-development-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Politics with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-with-year-abroad-ba"
+    },
+    {
+      "officialName": "International Relations with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Politics and International Relations with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-international-relations-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Politics and Sociology with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-sociology-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Politics and Social Policy with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-social-policy-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Presessional English, English for Academic Purposes (EAP)",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/pre-sessional-english-courses/english-for-academic-purposes"
+    },
+    {
+      "officialName": "Psychology BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/psychology-bsc"
+    },
+    {
+      "officialName": "Psychology with Year Abroad BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/psychology-with-year-abroad-bsc"
+    },
+    {
+      "officialName": "Human Neuroscience BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/human-neuroscience-bsc"
+    },
+    {
+      "officialName": "Psychology and Religion BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/psychology-and-religion-ba"
+    },
+    {
+      "officialName": "Psychology and Psychological Practice MSci",
+      "degreeType": "MSci",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/psychology-and-psychological-practice-msci"
+    },
+    {
+      "officialName": "Psychology (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/psychology-courses/psychology-bsc"
+    },
+    {
+      "officialName": "Psychology with Integrated Foundation Year (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/psychology-courses/psychology-bsc-integrated-foundation-year"
+    },
+    {
+      "officialName": "Psychology with Business Management (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/psychology-courses/psychology-with-business-management-bsc"
+    },
+    {
+      "officialName": "Psychology with Business Management Integrated Foundation Year (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/psychology-courses/psychology-with-business-management-bsc-integrated"
+    },
+    {
+      "officialName": "Business Management with Psychology (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/business-management-with-psychology-bsc"
+    },
+    {
+      "officialName": "Business Management with Psychology with Integrated Foundation Year (Dubai) BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/business-and-finance-courses/business-management-with-psychology-with-foundation-bsc"
+    },
+    {
+      "officialName": "Sociology BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/sociology-ba"
+    },
+    {
+      "officialName": "Criminology BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/criminology-ba"
+    },
+    {
+      "officialName": "Social Policy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-ba"
+    },
+    {
+      "officialName": "Policy, Politics and Economics BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/policy-politics-and-economics-ba"
+    },
+    {
+      "officialName": "Social Sciences BASc",
+      "degreeType": "Undergraduate degree",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/ba-social-sciences"
+    },
+    {
+      "officialName": "Social Policy and Criminology BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-and-criminology-ba"
+    },
+    {
+      "officialName": "Sociology and Social Policy BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-and-sociology-ba"
+    },
+    {
+      "officialName": "Sociology and Criminology BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/sociology-and-criminology-ba"
+    },
+    {
+      "officialName": "Policy, Politics and Economics with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/policy-politics-economics-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Sociology with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/sociology-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Sociology and Criminology with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/sociology-and-criminology-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Social Policy with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Social Policy and Criminology with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-and-criminology-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Criminology with Year Abroad BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/criminology-with-year-abroad-ba"
+    },
+    {
+      "officialName": "Social Work BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/social-work-courses/social-work-ba"
+    },
+    {
+      "officialName": "Sport Sciences with Business BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-sciences-with-business"
+    },
+    {
+      "officialName": "Sport, Coaching Sciences and Business BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-coaching-sciences-and-business-bsc"
+    },
+    {
+      "officialName": "Sport, Exercise and Health Sciences BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-exercise-and-health-sciences-bsc"
+    },
+    {
+      "officialName": "Sport, PE and Coaching Science BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-pe-and-coaching-science-bsc"
+    },
+    {
+      "officialName": "Theology and Religion BA",
+      "degreeType": "BA",
+      "programUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/theology-and-religion-ba"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

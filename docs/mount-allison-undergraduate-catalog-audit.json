@@ -1,0 +1,355 @@
+{
+  "schoolId": "catalog-canada-23",
+  "schoolName": "Mount Allison University",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://mta.ca/academics/programs-and-degrees",
+  "expectedDomains": [
+    "mta.ca"
+  ],
+  "catalogAcademicYear": "2026 live Programs and degrees directory",
+  "platform": "Mount Allison Drupal Views complete program directory plus exact-page degree options",
+  "discoveredCount": 54,
+  "verifiedCount": 39,
+  "excludedCount": 15,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Exact official page publishes no bachelor degree option; listed option(s): Minor only.": 13,
+    "Exact official page publishes no bachelor degree option; listed option(s): Minor; Undergraduate certificate.": 2
+  },
+  "methodology": "Used the official published 54 Programs denominator, deduplicated its two mirrored grid/list renderings to 54 exact URLs, then fetched all exact pages concurrently and accepted a program only when its official Degree Options field publishes a bachelor credential.",
+  "note": "54 complete official program cards = 39 verified bachelor identities + 15 explicit non-bachelor exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://mta.ca/academics/programs-and-degrees",
+    "https://mta.ca/academics/programs-and-degrees/american-studies",
+    "https://mta.ca/academics/programs-and-degrees/applied-physics",
+    "https://mta.ca/academics/programs-and-degrees/art-history",
+    "https://mta.ca/academics/programs-and-degrees/astronomy",
+    "https://mta.ca/academics/programs-and-degrees/aviation",
+    "https://mta.ca/academics/programs-and-degrees/biochemistry",
+    "https://mta.ca/academics/programs-and-degrees/biology",
+    "https://mta.ca/academics/programs-and-degrees/biopsychology",
+    "https://mta.ca/academics/programs-and-degrees/canadian-public-policy",
+    "https://mta.ca/academics/programs-and-degrees/canadian-studies",
+    "https://mta.ca/academics/programs-and-degrees/chemistry",
+    "https://mta.ca/academics/programs-and-degrees/classical-studies",
+    "https://mta.ca/academics/programs-and-degrees/cognitive-science",
+    "https://mta.ca/academics/programs-and-degrees/commerce",
+    "https://mta.ca/academics/programs-and-degrees/community-engaged-learning",
+    "https://mta.ca/academics/programs-and-degrees/computer-science",
+    "https://mta.ca/academics/programs-and-degrees/data-science",
+    "https://mta.ca/academics/programs-and-degrees/drama-studies",
+    "https://mta.ca/academics/programs-and-degrees/economics",
+    "https://mta.ca/academics/programs-and-degrees/english",
+    "https://mta.ca/academics/programs-and-degrees/environmental-science",
+    "https://mta.ca/academics/programs-and-degrees/environmental-studies",
+    "https://mta.ca/academics/programs-and-degrees/feminist-and-gender-studies",
+    "https://mta.ca/academics/programs-and-degrees/fine-arts",
+    "https://mta.ca/academics/programs-and-degrees/french-studies",
+    "https://mta.ca/academics/programs-and-degrees/geocomputing",
+    "https://mta.ca/academics/programs-and-degrees/geographic-information-systems-gis",
+    "https://mta.ca/academics/programs-and-degrees/geography",
+    "https://mta.ca/academics/programs-and-degrees/german-studies",
+    "https://mta.ca/academics/programs-and-degrees/greek",
+    "https://mta.ca/academics/programs-and-degrees/health-studies",
+    "https://mta.ca/academics/programs-and-degrees/hispanic-studies",
+    "https://mta.ca/academics/programs-and-degrees/history",
+    "https://mta.ca/academics/programs-and-degrees/indigenous-studies",
+    "https://mta.ca/academics/programs-and-degrees/international-economics-and-business",
+    "https://mta.ca/academics/programs-and-degrees/international-politics",
+    "https://mta.ca/academics/programs-and-degrees/international-relations",
+    "https://mta.ca/academics/programs-and-degrees/japanese-studies",
+    "https://mta.ca/academics/programs-and-degrees/language-and-mind",
+    "https://mta.ca/academics/programs-and-degrees/latin",
+    "https://mta.ca/academics/programs-and-degrees/mathematics",
+    "https://mta.ca/academics/programs-and-degrees/modern-languages-literatures-and-cultures",
+    "https://mta.ca/academics/programs-and-degrees/museum-and-curatorial-studies",
+    "https://mta.ca/academics/programs-and-degrees/music",
+    "https://mta.ca/academics/programs-and-degrees/music-education",
+    "https://mta.ca/academics/programs-and-degrees/philosophy",
+    "https://mta.ca/academics/programs-and-degrees/philosophy-politics-and-economics-ppe",
+    "https://mta.ca/academics/programs-and-degrees/physics",
+    "https://mta.ca/academics/programs-and-degrees/political-science",
+    "https://mta.ca/academics/programs-and-degrees/psychology",
+    "https://mta.ca/academics/programs-and-degrees/religious-studies",
+    "https://mta.ca/academics/programs-and-degrees/screen-studies-and-popular-culture",
+    "https://mta.ca/academics/programs-and-degrees/sociology",
+    "https://mta.ca/academics/programs-and-degrees/visual-and-material-culture-studies"
+  ],
+  "records": [
+    {
+      "officialName": "American Studies",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/american-studies"
+    },
+    {
+      "officialName": "Art History",
+      "degreeType": "Bachelor of Arts (BA), major",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/art-history"
+    },
+    {
+      "officialName": "Aviation",
+      "degreeType": "Bachelor of Arts (BA) | Bachelor of Commerce (BComm) | Bachelor of Science (BSc), major",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/aviation"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Bachelor of Science (BSc), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/biochemistry"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "Bachelor of Science (BSc), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/biology"
+    },
+    {
+      "officialName": "Biopsychology",
+      "degreeType": "Bachelor of Science (BSc), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/biopsychology"
+    },
+    {
+      "officialName": "Canadian Public Policy",
+      "degreeType": "Bachelor of Arts (BA), major",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/canadian-public-policy"
+    },
+    {
+      "officialName": "Canadian Studies",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/canadian-studies"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor of Science (BSc), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/chemistry"
+    },
+    {
+      "officialName": "Classical Studies",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/classical-studies"
+    },
+    {
+      "officialName": "Cognitive Science",
+      "degreeType": "Bachelor of Arts (BA), major or honours | Bachelor of Science (BSc), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/cognitive-science"
+    },
+    {
+      "officialName": "Commerce",
+      "degreeType": "Bachelor of Arts (BA), major | Bachelor of Commerce (BComm)",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/commerce"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor of Arts (BA), major or honours | Bachelor of Science (BSc), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/computer-science"
+    },
+    {
+      "officialName": "Drama Studies",
+      "degreeType": "Bachelor of Arts (BA), major",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/drama-studies"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor of Arts (BA), major or honours | Bachelor of Commerce (BComm)",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/economics"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/english"
+    },
+    {
+      "officialName": "Environmental Science",
+      "degreeType": "Bachelor of Science (BSc), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/environmental-science"
+    },
+    {
+      "officialName": "Environmental Studies",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/environmental-studies"
+    },
+    {
+      "officialName": "Feminist and Gender Studies",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/feminist-and-gender-studies"
+    },
+    {
+      "officialName": "Fine Arts",
+      "degreeType": "Bachelor of Arts (BA), major | Bachelor of Fine Arts (BFA)",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/fine-arts"
+    },
+    {
+      "officialName": "French Studies",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/french-studies"
+    },
+    {
+      "officialName": "Geocomputing",
+      "degreeType": "Bachelor of Arts (BA), major",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/geocomputing"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/geography"
+    },
+    {
+      "officialName": "Health Studies",
+      "degreeType": "Bachelor of Arts and Science (BASc), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/health-studies"
+    },
+    {
+      "officialName": "Hispanic Studies",
+      "degreeType": "Bachelor of Arts (BA), major",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/hispanic-studies"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/history"
+    },
+    {
+      "officialName": "International Relations",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/international-relations"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor of Arts (BA), major or honours | Bachelor of Science (BSc), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/mathematics"
+    },
+    {
+      "officialName": "Modern Languages, Literatures, and Cultures",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/modern-languages-literatures-and-cultures"
+    },
+    {
+      "officialName": "Music",
+      "degreeType": "Bachelor of Arts (BA), major or honours | Bachelor of Music (BMus)",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/music"
+    },
+    {
+      "officialName": "Music Education",
+      "degreeType": "Bachelor of Music (BMus)",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/music-education"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/philosophy"
+    },
+    {
+      "officialName": "Philosophy, Politics, and Economics (PPE)",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/philosophy-politics-and-economics-ppe"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor of Science (BSc), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/physics"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/political-science"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor of Arts (BA), major or honours | Bachelor of Science (BSc), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/psychology"
+    },
+    {
+      "officialName": "Religious Studies",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/religious-studies"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/sociology"
+    },
+    {
+      "officialName": "Visual and Material Culture Studies",
+      "degreeType": "Bachelor of Arts (BA), major or honours",
+      "programUrl": "https://mta.ca/academics/programs-and-degrees/visual-and-material-culture-studies"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Applied Physics",
+      "url": "https://mta.ca/academics/programs-and-degrees/applied-physics",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "Astronomy",
+      "url": "https://mta.ca/academics/programs-and-degrees/astronomy",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "Community Engaged Learning",
+      "url": "https://mta.ca/academics/programs-and-degrees/community-engaged-learning",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor; Undergraduate certificate."
+    },
+    {
+      "officialName": "Data Science",
+      "url": "https://mta.ca/academics/programs-and-degrees/data-science",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor; Undergraduate certificate."
+    },
+    {
+      "officialName": "Geographic Information Systems (GIS)",
+      "url": "https://mta.ca/academics/programs-and-degrees/geographic-information-systems-gis",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "German Studies",
+      "url": "https://mta.ca/academics/programs-and-degrees/german-studies",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "Greek",
+      "url": "https://mta.ca/academics/programs-and-degrees/greek",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "Indigenous Studies",
+      "url": "https://mta.ca/academics/programs-and-degrees/indigenous-studies",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "International Economics and Business",
+      "url": "https://mta.ca/academics/programs-and-degrees/international-economics-and-business",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "International Politics",
+      "url": "https://mta.ca/academics/programs-and-degrees/international-politics",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "Japanese Studies",
+      "url": "https://mta.ca/academics/programs-and-degrees/japanese-studies",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "Language and the Mind",
+      "url": "https://mta.ca/academics/programs-and-degrees/language-and-mind",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "Latin",
+      "url": "https://mta.ca/academics/programs-and-degrees/latin",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "Museum and Curatorial Studies",
+      "url": "https://mta.ca/academics/programs-and-degrees/museum-and-curatorial-studies",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    },
+    {
+      "officialName": "Screen Studies and Popular Culture",
+      "url": "https://mta.ca/academics/programs-and-degrees/screen-studies-and-popular-culture",
+      "reason": "Exact official page publishes no bachelor degree option; listed option(s): Minor only."
+    }
+  ],
+  "unresolved": []
+}

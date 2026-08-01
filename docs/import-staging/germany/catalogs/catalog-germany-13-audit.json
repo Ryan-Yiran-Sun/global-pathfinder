@@ -1,0 +1,280 @@
+{
+  "schoolId": "catalog-germany-13",
+  "schoolName": "TU Berlin",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot?tx_tubstudypaths_studypathlist%5Bfilter%5D%5B0%5D=degreeType%3ABachelor&cHash=d1fd74cc9a679394506db74984b29065",
+  "expectedDomains": [
+    "tu.berlin"
+  ],
+  "catalogAcademicYear": "Live official catalogue checked 2026-07-30",
+  "platform": "TYPO3 tub_studypaths degree-filtered paginated directory",
+  "discoveredCount": 50,
+  "verifiedCount": 50,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Applied the official Bachelor degree filter, traversed every published pagination URL, deduplicated by exact official programme URL and required every retained card to publish a Bachelor credential.",
+  "note": "50 official Bachelor-filtered rows = 50 verified exact identities + 0 excluded + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot?tx_tubstudypaths_studypathlist%5Bfilter%5D%5B0%5D=degreeType%3ABachelor&cHash=d1fd74cc9a679394506db74984b29065",
+    "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot?tx_tubstudypaths_studypathlist%5Bfilter%5D%5B0%5D=degreeType%3ABachelor&tx_tubstudypaths_studypathlist%5Bpage%5D=2&cHash=7b4b97436cee415fff8b0dd42fac4918",
+    "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot?tx_tubstudypaths_studypathlist%5Bfilter%5D%5B0%5D=degreeType%3ABachelor&tx_tubstudypaths_studypathlist%5Bpage%5D=3&cHash=382de6b1448876e5605b1e83d3c86eb0",
+    "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot?tx_tubstudypaths_studypathlist%5Bfilter%5D%5B0%5D=degreeType%3ABachelor&tx_tubstudypaths_studypathlist%5Bpage%5D=4&cHash=168055551c65f3745e3e264a4fe71272"
+  ],
+  "records": [
+    {
+      "officialName": "Arbeitslehre (Kernfach) (Lehramt) (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/arbeitslehre-kernfach-lehramt-b-sc"
+    },
+    {
+      "officialName": "Arbeitslehre (Zweitfach) (Lehramt) (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/arbeitslehre-zweitfach-lehramt-b-sc"
+    },
+    {
+      "officialName": "Architektur (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/architektur-b-sc"
+    },
+    {
+      "officialName": "Bauingenieurwesen (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/bauingenieurwesen-b-sc"
+    },
+    {
+      "officialName": "Bautechnik (Lehramt) (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/bautechnik-lehramt-b-sc"
+    },
+    {
+      "officialName": "Biotechnologie (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/biotechnologie-b-sc"
+    },
+    {
+      "officialName": "Brauerei- und Getränketechnologie (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/brauerei-und-getraenketechnologie-b-sc"
+    },
+    {
+      "officialName": "Brauwesen (B.Eng.)",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/brauwesen-b-eng"
+    },
+    {
+      "officialName": "Chemie (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/chemie-b-sc"
+    },
+    {
+      "officialName": "Chemieingenieurwesen (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/chemieingenieurwesen-b-sc"
+    },
+    {
+      "officialName": "Computational Engineering Science (Informationstechnik im Maschinenwesen) (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/computational-engineering-science-informationstechnik-im-maschinenwesen-b-sc"
+    },
+    {
+      "officialName": "Elektrotechnik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/elektrotechnik-b-sc"
+    },
+    {
+      "officialName": "Elektrotechnik (Lehramt) (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/elektrotechnik-lehramt-b-sc"
+    },
+    {
+      "officialName": "Ernährung/Lebensmittelwissenschaft (Lehramt) (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/ernaehrung-lebensmittelwissenschaft-lehramt-b-sc"
+    },
+    {
+      "officialName": "Erneuerbare Energien und Verfahrenstechnik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/erneuerbare-energien-und-verfahrenstechnik-b-sc"
+    },
+    {
+      "officialName": "Fahrzeugtechnik (Lehramt) (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/fahrzeugtechnik-lehramt-b-sc"
+    },
+    {
+      "officialName": "Geotechnologie (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/geotechnologie-b-sc"
+    },
+    {
+      "officialName": "Informatik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/informatik-b-sc"
+    },
+    {
+      "officialName": "Informationstechnik (Lehramt) (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/informationstechnik-lehramt-b-sc"
+    },
+    {
+      "officialName": "Kultur und Technik / Bildungswissenschaft (B.A.)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/kultur-und-technik-bildungswissenschaft-b-a"
+    },
+    {
+      "officialName": "Kultur und Technik / Kunstwissenschaft (B.A.)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/kultur-und-technik-kunstwissenschaft-b-a"
+    },
+    {
+      "officialName": "Kultur und Technik / Philosophie (B.A.)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/kultur-und-technik-philosophie-b-a"
+    },
+    {
+      "officialName": "Kultur und Technik / Sprache und Kommunikation (B.A.)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/kultur-und-technik-sprache-und-kommunikation-b-a"
+    },
+    {
+      "officialName": "Kultur und Technik / Wissenschafts- und Technikgeschichte (B.A.)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/kultur-und-technik-wissenschafts-und-technikgeschichte-b-a"
+    },
+    {
+      "officialName": "Land- und Gartenbauwissenschaft/Landschaftsgestaltung (Lehramt) (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/land-und-gartenbauwissenschaft-landschaftsgestaltung-lehramt-b-sc"
+    },
+    {
+      "officialName": "Landschaftsarchitektur (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/landschaftsarchitektur-b-sc"
+    },
+    {
+      "officialName": "Lebensmittelchemie (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/lebensmittelchemie-b-sc"
+    },
+    {
+      "officialName": "Lebensmitteltechnologie (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/lebensmitteltechnologie-b-sc"
+    },
+    {
+      "officialName": "Maschinenbau (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/maschinenbau-b-sc"
+    },
+    {
+      "officialName": "Materialwissenschaft und Werkstofftechnik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/materialwissenschaft-und-werkstofftechnik-b-sc"
+    },
+    {
+      "officialName": "Mathematik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/mathematik-b-sc"
+    },
+    {
+      "officialName": "Medieninformatik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/medieninformatik-b-sc"
+    },
+    {
+      "officialName": "Medientechnik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/medientechnik-b-sc"
+    },
+    {
+      "officialName": "Medientechnik (Lehramt) (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/medientechnik-lehramt-b-sc"
+    },
+    {
+      "officialName": "Metalltechnik (Lehramt) (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/metalltechnik-lehramt-b-sc"
+    },
+    {
+      "officialName": "Nachhaltiges Management (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/nachhaltiges-management-b-sc"
+    },
+    {
+      "officialName": "Naturwissenschaften in der Informationsgesellschaft (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/naturwissenschaften-in-der-informationsgesellschaft-b-sc"
+    },
+    {
+      "officialName": "Ökologie und Umweltplanung (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/oekologie-und-umweltplanung-b-sc"
+    },
+    {
+      "officialName": "Physik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/physik-b-sc"
+    },
+    {
+      "officialName": "Physikalische Ingenieurwissenschaft (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/physikalische-ingenieurwissenschaft-b-sc"
+    },
+    {
+      "officialName": "Soziologie technikwissenschaftlicher Richtung (B.A.)",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/soziologie-technikwissenschaftlicher-richtung-b-a"
+    },
+    {
+      "officialName": "Stadt- und Regionalplanung (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/stadt-und-regionalplanung-b-sc"
+    },
+    {
+      "officialName": "Technische Informatik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/technische-informatik-b-sc"
+    },
+    {
+      "officialName": "Technischer Umweltschutz (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/technischer-umweltschutz-b-sc"
+    },
+    {
+      "officialName": "Technomathematik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/technomathematik-b-sc"
+    },
+    {
+      "officialName": "Verkehrswesen (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/verkehrswesen-b-sc"
+    },
+    {
+      "officialName": "Volkswirtschaftslehre und Nachhaltigkeit (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/volkswirtschaftslehre-und-nachhaltigkeit-b-sc"
+    },
+    {
+      "officialName": "Wirtschaftsinformatik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/wirtschaftsinformatik-b-sc"
+    },
+    {
+      "officialName": "Wirtschaftsingenieurwesen (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/wirtschaftsingenieurwesen-b-sc"
+    },
+    {
+      "officialName": "Wirtschaftsmathematik (B.Sc.)",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/wirtschaftsmathematik-b-sc"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

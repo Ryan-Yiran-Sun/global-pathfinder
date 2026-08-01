@@ -1,0 +1,1018 @@
+{
+  "schoolId": "ucd",
+  "schoolName": "University College Dublin",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSES",
+  "expectedDomains": [
+    "hub.ucd.ie",
+    "ucd.ie"
+  ],
+  "catalogAcademicYear": "Live catalogue checked 2026-07-30",
+  "platform": "UCD official Banner/Oracle public course catalogue JSON query",
+  "discoveredCount": 165,
+  "verifiedCount": 165,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Fetched the official UCD Course Catalogue page, followed the exact public JSON query used by its DataTable, filtered only rows whose official level code is UG, and retained every unique Major Code as an exact identity.",
+  "note": "165 official undergraduate rows = 165 verified exact major-code identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSES",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BSS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ESS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=UAS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ETS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ISS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CPS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ANS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=EQS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=APS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMC7&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=AEJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ATS4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HAJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NMS4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=B722&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NUS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BBC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BGS4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMC8&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NBS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BHS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BSJ4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CMC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CCJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NQS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CHC1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CVC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMC5&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CNC1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=RCS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NVS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NVS6&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GCJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CAS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CAS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BSS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BSW1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SCS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CSSF&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CSSA&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CSSE&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMCC&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CCS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWWD&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CPS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=DBS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDSS&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=RDJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ERC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ECS4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BSS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=EMS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=EDS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NES1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ENJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ENS5&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ENS6&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ENS7&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=EBC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HSS6&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FMJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMCA&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FAS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FAW1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FSS5&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FSS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FOS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FRC3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FRJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GNC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GGC1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GGJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GRC3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GRJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HSS5&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=VTS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GKI3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HSS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HPS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HSJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HSJ2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HLS7&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HLS6&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HMS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ICC4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ICJ4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=IFJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ISS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ISS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MII4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ITC3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ITJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BAU5&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LDS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=AYS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWS6&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWW4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWW2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWWB&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWW1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWW3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWW9&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LBS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LIJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MSJ2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NMS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BMS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDSA&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDS9&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDSF&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MBC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NSS4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BAU4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MCS5&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MCC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MCS4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SNC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NSS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NSS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NSS8&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PHC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PLJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=COS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PYS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PAS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMC6&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=POC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDS5&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PBC2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PTJ3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PTS5&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PRC1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PCS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDS4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SCU1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MHS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BLS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CHS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=EES1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MHS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PYS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SJJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SBU2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SBU3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SOJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ELC5&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ELJ1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SMS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDSK&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SAS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SAJ2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NAS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=STS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=STS4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=STS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=STS3&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FSS6&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NOS4&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PPS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=VTS1&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=VTS2&AUDIENCE=audienceInt",
+    "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ZOC2&AUDIENCE=audienceInt"
+  ],
+  "records": [
+    {
+      "officialName": "Actuarial & Financial Studies Course — BSS3",
+      "degreeType": "BAFS",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BSS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Agri-Environmental Sciences — ESS1",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ESS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Agricultural Science — UAS1",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=UAS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Agricultural Systems Technology — ETS2",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ETS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "An Ghaeilge & An Cultúr — ISS3",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ISS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Animal & Crop Production — CPS1",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CPS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Animal Science — ANS1",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ANS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Animal Science - Equine — EQS1",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=EQS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Applied & Computational Mathematics — APS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=APS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Applied Mathematics, Mathematics & Education — MMC7",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMC7&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Archaeology — AEJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=AEJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Architecture — ATS4",
+      "degreeType": "BArchSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ATS4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Art History — HAJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HAJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Automotive Engineering (Non-EU) — NMS4",
+      "degreeType": "BE",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NMS4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "BSc Business (non-EU applicants only) — B722",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=B722&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Bachelor of Engineering — NUS1",
+      "degreeType": "BE",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NUS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Biochemistry & Molecular Biology — BBC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BBC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Biological Sciences — BGS4",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BGS4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Biology, Mathematics & Education — MMC8",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMC8&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Biomedical Engineering — NBS1",
+      "degreeType": "BE",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NBS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Biomedical, Health & Life Sciences — BHS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BHS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Business and Law — BSJ4",
+      "degreeType": "BBL",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BSJ4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Cell & Molecular Biology — CMC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CMC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Celtic Civilisation — CCJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CCJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Chemical & Bioprocess Engineering — NQS2",
+      "degreeType": "BE",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NQS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Chemistry — CHC1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CHC1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Chemistry with Environmental & Sustainable Chemistry — CVC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CVC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Chemistry, Mathematics & Education — MMC5",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMC5&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Chinese — CNC1",
+      "degreeType": "BComm",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CNC1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "City Planning & Environmental Policy — RCS3",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=RCS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Civil Engineering — NVS1",
+      "degreeType": "BE",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NVS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Civil Engineering Infrastructure (Non-EU) — NVS6",
+      "degreeType": "BE",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NVS6&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Classics (Greek & Roman Civil,Latin,Greek) — GCJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GCJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Classics, Art History & Archaeology — CAS1",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CAS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Classics, English & History — CAS2",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CAS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Commerce — BSS1",
+      "degreeType": "BComm",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BSS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Commerce International — BSW1",
+      "degreeType": "BComm",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BSW1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Computational Social Science — SCS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SCS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Computer Science — CSSF",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CSSF&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Computer Science Course — CSSA",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CSSA&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Computer Science with Data Science & Artificial Intelligence — CSSE",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CSSE&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Computer Science, Mathematics & Education — MMCC",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMCC&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Creative & Cultural Industries — CCS2",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CCS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Criminology with Psychology — LWWD",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWWD&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Crop Science — CPS3",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CPS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Dairy Business — DBS1",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=DBS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Diagnostic Radiography (Graduate Entry) — MDSS",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDSS&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Drama Studies — RDJ1",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=RDJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Earth Sciences — ERC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ERC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Economics — ECS4",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ECS4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Economics & Finance — BSS2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BSS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Economics, Mathematics and Statistics — EMS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=EMS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Education, Gaeilge &/or Modern Languages — EDS3",
+      "degreeType": "BEd",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=EDS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Electrical/Electronic Engineering — NES1",
+      "degreeType": "BE",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NES1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "English — ENJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ENJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "English Literature — ENS5",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ENS5&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "English with Creative Writing — ENS6",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ENS6&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "English, Drama & Film — ENS7",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ENS7&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Environmental Biology — EBC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=EBC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "European Studies — HSS6",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HSS6&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Film Studies — FMJ1",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FMJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Financial Mathematics — MMCA",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMCA&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Food & Agribusiness Management — FAS1",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FAS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Food Business with Chinese Studies — FAW1",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FAW1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Food Quality & Safety — FSS5",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FSS5&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Food Science — FSS2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FSS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Forestry — FOS1",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FOS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "French — FRC3",
+      "degreeType": "BComm",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FRC3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "French — FRJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FRJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Genetics — GNC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GNC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Geography — GGC1",
+      "degreeType": "Undergraduate award not named in directory",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GGC1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Geography — GGJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GGJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "German — GRC3",
+      "degreeType": "BComm",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GRC3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "German — GRJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GRJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Global Studies — HSS5",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HSS5&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Graduate Entry Veterinary Medicine — VTS3",
+      "degreeType": "MVB",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=VTS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Greek — GKI3",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=GKI3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "History — HSS3",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HSS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "History & Politics — HPS1",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HPS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "History - BA Joint — HSJ1",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HSJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "History - BSc Joint — HSJ2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HSJ2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Horticulture — HLS7",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HLS7&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Horticulture — HLS6",
+      "degreeType": "BAgrSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HLS6&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Human Nutrition — HMS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=HMS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Information & Communication Studies — ICC4",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ICC4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Information & Communication Studies — ICJ4",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ICJ4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Irish Folklore — IFJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=IFJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Irish Language, Literature & Translation — ISS2",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ISS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Irish Studies — ISS1",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ISS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Irish/Gaeilge — MII4",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MII4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Italian — ITC3",
+      "degreeType": "BComm",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ITC3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Italian — ITJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ITJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Joint Honours — BAU5",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BAU5&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Landscape Architecture — LDS2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LDS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Languages, Linguistics & Cultures — AYS1",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=AYS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Law — LWS6",
+      "degreeType": "BCL",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWS6&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Law Dual Degree – BCL/Maîtrise — LWS3",
+      "degreeType": "BCL",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Law with Economics — LWW4",
+      "degreeType": "BCL",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWW4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Law with French Law — LWS2",
+      "degreeType": "BCL",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Law with History — LWW2",
+      "degreeType": "BCL",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWW2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Law with Irish — LWWB",
+      "degreeType": "BCL",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWWB&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Law with Philosophy — LWW1",
+      "degreeType": "BCL",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWW1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Law with Politics — LWW3",
+      "degreeType": "BCL",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWW3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Law with Social Justice — LWW9",
+      "degreeType": "BCL",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LWW9&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Liberal Arts & Sciences — LBS1",
+      "degreeType": "Undergraduate award not named in directory",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LBS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Linguistics — LIJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=LIJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Mathematics — MSJ2",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MSJ2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Mathematics — MMS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Mechanical Engineering — NMS1",
+      "degreeType": "BE",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NMS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Medicinal Chemistry & Chemistry Biology — BMS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BMS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Medicine — MDSA",
+      "degreeType": "MB BCh BAO",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDSA&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Medicine (Graduate Entry) — MDS9",
+      "degreeType": "MB BCh BAO",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDS9&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Medicine UCD Penang (MDSF) — MDSF",
+      "degreeType": "MB BCh BAO",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDSF&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Microbiology — MBC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MBC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Midwifery — NSS4",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NSS4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Modern Languages — BAU4",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BAU4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Music — MCS5",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MCS5&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Music (BA Humanities) — MCC2",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MCC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Music, Film & Drama — MCS4",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MCS4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Neuroscience — SNC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SNC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Nursing (Children’s & General) — NSS3",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NSS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Nursing (General) — NSS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NSS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Nursing (Mental Health) — NSS8",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NSS8&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Pharmacology — PHC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PHC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Philosophy — PLJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PLJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics — COS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=COS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Physics — PYS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PYS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Physics with Astronomy & Space Science — PAS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PAS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Physics, Mathematics & Education — MMC6",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MMC6&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Physiology — POC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=POC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Physiotherapy — MDS5",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDS5&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Plant Biology — PBC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PBC2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Politics & International Relations — PTJ3",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PTJ3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Politics and International Relations (Non-EU) — PTS5",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PTS5&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Portuguese — PRC1",
+      "degreeType": "BA",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PRC1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Psychology — PCS2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PCS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Radiography — MDS4",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDS4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Science Course — SCU1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SCU1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Science, Mathematics & Education Stream — MHS3",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MHS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Science: Biological, Biomedical & Biomolecular Sciences Stream — BLS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=BLS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Science: Chemistry (includes Medicinal/Sustainable) Stream — CHS2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=CHS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Science: Earth & Environmental Sciences Stream — EES1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=EES1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Science: Mathematics (includes Applied/Financial/Statistics & Data Science) Stream — MHS2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MHS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Science: Physics (includes Theoretical/Astronomy & Space Science) Stream — PYS2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PYS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Social Justice — SJJ1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SJJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Social Policy and Sociology — SBU2",
+      "degreeType": "BSocSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SBU2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Social Sciences — SBU3",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SBU3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Sociology — SOJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SOJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Spanish — ELC5",
+      "degreeType": "BComm",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ELC5&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Spanish — ELJ1",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ELJ1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Sport & Exercise Management — SMS2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SMS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Sport, Health & Exercise Science — MDSK",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=MDSK&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Statistics & Data Science — SAS3",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SAS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Statistics (through Arts & Humanities/Social Sciences) — SAJ2",
+      "degreeType": "BA / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=SAJ2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Structural Engineering with Architecture — NAS1",
+      "degreeType": "BE / BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NAS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Sustainability Course — STS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=STS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Sustainability with Business & Economics — STS4",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=STS4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Sustainability with Environmental Sciences — STS2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=STS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Sustainability with Social Sciences, Policy & Law — STS3",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=STS3&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Sustainable Food Systems — FSS6",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=FSS6&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Sustainable Systems Engineering — NOS4",
+      "degreeType": "BE",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=NOS4&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Theoretical Physics — PPS1",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=PPS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Veterinary Medicine — VTS1",
+      "degreeType": "MVB",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=VTS1&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Veterinary Nursing — VTS2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=VTS2&AUDIENCE=audienceInt"
+    },
+    {
+      "officialName": "Zoology — ZOC2",
+      "degreeType": "BSc",
+      "programUrl": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=ZOC2&AUDIENCE=audienceInt"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

@@ -1,0 +1,636 @@
+{
+  "schoolId": "catalog-ireland-3",
+  "schoolName": "University of Limerick",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.ul.ie/study/undergraduate/alphabetical-list-of-courses",
+  "expectedDomains": [
+    "ul.ie"
+  ],
+  "catalogAcademicYear": "Live list checked 2026-07-30",
+  "platform": "University of Limerick official Drupal undergraduate alphabetical list",
+  "discoveredCount": 101,
+  "verifiedCount": 99,
+  "excludedCount": 2,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official undergraduate-level certificate/diploma route, not a bachelor or integrated degree.": 2
+  },
+  "methodology": "Enumerated every structured course card on the official Undergraduate alphabetical list. Retained bachelor/integrated degrees and explicit advanced-entry routes; excluded only the two certificate/diploma-only awards.",
+  "note": "101 official undergraduate cards = 99 verified exact degree/route identities + 2 explicit non-degree exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.ul.ie/study/undergraduate/alphabetical-list-of-courses",
+    "https://www.ul.ie/study/undergraduate/aeronautical-engineering-be-or-me",
+    "https://www.ul.ie/study/undergraduate/applied-languages-ba",
+    "https://www.ul.ie/study/undergraduate/applied-physics-bsc",
+    "https://www.ul.ie/study/undergraduate/architecture-barch",
+    "https://www.ul.ie/study/undergraduate/artificial-intelligence-and-machine-learning-bsc-or-msc",
+    "https://www.ul.ie/study/undergraduate/arts-ba",
+    "https://www.ul.ie/study/undergraduate/arts-international-advanced-access",
+    "https://www.ul.ie/study/undergraduate/biological-and-chemical-sciences-common-entry",
+    "https://www.ul.ie/study/undergraduate/biology-with-physics-chemistry-or-agricultural-science-bsc-education",
+    "https://www.ul.ie/study/undergraduate/biomedical-engineering-be-or-me",
+    "https://www.ul.ie/study/undergraduate/biomedical-science-bsc",
+    "https://www.ul.ie/study/undergraduate/bioscience-bsc",
+    "https://www.ul.ie/study/undergraduate/business-studies-bbs",
+    "https://www.ul.ie/study/undergraduate/chemical-and-biochemical-engineering-be-or-me",
+    "https://www.ul.ie/study/undergraduate/civil-engineering-be-or-me",
+    "https://www.ul.ie/study/undergraduate/common-and-civil-law-llb",
+    "https://www.ul.ie/study/undergraduate/computer-games-development-bsc",
+    "https://www.ul.ie/study/undergraduate/computer-science-common-entry",
+    "https://www.ul.ie/study/undergraduate/computer-systems-bsc",
+    "https://www.ul.ie/study/undergraduate/construction-management-and-engineering-bsc",
+    "https://www.ul.ie/study/undergraduate/contemporary-dance-ba",
+    "https://www.ul.ie/study/undergraduate/criminal-justice-ba",
+    "https://www.ul.ie/study/undergraduate/cyber-security-and-it-forensics-bsc",
+    "https://www.ul.ie/study/undergraduate/cybersecurity-practitioner-bsc-apprenticeship",
+    "https://www.ul.ie/study/undergraduate/design-and-manufacturing-engineering-be",
+    "https://www.ul.ie/study/undergraduate/digital-culture-and-communications",
+    "https://www.ul.ie/study/undergraduate/digital-mechatronic-engineering-be-or-me",
+    "https://www.ul.ie/study/undergraduate/dioploma-sa-ghaeilge-fheidhmeach",
+    "https://www.ul.ie/study/undergraduate/economics",
+    "https://www.ul.ie/study/undergraduate/economics-and-mathematics-bsc",
+    "https://www.ul.ie/study/undergraduate/electrical-engineering-be-or-me",
+    "https://www.ul.ie/study/undergraduate/electronic-and-computer-engineering-be-or-me",
+    "https://www.ul.ie/study/undergraduate/engineering-common-entry",
+    "https://www.ul.ie/study/undergraduate/english",
+    "https://www.ul.ie/study/undergraduate/environmental-science-bsc-common-entry",
+    "https://www.ul.ie/study/undergraduate/environmental-science-bsc-direct-entry",
+    "https://www.ul.ie/study/undergraduate/equine-science-bsc",
+    "https://www.ul.ie/study/undergraduate/equine-science-certificate-or-diploma",
+    "https://www.ul.ie/study/undergraduate/european-studies-ba",
+    "https://www.ul.ie/study/undergraduate/exercise-and-health-fitness-management-bsc",
+    "https://www.ul.ie/study/undergraduate/financial-mathematics-bsc",
+    "https://www.ul.ie/study/undergraduate/food-science-and-health-bsc",
+    "https://www.ul.ie/study/undergraduate/french",
+    "https://www.ul.ie/study/undergraduate/gaeilge",
+    "https://www.ul.ie/study/undergraduate/geography",
+    "https://www.ul.ie/study/undergraduate/german",
+    "https://www.ul.ie/study/undergraduate/global-politics-ba",
+    "https://www.ul.ie/study/undergraduate/graphics-and-construction-technology-bed",
+    "https://www.ul.ie/study/undergraduate/graphics-engineering-and-technology-bed",
+    "https://www.ul.ie/study/undergraduate/history",
+    "https://www.ul.ie/study/undergraduate/immersive-bioscience-and-biotherapeutics-bsc-or-msc",
+    "https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc",
+    "https://www.ul.ie/study/undergraduate/industrial-biochemistry-bsc",
+    "https://www.ul.ie/study/undergraduate/interaction-design-bsc",
+    "https://www.ul.ie/study/undergraduate/international-business-ba",
+    "https://www.ul.ie/study/undergraduate/irish-dance-ba",
+    "https://www.ul.ie/study/undergraduate/irish-music-ba",
+    "https://www.ul.ie/study/undergraduate/japanese",
+    "https://www.ul.ie/study/undergraduate/journalism-and-digital-communication-ba",
+    "https://www.ul.ie/study/undergraduate/languages-bed",
+    "https://www.ul.ie/study/undergraduate/law-and-accounting-ba",
+    "https://www.ul.ie/study/undergraduate/law-and-cyber-security-llb",
+    "https://www.ul.ie/study/undergraduate/law-plus-llb",
+    "https://www.ul.ie/study/undergraduate/linguistics-with-tesol",
+    "https://www.ul.ie/study/undergraduate/mathematical-sciences-bsc",
+    "https://www.ul.ie/study/undergraduate/mathematics",
+    "https://www.ul.ie/study/undergraduate/mathematics-common-entry",
+    "https://www.ul.ie/study/undergraduate/mathematics-and-computer-science-bsc-education",
+    "https://www.ul.ie/study/undergraduate/mathematics-and-physics-bsc",
+    "https://www.ul.ie/study/undergraduate/mechanical-engineering-be-or-me",
+    "https://www.ul.ie/study/undergraduate/medicine-graduate-entry",
+    "https://www.ul.ie/study/undergraduate/midwifery-bsc",
+    "https://www.ul.ie/study/undergraduate/music-ba",
+    "https://www.ul.ie/study/undergraduate/music-and-dance",
+    "https://www.ul.ie/study/undergraduate/music-and-dance-certificate",
+    "https://www.ul.ie/study/undergraduate/music-media-and-performance-technology-bsc",
+    "https://www.ul.ie/study/undergraduate/nursing-general-bsc",
+    "https://www.ul.ie/study/undergraduate/nursing-intellectual-disability-bsc",
+    "https://www.ul.ie/study/undergraduate/nursing-mental-health-bsc",
+    "https://www.ul.ie/study/undergraduate/occupational-therapy-bsc",
+    "https://www.ul.ie/study/undergraduate/paramedic-studies-bsc",
+    "https://www.ul.ie/study/undergraduate/paramedic-studies-bsc-practitioner-entry",
+    "https://www.ul.ie/study/undergraduate/pharmaceutical-and-industrial-chemistry-bsc",
+    "https://www.ul.ie/study/undergraduate/physical-education-bsc",
+    "https://www.ul.ie/study/undergraduate/physical-science-with-chemistry-and-physics-bsc",
+    "https://www.ul.ie/study/undergraduate/physics-common-entry",
+    "https://www.ul.ie/study/undergraduate/physiotherapy-bsc",
+    "https://www.ul.ie/study/undergraduate/politics-and-international-relations",
+    "https://www.ul.ie/study/undergraduate/product-design-and-technology-bsc",
+    "https://www.ul.ie/study/undergraduate/psychology",
+    "https://www.ul.ie/study/undergraduate/psychology-bsc",
+    "https://www.ul.ie/study/undergraduate/psychology-and-sociology-ba",
+    "https://www.ul.ie/study/undergraduate/public-administration-and-leadership",
+    "https://www.ul.ie/study/undergraduate/social-sciences-bsc",
+    "https://www.ul.ie/study/undergraduate/sociology",
+    "https://www.ul.ie/study/undergraduate/spanish",
+    "https://www.ul.ie/study/undergraduate/speech-and-language-therapy-bsc",
+    "https://www.ul.ie/study/undergraduate/sport-and-exercise-sciences-bsc",
+    "https://www.ul.ie/study/undergraduate/technology-management-bsc",
+    "https://www.ul.ie/study/undergraduate/undergraduate-entry-medicine-bmbs",
+    "https://www.ul.ie/study/undergraduate/voice-ba"
+  ],
+  "records": [
+    {
+      "officialName": "Aeronautical Engineering - BE or ME — LM077",
+      "degreeType": "BE",
+      "programUrl": "https://www.ul.ie/study/undergraduate/aeronautical-engineering-be-or-me"
+    },
+    {
+      "officialName": "Applied Languages - BA — LM044",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/applied-languages-ba"
+    },
+    {
+      "officialName": "Applied Physics - BSc — LM125",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/applied-physics-bsc"
+    },
+    {
+      "officialName": "Architecture - BArch — LM099",
+      "degreeType": "BArch",
+      "programUrl": "https://www.ul.ie/study/undergraduate/architecture-barch"
+    },
+    {
+      "officialName": "Artificial Intelligence and Machine Learning - BSc or MSc — LM174",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/artificial-intelligence-and-machine-learning-bsc-or-msc"
+    },
+    {
+      "officialName": "Arts - BA — LM002",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/arts-ba"
+    },
+    {
+      "officialName": "Arts - International Advanced Access",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/arts-international-advanced-access"
+    },
+    {
+      "officialName": "Biological and Chemical Sciences (Common Entry) — LM123",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/biological-and-chemical-sciences-common-entry"
+    },
+    {
+      "officialName": "Biology with Physics Chemistry or Agricultural Science - BSc (Education) — LM092",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/biology-with-physics-chemistry-or-agricultural-science-bsc-education"
+    },
+    {
+      "officialName": "Biomedical Engineering - BE or ME — LM116",
+      "degreeType": "BE",
+      "programUrl": "https://www.ul.ie/study/undergraduate/biomedical-engineering-be-or-me"
+    },
+    {
+      "officialName": "Biomedical Science - BSc — LM123",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/biomedical-science-bsc"
+    },
+    {
+      "officialName": "Bioscience - BSc — LM123",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/bioscience-bsc"
+    },
+    {
+      "officialName": "Business Studies - BBS — LM050",
+      "degreeType": "BBS",
+      "programUrl": "https://www.ul.ie/study/undergraduate/business-studies-bbs"
+    },
+    {
+      "officialName": "Chemical and Biochemical Engineering - BE or ME — LM115",
+      "degreeType": "BE",
+      "programUrl": "https://www.ul.ie/study/undergraduate/chemical-and-biochemical-engineering-be-or-me"
+    },
+    {
+      "officialName": "Civil Engineering - BE or ME — LM116",
+      "degreeType": "BE",
+      "programUrl": "https://www.ul.ie/study/undergraduate/civil-engineering-be-or-me"
+    },
+    {
+      "officialName": "Common and Civil Law - LLB — LM027",
+      "degreeType": "LLB",
+      "programUrl": "https://www.ul.ie/study/undergraduate/common-and-civil-law-llb"
+    },
+    {
+      "officialName": "Computer Games Development - BSc — LM121",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/computer-games-development-bsc"
+    },
+    {
+      "officialName": "Computer Science Common Entry — LM121",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/computer-science-common-entry"
+    },
+    {
+      "officialName": "Computer Systems - BSc — LM121",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/computer-systems-bsc"
+    },
+    {
+      "officialName": "Construction Management and Engineering - BSc — LM082",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/construction-management-and-engineering-bsc"
+    },
+    {
+      "officialName": "Contemporary Dance - BA — LM133",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/contemporary-dance-ba"
+    },
+    {
+      "officialName": "Criminal Justice - BA — LM028",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/criminal-justice-ba"
+    },
+    {
+      "officialName": "Cyber Security and IT Forensics - BSc — LM121",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/cyber-security-and-it-forensics-bsc"
+    },
+    {
+      "officialName": "Cybersecurity Practitioner - BSc (Apprenticeship) — BSCYSEUPAD",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/cybersecurity-practitioner-bsc-apprenticeship"
+    },
+    {
+      "officialName": "Design and Manufacturing Engineering - BE — LM116",
+      "degreeType": "BE",
+      "programUrl": "https://www.ul.ie/study/undergraduate/design-and-manufacturing-engineering-be"
+    },
+    {
+      "officialName": "Digital Culture and Communications",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/digital-culture-and-communications"
+    },
+    {
+      "officialName": "Digital Mechatronic Engineering BE or ME — LM116",
+      "degreeType": "BE",
+      "programUrl": "https://www.ul.ie/study/undergraduate/digital-mechatronic-engineering-be-or-me"
+    },
+    {
+      "officialName": "Dioplóma sa Ghaeilge Fheidhmeach — DPGHFHUEAD",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/dioploma-sa-ghaeilge-fheidhmeach"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/economics"
+    },
+    {
+      "officialName": "Economics and Mathematics - BSc — LM124",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/economics-and-mathematics-bsc"
+    },
+    {
+      "officialName": "Electrical Engineering - BE or ME — LM126",
+      "degreeType": "BE",
+      "programUrl": "https://www.ul.ie/study/undergraduate/electrical-engineering-be-or-me"
+    },
+    {
+      "officialName": "Electronic and Computer Engineering - BE or ME — LM118",
+      "degreeType": "BE",
+      "programUrl": "https://www.ul.ie/study/undergraduate/electronic-and-computer-engineering-be-or-me"
+    },
+    {
+      "officialName": "Engineering (Common Entry) — LM116",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/engineering-common-entry"
+    },
+    {
+      "officialName": "English — LM002",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/english"
+    },
+    {
+      "officialName": "Environmental Science - BSc (Common Entry) — LM123",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/environmental-science-bsc-common-entry"
+    },
+    {
+      "officialName": "Environmental Science - BSc (Direct entry) — LM066",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/environmental-science-bsc-direct-entry"
+    },
+    {
+      "officialName": "Equine Science - BSc — LM093",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/equine-science-bsc"
+    },
+    {
+      "officialName": "European Studies - BA — LM040",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/european-studies-ba"
+    },
+    {
+      "officialName": "Exercise and Health Fitness Management - BSc — LM105",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/exercise-and-health-fitness-management-bsc"
+    },
+    {
+      "officialName": "Financial Mathematics - BSc — LM058",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/financial-mathematics-bsc"
+    },
+    {
+      "officialName": "Food Science and Health - BSc — LM068",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/food-science-and-health-bsc"
+    },
+    {
+      "officialName": "French — LM002",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/french"
+    },
+    {
+      "officialName": "Gaeilge — LM002",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/gaeilge"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/geography"
+    },
+    {
+      "officialName": "German — LM002",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/german"
+    },
+    {
+      "officialName": "Global Politics - BA — LM030",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/global-politics-ba"
+    },
+    {
+      "officialName": "Graphics and Construction Technology - BEd — LM094",
+      "degreeType": "BEd",
+      "programUrl": "https://www.ul.ie/study/undergraduate/graphics-and-construction-technology-bed"
+    },
+    {
+      "officialName": "Graphics, Engineering and Technology - BEd — LM095",
+      "degreeType": "BEd",
+      "programUrl": "https://www.ul.ie/study/undergraduate/graphics-engineering-and-technology-bed"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/history"
+    },
+    {
+      "officialName": "Immersive Bioscience and Biotherapeutics - BSc or MSc — LM175",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/immersive-bioscience-and-biotherapeutics-bsc-or-msc"
+    },
+    {
+      "officialName": "Immersive Software Engineering - BSc or MSc — LM173",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc"
+    },
+    {
+      "officialName": "Industrial Biochemistry - BSc — LM123",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/industrial-biochemistry-bsc"
+    },
+    {
+      "officialName": "Interaction Design - BSc — LM113",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/interaction-design-bsc"
+    },
+    {
+      "officialName": "International Business - BA — LM056",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/international-business-ba"
+    },
+    {
+      "officialName": "Irish Dance - BA — LM132",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/irish-dance-ba"
+    },
+    {
+      "officialName": "Irish Music - BA — LM131",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/irish-music-ba"
+    },
+    {
+      "officialName": "Japanese — LM002",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/japanese"
+    },
+    {
+      "officialName": "Journalism and Digital Communication - BA — LM039",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/journalism-and-digital-communication-ba"
+    },
+    {
+      "officialName": "Languages - BEd — LM091",
+      "degreeType": "BEd",
+      "programUrl": "https://www.ul.ie/study/undergraduate/languages-bed"
+    },
+    {
+      "officialName": "Law and Accounting - BA — LM020",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/law-and-accounting-ba"
+    },
+    {
+      "officialName": "Law and Cyber Security - LLB — LM032",
+      "degreeType": "LLB",
+      "programUrl": "https://www.ul.ie/study/undergraduate/law-and-cyber-security-llb"
+    },
+    {
+      "officialName": "Law Plus - LLB — LM029",
+      "degreeType": "LLB",
+      "programUrl": "https://www.ul.ie/study/undergraduate/law-plus-llb"
+    },
+    {
+      "officialName": "Linguistics with TESOL",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/linguistics-with-tesol"
+    },
+    {
+      "officialName": "Mathematical Sciences - BSc — LM124",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/mathematical-sciences-bsc"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/mathematics"
+    },
+    {
+      "officialName": "Mathematics (Common Entry) — LM124",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/mathematics-common-entry"
+    },
+    {
+      "officialName": "Mathematics and Computer Science - Bsc (Education) — LM097",
+      "degreeType": "Bsc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/mathematics-and-computer-science-bsc-education"
+    },
+    {
+      "officialName": "Mathematics and Physics - BSc",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/mathematics-and-physics-bsc"
+    },
+    {
+      "officialName": "Mechanical Engineering - BE or ME — LM116",
+      "degreeType": "BE",
+      "programUrl": "https://www.ul.ie/study/undergraduate/mechanical-engineering-be-or-me"
+    },
+    {
+      "officialName": "Medicine - Graduate Entry — LM101",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/medicine-graduate-entry"
+    },
+    {
+      "officialName": "Midwifery - BSc — LM156",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/midwifery-bsc"
+    },
+    {
+      "officialName": "Music - BA — LM135",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/music-ba"
+    },
+    {
+      "officialName": "Music and Dance — LM002",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/music-and-dance"
+    },
+    {
+      "officialName": "Music, Media and Performance Technology - BSc — LM114",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/music-media-and-performance-technology-bsc"
+    },
+    {
+      "officialName": "Nursing (General) - BSc — LM150",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/nursing-general-bsc"
+    },
+    {
+      "officialName": "Nursing (Intellectual Disability) - BSc — LM154",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/nursing-intellectual-disability-bsc"
+    },
+    {
+      "officialName": "Nursing (Mental Health) - BSc — LM152",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/nursing-mental-health-bsc"
+    },
+    {
+      "officialName": "Occupational Therapy - BSc — LM104",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/occupational-therapy-bsc"
+    },
+    {
+      "officialName": "Paramedic Studies - BSc — LM103",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/paramedic-studies-bsc"
+    },
+    {
+      "officialName": "Paramedic Studies - BSc (Practitioner Entry)",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/paramedic-studies-bsc-practitioner-entry"
+    },
+    {
+      "officialName": "Pharmaceutical and Industrial Chemistry - BSc — LM123",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/pharmaceutical-and-industrial-chemistry-bsc"
+    },
+    {
+      "officialName": "Physical Education - BSc — LM090",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/physical-education-bsc"
+    },
+    {
+      "officialName": "Physical Science with Chemistry and Physics - BSc — LM096",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/physical-science-with-chemistry-and-physics-bsc"
+    },
+    {
+      "officialName": "Physics (Common Entry) — LM125",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/physics-common-entry"
+    },
+    {
+      "officialName": "Physiotherapy - BSc — LM100",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/physiotherapy-bsc"
+    },
+    {
+      "officialName": "Politics and International Relations",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/politics-and-international-relations"
+    },
+    {
+      "officialName": "Product Design and Technology - BSc — LM076",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/product-design-and-technology-bsc"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/psychology"
+    },
+    {
+      "officialName": "Psychology - BSc — LM102",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/psychology-bsc"
+    },
+    {
+      "officialName": "Psychology and Sociology - BA — LM038",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/psychology-and-sociology-ba"
+    },
+    {
+      "officialName": "Public Administration and Leadership",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/public-administration-and-leadership"
+    },
+    {
+      "officialName": "Social Sciences - BSc — LM019",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/social-sciences-bsc"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/sociology"
+    },
+    {
+      "officialName": "Spanish — LM002",
+      "degreeType": "Undergraduate degree/advanced-entry route",
+      "programUrl": "https://www.ul.ie/study/undergraduate/spanish"
+    },
+    {
+      "officialName": "Speech and Language Therapy - BSc — LM106",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/speech-and-language-therapy-bsc"
+    },
+    {
+      "officialName": "Sport and Exercise Sciences - BSc — LM089",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/sport-and-exercise-sciences-bsc"
+    },
+    {
+      "officialName": "Technology Management - BSc — LM063",
+      "degreeType": "BSc",
+      "programUrl": "https://www.ul.ie/study/undergraduate/technology-management-bsc"
+    },
+    {
+      "officialName": "Undergraduate Entry Medicine - BMBS — LM301",
+      "degreeType": "BMBS",
+      "programUrl": "https://www.ul.ie/study/undergraduate/undergraduate-entry-medicine-bmbs"
+    },
+    {
+      "officialName": "Voice - BA — LM134",
+      "degreeType": "BA",
+      "programUrl": "https://www.ul.ie/study/undergraduate/voice-ba"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Equine Science - Certificate or Diploma",
+      "url": "https://www.ul.ie/study/undergraduate/equine-science-certificate-or-diploma",
+      "reason": "Official undergraduate-level certificate/diploma route, not a bachelor or integrated degree."
+    },
+    {
+      "officialName": "Music and Dance - certificate",
+      "url": "https://www.ul.ie/study/undergraduate/music-and-dance-certificate",
+      "reason": "Official undergraduate-level certificate/diploma route, not a bachelor or integrated degree."
+    }
+  ],
+  "unresolved": []
+}

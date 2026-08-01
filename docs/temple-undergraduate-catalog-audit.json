@@ -1,0 +1,2367 @@
+{
+  "schoolId": "catalog-united-states-54",
+  "schoolName": "Temple University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://bulletin.temple.edu/academic-programs/",
+  "expectedDomains": [
+    "bulletin.temple.edu"
+  ],
+  "catalogAcademicYear": "2025-2026 Temple University Bulletin",
+  "platform": "Temple Bulletin complete Academic Programs Chart",
+  "discoveredCount": 467,
+  "verifiedCount": 246,
+  "excludedCount": 221,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official Undergraduate column lists only a minor or certificate, not a bachelor award": 208,
+    "Official Undergraduate column lists a concentration without a standalone bachelor award": 11,
+    "Official Undergraduate column lists an associate award, not a bachelor program": 2
+  },
+  "methodology": "Reconciled every exact entry in the Undergraduate column of the complete official Academic Programs Chart. Every B-prefixed bachelor award is retained. Associate awards, minors, certificates, and concentration-only entries are explicit exclusions. Plain-text bachelor entries remain exact identities but use the chart URL because Temple supplies no project link.",
+  "note": "467 exact Undergraduate-column entries = 246 bachelor identities + 221 non-bachelor exclusions + 0 unresolved. The plain-text Japan 2+2 BS is retained without inventing a URL.",
+  "sourceUrls": [
+    "https://bulletin.temple.edu/academic-programs/"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/accounting-bba/"
+    },
+    {
+      "officialName": "Accounting (Data Analytics)",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/accounting-data-analytics-bba/"
+    },
+    {
+      "officialName": "Actuarial Science",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/actuarial-science-bba/"
+    },
+    {
+      "officialName": "Adult Learning, Training and Organizational Development",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/adult-learning-training-organizational-development-ba/"
+    },
+    {
+      "officialName": "Advertising (Account Management)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/advertising-account-management-ba/"
+    },
+    {
+      "officialName": "Advertising (Art Direction)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/advertising-art-direction-ba/"
+    },
+    {
+      "officialName": "Advertising (Brand Strategy and Research)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/advertising-brand-strategy-research-ba/"
+    },
+    {
+      "officialName": "Advertising (Copywriting)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/advertising-copywriting-ba/"
+    },
+    {
+      "officialName": "Advertising (Media Planning)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/advertising-media-planning-ba/"
+    },
+    {
+      "officialName": "Africology and African American Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/africology-african-american-studies-ba/"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/anthropology-ba/"
+    },
+    {
+      "officialName": "Applied Mathematics",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/applied-mathematics-bs/"
+    },
+    {
+      "officialName": "Architecture (Advanced Technologies and Design*, Health and Design*, Urban Ecologies and Design*)",
+      "degreeType": "BSArch",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/architecture-bsarch/"
+    },
+    {
+      "officialName": "Art",
+      "degreeType": "BA (active in Japan)",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/art-ba/"
+    },
+    {
+      "officialName": "Art (Graphic Design)",
+      "degreeType": "BA (active in Japan)",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/art-graphic-design-ba/"
+    },
+    {
+      "officialName": "Art Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/art-education-bsed/"
+    },
+    {
+      "officialName": "Art History (Arts Management*)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/art-history-ba/"
+    },
+    {
+      "officialName": "Art Therapy",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/art-therapy-ba/"
+    },
+    {
+      "officialName": "Artificial Intelligence",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/artificial-intelligence-bs/"
+    },
+    {
+      "officialName": "Asian Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/asian-studies-ba/"
+    },
+    {
+      "officialName": "Audio and Live Entertainment",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/audio-live-entertainment-ba/"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/biochemistry-bs/"
+    },
+    {
+      "officialName": "Bioengineering (Cellular Engineering)",
+      "degreeType": "BSBioe",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/bioengineering-cellular-engineering-bsbioe/"
+    },
+    {
+      "officialName": "Bioengineering (Engineering Devices)",
+      "degreeType": "BSBioe",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/bioengineering-engineering-devices-bsbioe/"
+    },
+    {
+      "officialName": "Bioengineering (Pre-Health)",
+      "degreeType": "BSBioe",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/bioengineering-pre-health-bsbioe/"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/biology-ba/"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/biology-bs/"
+    },
+    {
+      "officialName": "Biology with Teaching",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/biology-with-teaching-bs/"
+    },
+    {
+      "officialName": "Biophysics",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/biophysics-bs/"
+    },
+    {
+      "officialName": "Business Management",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/business-management-bba/"
+    },
+    {
+      "officialName": "Career and Technical Education (Business, Computer and Information Technology*, Marketing Education*)",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/career-technical-education-bsed/"
+    },
+    {
+      "officialName": "Career and Technical Education/Business, Computer and Information Technology Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/career-technical-education-business-computer-information-technology-education-bsed/"
+    },
+    {
+      "officialName": "Career and Technical Education/Marketing Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/career-technical-education-marketing-education-bsed/"
+    },
+    {
+      "officialName": "Ceramics (Art Education*)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/ceramics-bfa/"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/chemistry-ba/"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/chemistry-bs/"
+    },
+    {
+      "officialName": "Chemistry with Teaching",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/chemistry-with-teaching-bs/"
+    },
+    {
+      "officialName": "Chinese",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/chinese-ba/"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "BSCE",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/civil-engineering-bsce/"
+    },
+    {
+      "officialName": "Civil Engineering (Cooperative Education Program)",
+      "degreeType": "BSCE",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/civil-engineering-cooperative-education-bsce/"
+    },
+    {
+      "officialName": "Civil Engineering (Environmental Engineering with Cooperative Education Program)",
+      "degreeType": "BSCE",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/civil-engineering-environmental-engineering-cooperative-education-bsce/"
+    },
+    {
+      "officialName": "Civil Engineering (Environmental Engineering)",
+      "degreeType": "BSCE",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/civil-engineering-environmental-engineering-bsce/"
+    },
+    {
+      "officialName": "Classics (Classical Civilizations)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/classics-classical-civilizations-ba/"
+    },
+    {
+      "officialName": "Classics (Classical Languages and Literature)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/classics-classical-languages-literature-ba/"
+    },
+    {
+      "officialName": "Communication",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/communication-ba/"
+    },
+    {
+      "officialName": "Communication (Pre-Law)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/communication-pre-law-ba/"
+    },
+    {
+      "officialName": "Communication Studies (Communication Studies Thesis)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/communication-studies-communication-studies-thesis-ba/"
+    },
+    {
+      "officialName": "Communication Studies (Communication and Entrepreneurship)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/communication-studies-communication-entrepreneurship-ba/"
+    },
+    {
+      "officialName": "Communication Studies (Contemporary Media Environments)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/communication-studies-contemporary-media-environments-ba/"
+    },
+    {
+      "officialName": "Communication Studies (Global and Community Engagement)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/communication-studies-global-community-engagement-ba/"
+    },
+    {
+      "officialName": "Communication Studies (Production - active in Japan)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/communication-studies-production-ba/"
+    },
+    {
+      "officialName": "Community Development",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/community-development-bs/"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/computer-science-ba/"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/computer-science-bs/"
+    },
+    {
+      "officialName": "Computer Science and Physics",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/computer-science-physics-bs/"
+    },
+    {
+      "officialName": "Construction Engineering Technology",
+      "degreeType": "BSCET",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/construction-engineering-technology-bscet/"
+    },
+    {
+      "officialName": "Construction Engineering Technology (Cooperative Education Program)",
+      "degreeType": "BSCET",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/construction-engineering-technology-cooperative-education-bscet/"
+    },
+    {
+      "officialName": "Criminal Justice",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/criminal-justice-ba/"
+    },
+    {
+      "officialName": "Cybersecurity",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/cybersecurity-bs/"
+    },
+    {
+      "officialName": "Cybersecurity and Human Behavior",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/cybersecurity-human-behavior-ba/"
+    },
+    {
+      "officialName": "Dance",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/dance-bfa/"
+    },
+    {
+      "officialName": "Data Science (Computation and Modeling)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/data-science-computation-modeling-bs/"
+    },
+    {
+      "officialName": "Data Science (Computational Analytics)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/data-science-computational-analytics-bs/"
+    },
+    {
+      "officialName": "Data Science (Genomics and Bioinformatics",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/data-science-genomics-bioinformatics-bs/"
+    },
+    {
+      "officialName": "Early and Elementary Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/early-elementary-education-bsed/"
+    },
+    {
+      "officialName": "Early and Elementary Education (Special Education)",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/early-elementary-education-special-education-bsed/"
+    },
+    {
+      "officialName": "Earth and Space Science with Teaching",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/earth-space-science-with-teaching-bs/"
+    },
+    {
+      "officialName": "Ecology, Evolution and Biodiversity",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/ecology-evolution-biodiversity-bs/"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/economics-bba/"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/economics-ba/"
+    },
+    {
+      "officialName": "Electrical and Computer Engineering (Bioelectrical Engineering)",
+      "degreeType": "BSECE",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/electrical-computer-engineering-bioelectrical-engineering-bsece/"
+    },
+    {
+      "officialName": "Electrical and Computer Engineering (Computer Engineering)",
+      "degreeType": "BSECE",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/electrical-computer-engineering-computer-engineering-bsece/"
+    },
+    {
+      "officialName": "Electrical and Computer Engineering (Electrical Engineering)",
+      "degreeType": "BSECE",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/electrical-computer-engineering-electrical-engineering-bsece/"
+    },
+    {
+      "officialName": "Engineering Technology (Mechanical Engineering Technology*)",
+      "degreeType": "BSET",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/engineering-technology-bset/"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/english-ba/"
+    },
+    {
+      "officialName": "Entrepreneurship and Innovation Management",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/entrepreneurship-innovation-management-bba/"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "BSEnvE (not accepting applications)",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/environmental-engineering-bsenve/"
+    },
+    {
+      "officialName": "Environmental Science (Applied Ecology)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/environmental-science-applied-ecology-bs/"
+    },
+    {
+      "officialName": "Environmental Science (Climate)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/environmental-science-climate-bs/"
+    },
+    {
+      "officialName": "Environmental Science (Environmental Geochemistry)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/environmental-science-environmental-geochemistry-bs/"
+    },
+    {
+      "officialName": "Environmental Science (Hydrology)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/environmental-science-hydrology-bs/"
+    },
+    {
+      "officialName": "Environmental Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/environmental-studies-ba/"
+    },
+    {
+      "officialName": "Exercise and Sport Science",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/public-health/exercise-sport-science-bs/"
+    },
+    {
+      "officialName": "Facilities Management",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/facilities-management-bs/"
+    },
+    {
+      "officialName": "Fibers and Material Studies (Art Education*)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/fibers-materials-studies-bfa/"
+    },
+    {
+      "officialName": "Film and Media Arts (Animation and Media Arts)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/film-media-arts-animation-media-arts-bfa/"
+    },
+    {
+      "officialName": "Film and Media Arts (Cinematic Arts: Narrative and Documentary*, Media Arts*, Screenwriting*)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/film-media-arts-ba/"
+    },
+    {
+      "officialName": "Film and Media Arts (Cinematography)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/film-media-arts-cinematography-ba/"
+    },
+    {
+      "officialName": "Film and Media Arts (Directing)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/film-media-arts-directing-bfa/"
+    },
+    {
+      "officialName": "Film and Media Arts (Post Production)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/film-media-arts-post-production-ba/"
+    },
+    {
+      "officialName": "Film and Media Arts (Producing)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/film-media-arts-producing-ba/"
+    },
+    {
+      "officialName": "Film and Media Arts (Screen Studies)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/film-media-arts-screen-studies-ba/"
+    },
+    {
+      "officialName": "Film and Media Arts (Screenwriting)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/film-media-arts-screenwriting-bfa/"
+    },
+    {
+      "officialName": "Finance",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/finance-bba/"
+    },
+    {
+      "officialName": "Financial Planning",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/financial-planning-bba/"
+    },
+    {
+      "officialName": "Forensic Chemistry",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/forensic-chemistry-bs/"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/french-ba/"
+    },
+    {
+      "officialName": "French Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/french-studies-ba/"
+    },
+    {
+      "officialName": "Gender, Sexuality and Women's Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/gender-sexuality-womens-studies-ba/"
+    },
+    {
+      "officialName": "General Program (active in Japan)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/general-program-ba/"
+    },
+    {
+      "officialName": "General Science and Mathematics with Teaching",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/general-science-mathematics-with-teaching-bs/"
+    },
+    {
+      "officialName": "General Science and Technology with Teaching",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/general-science-technology-with-teaching-bs/"
+    },
+    {
+      "officialName": "General Science with Teaching",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/general-science-with-teaching-bs/"
+    },
+    {
+      "officialName": "General Studies",
+      "degreeType": "BGS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/university-college/general-studies-bgs/"
+    },
+    {
+      "officialName": "Genomic Medicine (Pre-Medicine*)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/genomic-medicine-bs/"
+    },
+    {
+      "officialName": "Geography and Urban Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/geography-urban-studies-ba/"
+    },
+    {
+      "officialName": "Geology",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/geology-ba/"
+    },
+    {
+      "officialName": "Geology",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/geology-bs/"
+    },
+    {
+      "officialName": "German Language and Cultural Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/german-language-cultural-studies-ba/"
+    },
+    {
+      "officialName": "Glass (Art Education*)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/glass-bfa/"
+    },
+    {
+      "officialName": "Global Studies (Global Cultures*, Global Economy*, Global Security*, Latin American Studies*)",
+      "degreeType": "BA*",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/global-studies-ba/"
+    },
+    {
+      "officialName": "Graphic and Interactive Design (Art Education*)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/graphic-interactive-design-bfa/"
+    },
+    {
+      "officialName": "Health Information Management",
+      "degreeType": "BSHIM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/public-health/health-information-management-bshim/"
+    },
+    {
+      "officialName": "Health Professions",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/public-health/health-professions-bs/"
+    },
+    {
+      "officialName": "Health Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/public-health/health-studies-ba/"
+    },
+    {
+      "officialName": "Historic Preservation",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/historic-preservation-bs/"
+    },
+    {
+      "officialName": "History (Public History*)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/history-ba/"
+    },
+    {
+      "officialName": "Horticulture",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/horticulture-bs/"
+    },
+    {
+      "officialName": "Human Development and Community Engagement (Applied Behavior Analysis*, Community Education*, Human Services*, Non-Profit Management and Social Entrepreneurship*)",
+      "degreeType": "BS*",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/human-development-community-engagement-bs/"
+    },
+    {
+      "officialName": "Human Resource Management",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/human-resource-management-bba/"
+    },
+    {
+      "officialName": "Illustration and Emerging Media",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/illustration-emerging-media-bfa/"
+    },
+    {
+      "officialName": "Industrial and Systems Engineering",
+      "degreeType": "BSISE",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/industrial-systems-engineering-bsise/"
+    },
+    {
+      "officialName": "Information Science and Technology",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/information-science-technology-ba/"
+    },
+    {
+      "officialName": "Information Science and Technology",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/information-science-technology-bs/"
+    },
+    {
+      "officialName": "Integrative Genetics and Genomics",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/integrative-genetics-genomics-bs/"
+    },
+    {
+      "officialName": "Interdisciplinary German Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/interdisciplinary-german-studies-ba/"
+    },
+    {
+      "officialName": "Interdisciplinary Studies/Liberal Arts",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/academic-programs/"
+    },
+    {
+      "officialName": "International Affairs (active in Japan)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/international-affairs-ba/"
+    },
+    {
+      "officialName": "International Business (International Economics)",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/international-business-economics-bba/"
+    },
+    {
+      "officialName": "International Business (International Entrepreneurship)",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/international-business-entrepreneurship-bba/"
+    },
+    {
+      "officialName": "International Business (International Finance)",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/international-business-finance-bba/"
+    },
+    {
+      "officialName": "International Business (International Marketing)",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/international-business-marketing-bba/"
+    },
+    {
+      "officialName": "International Business (International Sales and Business Development)",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/international-business-sales-business-development-bba/"
+    },
+    {
+      "officialName": "International Business (International Supply Chain Management Transportation and Logistics)",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/international-business-supply-chain-transportation-logistics-bba/"
+    },
+    {
+      "officialName": "International Business Studies (active in Japan)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/international-business-studies-bs/"
+    },
+    {
+      "officialName": "Italian",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/italian-ba/"
+    },
+    {
+      "officialName": "Italian Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/italian-studies-ba/"
+    },
+    {
+      "officialName": "Japanese",
+      "degreeType": "BA (active in Japan)",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/japanese-ba/"
+    },
+    {
+      "officialName": "Jazz Studies/Composition (Clarinet, Double Bass, Flute, Guitar, Percussion, Piano, Saxophone, Trombone, Trumpet, Violin, Voice)",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/jazz-studies-composition-bm/"
+    },
+    {
+      "officialName": "Jazz Studies/Performance (Clarinet, Double Bass, Flute, Guitar, Percussion, Saxophone, Trombone, Trumpet, Violin)",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/jazz-studies-performance-bm/"
+    },
+    {
+      "officialName": "Jazz Studies/Performance (Piano)",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/jazz-studies-performance-piano-bm/"
+    },
+    {
+      "officialName": "Jazz Studies/Performance (Voice)",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/jazz-studies-performance-voice-bm/"
+    },
+    {
+      "officialName": "Jewish Studies",
+      "degreeType": "BA (not currently accepting applications)",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/jewish-studies-ba/"
+    },
+    {
+      "officialName": "Journalism",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/journalism-ba/"
+    },
+    {
+      "officialName": "Kinesiology",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/public-health/kinesiology-bs/"
+    },
+    {
+      "officialName": "Landscape Architecture (Horticulture*)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/landscape-architecture-bs/"
+    },
+    {
+      "officialName": "Legal Studies",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/legal-studies-bba/"
+    },
+    {
+      "officialName": "Liberal Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/liberal-studies-ba/"
+    },
+    {
+      "officialName": "Management Information Systems",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/management-information-systems-bba/"
+    },
+    {
+      "officialName": "Marketing",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/marketing-bba/"
+    },
+    {
+      "officialName": "Mathematical Economics (CLA)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/mathematical-economics-ba/"
+    },
+    {
+      "officialName": "Mathematical Economics (CST)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/mathematical-economics-ba/"
+    },
+    {
+      "officialName": "Mathematics (Applied and Computational Mathematics*)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/mathematics-ba/"
+    },
+    {
+      "officialName": "Mathematics (Applied and Computational Mathematics*)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/mathematics-bs/"
+    },
+    {
+      "officialName": "Mathematics and Computer Science",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/mathematics-computer-science-bs/"
+    },
+    {
+      "officialName": "Mathematics and Computer Science with Teaching",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/mathematics-computer-science-with-teaching-bs/"
+    },
+    {
+      "officialName": "Mathematics and Physics",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/mathematics-physics-bs/"
+    },
+    {
+      "officialName": "Mathematics and Technology with Teaching",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/mathematics-technology-with-teaching-bs/"
+    },
+    {
+      "officialName": "Mathematics with Teaching",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/mathematics-with-teaching-bs/"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "BSME",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/mechanical-engineering-bsme/"
+    },
+    {
+      "officialName": "Mechanical Engineering (Cooperative Education Program)",
+      "degreeType": "BSME",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/mechanical-engineering-cooperative-education-bsme/"
+    },
+    {
+      "officialName": "Mechanical Engineering Technology",
+      "degreeType": "BSMET",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/engineering/mechanical-engineering-technology-bsmet/"
+    },
+    {
+      "officialName": "Media Studies and Production (Media Analysis)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/media-studies-production-media-analysis-ba/"
+    },
+    {
+      "officialName": "Media Studies and Production (Media Business)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/media-studies-production-media-business-ba/"
+    },
+    {
+      "officialName": "Media Studies and Production (Media Production)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/media-studies-production-media-production-ba/"
+    },
+    {
+      "officialName": "Medicinal Chemistry",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/medicinal-chemistry-bs/"
+    },
+    {
+      "officialName": "Metals/Jewelry/CAD-CAM (Art Education*)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/metals-jewelry-cad-cam-bfa/"
+    },
+    {
+      "officialName": "Middle Grades Education/Language Arts",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/middle-grades-education-language-arts-bsed/"
+    },
+    {
+      "officialName": "Middle Grades Education/Mathematics",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/middle-grades-education-mathematics-bsed/"
+    },
+    {
+      "officialName": "Middle Grades Education/Mathematics and Language Arts",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/middle-grades-education-mathematics-language-arts-bsed/"
+    },
+    {
+      "officialName": "Middle Grades Education/Mathematics and Science",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/middle-grades-education-mathematics-science-bsed/"
+    },
+    {
+      "officialName": "Middle Grades Education/Science",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/middle-grades-education-science-bsed/"
+    },
+    {
+      "officialName": "Middle Grades Education/Science and Language Arts",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/middle-grades-education-science-language-arts-bsed/"
+    },
+    {
+      "officialName": "Middle Grades Education/Social Studies",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/middle-grades-education-social-studies-bsed/"
+    },
+    {
+      "officialName": "Multidisciplinary Studies in Sport, Tourism, Hospitality and Event Management (Sport and Entertainment Management*, Tourism, Hospitality and Event Management*)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tourism-hospitality-management/multidisciplinary-studies-sport-tourism-hospitality-event-management-bs/"
+    },
+    {
+      "officialName": "Music (Composition*, Music Studies*, Music Theory*, Musicology*)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-bs/"
+    },
+    {
+      "officialName": "Music Composition",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/composition-bm/"
+    },
+    {
+      "officialName": "Music Education (Bassoon*, Cello*, Clarinet*, Classical Guitar*, Double Bass*, Euphonium*, Flute*, French Horn*, Harp*, Harpsichord*, Oboe*, Percussion*, Piano*, Saxophone*, Trombone*, Trumpet*, Tuba*, Viola*, Violin*, Voice*)",
+      "degreeType": "BM*",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-education-bm/"
+    },
+    {
+      "officialName": "Music Education/Jazz (Clarinet, Double Bass, Flute, Guitar, Percussion, Piano, Saxophone, Trombone, Trumpet, Violin, Voice)",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-education-jazz-bm/"
+    },
+    {
+      "officialName": "Music History (Bassoon*, Cello*, Clarinet*, Classical Guitar*, Double Bass*, Euphonium*, Flute*, French Horn*, Harp*, Harpsichord*, Oboe*, Percussion*, Piano*, Saxophone*, Trombone*, Trumpet*, Tuba*, Viola*, Violin*, Voice*)",
+      "degreeType": "BM*",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-history-bm/"
+    },
+    {
+      "officialName": "Music Performance (Bassoon, Cello, Clarinet, Classical Guitar, Double Bass, Euphonium, Flute, French Horn, Harp, Harpsichord, Oboe, Percussion, Piano, Saxophone, Trombone, Trumpet, Tuba, Viola, Violin, Voice)",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/performance-bm/"
+    },
+    {
+      "officialName": "Music Performance (Classical Guitar)",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/performance-classical-guitar-bm/"
+    },
+    {
+      "officialName": "Music Performance (Harpsichord)",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/performance-harpsichord-bm/"
+    },
+    {
+      "officialName": "Music Performance (Piano)",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/performance-piano-bm/"
+    },
+    {
+      "officialName": "Music Performance (Voice)",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/performance-voice-bm/"
+    },
+    {
+      "officialName": "Music Technology",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-technology-bs/"
+    },
+    {
+      "officialName": "Music Technology (Interdisciplinary Studies)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-technology-interdisciplinary-studies-bs/"
+    },
+    {
+      "officialName": "Music Theory (Bassoon*, Cello*, Clarinet*, Classical Guitar*, Double Bass*, Euphonium*, Flute*, French Horn*, Harp*, Harpsichord*, Oboe*, Percussion*, Piano*, Saxophone*, Trombone*, Trumpet*, Tuba*, Viola*, Violin*, Voice*)",
+      "degreeType": "BM*",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/theory-bm/"
+    },
+    {
+      "officialName": "Music Therapy (Bassoon*, Cello*, Clarinet*, Classical Guitar*, Double Bass*, Euphonium*, Flute*, French Horn*, Harp*, Harpsichord*, Oboe*, Percussion*, Piano*, Saxophone*, Trombone*, Trumpet*, Tuba*, Viola*, Violin*, Voice*)",
+      "degreeType": "BM*",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-therapy-bm/"
+    },
+    {
+      "officialName": "Music Therapy/Jazz (Clarinet, Double Bass, Flute, Guitar, Percussion, Piano, Saxophone, Trombone, Trumpet, Violin, Voice)",
+      "degreeType": "BM",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-therapy-jazz-bm/"
+    },
+    {
+      "officialName": "Musical Theater",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/musical-theater-bfa/"
+    },
+    {
+      "officialName": "Natural Sciences (Biology)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/natural-sciences-biology-ba/"
+    },
+    {
+      "officialName": "Natural Sciences (Biology)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/natural-sciences-biology-bs/"
+    },
+    {
+      "officialName": "Natural Sciences (Chemistry)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/natural-sciences-chemistry-ba/"
+    },
+    {
+      "officialName": "Natural Sciences (Chemistry)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/natural-sciences-chemistry-bs/"
+    },
+    {
+      "officialName": "Natural Sciences (Earth and Environmental Sciences)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/natural-sciences-earth-environmental-sciences-ba/"
+    },
+    {
+      "officialName": "Natural Sciences (Earth and Environmental Sciences)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/natural-sciences-earth-environmental-sciences-bs/"
+    },
+    {
+      "officialName": "Natural Sciences (Physics)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/natural-sciences-physics-ba/"
+    },
+    {
+      "officialName": "Natural Sciences (Physics)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/natural-sciences-physics-bs/"
+    },
+    {
+      "officialName": "Neuroscience: Cellular and Molecular",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/neuroscience-cellular-molecular-bs/"
+    },
+    {
+      "officialName": "Neuroscience: Systems, Behavior and Plasticity",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/neuroscience-systems-behavior-plasticity-bs/"
+    },
+    {
+      "officialName": "Nursing (Adult-Gerontology Primary Care*, Family-Individual Across the Lifespan*, Health Systems Leadership**)",
+      "degreeType": "BSN",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/public-health/nursing-bsn/"
+    },
+    {
+      "officialName": "Nursing Accelerated",
+      "degreeType": "BSN",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/public-health/nursing-accelerated-bsn/"
+    },
+    {
+      "officialName": "Painting (Art Education*)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/painting-bfa/"
+    },
+    {
+      "officialName": "Pharmaceutical Sciences (Manufacturing and Manufacturing Compliance, Marketing and Sales, Research, Pre-Pharmacy)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/pharmacy/pharmaceutical-sciences-bs/"
+    },
+    {
+      "officialName": "Pharmaceutical Studies",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/pharmaceutical-studies-bs/"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/philosophy-ba/"
+    },
+    {
+      "officialName": "Photography (Art Education*)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/photography-bfa/"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/physics-ba/"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/physics-bs/"
+    },
+    {
+      "officialName": "Physics with Teaching",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/physics-with-teaching-bs/"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/political-science-ba/"
+    },
+    {
+      "officialName": "Pre-Nursing Entry Program",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/public-health/pre-nursing-entry-program/"
+    },
+    {
+      "officialName": "Printmaking (Art Education*)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/printmaking-bfa/"
+    },
+    {
+      "officialName": "Psychological Studies (active in Japan)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/psychological-studies-ba/"
+    },
+    {
+      "officialName": "Psychology (Quantitative Methods*)",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/psychology-ba/"
+    },
+    {
+      "officialName": "Public Health",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/public-health/public-health-bs/"
+    },
+    {
+      "officialName": "Public Relations",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/public-relations-ba/"
+    },
+    {
+      "officialName": "Quantum Materials Science",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/science-technology/quantum-materials-science-bs/"
+    },
+    {
+      "officialName": "Real Estate",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/real-estate-bba/"
+    },
+    {
+      "officialName": "Recreational Therapy",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/public-health/recreational-therapy-bs/"
+    },
+    {
+      "officialName": "Religion",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/religion-ba/"
+    },
+    {
+      "officialName": "Risk Management and Insurance (Healthcare Risk Management)",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/risk-management-insurance-healthcare-risk-management-bba/"
+    },
+    {
+      "officialName": "Risk Management and Insurance (Managing Corporate Risk)",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/risk-management-insurance-managing-corporate-risk-bba/"
+    },
+    {
+      "officialName": "Risk Management and Insurance (Managing Human Capital Risk)",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/risk-management-insurance-managing-human-capital-risk-bba/"
+    },
+    {
+      "officialName": "Sculpture (Art Education*)",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/sculpture-bfa/"
+    },
+    {
+      "officialName": "Secondary Education/English Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/secondary-education-english-education-bsed/"
+    },
+    {
+      "officialName": "Secondary Education/Mathematics Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/secondary-education-mathematics-education-bsed/"
+    },
+    {
+      "officialName": "Secondary Education/Social Studies Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/secondary-education-social-studies-education-bsed/"
+    },
+    {
+      "officialName": "Secondary Education/World Languages Education",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/secondary-education-world-languages-education-bsed/"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "BSW",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/social-work/social-work-bsw/"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/sociology-ba/"
+    },
+    {
+      "officialName": "Spanish",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/liberal-arts/spanish-ba/"
+    },
+    {
+      "officialName": "Special Education (Pre-K-12)",
+      "degreeType": "BSEd",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/education/special-education-prek12-bsed/"
+    },
+    {
+      "officialName": "Speech, Language and Hearing Science",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/public-health/speech-language-hearing-science-ba/"
+    },
+    {
+      "officialName": "Sport and Entertainment Management (Esport Management*, Event and Entertainment Management*, Governance and Policy*, Sport and Entertainment Promotion*)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tourism-hospitality-management/sport-entertainment-management-bs/"
+    },
+    {
+      "officialName": "Sports Media",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/sports-media-ba/"
+    },
+    {
+      "officialName": "Statistical Science and Data Analytics",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/statistical-science-data-analytics-bs/"
+    },
+    {
+      "officialName": "Supply Chain Management",
+      "degreeType": "BBA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/fox-business-management/supply-chain-management-bba/"
+    },
+    {
+      "officialName": "Technical Production and Management",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/technical-production-management-bfa/"
+    },
+    {
+      "officialName": "Theater (Acting*, Design and Production*, Directing*)",
+      "degreeType": "BA*",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/theater-ba/"
+    },
+    {
+      "officialName": "Tourism and Hospitality Management (2+2 program, active in Japan)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/academic-programs/"
+    },
+    {
+      "officialName": "Tourism, Hospitality and Event Management (Destination Management*, Event and Entertainment Management*)",
+      "degreeType": "BS",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tourism-hospitality-management/tourism-hospitality-event-management-bs/"
+    },
+    {
+      "officialName": "User Experience and User Interface Design",
+      "degreeType": "BFA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/user-experience-user-interface-design-bfa/"
+    },
+    {
+      "officialName": "Virtual Media Management",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/media-communication/virtual-media-management-ba/"
+    },
+    {
+      "officialName": "Visual Studies",
+      "degreeType": "BA",
+      "programUrl": "https://bulletin.temple.edu/undergraduate/tyler/visual-studies-ba/"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Accounting (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/accounting-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Acting (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/acting-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Actuarial Science (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/actuarial-science-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Adult Learning, Training and Organizational Development (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/education/adult-learning-training-organizational-development-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Africology and African American Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/africology-african-american-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "American Sign Language (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/public-health/american-sign-language-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Ancient Mediterranean Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/ancient-mediterranean-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Anthropology (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/anthropology-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Applied Behavior Analysis (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/education/applied-behavior-analysis-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Applied Epidemiology (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/public-health/applied-epidemiology-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Arab Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/arab-studies-minor",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Arabic (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/arabic-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Art (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/art-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Art History (Arts Management*) (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/art-history-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Artificial Intelligence (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/artificial-intelligence-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Asian Business and Society (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/asian-business-society-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Asian Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/asian-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Astrophysics (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/astrophysics-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Astrophysics (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/astrophysics-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Biology (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/biology-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Business (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/business-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Business Analytics (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/business-analytics-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Business Basics (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/business-basics-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Business Plus (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/business-plus-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Cellular and Molecular Neurobiology (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/cellular-molecular-neurobiology-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Ceramics (Art Education*) (Conc.*)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/ceramics-bfa/#arteducationconcentrationtext",
+      "reason": "Official Undergraduate column lists a concentration without a standalone bachelor award"
+    },
+    {
+      "officialName": "Chamber Music (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/chamber-music-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Chemistry (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/chemistry-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Children's Media (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/childrens-media-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Chinese (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/chinese-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Chinese (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/chinese-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "City and Regional Planning (Equitable Community Development*, Land Use and Transportation Planning*, Physical Planning and Design*, Sustainability and Climate Resilience*) (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/city-regional-planning-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Classical Languages and Literature (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/classical-languages-literature-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Classical Piano (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/classical-piano-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Classical Voice (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/classical-voice-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Clinical and Health Psychology (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/clinical-health-psychology-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Cognitive Neuroscience (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/cognitive-neuroscience-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Communication Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/communication-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Communication and Activism (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/communication-activism-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Community Development (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/community-development-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Computer Science (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/computer-science-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Computer Security and Digital Forensics (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/computer-security-digital-forensics-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Content Creation (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/content-creation-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Corporate Compliance and Regulatory Policy (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/corporate-compliance-regulatory-policy-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Corporate Risk Management (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/corporate-risk-management-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Creative Writing (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/creative-writing-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Criminal Justice (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/criminal-justice-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Cybersecurity and Human Behavior (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/cybersecurity-human-behavior-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Cybersecurity and Human Behavior (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/cybersecurity-human-behavior-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Dance (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/dance-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Dance (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/dance-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Data Science: Computational Analytics (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/data-science-computational-analytics-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Data Science: Computational Analytics (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/data-science-computational-analytics-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Digital Marketing (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/digital-marketing-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Digital Media Engagement (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/digital-media-engagement-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Digital Media Technologies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/intercollegial-programs/digital-media-technologies/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Diversity and Inclusion (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/education/diversity-inclusion-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Ecological Planning and Design (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/ecological-planning-design-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Economics (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/economics-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Economics (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/economics-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Education (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/education/education-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Emergency and Sports Injury Management (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/public-health/emergency-sports-injury-management-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Engineering Technology (Mechanical Engineering Technology*) (Conc.*)",
+      "url": "https://bulletin.temple.edu/undergraduate/engineering/engineering-technology-mechanical-engineering-technology-bset/",
+      "reason": "Official Undergraduate column lists a concentration without a standalone bachelor award"
+    },
+    {
+      "officialName": "English (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/english-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "English Language Teaching (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/education/english-language-teaching-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "English as a Second Language (Cert.)",
+      "url": "https://bulletin.temple.edu/academic-programs/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Entertainment Industry Studies (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/entertainment-industry-studies-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Entrepreneurship and Innovation Management (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/entrepreneurship-innovation-management-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Entrepreneurship and Innovation Management (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/entrepreneurship-innovation-management-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Entrepreneurship for Creative Businesses (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/entrepreneurship-creative-businesses-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Environmental Engineering (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/engineering/environmental-engineering-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Environmental Horticulture (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/environmental-horticulture-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Environmental Professional Training (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/environmental-professional-training-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Environmental Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/environmental-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Environmental Sustainability (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/environmental-sustainability-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Esports (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/tourism-hospitality-management/esports-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Ethics (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/ethics-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Event and Entertainment Management (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/tourism-hospitality-management/event-entertainment-management-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Event and Entertainment Management (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tourism-hospitality-management/event-entertainment-management-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Film (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/film-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Finance (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/finance-minor",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Financial Planning (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/financial-planning-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Forensic Psychology (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/forensic-psychology-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "French (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/french-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "French (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/french-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "French Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/french-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Fundamentals of Physics (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/fundamentals-physics-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Fundamentals of Programming (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/fundamentals-programming-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Gender, Sexuality and Women's Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/gender-sexuality-womens-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Gender, Sexuality and Women's Studies (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/gender-sexuality-womens-studies-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "General Business Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/general-business-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "General Program (active in Japan) (AA)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/general-program-aa/",
+      "reason": "Official Undergraduate column lists an associate award, not a bachelor program"
+    },
+    {
+      "officialName": "Genomic Medicine (Pre-Medicine*) (Conc.*)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/genomic-medicine-pre-med-bs/",
+      "reason": "Official Undergraduate column lists a concentration without a standalone bachelor award"
+    },
+    {
+      "officialName": "Genomic Medicine (Pre-Medicine*) (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/genomic-medicine-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Geographic Information Systems (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/geographic-information-systems-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Geography and Urban Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/geography-urban-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Geography of Sports, Recreation and Tourism Planning (Cert.)",
+      "url": "https://bulletin.temple.edu/academic-programs/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Geography of Tourism (Cert.)",
+      "url": "https://bulletin.temple.edu/academic-programs/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Geology (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/geology-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "German (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/german-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "German Language and Cultural Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/german-language-cultural-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Glass (Art Education*) (Conc.*)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/glass-bfa/#arteducationconcentrationtext",
+      "reason": "Official Undergraduate column lists a concentration without a standalone bachelor award"
+    },
+    {
+      "officialName": "Global Communication and Media Arts (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/global-communication-media-arts-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Global Health (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/public-health/global-health-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Global Studies (Global Cultures*, Global Economy*, Global Security*, Latin American Studies*) (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/global-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Graphic and Interactive Design (Art Education*) (Conc.*)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/graphic-interactive-design-bfa/#arteducationconcentrationtext",
+      "reason": "Official Undergraduate column lists a concentration without a standalone bachelor award"
+    },
+    {
+      "officialName": "Graphic and Interactive Design (Art Education*) (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/graphic-interactive-design-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Health Information Management (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/public-health/health-information-management-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Health Policy and Management (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/public-health/health-policy-management-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Healthcare Management (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/healthcare-management-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Hip Hop Dance and Culture (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/hip-hop-dance-culture-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Historic Preservation (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/historic-preservation-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "History (Public History*) (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/history-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Horticultural Therapy (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/horticultural-therapy-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Horticulture (AS)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/horticulture-as/",
+      "reason": "Official Undergraduate column lists an associate award, not a bachelor program"
+    },
+    {
+      "officialName": "Human Development and Community Engagement (Applied Behavior Analysis*, Community Education*, Human Services*, Non-Profit Management and Social Entrepreneurship*) (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/education/human-development-community-engagement-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Illustration and Emerging Media (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/illustration-emerging-media-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Information Science and Technology (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/information-science-technology-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Interdisciplinary German Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/interdisciplinary-german-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "International Business Administration (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/international-business-administration-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "International Communication (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/international-communication-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Italian (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/italian-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Italian (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/italian-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Italian Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/italian-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Japanese (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/japanese-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Japanese (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/japanese-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Jazz Arranging (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/jazz-arranging-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Jazz Improvisation (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/jazz-improvisation-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Jazz Piano (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/jazz-piano-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Jazz Studies Composition (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/jazz-studies-composition-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Jazz Voice (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/jazz-voice-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Jewish Secular Studies (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/jewish-secular-studies-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Jewish Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/jewish-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Journalism, Society and Culture (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/journalism-society-culture-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Landscape Architecture (Horticulture*) (Conc.*)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/landscape-architecture-horticulture-bs/",
+      "reason": "Official Undergraduate column lists a concentration without a standalone bachelor award"
+    },
+    {
+      "officialName": "Landscape Plants (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/landscape-plants-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Landscape Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/landscape-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Latin American Studies (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/latin-american-studies-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Latino Media (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/latino-media-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Law Enforcement, Homeland Security and Public Safety (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/law-enforcement-homeland-security-public-safety-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Law and the American Criminal Justice System (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/law-american-criminal-justice-system-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Leadership (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/leadership-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Leadership and Military Science (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/education/leadership-military-science-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Legal Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/legal-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Lesbian, Gay, Bisexual and Transgender Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/lesbian-gay-bisexual-transgender-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Linguistics (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/public-health/linguistics-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Management Career (active in Japan) (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/management-career-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Management Information Systems (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/management-information-systems-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Management Information Systems (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/management-information-systems-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Marketing (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/marketing-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Mathematics (Applied and Computational Mathematics*) (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/mathematics-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Media Arts (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/media-arts-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Metals/Jewelry/CAD-CAM (Art Education*) (Conc.*)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/metals-jewelry-cad-cam-bfa/#arteducationconcentrationtext",
+      "reason": "Official Undergraduate column lists a concentration without a standalone bachelor award"
+    },
+    {
+      "officialName": "Mobile Application Development (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/mobile-application-development-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Music (Composition*, Music Studies*, Music Theory*, Musicology*) (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Music (Composition*, Music Studies*, Music Theory*, Musicology*) (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Music Composition (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-composition-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Music History (Bassoon*, Cello*, Clarinet*, Classical Guitar*, Double Bass*, Euphonium*, Flute*, French Horn*, Harp*, Harpsichord*, Oboe*, Percussion*, Piano*, Saxophone*, Trombone*, Trumpet*, Tuba*, Viola*, Violin*, Voice*) (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-history-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Music Performance (Bassoon, Cello, Clarinet, Classical Guitar, Double Bass, Euphonium, Flute, French Horn, Harp, Harpsichord, Oboe, Percussion, Piano, Saxophone, Trombone, Trumpet, Tuba, Viola, Violin, Voice) (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-performance-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Music Technology (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-technology-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Music Theory (Jazz) (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-theory-jazz-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Music Theory (Traditional) (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/music-theory-traditional-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Native Perennial Garden Design (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/native-perennial-garden-design-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Natural Sciences (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/natural-sciences-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Neuroscience Research (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/neuroscience-research-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Nutrition (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/public-health/nutrition-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Orchestral Music (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/orchestral-music-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Organizational Leadership (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/organizational-leadership-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Outdoor Wellness and Leadership (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/university-college/outdoor-wellness-leadership-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Painting (Art Education*) (Conc.*)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/painting-bfa/#arteducationconcentrationtext",
+      "reason": "Official Undergraduate column lists a concentration without a standalone bachelor award"
+    },
+    {
+      "officialName": "Paleontology (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/paleontology-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Performing Arts (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/boyer-music-dance/performing-arts-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Philosophy (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/philosophy-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Photography (Art Education*) (Conc.*)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/photography-bfa/#arteducationconcentrationtext",
+      "reason": "Official Undergraduate column lists a concentration without a standalone bachelor award"
+    },
+    {
+      "officialName": "Physics (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/physics-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Podcasting (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/podcasting-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Political Economy (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/political-economy-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Political Science (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/political-science-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Portuguese (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/portuguese-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Printmaking (Art Education*) (Conc.*)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/printmaking-bfa/#arteducationconcentrationtext",
+      "reason": "Official Undergraduate column lists a concentration without a standalone bachelor award"
+    },
+    {
+      "officialName": "Professional Writing (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/professional-writing-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Professional and Creative Communication - Honors (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/professional-creative-communication-honors-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Psychology (Quantitative Methods*) (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/psychology-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Public Health (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/public-health/public-health-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Public Policy (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/public-policy-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Public Relations (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/public-relations-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Real Estate (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/real-estate-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Recreational Therapy (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/public-health/recreational-therapy-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Religion (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/religion-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Sales (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/sales-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Science and Technology Writing (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/science-technology/science-technology-writing-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Science, Technology and Society - Honors Interdisciplinary (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/university-honors-program/science-technology-society-honors-interdisciplinary-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Screen Studies (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/screen-studies-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Screen Studies (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/screen-studies-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Sculpture (Art Education*) (Conc.*)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/sculpture-bfa/#arteducationconcentrationtext",
+      "reason": "Official Undergraduate column lists a concentration without a standalone bachelor award"
+    },
+    {
+      "officialName": "Social Justice - Honors Interdisciplinary (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/university-honors-program/social-justice-honors-interdisciplinary-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Social Science Research (active in Japan) (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/social-science-research-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Sociology (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/sociology-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Sociology of Health (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/sociology-health-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Spanish (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/spanish-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Spanish (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/spanish-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Spanish and Latin American Studies for Business (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/spanish-latin-american-studies-business-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Spanish and Latinx Studies for Health and Human Services Professions (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/spanish-latinx-studies-health-human-services-professions-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Spanish for the Health Professions (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/spanish-health-professions-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Spanish-English Translation and Interpretation (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/liberal-arts/spanish-english-translation-interpretation/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Sport Management (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/tourism-hospitality-management/sport-management-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Sport Management (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tourism-hospitality-management/sport-management-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Sports Media (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/sports-media-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Stage Management (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/stage-management-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Statistical Science and Data Analytics (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/statistical-science-data-analytics-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Supply Chain Management (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/fox-business-management/supply-chain-management-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Sustainable Food Systems (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/sustainable-food-systems-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Sustainable Food Systems (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/sustainable-food-systems-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Theater (Acting*, Design and Production*, Directing*) (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/theater-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Theater Education (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/theater-education-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Theater and Community Engagement (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/theater-community-engagement-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Tourism and Hospitality Management (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/tourism-hospitality-management/tourism-hospitality-management-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Tourism and Hospitality Management (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tourism-hospitality-management/tourism-hospitality-management-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "User Experience and User Interface Design (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/tyler/user-experience-user-interface-design-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Visual Journalism (Minor)",
+      "url": "https://bulletin.temple.edu/undergraduate/media-communication/visual-journalism-minor/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    },
+    {
+      "officialName": "Voice and Speech for the Actor (Cert.)",
+      "url": "https://bulletin.temple.edu/undergraduate/theater-film-media-arts/voice-speech-actor-certificate/",
+      "reason": "Official Undergraduate column lists only a minor or certificate, not a bachelor award"
+    }
+  ],
+  "unresolved": []
+}

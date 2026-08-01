@@ -1,0 +1,77 @@
+{
+  "schoolId": "catalog-france-11",
+  "schoolName": "Grenoble Ecole de Management",
+  "catalogUrl": "https://www.grenoble-em.com/en/portfolio/undergraduate-programs/",
+  "expectedDomains": [
+    "grenoble-em.com"
+  ],
+  "catalogAcademicYear": "2026 live official directory",
+  "platform": "GEM official Undergraduate programs portfolio",
+  "sourceUrls": [
+    "https://www.grenoble-em.com/en/portfolio/undergraduate-programs/",
+    "https://www.grenoble-em.com/en/programs/bachelor-management/",
+    "https://www.grenoble-em.com/en/programs/international-bba/",
+    "https://www.grenoble-em.com/en/programs/undergraduate-certificate/"
+  ],
+  "checkedAt": "2026-07-30",
+  "discoveredCount": 3,
+  "records": [
+    {
+      "id": "program-catalog-france-11-bachelor-in-management-001",
+      "schoolId": "catalog-france-11",
+      "officialName": "Bachelor in Management",
+      "degreeType": "Three-year undergraduate Bachelor in Management",
+      "subjectAreas": [
+        "management"
+      ],
+      "programUrl": "https://www.grenoble-em.com/en/programs/bachelor-management",
+      "sourceUrl": "https://www.grenoble-em.com/en/portfolio/undergraduate-programs/",
+      "sourceName": "Grenoble Ecole de Management official undergraduate directory",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-course-catalog",
+      "confidence": 0.99,
+      "note": "Current award retained from the institution’s official undergraduate programme denominator.",
+      "canonicalProgramKey": "https://www.grenoble-em.com/en/programs/bachelor-management",
+      "catalogAcademicYear": "2026 live official directory",
+      "catalogSourceUrl": "https://www.grenoble-em.com/en/portfolio/undergraduate-programs/",
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-france-11-international-bba-002",
+      "schoolId": "catalog-france-11",
+      "officialName": "International BBA",
+      "degreeType": "Four-year undergraduate Bachelor of Business Administration",
+      "subjectAreas": [
+        "international",
+        "bba"
+      ],
+      "programUrl": "https://www.grenoble-em.com/en/programs/international-bba",
+      "sourceUrl": "https://www.grenoble-em.com/en/portfolio/undergraduate-programs/",
+      "sourceName": "Grenoble Ecole de Management official undergraduate directory",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-course-catalog",
+      "confidence": 0.99,
+      "note": "Current award retained from the institution’s official undergraduate programme denominator.",
+      "canonicalProgramKey": "https://www.grenoble-em.com/en/programs/international-bba",
+      "catalogAcademicYear": "2026 live official directory",
+      "catalogSourceUrl": "https://www.grenoble-em.com/en/portfolio/undergraduate-programs/",
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    }
+  ],
+  "exclusions": [
+    {
+      "officialName": "Undergraduate certificate",
+      "url": "https://www.grenoble-em.com/en/programs/undergraduate-certificate/",
+      "reason": "The exact official page identifies this as a short programme awarding a Certification (30 ECTS semester certificates), not a Bachelor degree."
+    }
+  ],
+  "unresolved": [],
+  "methodology": "Exhausted the three entries displayed under GEM’s official Undergraduate programs group. Retained both degree awards and excluded the exact short certificate entry using its own Degree: Certification and Duration: Short program labels. The high-level-athlete Bachelor page is a delivery route of Bachelor in Management, not a second award identity.",
+  "note": "3 official undergraduate-group entries = 2 verified Bachelor/BBA awards + 1 explicit certificate exclusion + 0 unresolved."
+}

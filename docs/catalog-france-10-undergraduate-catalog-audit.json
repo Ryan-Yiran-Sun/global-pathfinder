@@ -1,0 +1,57 @@
+{
+  "schoolId": "catalog-france-10",
+  "schoolName": "SKEMA Business School",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.skema.edu/en/programmes",
+  "expectedDomains": [
+    "skema.edu"
+  ],
+  "catalogAcademicYear": "2026 live official directory",
+  "platform": "SKEMA Drupal programme comparator, official Undergraduate programmes section",
+  "discoveredCount": 6,
+  "verifiedCount": 6,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Scoped the official programme comparator to its Undergraduate programmes heading and retained every programme card through the next category heading. Graduate, executive and doctoral cards are outside the denominator. The official site WAF blocked direct automation, so a read-only text rendering of the exact official URL was cached; no third-party programme fact or URL was substituted.",
+  "note": "Six official undergraduate programme cards are reconciled exactly once. Campus-specific Global BBA Dubai remains a distinct advertised application route; ESDHEM remains an explicitly undergraduate Licence/preparatory pathway rather than being silently discarded.",
+  "sourceUrls": [
+    "https://www.skema.edu/en/programmes"
+  ],
+  "records": [
+    {
+      "officialName": "ESDHEM",
+      "degreeType": "Undergraduate Licence/preparatory pathway",
+      "programUrl": "https://www.skema.edu/en/programmes/esdhem"
+    },
+    {
+      "officialName": "Global BBA - Bachelor in Management",
+      "degreeType": "Global BBA",
+      "programUrl": "https://www.skema.edu/en/programmes/global-bba"
+    },
+    {
+      "officialName": "Global BBA - Bachelor in Management in Dubai",
+      "degreeType": "Global BBA (Dubai route)",
+      "programUrl": "https://www.skema.edu/en/programmes/global-bba-dubai"
+    },
+    {
+      "officialName": "Graduação em Relações Internacionais",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.skema.edu/en/programmes/graduacao-em-relacoes-internacionais"
+    },
+    {
+      "officialName": "Bachelor in Management and Engineering Sciences",
+      "degreeType": "Bachelor, Grade de Licence",
+      "programUrl": "https://www.skema.edu/en/programmes/bachelor-in-management-and-engineering-sciences"
+    },
+    {
+      "officialName": "BBA in International Business",
+      "degreeType": "Bachelor of Business Administration (BBA)",
+      "programUrl": "https://www.skema.edu/en/programmes/bba-international-business"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

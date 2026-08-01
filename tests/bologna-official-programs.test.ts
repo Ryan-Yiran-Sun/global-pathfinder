@@ -1,0 +1,4 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import { parseBolognaArea } from '../scripts/adapters/bologna-official-programs'
+test('Bologna area parser retains official programme code and access route',()=>{const html='<div class="card-list-abstract"><div class="item area10"><div class="title"><h3 id="6625">Agri-food economics and markets</h3></div><div class="text-wrapper"><p><span>Place of teaching:</span>Bologna</p><p><span>Language:</span>Italian</p><p><span>Duration:</span>3 years</p><p><span>Type of access:</span>Open access - TOLC-I</p></div><div class="card-actions"><a href="https://www.unibo.it/en/study/first-and-single-cycle-degree/programme/2026/6625">Overview</a></div></div></div></div>';const rows=parseBolognaArea(html,'10');assert.equal(rows.length,1);assert.equal(rows[0].code,'6625');assert.equal(rows[0].access,'Open access - TOLC-I')})

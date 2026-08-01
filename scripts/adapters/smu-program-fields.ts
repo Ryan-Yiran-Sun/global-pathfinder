@@ -1,0 +1,63 @@
+import { createHash } from 'node:crypto'
+import { readFile } from 'node:fs/promises'
+import { resolve } from 'node:path'
+import type { ProgramCatalogCoverage, ProgramCostEvidence, ProgramRequirementEvidence, UndergraduateProgramIdentity } from '../../src/types'
+import { importCostReconciliation } from '../lib/cost-reconciliation'
+import { importRequirementReconciliation } from '../lib/requirement-reconciliation'
+
+type IdentitySnapshot = { records: UndergraduateProgramIdentity[]; catalogs?: ProgramCatalogCoverage[] }
+const schoolId = 'smu-sg'
+const schoolName = 'Singapore Management University'
+const checkedAt = '2026-07-30'
+const academicYear = 'AY 2026/27 entering freshmen'
+const feeUrl = 'https://www.smu.edu.sg/campus-life/financial-matters/tuition-fees'
+const internationalUrl = 'https://admissions.smu.edu.sg/admissions-requirements/international-and-other-qualifications'
+const datesUrl = 'https://admissions.smu.edu.sg/admissions-requirements/important-dates'
+const identityPath = resolve(process.cwd(), 'src/data/program-identities.verified.json')
+const costPath = resolve(process.cwd(), 'src/data/program-cost-evidence.verified.json')
+const requirementPath = resolve(process.cwd(), 'src/data/program-requirement-evidence.verified.json')
+const fields: ProgramRequirementEvidence['field'][] = ['academic', 'subject-prerequisites', 'language', 'portfolio-interview', 'application-rounds']
+const canonical = (value: string) => { const url = new URL(value); url.hash = ''; return url.toString().replace(/\/$/, '') }
+const key = (identity: UndergraduateProgramIdentity) => identity.canonicalProgramKey || canonical(identity.programUrl).toLowerCase()
+const id = (kind: string, identity: UndergraduateProgramIdentity, suffix: string) => `${kind}-smu-${createHash('sha1').update(key(identity)).digest('hex').slice(0, 12)}-${suffix}`
+const isLaw = (identity: UndergraduateProgramIdentity) => identity.officialName === 'Bachelor of Laws'
+const requiresMath = (identity: UndergraduateProgramIdentity) => ['Bachelor of Science (Economics)', 'Bachelor of Science (Computer Science)'].includes(identity.officialName)
+
+export const smuFeeForProgram = (identity: Pick<UndergraduateProgramIdentity, 'officialName'>) => identity.officialName === 'Bachelor of Laws'
+  ? { subsidisedAsean: 27_750, subsidisedOtherInternational: 30_450, nonSubsidised: 56_150 }
+  : { subsidisedAsean: 25_150, subsidisedOtherInternational: 26_200, nonSubsidised: 47_700 }
+
+export const buildSmuProgramEvidence = (identities: UndergraduateProgramIdentity[]) => {
+  const costs: ProgramCostEvidence[] = identities.map((identity) => {
+    const fee = smuFeeForProgram(identity)
+    return {
+      id: id('cost', identity, 'international-tuition'), schoolId, officialName: identity.officialName, programUrl: canonical(identity.programUrl), canonicalProgramKey: key(identity), audience: 'international', status: 'verified-range', currency: 'SGD', min: fee.subsidisedAsean, max: fee.nonSubsidised, academicYear, period: 'year', standardStudyLoad: 'Regular Term 1 and Term 2; full-time entering freshman cohort', feeBasis: `Official annual tuition range for international students: SGD ${fee.subsidisedAsean.toLocaleString()} for ASEAN international students with Tuition Grant, SGD ${fee.subsidisedOtherInternational.toLocaleString()} for other international students with Tuition Grant, and SGD ${fee.nonSubsidised.toLocaleString()} without Tuition Grant; inclusive of GST.`, rawStatement: `${identity.officialName}: annual subsidised fee SGD ${fee.subsidisedAsean.toLocaleString()} for ASEAN international students, SGD ${fee.subsidisedOtherInternational.toLocaleString()} for other international students, and annual non-subsidised fee SGD ${fee.nonSubsidised.toLocaleString()}, inclusive of GST.`, sourceUrl: feeUrl, sourceName: `${schoolName} official AY 2026/27 tuition fee table`, checkedAt, accessMethod: 'direct-official-page', confidence: 0.99, nextReviewAt: '2027-03-15', note: 'This is exact published tuition for the named degree category, not total cost of attendance. Tuition Grant eligibility and its service obligation must be assessed separately. The table states that the AY2026/27 cohort fee remains fixed through the normal four-year duration for regular terms.',
+    }
+  })
+  const requirements: ProgramRequirementEvidence[] = []
+  for (const identity of identities) {
+    const common = { schoolId, officialName: identity.officialName, programUrl: canonical(identity.programUrl), canonicalProgramKey: key(identity), audience: 'international' as const, academicYear, checkedAt, accessMethod: 'direct-official-page' as const }
+    requirements.push({ id: id('requirement', identity, 'academic'), ...common, curriculum: 'International and other qualifications', field: 'academic', status: 'verified-applicable', detail: 'Minimum 12 years of formal education with good passes in a recognised national or international examination. School-attested predicted scores are accepted by 31 March 2026 when final results are pending; self-declared predictions are not accepted.', rawStatement: 'A minimum of 12 years of formal education with good passes in a national/international examination that is recognised for the purpose of admission. If results are not known by the closing date, submit predicted high school scores attested by the school teacher/counsellor by 31 March 2026.', sourceUrl: internationalUrl, sourceName: `${schoolName} official International and Other Qualifications route`, confidence: 0.99, note: 'No unpublished grade conversion, offer probability or guaranteed threshold is added.' })
+    requirements.push({ id: id('requirement', identity, 'subjects'), ...common, field: 'subject-prerequisites', status: requiresMath(identity) ? 'verified-applicable' : 'official-not-published', detail: requiresMath(identity) ? 'A good pass in Mathematics at high-school level is required for Economics and Computer Science applicants.' : 'The current international route publishes no programme-specific high-school subject prerequisite for this named degree.', rawStatement: requiresMath(identity) ? 'Mathematics Requirement for Economics and Computer Science Applicants: A good pass in Mathematics at high school level.' : 'The route-level subject-requirement section was reviewed; its only named programme rule is for Economics and Computer Science.', sourceUrl: internationalUrl, sourceName: `${schoolName} official International and Other Qualifications route`, confidence: 0.99, note: requiresMath(identity) ? 'The rule is attached only to the two programmes explicitly named by the university.' : 'Absence of a published prerequisite does not imply that relevant academic preparation has no effect in holistic selection.' })
+    const languageDetail = isLaw(identity)
+      ? 'For applicants who require a standardised score, the Law minima are SAT 1350 with EBRW 700; ACT 29 with English + Reading 64; IELTS 7.5 with Reading 7.0 and Writing 7.0; TOEFL iBT before 21 Jan 2026: 100 with Reading/Writing 24, or from 21 Jan 2026: 5.5 with Reading 5.5 and Writing 5; PTE 76 with Reading 76 and Writing 66; C1 Advanced 191 with Reading/Writing 185; or AST English 240 with English and Mathematics among at least three subjects.'
+      : 'For applicants who require a standardised score, non-Law minima are SAT 1350 with EBRW 650; ACT 29 with English + Reading 57; IELTS 7.0 with Reading 7.0 and Writing 6.5; TOEFL iBT before 21 Jan 2026: 93 with Reading/Writing 22, or from 21 Jan 2026: 5 with Reading 5 and Writing 4.5; PTE 66 with Reading 66 and Writing 56; C1 Advanced 185 with Reading 185 and Writing 176; or AST English 225 with English and Mathematics among at least three subjects.'
+    requirements.push({ id: id('requirement', identity, 'language'), ...common, field: 'language', status: 'verified-applicable', detail: `${languageDetail} These tests are not required for IB Diploma and specified LASALLE, NAFA and NIE diplomas.`, rawStatement: languageDetail, sourceUrl: internationalUrl, sourceName: `${schoolName} official minimum standardised-test requirements`, confidence: 0.99, note: 'The page describes these as minimally sufficient for a competitive application and explicitly says they do not guarantee interview or admission. All components must be taken in one sitting.' })
+    requirements.push({ id: id('requirement', identity, 'selection'), ...common, field: 'portfolio-interview', status: 'verified-applicable', detail: isLaw(identity) ? 'Shortlisted Law applicants must take a writing test. Only those further shortlisted are invited to interview, and both stages must be attended for further consideration.' : 'Shortlisted applicants are interviewed. The published 2026 schedule identifies online admissions interviews for Accountancy, Business Management, Computer Science, Computing & Law, Economics, Information Systems and Social Science; the international route states that shortlisted non-Law applicants are interviewed.', rawStatement: isLaw(identity) ? 'Shortlisted applicants for Law must take a writing test. After the test, only applicants who have been further shortlisted will be invited to an interview. Only shortlisted applicants who attend both the writing test and the interview will be further considered.' : 'Shortlisted applicants for courses other than Law will be interviewed.', sourceUrl: isLaw(identity) ? datesUrl : internationalUrl, sourceName: `${schoolName} official international admissions route and important dates`, confidence: 0.99, note: 'This is a shortlist-stage condition, not a promise that every applicant receives an interview. No portfolio or audition is invented.' })
+    requirements.push({ id: id('requirement', identity, 'rounds'), ...common, field: 'application-rounds', status: 'verified-applicable', detail: 'AY2026/27 applications opened 17 November 2025 at 12:00 Singapore Standard Time and closed 19 March 2026 at 23:59. Required standardised scores and school-attested predicted results were due by 31 March 2026 where applicable; outcomes were notified February–July 2026.', rawStatement: 'Application Opening Date: 17 November 2025, 12.00pm Singapore Standard Time. Application Closing Date: 19 March 2026, 11.59pm Singapore Standard Time. Submit standardised test score by 31 March 2026.', sourceUrl: datesUrl, sourceName: `${schoolName} official AY2026/27 Important Dates`, confidence: 0.99, note: 'Dates are tied to the labelled AY2026/27 cycle and must not be silently reused for a future cycle.' })
+  }
+  return { costs, requirements }
+}
+
+const main = async () => {
+  const snapshot = JSON.parse(await readFile(identityPath, 'utf8')) as IdentitySnapshot
+  const identities = snapshot.records.filter((record) => record.schoolId === schoolId)
+  const catalog = snapshot.catalogs?.find((record) => record.schoolId === schoolId)
+  if (!catalog || catalog.status !== 'complete' || catalog.verifiedCount !== 11 || identities.length !== 11) throw new Error('SMU complete eleven-program catalogue is required before fee/field import.')
+  const { costs, requirements } = buildSmuProgramEvidence(identities)
+  await importCostReconciliation({ schoolId, records: costs, unresolved: [], catalogProgramCount: identities.length, checkedAt, methodology: 'Mapped the official AY2026/27 degree-category rows to every exact current SMU undergraduate identity. Law retains its separate published fee category; all other listed degrees use the common row. The numeric range preserves international Tuition Grant and non-subsidised states rather than averaging them.', note: 'All 11 exact undergraduate identities have degree-category-specific official annual tuition evidence. Living costs are intentionally separate.', excludedCount: 0 }, costPath)
+  await importRequirementReconciliation({ schoolId, records: requirements, unresolved: [], catalogProgramCount: identities.length, applicableProgramCount: identities.length, notApplicableProgramCount: 0, requiredFields: fields, checkedAt, methodology: 'Applied the labelled AY2026/27 international route across the closed eleven-program catalogue and retained programme exceptions exactly: Mathematics only for Economics and Computer Science; higher score thresholds and writing-test/interview sequence for Law. Dates remain cycle-bound.', note: `All ${identities.length * fields.length} application-field slots are closed for 11 exact programmes; 0 unresolved.`, }, requirementPath)
+  process.stdout.write(`SMU fees complete: ${costs.length}/11. Requirements complete: ${requirements.length}/55 field slots; 0 unresolved.\n`)
+}
+
+if (process.argv[1]?.endsWith('smu-program-fields.ts')) await main()

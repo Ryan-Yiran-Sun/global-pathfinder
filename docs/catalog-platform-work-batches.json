@@ -1,0 +1,1634 @@
+{
+  "generatedAt": "2026-07-30T21:28:20.295Z",
+  "methodology": "Throughput queue grouped by official site/data family. Complete institutions are excluded. A family batch reuses parsers, request scheduling, evidence caching and tests, but each institution still needs its own published denominator and the strict discovered = verified + excluded + unresolved invariant with unresolved = 0. Exact-page fees and application fields remain separate batches.",
+  "summary": {
+    "pendingInstitutions": 90,
+    "families": 8,
+    "reusableFamilyBatchInstitutions": 89
+  },
+  "batches": [
+    {
+      "family": "drupal-study-finder",
+      "institutionCount": 15,
+      "parallelism": 6,
+      "acquisitionMode": "shared-parser-probe-then-institution-configuration",
+      "records": [
+        {
+          "schoolId": "catalog-australia-24",
+          "name": "Charles Darwin University",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.cdu.edu.au/study/course/bachelor-health-services-management-whsm01",
+            "https://www.cdu.edu.au/study/tafe-courses",
+            "https://www.cdu.edu.au/study/pathway-courses",
+            "https://www.cdu.edu.au/study/short-courses",
+            "https://www.cdu.edu.au/study/short-courses/micro-credentials",
+            "https://www.cdu.edu.au/study/essentials/course-fees",
+            "https://www.cdu.edu.au/study/student-life/flexible-study-options",
+            "https://www.cdu.edu.au/international/english-language-courses",
+            "https://www.cdu.edu.au/research-and-innovation/higher-degree-research/scholarships",
+            "https://www.cdu.edu.au/files/publications/domestic-health-course-guide.pdf",
+            "https://www.cdu.edu.au/study/course/bachelor-health-sciencemaster-speech-pathology-hhssp1",
+            "https://www.cdu.edu.au/study/course/undergraduate-certificate-introduction-biomedical-science-nbios1",
+            "https://www.cdu.edu.au/study/course/bachelor-health-sciencemaster-physiotherapy-hhspt1",
+            "https://www.cdu.edu.au/study/course/diploma-health-science-yhsc02",
+            "https://facebook.com/sharer/sharer.php?u=https%3A//www.cdu.edu.au/study/course/bachelor-health-services-management-whsm01",
+            "https://twitter.com/intent/tweet/?url=https%3A//www.cdu.edu.au/study/course/bachelor-health-services-management-whsm01&text=Check%20out%20this%20amazing%20content%20Bachelor%20of%20Health%20Services%20Management%20%28WHSM01%20-%202026%29%20at%20CDU",
+            "https://www.linkedin.com/sharing/share-offsite/?url=https%3A//www.cdu.edu.au/study/course/bachelor-health-services-management-whsm01"
+          ]
+        },
+        {
+          "schoolId": "catalog-canada-4",
+          "name": "University of Ottawa",
+          "country": "Canada",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "toronto",
+          "name": "University of Toronto",
+          "country": "Canada",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://music.calendar.utoronto.ca/search-courses",
+            "https://music.calendar.utoronto.ca/course/HMU111H1",
+            "https://music.calendar.utoronto.ca/course/hmu125h1",
+            "https://music.calendar.utoronto.ca/course/hmu226h1",
+            "https://music.calendar.utoronto.ca/course/JMU210H1",
+            "https://music.calendar.utoronto.ca/course/JMU215H1",
+            "https://music.calendar.utoronto.ca/course/TMU105Y1",
+            "https://music.calendar.utoronto.ca/course/TMU107Y1",
+            "https://music.calendar.utoronto.ca/course/TMU130H1",
+            "https://music.calendar.utoronto.ca/course/TMU131H1",
+            "https://music.calendar.utoronto.ca/course/TMU132H1",
+            "https://music.calendar.utoronto.ca/course/TMU133H1",
+            "https://music.calendar.utoronto.ca/course/TMU230H1",
+            "https://music.calendar.utoronto.ca/course/TMU231H1",
+            "https://music.calendar.utoronto.ca/course/TMU232H1",
+            "https://music.calendar.utoronto.ca/course/JMU100Y1",
+            "https://music.calendar.utoronto.ca/course/JMU101Y1",
+            "https://music.calendar.utoronto.ca/course/JMU104Y1",
+            "https://music.calendar.utoronto.ca/course/JMU191Y1",
+            "https://music.calendar.utoronto.ca/course/JMU200Y1",
+            "https://music.calendar.utoronto.ca/course/JMU201Y1",
+            "https://music.calendar.utoronto.ca/course/JMU291Y1",
+            "https://music.calendar.utoronto.ca/course/dmu200y1",
+            "https://music.calendar.utoronto.ca/course/dmu201h1",
+            "https://music.calendar.utoronto.ca/course/CMU112H1",
+            "https://music.calendar.utoronto.ca/course/CMU113H1",
+            "https://music.calendar.utoronto.ca/course/HMU125H1",
+            "https://music.calendar.utoronto.ca/course/HMU226H1",
+            "https://music.calendar.utoronto.ca/course/MMU100H1",
+            "https://music.calendar.utoronto.ca/course/PMU184Y1",
+            "https://music.calendar.utoronto.ca/course/PMU284Y1",
+            "https://music.calendar.utoronto.ca/course/PMU110Y1",
+            "https://music.calendar.utoronto.ca/course/pmu115y1",
+            "https://music.calendar.utoronto.ca/course/pmu175y1",
+            "https://music.calendar.utoronto.ca/course/pmu182y1",
+            "https://music.calendar.utoronto.ca/course/pmu183y1",
+            "https://music.calendar.utoronto.ca/course/pmu190y1",
+            "https://music.calendar.utoronto.ca/course/pmu192y1",
+            "https://music.calendar.utoronto.ca/course/pmu195y1",
+            "https://music.calendar.utoronto.ca/course/tmu131h1"
+          ]
+        },
+        {
+          "schoolId": "catalog-nordic-europe-12",
+          "name": "University of Gothenburg",
+          "country": "Nordic Europe",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.gu.se/en/study-gothenburg/bachelors-programme-in-business-and-economics-s1eka",
+            "https://www.gu.se/studera/hitta-utbildning/ekonomie-kandidatprogram-s1eka",
+            "https://www.gu.se/en/study-in-gothenburg/programs-and-courses",
+            "https://www.gu.se/en/study-in-gothenburg/programs-and-courses/masters-programs",
+            "https://www.gu.se/en/study-in-gothenburg/programs-and-courses/bachelors-programs",
+            "https://www.gu.se/en/study-in-gothenburg/programs-and-courses/double-and-joint-degrees",
+            "https://www.gu.se/en/study-in-gothenburg/programs-and-courses/sustainability-labelled-programs",
+            "https://www.gu.se/en/study-gothenburg/study-options/find-courses",
+            "https://www.gu.se/en/study-gothenburg/study-options/find-syllabus-and-reading-list",
+            "https://www.gu.se/en/study-in-gothenburg/programs-and-courses/study-swedish",
+            "https://www.gu.se/en/study-in-gothenburg/programs-and-courses/university-studies-in-sweden",
+            "https://www.gu.se/en/study-in-gothenburg/apply/apply-for-masters-program",
+            "https://www.gu.se/en/study-in-gothenburg/apply/apply-for-bachelors-program",
+            "https://www.gu.se/en/study-in-gothenburg/apply/apply-for-free-standing-courses",
+            "https://www.gu.se/en/study-in-gothenburg/apply/key-dates-program-admission-2026",
+            "https://www.gu.se/en/study-in-gothenburg/exchange-student/courses",
+            "https://www.gu.se/en/study-in-gothenburg/incoming-exchange-student/apply-for-exchange-courses",
+            "https://www.gu.se/en/study-in-gothenburg/incoming-exchange-student/courses-taught-in-swedish-for-exchange-students",
+            "https://www.gu.se/en/study-in-gothenburg/after-your-studies/different-types-of-degrees",
+            "https://www.gu.se/en/study-in-gothenburg/after-your-studies/different-types-of-degrees/main-fields-of-study",
+            "https://www.gu.se/en/study-in-gothenburg/after-your-studies/different-types-of-degrees/qualifications-in-the-fine-applied-and-performing-arts",
+            "https://www.gu.se/en/doctoral-studies/doctoral-courses",
+            "https://www.gu.se/en/study-gothenburg/bachelors-programme-in-business-and-economics-s1eka/syllabus/44344fc0-834b-11f0-9c7b-35519b7c45bb",
+            "https://www.gu.se/en/study-gothenburg/bachelors-programme-in-business-economics-courses"
+          ]
+        },
+        {
+          "schoolId": "sheffield",
+          "name": "University of Sheffield",
+          "country": "United Kingdom",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://sheffield.ac.uk/las/undergraduate/courses/modern-languages-and-cultures-dual-degrees-2026-entry",
+            "https://sheffield.ac.uk/las/undergraduate/courses",
+            "https://sheffield.ac.uk/las/undergraduate/courses/east-asian-studies",
+            "https://sheffield.ac.uk/undergraduate/courses/2026/modern-languages-and-cultures-ba",
+            "https://sheffield.ac.uk/las/undergraduate/courses/music",
+            "https://sheffield.ac.uk/las/postgraduate/east-asian-studies-courses",
+            "https://sheffield.ac.uk/las/postgraduate/languages-cultures-courses",
+            "https://sheffield.ac.uk/las/postgraduate/music-courses",
+            "https://sheffield.ac.uk/courses",
+            "https://usic.sheffield.ac.uk/programmes",
+            "https://sheffield.ac.uk/schools/programmes",
+            "https://sheffield.ac.uk/courses/home",
+            "https://sheffield.ac.uk/undergraduate/courses/2027/music-and-modern-languages-cultures-ba",
+            "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-modern-languages-cultures-ba",
+            "https://sheffield.ac.uk/undergraduate/courses/2027/business-management-and-modern-languages-cultures-ba",
+            "https://sheffield.ac.uk/undergraduate/courses/2027/linguistics-and-modern-languages-cultures-ba",
+            "https://sheffield.ac.uk/undergraduate/courses/2027/english-and-modern-languages-cultures-ba",
+            "https://sheffield.ac.uk/undergraduate/courses/2027/history-and-modern-languages-cultures-ba",
+            "https://sheffield.ac.uk/undergraduate/courses/2026/music-and-modern-languages-cultures-ba",
+            "https://sheffield.ac.uk/undergraduate/courses/2026/politics-and-modern-languages-cultures-ba",
+            "https://sheffield.ac.uk/undergraduate/courses/2026/business-management-and-modern-languages-cultures-ba",
+            "https://sheffield.ac.uk/undergraduate/courses/2026/linguistics-and-modern-languages-cultures-ba",
+            "https://sheffield.ac.uk/undergraduate/courses/2026/english-and-modern-languages-cultures-ba",
+            "https://sheffield.ac.uk/undergraduate/courses/2026/history-and-modern-languages-cultures-ba"
+          ]
+        },
+        {
+          "schoolId": "cmu",
+          "name": "Carnegie Mellon University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.cmu.edu/tepper/programs/undergraduate-programs/economics",
+            "https://www.cmu.edu/tepper/programs/undergraduate-programs",
+            "https://www.cmu.edu/tepper/programs/mba",
+            "https://www.cmu.edu/tepper/programs/master-business-analytics",
+            "https://www.cmu.edu/tepper/programs/master-science-management",
+            "https://www.cmu.edu/tepper/programs/master-product-management",
+            "https://www.cmu.edu/tepper/programs/phd",
+            "https://www.cmu.edu/tepper/executive-education/program-finder",
+            "https://www.cmu.edu/tepper/executive-education/individual-programs",
+            "https://www.cmu.edu/tepper/executive-education/custom-programs",
+            "https://www.cmu.edu/tepper/programs/mba/online-hybrid",
+            "https://www.cmu.edu/index.php/tepper/programs",
+            "https://www.cmu.edu/index.php/tepper/programs/undergraduate-programs",
+            "https://www.cmu.edu/tepper/programs/undergraduate-programs/business-administration",
+            "https://www.cmu.edu/tepper/programs/undergraduate-programs/careers",
+            "https://www.cmu.edu/tepper/programs/undergraduate-programs/current-students",
+            "https://www.cmu.edu/tepper/programs/undergraduate-programs/curriculum",
+            "https://www.cmu.edu/tepper/programs/undergraduate-programs/curriculum/study-abroad",
+            "https://www.cmu.edu/tepper/programs/undergraduate-programs/advising",
+            "https://www.cmu.edu/tepper/programs/undergraduate-programs/student-clubs-and-organizations",
+            "https://www.cmu.edu/tepper/programs/undergraduate-programs/experiential-learning",
+            "https://www.cmu.edu/tepper/programs/undergraduate-programs/admissions",
+            "http://coursecatalog.web.cmu.edu/schools-colleges/tepper/undergraduateeconomicsprogram/",
+            "https://canvas.cmu.edu/courses/sis_course_id:syllabus-registry",
+            "https://www.cmu.edu/admission/majors-programs"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-19",
+          "name": "Emory University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://goizueta.emory.edu/undergraduate-business-degree",
+            "https://www.nursing.emory.edu/program-details/freshman-option-emory-and-oxford-students",
+            "https://www.emory.edu/academics/degrees-programs"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-23",
+          "name": "Ohio State University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://artsandsciences.osu.edu/academics/programs/majors/neuroscience-bs",
+            "https://artsandsciences.osu.edu/future-students/arts-and-sciences-summer-exploration-program",
+            "https://artsandsciences.osu.edu/future-students/arts-and-sciences-summer-exploration-program/department-summer-programming",
+            "https://artsandsciences.osu.edu/about/program-60",
+            "https://artsandsciences.osu.edu/about/program-60/about-program-60",
+            "https://artsandsciences.osu.edu/about/program-60/frequently-asked-questions",
+            "https://artsandsciences.osu.edu/about/program-60/how-participate",
+            "https://artsandsciences.osu.edu/about/program-60/how-participate/department-policies-program-60-participants",
+            "https://artsandsciences.osu.edu/about/program-60/participant-resources",
+            "https://artsandsciences.osu.edu/academics/programs/majors",
+            "https://artsandsciences.osu.edu/academics/programs/minors",
+            "https://artsandsciences.osu.edu/academics/programs/graduate",
+            "https://artsandsciences.osu.edu/academics/programs/certificates",
+            "https://artsandsciences.osu.edu/advising/declare-your-major",
+            "https://artsandsciences.osu.edu/advising/degree-planning",
+            "https://artsandsciences.osu.edu/advising/course-scheduling",
+            "https://artsandsciences.osu.edu/advising/adding-and-dropping-courses",
+            "https://artsandsciences.osu.edu/advising/capital-program",
+            "https://artsandsciences.osu.edu/future-students/build-your-community/transport-program",
+            "https://artsandsciences.osu.edu/future-students/admissions-information/academic-program-website-information",
+            "https://artsandsciences.osu.edu/academics/programs/majors/biochemistry-ba-bs",
+            "https://artsandsciences.osu.edu/academics/programs/majors/biology-ba-bs",
+            "https://artsandsciences.osu.edu/academics/programs/majors/chemistry-ba-bs",
+            "https://artsandsciences.osu.edu/academics/programs/majors/psychology-ba-bs",
+            "https://artsandsciences.osu.edu/academics/programs/minors/biochemistry",
+            "https://artsandsciences.osu.edu/academics/programs/minors/biology",
+            "https://artsandsciences.osu.edu/academics/programs/minors/chemistry",
+            "https://artsandsciences.osu.edu/academics/programs/minors/neuroscience",
+            "https://artsandsciences.osu.edu/academics/programs/minors/psychology",
+            "https://artsandsciences.osu.edu/academics/programs/graduate/biochemistry-ms-phd",
+            "https://artsandsciences.osu.edu/academics/programs/graduate/chemistry-ms-phd",
+            "https://artsandsciences.osu.edu/academics/programs/graduate/neuroscience-phd",
+            "https://artsandsciences.osu.edu/academics/programs/graduate/psychology-phd",
+            "https://artsandsciences.osu.edu/saml/login?destination=/academics/programs/majors/neuroscience-bs"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-38",
+          "name": "Rensselaer Polytechnic Institute",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://compsci.rpi.edu/programs/bs-computer-science",
+            "https://compsci.rpi.edu/programs",
+            "https://compsci.rpi.edu/programs/bs-ms-computer-science",
+            "https://compsci.rpi.edu/programs/bs-phd-accelerated-program",
+            "https://compsci.rpi.edu/programs/phd-computer-science",
+            "https://compsci.rpi.edu/programs/ms-computer-science",
+            "https://catalog.rpi.edu/preview_program.php?catoid=33&poid=9522&returnto=873",
+            "https://ccpd.rpi.edu/rpi-experience-program"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-54",
+          "name": "Temple University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.temple.edu/academics/degree-programs/psychology-major-la-psy-ba",
+            "https://www.temple.edu/academics/degree-programs",
+            "https://www.temple.edu/academics/courses-schedules",
+            "https://www.temple.edu/academics/dual-degree-programs",
+            "https://www.temple.edu/academics/honors-program",
+            "https://www.temple.edu/life-temple/arts-culture/arts-courses-open-all-temple-students",
+            "https://www.temple.edu/about/history-traditions/honorary-degrees",
+            "https://www.temple.edu/academics/degree-programs/psychology-major-la-psy-ba/careers-internships-opportunities",
+            "https://www.temple.edu/academics/degree-programs/psychology-major-la-psy-ba/required-courses",
+            "https://www.temple.edu/academics/degree-programs/psychology-major-la-psy-ba/research-facilities",
+            "https://www.temple.edu/academics/degree-programs/psychology-major-la-psy-ba/scholarships-financial-aid",
+            "https://www.temple.edu/academics/degree-programs/psychology-major-la-psy-ba/cla-psychology-ba-required-courses",
+            "https://www.temple.edu/academics/degree-programs/decision-neuroscience-phd-bu-dns-phd",
+            "https://www.temple.edu/academics/degree-programs/psychological-research-ms-la-psyr-ms",
+            "https://www.temple.edu/academics/degree-programs/psychology-phd-la-psy-phd",
+            "https://www.temple.edu/academics/degree-programs/sociology-ma-la-soc-ma",
+            "https://www.temple.edu/academics/degree-programs/sociology-phd-la-soc-phd",
+            "https://www.temple.edu/academics/degree-programs/communication-sciences-and-disorders-phd-hp-cscd-phd",
+            "https://www.temple.edu/academics/degree-programs/social-and-behavioral-sciences-mph-hp-sbsc-mph",
+            "https://www.temple.edu/academics/degree-programs/social-and-behavioral-sciences-phd-hp-sbsc-phd",
+            "https://www.temple.edu/academics/degree-programs/master-of-social-work-msw-sw-sswg-msw",
+            "https://www.temple.edu/academics/degree-programs/psychology-major-la-psy-ba/cla-psychology-ba-research"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-20",
+          "name": "Tufts University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.tufts.edu/graduate-programs",
+            "https://admissions.tufts.edu/discover-tufts/academics/majors-and-minors/"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-50",
+          "name": "University at Buffalo SUNY",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://suny.buffalostate.edu/programs/spanish",
+            "https://suny.buffalostate.edu/programs/bpid/108",
+            "https://suny.buffalostate.edu/programs/bpid/223",
+            "https://suny.buffalostate.edu/programs/bpid/589"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-46",
+          "name": "University of Arizona",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://eller.arizona.edu/programs/undergraduate/academics/ibe",
+            "https://eller.arizona.edu/programs/undergraduate/academics",
+            "https://eller.arizona.edu/programs/undergraduate/academics/business-majors",
+            "https://eller.arizona.edu/programs/undergraduate/academics/economics-majors",
+            "https://eller.arizona.edu/programs/undergraduate/academics/online",
+            "https://eller.arizona.edu/programs/undergraduate/academics/honors",
+            "https://eller.arizona.edu/programs/undergraduate/academics/complements",
+            "https://eller.arizona.edu/programs/undergraduate/academics/minors",
+            "https://eller.arizona.edu/programs/undergraduate/academics/courses",
+            "https://eller.arizona.edu/programs/undergraduate/current-students",
+            "https://eller.arizona.edu/programs",
+            "https://eller.arizona.edu/programs/finder",
+            "https://eller.arizona.edu/programs/undergraduate",
+            "https://eller.arizona.edu/programs/mba",
+            "https://eller.arizona.edu/programs/masters",
+            "https://eller.arizona.edu/programs/doctoral",
+            "https://eller.arizona.edu/programs/entrepreneurship",
+            "https://eller.arizona.edu/programs/non-degree",
+            "https://engineering.arizona.edu/pdfs/4-year-degree-plans/2025/Integrated-Business-Engineering-2026-27.pdf",
+            "https://eller.arizona.edu/programs/undergraduate/advising",
+            "https://catalog.arizona.edu/policy/program-graduation/general-education/curriculum",
+            "https://eller.arizona.edu/programs/undergraduate/graduation",
+            "https://eller.arizona.edu/programs/undergraduate/admissions",
+            "https://eller.arizona.edu/programs/undergraduate/professional-development",
+            "https://eller.arizona.edu/programs/undergraduate/global-programs",
+            "https://eller.arizona.edu/programs/undergraduate/be-weller-student-wellness",
+            "https://eller.arizona.edu/programs/undergraduate/student",
+            "https://eller.arizona.edu/programs/non-degree/professional-education",
+            "https://eller.arizona.edu/programs/non-degree/global",
+            "https://eller.arizona.edu/programs/non-degree/business-communication"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-9",
+          "name": "University of California San Diego",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://structures.ucsd.edu/academics/undergraduate-program",
+            "https://structures.ucsd.edu/academics/graduate-program",
+            "https://structures.ucsd.edu/academics/undergraduate-program/undergraduate-admission",
+            "https://structures.ucsd.edu/academics/undergraduate-program/requirements",
+            "https://sites.google.com/ucsd.edu/se-undergraduate-labs/design-and-lab-courses"
+          ]
+        },
+        {
+          "schoolId": "catalog-japan-10",
+          "name": "Hiroshima University",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": [
+            "https://www.hiroshima-u.ac.jp/en/schools/advanced_course",
+            "https://dsh.hiroshima-u.ac.jp/special_course",
+            "https://www.hiroshima-u.ac.jp/en/schools/cross_degree"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "wordpress-custom",
+      "institutionCount": 14,
+      "parallelism": 6,
+      "acquisitionMode": "shared-parser-probe-then-institution-configuration",
+      "records": [
+        {
+          "schoolId": "catalog-australia-11",
+          "name": "Curtin University",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://search.curtin.edu.au/results/courses?q=",
+            "https://www.curtin.edu.au/study/postgraduate-by-coursework/",
+            "https://www.curtin.edu.au/study/higher-degree-by-research/",
+            "https://www.curtin.edu.au/study/online-courses/",
+            "https://www.curtin.edu.au/study/applying/pathways/uniready-enabling-program/",
+            "https://www.curtin.edu.au/study/applying/pathways/switch-curtin-courses/",
+            "https://www.curtin.edu.au/study/applying/pathways/indigenous-enabling-courses/",
+            "https://www.curtin.edu.au/study/international-students/global-scholars-program/",
+            "https://www.curtin.edu.au/engage/outreach-offerings/curtin-rising-scholar-program/",
+            "https://www.curtin.edu.au/research/higher-degree-by-research/",
+            "https://www.curtin.edu.au/research/higher-degree-by-research/higher-degree-by-research-project-opportunities/",
+            "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-arts-bachelor-of-innovation--bb-artinn/",
+            "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-engineering-honours-bachelor-of-innovation--bb-eninno/",
+            "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-science-health-sciences-bachelor-of-innovation--bb-hlsinn/",
+            "https://study.curtin.edu.au/offering/course-ug-bachelor-of-laws-bachelor-of-innovation--bb-lawinn",
+            "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-science-nutrition-bachelor-of-innovation--bb-nutinn/",
+            "https://study.curtin.edu.au/offering/course-ug-bachelor-of-science-bachelor-of-innovation--bb-scinno",
+            "https://handbook.curtin.edu.au/courses/course-ug-bachelor-of-innovation--b-innovv2",
+            "https://www.curtin.edu.au/study/offering/course-ug-business-information-systems-major--mjru-binfs/",
+            "https://curtin.edu.au/study/offering/course-ug-business-law-major-bcom--mjru-bslaw/",
+            "https://curtin.edu.au/study/offering/course-ug-economics-major-bcom--mjru-econs/",
+            "https://curtin.edu.au/study/offering/course-ug-finance-major-bcom--mjru-fince/",
+            "https://curtin.edu.au/study/offering/course-ug-human-resource-management-major-bcom--mjru-hrmgm/",
+            "https://curtin.edu.au/study/offering/course-ug-international-business-major-bcom--mjru-intbu/",
+            "https://curtin.edu.au/study/offering/course-ug-logistics-and-supply-chain-management-major-bcom--mjru-lgscm/",
+            "https://curtin.edu.au/study/offering/course-ug-management-major-bcom--mjru-mngmt/",
+            "https://curtin.edu.au/study/offering/course-ug-marketing-major-bcom--mjru-mrktg/",
+            "https://curtin.edu.au/study/offering/course-ug-property-major-bcom--mjru-prpty/",
+            "https://www.curtin.edu.au/study/offering/course-ug-tourism-and-hospitality-major--mjru-trhos/",
+            "https://curtin.edu.au/study/offering/course-ug-accounting-for-business-decisions-specialisation--spuc-acctg/",
+            "https://www.curtin.edu.au/study/offering/course-ug-the-business-of-advertising-specialisation--spuc-advrt/",
+            "https://curtin.edu.au/study/offering/course-ug-business-law-and-policy-specialisation--spuc-bslaw/",
+            "https://curtin.edu.au/study/offering/course-ug-business-project-management-specialisation--spuc-bprjm/",
+            "https://curtin.edu.au/study/offering/course-ug-corporate-governance-specialisation--spuc-corpg/",
+            "https://curtin.edu.au/study/offering/course-ug-event-management-specialisation--spuc-evntm/",
+            "https://www.curtin.edu.au/study/offering/course-ug-fashion-marketing-specialisation--spuc-fshmk/",
+            "https://curtin.edu.au/study/offering/course-ug-information-management-in-business-specialisation--spuc-inmgt/",
+            "https://curtin.edu.au/study/offering/course-ug-international-management-specialisation--spuc-inbus/",
+            "https://curtin.edu.au/study/offering/course-ug-marketing-foundations-specialisation--spuc-mrktg/",
+            "https://curtin.edu.au/study/offering/course-ug-property-investment-specialisation--spuc-propt/"
+          ]
+        },
+        {
+          "schoolId": "catalog-canada-18",
+          "name": "Brock University",
+          "country": "Canada",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "nus",
+          "name": "National University of Singapore",
+          "country": "Singapore",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.comp.nus.edu.sg/programmes/ug/cs/",
+            "https://www.comp.nus.edu.sg/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.comp.nus.edu.sg%2Fprogrammes%2Fug%2Fcs%2F",
+            "https://www.comp.nus.edu.sg/programmes/",
+            "https://www.comp.nus.edu.sg/programmes/ug/ai/",
+            "https://www.comp.nus.edu.sg/programmes/ug/ba/",
+            "https://www.comp.nus.edu.sg/programmes/ug/bais/",
+            "https://www.comp.nus.edu.sg/programmes/ug/ceg/",
+            "https://www.comp.nus.edu.sg/programmes/ug/isc/",
+            "https://chs.nus.edu.sg/programmes/gi/",
+            "https://www.comp.nus.edu.sg/programmes/sp/",
+            "https://www.comp.nus.edu.sg/programmes/sp/c-innovators/",
+            "https://www.comp.nus.edu.sg/programmes/pg/phdcs/",
+            "https://www.comp.nus.edu.sg/programmes/pg/phdis/",
+            "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/",
+            "https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/",
+            "https://www.comp.nus.edu.sg/programmes/pg/mdft/",
+            "https://www.comp.nus.edu.sg/programmes/pg/certs/",
+            "https://www.comp.nus.edu.sg/programmes/pg/certcf/",
+            "https://scale.nus.edu.sg/programmes/undergraduate-programmes/btech-computing",
+            "https://www.comp.nus.edu.sg/wp-content/uploads/2025/11/NUS_Computing-Research-Bulletin_2025.pdf",
+            "https://www.comp.nus.edu.sg/programmes/ug/",
+            "https://www.nus.edu.sg/oam/undergraduate-programmes",
+            "https://www.comp.nus.edu.sg/programmes/ug/cs/curr/",
+            "https://www.comp.nus.edu.sg/programmes/ug/cs/tp/",
+            "https://www.comp.nus.edu.sg/programmes/sp/cdp/",
+            "https://www.comp.nus.edu.sg/programmes/sp/ddp/",
+            "https://www.comp.nus.edu.sg/programmes/ug/dmajor/",
+            "https://www.comp.nus.edu.sg/programmes/ug/minor/",
+            "https://www.comp.nus.edu.sg/programmes/ug/exemptions/",
+            "https://www.comp.nus.edu.sg/programmes/ug/project/",
+            "https://www.comp.nus.edu.sg/programmes/ug/scholarships/",
+            "https://www.comp.nus.edu.sg/programmes/ug/beyond/"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-15",
+          "name": "Boston University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.bu.edu/academics/sha/programs/bachelor-of-science-in-hospitality-administration/",
+            "https://www.bu.edu/academics/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.bu.edu%2Facademics%2Fsha%2Fprograms%2Fbachelor-of-science-in-hospitality-administration%2F",
+            "https://www.bu.edu/academics/bulletin/",
+            "https://www.bu.edu/academics/degree-programs/",
+            "https://www.bu.edu/academics/sha/programs/",
+            "https://www.bu.edu/academics/sha/courses/",
+            "https://www.bu.edu/academics/bulletin/abbreviations-and-symbols/",
+            "https://www.bu.edu/academics/sha/programs/master-of-management-in-hospitality/",
+            "https://www.bu.edu/academics/sha/programs/ms-in-hospitality-management/",
+            "https://www.bu.edu/academics/sha/programs/ms/",
+            "https://www.bu.edu/academics/sha/programs/sport-entertainment-management/",
+            "https://www.bu.edu/academics/sha/programs/bs-in-hospitality-communication/",
+            "https://www.bu.edu/academics/sha/programs/graduate-certificate-in-advanced-hospitality-management/",
+            "https://www.bu.edu/academics/sha/programs/events-management/",
+            "https://www.bu.edu/academics/sha/programs/graduate-certificate-in-hospitality-management/",
+            "https://www.bu.edu/academics/sha/programs/event-management-public-relations-minor/",
+            "https://www.bu.edu/academics/sha/programs/minor/",
+            "https://www.bu.edu/academics/sha/programs/minor-2/",
+            "https://www.bu.edu/academics/sha/programs/other-minors/",
+            "https://www.bu.edu/academics/sha/programs/study-abroad-and-internship-programs/"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-7",
+          "name": "University of California Berkeley",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://eecs.berkeley.edu/academics/undergraduate/compare-majors/",
+            "https://eecs.berkeley.edu/academics/graduate/industry-programs/",
+            "https://eecs.berkeley.edu/academics/graduate/research-programs/",
+            "https://eecs.berkeley.edu/academics/graduate/recommended-coursework/",
+            "https://eecs.berkeley.edu/academics/courses/",
+            "https://www2.eecs.berkeley.edu/Courses/EE/",
+            "https://www2.eecs.berkeley.edu/Courses/CS/",
+            "https://eecs.berkeley.edu/people/staff/course-support-staff/",
+            "https://guide.berkeley.edu/undergraduate/degree-programs/computer-science/",
+            "https://eecs.berkeley.edu/industry/corporate-access-program/"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-8",
+          "name": "University of California Los Angeles",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://catalog.registrar.ucla.edu/major/2023/psychologyba",
+            "https://registrar.ucla.edu/archives/general-catalog-archive/general-catalog-2021-2030",
+            "https://catalog.registrar.ucla.edu/UCLA-and-General-Catalog-Information"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-48",
+          "name": "University of Delaware",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.cis.udel.edu/academics/undergraduate-programs/bscs/",
+            "https://www.cis.udel.edu/academics/graduate-programs/",
+            "https://www.cis.udel.edu/academics/graduate-programs/ms-in-artificial-intelligence/",
+            "https://www.cis.udel.edu/academics/graduate-programs/master-of-science-in-computer-science/",
+            "https://www.cis.udel.edu/academics/graduate-programs/phd-in-computer-science/",
+            "https://www.cis.udel.edu/academics/graduate-programs/bioinformatics-ms-phd/",
+            "https://www.cis.udel.edu/academics/graduate-programs/mba-ms-in-computer-science/",
+            "https://www.cis.udel.edu/academics/graduate-programs/computer-science-4-plus-1-bs-ms-in-artificial-intelligence/",
+            "https://www.cis.udel.edu/academics/graduate-programs/4-plus-1-bachelors-cs-masters-program/",
+            "https://www.cis.udel.edu/academics/graduate-programs/graduate-certificates/",
+            "https://www.cis.udel.edu/academics/graduate-programs/graduate-admissions/",
+            "https://www.cis.udel.edu/academics/graduate-programs/professional-development-awards/",
+            "https://www.cis.udel.edu/academics/graduate-programs/graduate-resources/",
+            "https://www.cis.udel.edu/academics/undergraduate-programs/",
+            "https://www.cis.udel.edu/academics/undergraduate-programs/informationsystems/",
+            "https://www.cis.udel.edu/academics/undergraduate-programs/independent-study/",
+            "https://www.cis.udel.edu/academics/undergraduate-programs/undergraduate-research/",
+            "https://www.cis.udel.edu/academics/undergraduate-programs/undergraduate-faqs/",
+            "https://www.cis.udel.edu/academics/undergraduate-programs/resources/",
+            "https://www.cis.udel.edu/academics/undergraduate-programs/cis-student-clubs/",
+            "https://catalog.udel.edu/preview_program.php?catoid=94&poid=92806",
+            "https://catalog.udel.edu/preview_program.php?catoid=94&poid=93056",
+            "https://catalog.udel.edu/preview_program.php?catoid=94&poid=92809",
+            "https://catalog.udel.edu/preview_program.php?catoid=94&poid=93057",
+            "https://catalog.udel.edu/preview_program.php?catoid=94&poid=93055",
+            "https://catalog.udel.edu/preview_program.php?catoid=94&poid=93054",
+            "https://catalog.udel.edu/preview_program.php?catoid=94&poid=93058",
+            "https://catalog.udel.edu/preview_program.php?catoid=94&poid=93059",
+            "https://catalog.udel.edu/preview_program.php?catoid=94&poid=93053",
+            "https://catalog.udel.edu/preview_program.php?catoid=90&poid=78144",
+            "https://catalog.udel.edu/preview_program.php?catoid=90&poid=78147",
+            "https://catalog.udel.edu/preview_program.php?catoid=87&poid=75511",
+            "https://catalog.udel.edu/preview_program.php?catoid=87&poid=75514",
+            "https://services.udel.edu/TDClient/32/Portal/Requests/ServiceCatalog?CategoryID=101"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-10",
+          "name": "University of Michigan",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-united-states-13",
+          "name": "University of Washington",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-japan-6",
+          "name": "Hokkaido University",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": [
+            "https://www.global.hokudai.ac.jp/about/honorary-degree-recipients/",
+            "https://www.global.hokudai.ac.jp/research-education/one-program-for-global-goals/",
+            "https://www.global.hokudai.ac.jp/research-education/double-degree-and-cooperative-research-guidance/",
+            "https://www.global.hokudai.ac.jp/research-education/outbound-programs/",
+            "https://www.global.hokudai.ac.jp/research-education/open-courseware/",
+            "https://www.global.hokudai.ac.jp/campus-life/japanese-language-courses/"
+          ]
+        },
+        {
+          "schoolId": "catalog-japan-4",
+          "name": "Nagoya University",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": [
+            "https://en.nagoya-u.ac.jp/news/events/g30-international-programs-admissions-webinar-summer-2026/",
+            "https://en.nagoya-u.ac.jp/news/articles/nagoya-university-gsid-announces-adb-japan-scholarship-program-applications-for-2027/",
+            "https://en.nagoya-u.ac.jp/news/articles_category/education_programs/",
+            "https://en.nagoya-u.ac.jp/news/articles/graduate-school-of-international-development-announces-special-admission-for-leading-professionals-doctoral-program-cambodia-and-philippines/",
+            "https://en.nagoya-u.ac.jp/news/articles/university-of-freiburg-welcomes-delegation-from-nagoya-university-to-celebrate-opening-of-global-campus-and-renewal-of-joint-degree-program-in-medicine/"
+          ]
+        },
+        {
+          "schoolId": "catalog-japan-14",
+          "name": "Sophia University",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": [
+            "https://www.sophia.ac.jp/jpn/academics/otherprograms/",
+            "https://www.sophia.ac.jp/jpn/campuslife/kagai/program/",
+            "https://www.sophia.ac.jp/jpn/campuslife/career/program/",
+            "https://www.sophia.ac.jp/jpn/admissions-and-aid/degree/",
+            "https://www.sophia.ac.jp/jpn/admissions-and-aid/exchangeprograms/"
+          ]
+        },
+        {
+          "schoolId": "catalog-japan-19",
+          "name": "Tokyo University of the Arts",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": [
+            "https://www.geidai.ac.jp/department/gs_fine_art/independent_course",
+            "https://www.geidai.ac.jp/department/gs_music/independent_course",
+            "https://www.geidai.ac.jp/department/music/practical_music_course",
+            "https://www.geidai.ac.jp/life/courses",
+            "https://www.geidai.ac.jp/life/courses/calendar",
+            "https://www.geidai.ac.jp/life/courses/curriculum",
+            "https://www.geidai.ac.jp/life/courses/syllabus",
+            "https://www.geidai.ac.jp/life/courses/timetable",
+            "https://www.geidai.ac.jp/life/courses/ttc",
+            "https://www.geidai.ac.jp/life/courses/guidelines",
+            "https://www.geidai.ac.jp/life/courses/no_lecture",
+            "https://www.geidai.ac.jp/life/courses/lecture_cancellation",
+            "https://museum-start.jp/program/family/mikatalabo",
+            "https://sharen.geidai.ac.jp/about/bulletin.html"
+          ]
+        },
+        {
+          "schoolId": "catalog-japan-12",
+          "name": "Waseda University",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": []
+        }
+      ]
+    },
+    {
+      "family": "official-api-or-custom",
+      "institutionCount": 54,
+      "parallelism": 4,
+      "acquisitionMode": "endpoint-discovery-then-structure-cluster",
+      "records": [
+        {
+          "schoolId": "catalog-australia-20",
+          "name": "Edith Cowan University",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-australia-9",
+          "name": "Griffith University",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-australia-12",
+          "name": "La Trobe University",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "macquarie",
+          "name": "Macquarie University",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-australia-22",
+          "name": "Murdoch University",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.murdoch.edu.au/study/courses/study-areas/allied-health",
+            "https://www.murdoch.edu.au/study/courses",
+            "https://www.murdoch.edu.au/study/courses/find-a-course",
+            "https://www.murdoch.edu.au/study/courses/study-areas",
+            "https://www.murdoch.edu.au/study/courses/study-online",
+            "https://www.murdoch.edu.au/study/courses/award-titles-and-abbreviations",
+            "https://www.murdoch.edu.au/study/why-choose-murdoch/flexible-study-options",
+            "https://www.murdoch.edu.au/study/why-choose-murdoch/flexible-study-options/attendance-modes",
+            "https://www.murdoch.edu.au/study/why-choose-murdoch/personalised-courses",
+            "https://www.murdoch.edu.au/study/international-students/study-abroad-and-exchange/our-social-program",
+            "https://www.murdoch.edu.au/study/how-to-apply/entry-requirements/university-preparation-courses",
+            "https://www.murdoch.edu.au/study/how-to-apply/entry-requirements/english-language-courses",
+            "https://www.murdoch.edu.au/study/how-to-apply/apply-for-a-research-degree",
+            "https://www.murdoch.edu.au/study/how-to-apply/year-12-early-offer-program",
+            "https://www.murdoch.edu.au/study/fees/course-fees",
+            "https://www.murdoch.edu.au/study/fees/course-fees/2027-fees",
+            "https://www.murdoch.edu.au/study/scholarships/student-loans/us-william-d-ford-direct-loan-program",
+            "https://www.murdoch.edu.au/collaborate/education/teachers-and-advisors/school-programs",
+            "https://www.murdoch.edu.au/explore/about-murdoch/honorary-degrees",
+            "https://www.murdoch.edu.au/explore/work-at-murdoch/graduate-program",
+            "https://www.murdoch.edu.au/explore/support-services/elite-athlete-program",
+            "https://www.murdoch.edu.au/explore/support-services/elite-athlete-program/elite-athlete-support-fund",
+            "https://www.murdoch.edu.au/explore/support-services/kulbardi-aboriginal-centre/k-track-enabling-program",
+            "https://goto.murdoch.edu.au/Courses",
+            "https://www.murdoch.edu.au/course/undergraduate/b1348",
+            "https://www.murdoch.edu.au/course/undergraduate/b1422",
+            "https://www.murdoch.edu.au/course/postgraduate/m1325",
+            "https://www.murdoch.edu.au/course/postgraduate/m1143",
+            "https://www.murdoch.edu.au/course/postgraduate/m1300",
+            "https://goto.murdoch.edu.au/CoursesAlliedHealth",
+            "https://www.gooduniversitiesguide.com.au/course-provider/search?query=+murdoch+university&name=+murdoch+university"
+          ]
+        },
+        {
+          "schoolId": "melbourne",
+          "name": "University of Melbourne",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-australia-14",
+          "name": "University of Newcastle Australia",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-australia-15",
+          "name": "University of Tasmania",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-australia-3",
+          "name": "University of Western Australia",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.uwa.edu.au/study/explore-courses",
+            "https://www.uwa.edu.au/research/research-degrees",
+            "https://www.uwa.edu.au/study/explore-courses/find-a-course",
+            "https://www.uwa.edu.au/study/explore-courses/study-areas",
+            "https://www.uwa.edu.au/study/explore-courses/undergraduate",
+            "https://www.uwa.edu.au/study/explore-courses/postgraduate",
+            "https://www.uwa.edu.au/study/explore-courses/higher-degree-by-research",
+            "https://www.uwa.edu.au/study/explore-courses/assured-pathways",
+            "https://www.uwa.edu.au/study/explore-courses/short-courses",
+            "https://www.uwa.edu.au/study/explore-courses/our-courses-explained",
+            "https://www.uwa.edu.au/study/how-to-apply/higher-degree-by-research",
+            "https://www.uwa.edu.au/study/courses",
+            "https://www.uwa.edu.au/study/courses/bachelor-of-commerce",
+            "https://seek.uwa.edu.au/course-enquire?studyLevel=Undergraduate&aoi=Law&coursename=Bachelor%20of%20Commerce&coursecode=BP002",
+            "https://www.uwa.edu.au/study/courses/accounting",
+            "https://www.uwa.edu.au/study/courses/business-analytics",
+            "https://www.uwa.edu.au/study/courses/business-economics",
+            "https://www.uwa.edu.au/study/courses/business-law",
+            "https://www.uwa.edu.au/study/courses/finance",
+            "https://www.uwa.edu.au/study/courses/human-resource-management",
+            "https://www.uwa.edu.au/study/courses/management",
+            "https://www.uwa.edu.au/study/courses/marketing",
+            "https://advertisingcouncil.org.au/courses/jumpstart-wa/",
+            "https://www.uwa.edu.au/study/Courses/Business-Analytics",
+            "https://www.uwa.edu.au/seek-wisdom/seekers-space/courses-and-careers/business-and-commerce/2020/07/whats-the-difference-between-a-bbus-and-bcomm",
+            "https://www.uwa.edu.au/seek-wisdom/seekers-space/courses-and-careers/business-and-commerce/2023/06/Championing-Diversity-Women-in-Economics-and-Finance"
+          ]
+        },
+        {
+          "schoolId": "catalog-australia-18",
+          "name": "Western Sydney University",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "mcgill",
+          "name": "McGill University",
+          "country": "Canada",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.mcgill.ca/anatomy/undergraduate/programs/honours",
+            "https://www.mcgill.ca/anatomy/undergraduate/programs",
+            "https://www.mcgill.ca/anatomy/undergraduate/programs/liberal",
+            "https://www.mcgill.ca/anatomy/undergraduate/programs/major",
+            "https://www.mcgill.ca/anatomy/undergraduate/courses",
+            "https://coursecatalogue.mcgill.ca/en/undergraduate/science/programs/anatomy-cell-biology/anatomy-cell-biology-honours-bsc/",
+            "https://www.mcgill.ca/anatomy/files/anatomy/acb_honours_program_-_updated_sept_2025.pdf",
+            "https://www.mcgill.ca/anatomy/files/anatomy/acb_honours_program_application_2024-2025.pdf",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=ANAT-212",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=ANAT-261",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=ANAT-262",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=BIOL-200",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=BIOL-202",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202605&courses=CHEM-212",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=CHEM-212",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=PHGY-209",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=PHGY-210",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=ANAT-214",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=BIOL-301",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=BIOL-301",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202605&courses=CHEM-222",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=CHEM-222",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=MIMM-214",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202605&courses=MATH-203",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=MATH-203",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=MATH-203",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=PSYC-204",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=PSYC-204",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202605&courses=ANAT-432",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=ANAT-314",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=ANAT-321",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=ANAT-322",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=ANAT-323",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=ANAT-365",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202609&courses=ANAT-381",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=ANAT-416",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=ANAT-458",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=ANAT-514",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=ANAT-541",
+            "https://vsb.mcgill.ca/vsb/criteria.jsp?term=202701&courses=ANAT-542"
+          ]
+        },
+        {
+          "schoolId": "alberta",
+          "name": "University of Alberta",
+          "country": "Canada",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "ubc",
+          "name": "University of British Columbia",
+          "country": "Canada",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-canada-13",
+          "name": "University of Guelph",
+          "country": "Canada",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://calendar.uoguelph.ca/undergraduate-calendar/degree-programs/bachelor-computing-bcomp/",
+            "https://www.uoguelph.ca/programs/computer-science",
+            "https://www.uoguelph.ca/programs/software-engineering"
+          ]
+        },
+        {
+          "schoolId": "catalog-canada-7",
+          "name": "University of Victoria",
+          "country": "Canada",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://continuingstudies.uvic.ca/humanities-social-sciences-and-law/programs/intercultural-studies-and-practice",
+            "https://continuingstudies.uvic.ca/Account/Courses",
+            "https://continuingstudies.uvic.ca/study-options/programs",
+            "https://continuingstudies.uvic.ca/programs",
+            "https://continuingstudies.uvic.ca/study-options/programs/online-programs",
+            "https://continuingstudies.uvic.ca/study-options/programs/credit-programs",
+            "https://continuingstudies.uvic.ca/study-options/programs/indigenous-focused-programs",
+            "https://continuingstudies.uvic.ca/international-students/international-programs",
+            "https://continuingstudies.uvic.ca/study-options/programs/new-programs",
+            "https://continuingstudies.uvic.ca/study-options/programs/un-accredited-sustainable-development-training",
+            "https://continuingstudies.uvic.ca/study-options/programs/credentials-overview",
+            "https://continuingstudies.uvic.ca/study-options/programs/credentials-overview/diplomas",
+            "https://continuingstudies.uvic.ca/study-options/programs/credentials-overview/certificates",
+            "https://continuingstudies.uvic.ca/study-options/programs/credentials-overview/micro-credentials",
+            "https://continuingstudies.uvic.ca/study-options/programs/credentials-overview/digital-credentials",
+            "https://continuingstudies.uvic.ca/study-options/programs/helpful-resources",
+            "https://continuingstudies.uvic.ca/info-for/professional-programming/career-coach",
+            "https://continuingstudies.uvic.ca/study-options/courses",
+            "https://continuingstudies.uvic.ca/courses",
+            "https://continuingstudies.uvic.ca/study-options/courses/online-courses",
+            "https://continuingstudies.uvic.ca/study-options/courses/course-collections",
+            "https://continuingstudies.uvic.ca/study-options/courses/calendar",
+            "https://continuingstudies.uvic.ca/study-options/courses/west-shore-courses",
+            "https://continuingstudies.uvic.ca/courses?location=N/A%20-%20Online",
+            "https://continuingstudies.uvic.ca/courses?location=UVic%20campus",
+            "https://continuingstudies.uvic.ca/study-options/courses/helpful-resources",
+            "https://continuingstudies.uvic.ca/study-options/custom-learning-solutions",
+            "https://continuingstudies.uvic.ca/study-options/custom-learning-solutions/domestic-cls",
+            "https://continuingstudies.uvic.ca/study-options/custom-learning-solutions/international-cls",
+            "https://continuingstudies.uvic.ca/info-for/professional-programming",
+            "https://continuingstudies.uvic.ca/info-for/professional-development/professional-programs",
+            "https://continuingstudies.uvic.ca/info-for/professional-development/funded-programs",
+            "https://continuingstudies.uvic.ca/info-for/community-programming",
+            "https://continuingstudies.uvic.ca/international-students/international-programming",
+            "https://continuingstudies.uvic.ca/info-for/undergraduate-students/concurrent-programs",
+            "https://continuingstudies.uvic.ca/info-for/undergraduate-students/programs-for-after-graduation",
+            "https://continuingstudies.uvic.ca/info-for/undergraduate-students/courses-for-general-interest",
+            "https://continuingstudies.uvic.ca/business-and-management/programs/student-resources/program-policies",
+            "https://continuingstudies.uvic.ca/info-for/professional-programming/uvic-staff-rate",
+            "https://continuingstudies.uvic.ca/info-for/professional-programming/uvic-grad-rate"
+          ]
+        },
+        {
+          "schoolId": "sciences-po",
+          "name": "Sciences Po",
+          "country": "France",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.sciencespo.fr/fr/formations/programme-echange/",
+            "https://www.sciencespo.fr/fr/formations/programme-echange/venir/",
+            "https://www.sciencespo.fr/fr/formations/programme-echange/partir/",
+            "https://www.sciencespo.fr/fr/formations/programmes-courts-internationaux/",
+            "https://www.sciencespo.fr/fr/admissions-bourses/programmes-courts-internationaux/"
+          ]
+        },
+        {
+          "schoolId": "catalog-germany-12",
+          "name": "Goethe University Frankfurt",
+          "country": "Germany",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-germany-3",
+          "name": "Humboldt University of Berlin",
+          "country": "Germany",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.hu-berlin.de/en/study/study-programme/details/protestant-theology-bachelor-of-arts-primary-school-teaching",
+            "https://www.hu-berlin.de/forschung-lehre/wissenschaftliche-karriere/postdoc-phase/finanzierung/foerderprogramme"
+          ]
+        },
+        {
+          "schoolId": "catalog-germany-17",
+          "name": "Leipzig University",
+          "country": "Germany",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.uni-leipzig.de/en/studium/vor-dem-studium/aufbau-des-studiums/bachelors-degrees"
+          ]
+        },
+        {
+          "schoolId": "catalog-germany-2",
+          "name": "LMU Munich",
+          "country": "Germany",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-germany-10",
+          "name": "University of Cologne",
+          "country": "Germany",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-germany-7",
+          "name": "University of Mannheim",
+          "country": "Germany",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.uni-mannheim.de/studium/von-mannheim-ins-ausland/double-und-joint-degree-programme/",
+            "https://www.uni-mannheim.de/studium/von-mannheim-ins-ausland/landesprogramme/",
+            "https://www.uni-mannheim.de/studium/von-mannheim-ins-ausland/landesprogramm-north-carolina/",
+            "https://www.uni-mannheim.de/studium/von-mannheim-ins-ausland/landesprogramm-north-carolina/austausch-nach-baden-wuerttemberg/",
+            "https://www.uni-mannheim.de/studium/von-mannheim-ins-ausland/landesprogramm-north-carolina/austausch-nach-north-carolina/",
+            "https://www.uni-mannheim.de/studium/von-mannheim-ins-ausland/landesprogramm-north-carolina/bw-nc-faculty-mobility-program/",
+            "https://www.uni-mannheim.de/studium/vom-ausland-nach-mannheim/double-und-joint-degree-programme/",
+            "https://www.uni-mannheim.de/forschung/promotion/promovieren-in-mannheim/promotionsprogramme/",
+            "https://www.uni-mannheim.de/nachhaltigkeit/in-der-forschung/gastwissenschaftler-innenprogramm/"
+          ]
+        },
+        {
+          "schoolId": "catalog-germany-15",
+          "name": "University of Stuttgart",
+          "country": "Germany",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.uni-stuttgart.de/system/modules/de.stuttgart.uni.v3.zsb/resources/programfact/css/programfact.css",
+            "https://www.uni-stuttgart.de/en/research/alliances-and-projects/eu-programs/",
+            "https://www.uni-stuttgart.de/en/research/early-career-researchers/doctoral-degree-studies/",
+            "https://www.uni-stuttgart.de/en/research/early-career-researchers/doctoral-degree-studies/fivesteps/",
+            "https://www.uni-stuttgart.de/en/research/early-career-researchers/doctoral-degree-studies/enrollment/",
+            "https://www.uni-stuttgart.de/en/research/early-career-researchers/doctoral-degree-studies/stipends-support/",
+            "https://www.uni-stuttgart.de/en/research/early-career-researchers/doctoral-degree-studies/graduate-schools-graduate-colleges-doctoral-programs/",
+            "https://www.uni-stuttgart.de/en/research/early-career-researchers/doctoral-degree-studies/contact/",
+            "https://www.uni-stuttgart.de/en/study/study-programs/",
+            "https://www.uni-stuttgart.de/en/study/bachelor-programs/",
+            "https://www.uni-stuttgart.de/en/study/master-programs/",
+            "https://www.uni-stuttgart.de/en/study/application/international-degree/",
+            "https://www.uni-stuttgart.de/en/study/application/international-degree/language-prerequisites/",
+            "https://www.uni-stuttgart.de/en/study/application/international-degree/application/",
+            "https://www.uni-stuttgart.de/en/study/application/international-degree/preparatory-college/",
+            "https://www.uni-stuttgart.de/en/study/application/international-degree/double-masters/",
+            "https://www.uni-stuttgart.de/en/study/application/international-non-degree/",
+            "https://www.uni-stuttgart.de/en/study/application/international-non-degree/erasmus-mundus/",
+            "https://www.uni-stuttgart.de/en/study/application/international-non-degree/erasmus/",
+            "https://www.uni-stuttgart.de/en/study/application/international-non-degree/erasmus/faq/",
+            "https://www.uni-stuttgart.de/en/study/application/international-non-degree/overseas/",
+            "https://www.uni-stuttgart.de/en/study/application/international-non-degree/overseas/faq/",
+            "https://www.uni-stuttgart.de/en/study/counseling/degree-program-managers/",
+            "https://www.uni-stuttgart.de/en/study/degrees/",
+            "https://www.uni-stuttgart.de/en/study/degrees/bachelor/",
+            "https://www.uni-stuttgart.de/en/study/degrees/master/",
+            "https://www.uni-stuttgart.de/en/study/international/degree/",
+            "https://www.uni-stuttgart.de/en/study/international/non-degree/",
+            "https://www.uni-stuttgart.de/en/study/international/german-courses/",
+            "https://www.uni-stuttgart.de/en/study/international/german-courses/study-preparation/",
+            "https://www.uni-stuttgart.de/en/study/international/german-courses/intensive/",
+            "https://www.uni-stuttgart.de/en/study/international/german-courses/intensive/faq/",
+            "https://www.uni-stuttgart.de/en/study/international/short-term/OBW-program/",
+            "https://www.uni-stuttgart.de/en/study/study-choice/study-program-information-day/",
+            "https://www.uni-stuttgart.de/en/study/bachelor-programs/sport-sciences-b.a.-minor-subject/",
+            "https://www.uni-stuttgart.de/en/study/bachelor-programs/sport-sciences-b.a.-minor-subject/program-structure/",
+            "https://www.uni-stuttgart.de/en/study/bachelor-programs/sport-sciences-b.a.-minor-subject/skills-and-interests/",
+            "https://www.uni-stuttgart.de/en/study/bachelor-programs/sport-sciences-b.a.-minor-subject/perspectives/",
+            "https://www.uni-stuttgart.de/en/study/bachelor-programs/sport-sciences-b.a.-minor-subject/info-hub/",
+            "https://www.uni-stuttgart.de/en/study/bachelor-programs/sport-sciences-b.a.-minor-subject/application/"
+          ]
+        },
+        {
+          "schoolId": "catalog-germany-8",
+          "name": "University of Tübingen",
+          "country": "Germany",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://uni-tuebingen.de/en/study/application-and-enrollment/bachelors-degree/",
+            "https://uni-tuebingen.de/universitaet/equity/foerderprogramme/",
+            "https://uni-tuebingen.de/international/studierende-aus-dem-ausland/degree-seeking-students/individuelle-beratung/",
+            "https://uni-tuebingen.de/international/studierende-aus-dem-ausland/degree-seeking-students/",
+            "https://uni-tuebingen.de/international/studierende-aus-dem-ausland/virtuelle-und-kurzzeit-programme/",
+            "https://uni-tuebingen.de/weiterbildung/programm/",
+            "https://uni-tuebingen.de/international/studierende-aus-dem-ausland/degree-seeking-students/bewerbung-fuer-internationale-studierende/"
+          ]
+        },
+        {
+          "schoolId": "catalog-nordic-europe-13",
+          "name": "Aalborg University",
+          "country": "Nordic Europe",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-nordic-europe-1",
+          "name": "Technical University of Denmark",
+          "country": "Nordic Europe",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-nordic-europe-0",
+          "name": "University of Copenhagen",
+          "country": "Nordic Europe",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-nordic-europe-14",
+          "name": "University of Southern Denmark",
+          "country": "Nordic Europe",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.sdu.dk/da/mit_studie/sdu_talent/talentprogrammer"
+          ]
+        },
+        {
+          "schoolId": "ntu-sg",
+          "name": "Nanyang Technological University",
+          "country": "Singapore",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.ntu.edu.sg/spms/admissions/undergrad/detail/bachelor-of-engineering-in-environmental-engineering-with-second-major-in-future-foods",
+            "https://www.ntu.edu.sg/about-us/facts-figures/total-graduate-output---first-degree-higher-degree",
+            "https://www.ntu.edu.sg/about-us/sustainability/sustainability-education/undergraduate-programmes",
+            "https://www.ntu.edu.sg/about-us/sustainability/sustainability-education/postgraduate-programmes",
+            "https://www.ntu.edu.sg/admissions/graduate/coursework",
+            "https://www.ntu.edu.sg/admissions/graduate/coursework/articles",
+            "https://www.ntu.edu.sg/admissions/graduate/joint-graduate-programmes",
+            "https://www.ntu.edu.sg/education/degree-programmes",
+            "https://www.ntu.edu.sg/education/inspire/interdisciplinary-collaborative-core-(icc)/icc-courses",
+            "https://www.ntu.edu.sg/education/inspire/CTLP/courses-and-workshops",
+            "https://www.ntu.edu.sg/education/student-exchanges/exchange-programmes",
+            "https://www.ntu.edu.sg/education/student-exchanges/exchange-programmes/gem-explorer",
+            "https://www.ntu.edu.sg/education/student-exchanges/exchange-programmes/inbound-programmes",
+            "https://www.ntu.edu.sg/education/student-exchanges/short-term-programmes",
+            "https://www.ntu.edu.sg/education/student-exchanges/short-term-programmes/gem-discoverer",
+            "https://www.ntu.edu.sg/education/student-exchanges/short-term-programmes/gem-discoverer-asean-summer",
+            "https://www.ntu.edu.sg/education/student-exchanges/inbound-programmes/NTU-Welcomes-IISMA",
+            "https://www.ntu.edu.sg/education/academic-services/verification-of-degrees",
+            "https://www.ntu.edu.sg/education/academic-services/mailing-of-degree-certificate",
+            "https://www.ntu.edu.sg/education/academic-services/replacement-of-degree-certificate",
+            "https://www.ntu.edu.sg/innovation/programmes",
+            "https://www.ntu.edu.sg/life-at-ntu/student-life/academic-and-career-development/student-talent-development-programme",
+            "https://www.ntu.edu.sg/life-at-ntu/health-and-safety/services/programmes-and-services",
+            "https://www.ntu.edu.sg/life-at-ntu/health-and-safety/ai-enabled-university-safety---health-programmes",
+            "https://www.ntu.edu.sg/life-at-ntu/health-and-safety/ntu-sports-safety-programme",
+            "https://www.ntu.edu.sg/education/undergraduate-programme/%7B%7B=%20item.url%20%7D%7D",
+            "https://www.ntu.edu.sg/admissions/undergraduate-programmes",
+            "https://www.ntu.edu.sg/cceb/fst/education/Undergraduate-Programmes/second-major-in-future-foods",
+            "https://www.ntu.edu.sg/spms/admissions/undergrad/detail/double-degree-in-environmental-engineering-and-economics",
+            "https://www.ntu.edu.sg/spms/admissions/undergrad/detail/bachelor-of-engineering-in-environmental-engineering-with-second-major-in-business",
+            "https://www.ntu.edu.sg/spms/admissions/undergrad/detail/bachelor-of-engineering-in-environmental-engineering-with-a-second-major-in-entrepreneurship",
+            "https://www.ntu.edu.sg/spms/admissions/undergrad/detail/bachelor-of-engineering-in-environmental-engineering-with-second-major-in-society-urban-systems",
+            "https://www.ntu.edu.sg/spms/admissions/undergrad/detail/bachelor-of-engineering-in-environmental-engineering-with-a-second-major-in-sustainability"
+          ]
+        },
+        {
+          "schoolId": "catalog-singapore-2",
+          "name": "Singapore University of Social Sciences",
+          "country": "Singapore",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-switzerland-4",
+          "name": "University of Basel",
+          "country": "Switzerland",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-switzerland-2",
+          "name": "University of St. Gallen",
+          "country": "Switzerland",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.unisg.ch/de/studium/programme/bachelor/major-international-affairs-bia/",
+            "https://www.unisg.ch/en/studying/programmes/bachelor/major-international-affairs-bia/",
+            "https://www.unisg.ch/de/studium/programme/",
+            "https://www.unisg.ch/de/studium/programme/bachelor/",
+            "https://www.unisg.ch/de/studium/programme/master/",
+            "https://www.unisg.ch/de/forschung/doktorat/doktoratsprogramme/",
+            "https://www.unisg.ch/de/studium/austauschprogramm/",
+            "https://www.unisg.ch/de/studium/austauschprogramm/incoming-gaststudierende/",
+            "https://www.unisg.ch/de/studium/austauschprogramm/outgoing-hsg-studierende/",
+            "https://www.unisg.ch/de/forschung/doktorat/doktoratsprogramme/wissenschaftliche-nachwuchsfoerderung/",
+            "https://www.unisg.ch/de/forschung/doktorat/doktoratsprogramme/betriebswirtschaftslehre-pma/",
+            "https://www.unisg.ch/de/forschung/doktorat/doktoratsprogramme/graduate-phd-programme-in-economics-and-finance-gpef/",
+            "https://www.unisg.ch/de/forschung/doktorat/doktoratsprogramme/computer-science-dcs/",
+            "https://www.unisg.ch/de/forschung/doktorat/doktoratsprogramme/rechtswissenschaft-dls/",
+            "https://www.unisg.ch/de/forschung/doktorat/doktoratsprogramme/organisation-und-kultur-dok/",
+            "https://www.unisg.ch/de/forschung/doktorat/doktoratsprogramme/international-affairs-and-political-economy-dia/",
+            "https://www.es.unisg.ch/de/programme/finder",
+            "https://es.unisg.ch/de/lp/st-gallen-board-programmes/",
+            "https://es.unisg.ch/de/hsg-custom-programmes/",
+            "https://es.unisg.ch/de/executive-mba-mba-executive-master-programme/",
+            "https://www.unisg.ch/de/forschung/doktorat/doktoratsprogramme/allgemeine-informationen/promotionsfeier/",
+            "https://www.unisg.ch/de/studium/programme/bachelor/faq-bachelor/",
+            "https://www.unisg.ch/de/studium/programme/bachelor/major-betriebswirtschaftslehre-bwl/",
+            "https://www.unisg.ch/de/studium/programme/bachelor/major-volkswirtschaftslehre-vwl/",
+            "https://www.unisg.ch/de/studium/programme/bachelor/major-rechtswissenschaft-blaw/",
+            "https://www.unisg.ch/de/studium/programme/bachelor/major-rechtswissenschaft-mit-wirtschaftswissenschaften-ble/",
+            "https://www.unisg.ch/de/studium/programme/bachelor/bcs/",
+            "https://www.unisg.ch/de/studium/programme/bachelor/major-international-affairs-bia/profil/",
+            "https://www.unisg.ch/de/studium/programme/bachelor/major-international-affairs-bia/bia-curriculum/",
+            "https://www.unisg.ch/de/studium/programme/bachelor/major-international-affairs-bia/bachelor-in-major-ia-und-dann/",
+            "https://www.unisg.ch/de/studium/programme/master/international-affairs-and-goverance-mia/mia-dual-degree-programmes/international-affairs-faculty/",
+            "https://www.unisg.ch/de/studium/programme/bachelor/major-international-affairs-bia/factsheet-major-ia/"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-kingdom-10",
+          "name": "University of Bath",
+          "country": "United Kingdom",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.bath.ac.uk/courses/",
+            "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering",
+            "https://www.bathisc.com/university-preparation-programmes/international-foundation-year",
+            "http://www.bath.ac.uk/guides/student-loans-for-undergraduate-courses",
+            "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering-with-manufacturing-and-management-with-professional-placement",
+            "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering-with-manufacturing-and-management",
+            "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/meng-mechanical-engineering-with-manufacturing-and-management-with-professional-placement"
+          ]
+        },
+        {
+          "schoolId": "bristol",
+          "name": "University of Bristol",
+          "country": "United Kingdom",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.bristol.ac.uk/assets/responsive-web-project/2.7.2/css/responsive-web-project-course-2.7.2.css",
+            "https://www.bristol.ac.uk/assets/responsive-web-project/2.7.2/css/responsive-web-project-ug-course-2.7.2.css",
+            "https://www.bristol.ac.uk/media-library/sites/study/undergraduate/images/course/course-heros/UoB%20-%20Anatomy%20VDR-02%20(1).jpg",
+            "https://www.bris.ac.uk/unit-programme-catalogue/RouteStructureCohort.jsa?ayrCode=27/28&byCohort=Y&programmeCode=8ANAT002U"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-kingdom-33",
+          "name": "University of Essex",
+          "country": "United Kingdom",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.essex.ac.uk/courses/ug01362/1/llb-licence-english-and-french-law-(double-degree)",
+            "https://www.essex.ac.uk/short-courses",
+            "https://www.essex.ac.uk/undergraduate/our-courses",
+            "https://www.essex.ac.uk/forms/course-specific-enquiry?CourseSubgroupId=6ad7c4f9-6d91-43aa-b776-9ef351beee05&amp;courseLevelId={68F4C8ED-48A6-4309-BD2E-C84177D232EB}&amp;subjectareaid=50138cbe-eb12-4eca-8c30-728bd7fba10a",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW106&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW112&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW101&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW103&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW104&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW100&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW111&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW201&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW202&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW102&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW302&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW206&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW208&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW211&year=26",
+            "https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LW495&year=26",
+            "http://www.essex.ac.uk/programmespecs/",
+            "https://www.essex.ac.uk/forms/sign-up-to-hear-about-our-courses"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-kingdom-21",
+          "name": "University of Reading",
+          "country": "United Kingdom",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.reading.ac.uk/sc93/css/alternative-course-list.css",
+            "https://www.reading.ac.uk/clearing/available-courses",
+            "https://www.reading.ac.uk/ready-to-study/study/2026/foundation-programmes-ug",
+            "https://www.reading.ac.uk/ready-to-study/study/subject-area/foundation-programmes-ug"
+          ]
+        },
+        {
+          "schoolId": "asu",
+          "name": "Arizona State University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://degrees.apps.asu.edu/bachelors/major/ASU00/ESCSEBS/computer-science",
+            "https://degrees.apps.asu.edu/resources/css/degreeShopping.css?fast107",
+            "https://degrees.apps.asu.edu/bachelors/major/ASU00/ESCSEBS/computer-science/printpdf",
+            "https://degrees.apps.asu.edu/save?acadPlan=ASU00,ESCSEBS&program=undergrad&cert=false",
+            "https://asuonline.asu.edu/online-degree-programs/undergraduate/bachelor-science-computer-science/",
+            "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESCENCMS/computer-engineering-computer-systems-ms",
+            "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESCSEBDMCS/computer-science-big-data-systems-mcs",
+            "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESCSEBDMS/computer-science-big-data-systems-ms",
+            "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESCSBIOIMS/computer-science-biomedical-informatics-ms",
+            "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESCSEIMCS/computer-science-cybersecurity-mcs",
+            "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESCSEIAMS/computer-science-cybersecurity-ms",
+            "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESAMECSMS/computer-science-media-arts-and-sciences-ms",
+            "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESCOMSCMCS/computer-science-mcs",
+            "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESCOMSCMS/computer-science-ms",
+            "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESDSECDAMS/data-science-analytics-and-engineering-computing-and-decision-analytics-ms",
+            "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESRASAIMS/robotics-and-autonomous-systems-artificial-intelligence-ms",
+            "https://webapp4.asu.edu/transfercreditguide/app/transfermap?major=ESCSEBS~null&college=CES",
+            "https://degrees.apps.asu.edu/contact/SCAI.Undergrad.Admission@asu.edu/Computer%20Science%20and%20Engineering%20Program/Computer+Science/BS",
+            "https://weblogin.asu.edu/cgi-bin/login?callapp=https%3A%2F%2Fdegrees.apps.asu.edu%2Fbachelors%2Fmajor%2FASU00%2FESCSEBS%2Fcomputer-science%3Finit%3Dfalse",
+            "https://degrees.apps.asu.edu/bachelors/favorite-degrees",
+            "https://webapp4.asu.edu/feedback/feedback/degreeSearch"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-4",
+          "name": "Columbia University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-united-states-53",
+          "name": "Drexel University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://drexel.edu/biomed/academics/undergraduate-programs/",
+            "https://drexel.edu/biomed/academics/graduate-programs/",
+            "https://drexel.edu/biomed/academics/advanced-certificate-programs/",
+            "https://drexel.edu/biomed/global-partnerships/international-programs/",
+            "https://drexel.edu/biomed/academics/undergraduate-programs/co-ops-in-biomedical-engineering/",
+            "https://drexel.edu/biomed/academics/undergraduate-programs/biomedical-engineering-bachelor-of-science-degree/",
+            "https://drexel.edu/biomed/academics/undergraduate-programs/bs-ms-accelerated-degree/",
+            "https://drexel.edu/biomed/academics/undergraduate-programs/concentration-areas/",
+            "https://drexel.edu/biomed/academics/undergraduate-programs/pre-med-and-pre-law/",
+            "https://drexel.edu/biomed/academics/undergraduate-programs/minor-immune-engineering/",
+            "https://drexel.edu/biomed/academics/undergraduate-programs/senior-design/",
+            "https://drexel.edu/biomed/academics/undergraduate-programs/star-scholars/",
+            "https://drexel.edu/biomed/academics/undergraduate-programs/biomed-learning-community/"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-35",
+          "name": "Fordham University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-united-states-29",
+          "name": "Rutgers University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://anthro.rutgers.edu/academics/undergraduate/undergraduate-program-in-anthropology",
+            "https://anthro.rutgers.edu/academics/graduate/about-the-graduate-program",
+            "https://anthro.rutgers.edu/academics/undergraduate/undergraduate-majors",
+            "https://anthro.rutgers.edu/academics/undergraduate/undergraduate-majors/b-a-in-anthropology",
+            "https://anthro.rutgers.edu/academics/undergraduate/undergraduate-majors/b-a-in-cultural-anthropology",
+            "https://anthro.rutgers.edu/academics/undergraduate/undergraduate-majors/b-s-in-evolutionary-anthropology",
+            "https://anthro.rutgers.edu/academics/undergraduate/undergraduate-course-schedule",
+            "https://sasundergrad.rutgers.edu/majors-and-core-curriculum/core",
+            "https://sas.rutgers.edu/academics/majors-minors"
+          ]
+        },
+        {
+          "schoolId": "uiuc",
+          "name": "University of Illinois Urbana-Champaign",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://myillini.illinois.edu/Programs",
+            "https://myillini.illinois.edu/Programs/AddMajorToCart?codeAndDesc=10KR0261BFA;Dance%20(BFA)%20-%20FAA",
+            "https://myillini.illinois.edu/Programs/ProgramSurveyEmployers/10KR0261BFA",
+            "https://myillini.illinois.edu/Programs/ProgramSurveyGradSchools/10KR0261BFA",
+            "https://dance.illinois.edu/programs-applying/undergraduate-programs/",
+            "https://myillini.illinois.edu/Programs/MajorDetail/10KR4081BFA",
+            "https://myillini.illinois.edu/Programs/MajorDetail/10KY0351BS",
+            "https://myillini.illinois.edu/Programs/MajorDetail/10KR0265BA",
+            "https://myillini.illinois.edu/Programs/MajorDetail/10KR0161BMUS",
+            "https://lehd.ces.census.gov/applications/pseo/?type=earnings&compare=postgrad&specificity=2&state=17&institution=00177500&degreelevel=05&gradcohort=0000-3&filter=50&program=00"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-30",
+          "name": "University of Rochester",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.sas.rochester.edu/bsb/undergraduate/bs-degree.html",
+            "https://www.sas.rochester.edu/bsb/undergraduate/ba-degree.html",
+            "https://www.sas.rochester.edu/bsb/undergraduate/courses/index.html",
+            "https://www.sas.rochester.edu/mth/undergraduate/handbook/placement.html"
+          ]
+        },
+        {
+          "schoolId": "catalog-united-states-24",
+          "name": "Virginia Tech",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-japan-13",
+          "name": "Keio University",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-japan-9",
+          "name": "Kobe University",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": [
+            "https://www.kobe-u.ac.jp/en/academics/admissions/exchange-programs/",
+            "https://www.kobe-u.ac.jp/en/academics/courses-in-english/",
+            "https://www.kobe-u.ac.jp/en/academics/short-term-programs/",
+            "https://www.kobe-u.ac.jp/en/academics/short-term-programs/about/",
+            "https://www.kobe-u.ac.jp/sites/default/files/doc-section/2025-06/researchers_handbook_202505.pdf",
+            "https://www.kobe-u.ac.jp/en/research/funded_programs/",
+            "https://www.kobe-u.ac.jp/en/research/funded_programs/about/",
+            "https://www.kobe-u.ac.jp/en/research/funded_programs/grants/",
+            "https://www.kobe-u.ac.jp/en/research/funded_programs/international-collaboration/"
+          ]
+        },
+        {
+          "schoolId": "catalog-japan-26",
+          "name": "Meiji University",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": [
+            "https://www.meiji.ac.jp/cip/english/admissions/degree-programs-in-english/index.html",
+            "https://www.meiji.ac.jp/cip/english/about/coursenumbering.html"
+          ]
+        },
+        {
+          "schoolId": "catalog-japan-17",
+          "name": "Ritsumeikan Asia Pacific University",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-japan-16",
+          "name": "Ritsumeikan University",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-japan-22",
+          "name": "The University of Electro-Communications",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-japan-21",
+          "name": "Tokyo University of Agriculture and Technology",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-japan-18",
+          "name": "Tokyo University of Foreign Studies",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-japan-25",
+          "name": "Tokyo University of Science",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": []
+        },
+        {
+          "schoolId": "catalog-japan-23",
+          "name": "Yokohama National University",
+          "country": "Japan",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": [
+            "https://www.economics.ynu.ac.jp/admissions/graduate_program/ma/index.html"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "terminalfour",
+      "institutionCount": 2,
+      "parallelism": 3,
+      "acquisitionMode": "shared-parser-probe-then-institution-configuration",
+      "records": [
+        {
+          "schoolId": "catalog-australia-10",
+          "name": "University of Wollongong",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.uow.edu.au/study/courses/bachelor-of-arts---bachelor-of-business/",
+            "https://www.uow.edu.au/study/courses/assets/scripts/uow/course-finder/course-finder.min.css",
+            "https://www.uow.edu.au/study/courses/assets/scripts/uow/course-finder/new-icon-font-files/uw-icons.woff2",
+            "https://www.uow.edu.au/study/courses/",
+            "https://www.uow.edu.au/study/courses/courses/",
+            "https://www.uow.edu.au/study/courses/uow-courses.php",
+            "https://www.uow.edu.au/study/courses/bachelor-of-arts---bachelor-of-business/?addCourse=410180",
+            "https://www.uow.edu.au/study/course-enquiry/",
+            "https://coursefinder.uow.edu.au/information/index.html?course=bachelor-business",
+            "https://coursefinder.uow.edu.au/information/index.html?course=bachelor-of-arts",
+            "https://courses.uow.edu.au/courses/current/3108?year=current",
+            "https://www.uow.edu.au/study/courses/bachelor-of-arts/",
+            "https://www.uow.edu.au/study/courses/bachelor-of-business/",
+            "https://www.uow.edu.au/student/handbook/",
+            "https://www.uow.edu.au/study/courses/favourites/",
+            "https://www.uow.edu.au/study/courses/college-courses.php"
+          ]
+        },
+        {
+          "schoolId": "catalog-canada-14",
+          "name": "Memorial University of Newfoundland",
+          "country": "Canada",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.mun.ca/undergrad/programs/engineering/",
+            "https://www.mun.ca/undergrad/media/migrations/testing/undergraduate-admissions-and-programs/bedrock-migration-sites/undergrad/banners/s37-large.jpg?id=957f0e3dfab760e1943157353d8a977d&x-stratum-cacheable-asset=1",
+            "https://www.mun.ca/undergrad/media/migrations/testing/undergraduate-admissions-and-programs/bedrock-migration-sites/undergrad/banners/s37-small.jpg?id=365878af48a149a3f7b9ee6b08c08432&x-stratum-cacheable-asset=1",
+            "https://www.mun.ca/main/programs.php",
+            "https://www.mun.ca/undergrad/programs/",
+            "https://www.mun.ca/undergrad/programs/business/",
+            "https://www.mun.ca/undergrad/programs/education/",
+            "https://www.mun.ca/undergrad/programs/human-kinetics--recreation/",
+            "https://www.mun.ca/undergrad/programs/humanities-and-social-sciences/",
+            "https://www.mun.ca/undergrad/programs/medicine/",
+            "https://www.mun.ca/undergrad/programs/music/",
+            "https://www.mun.ca/undergrad/programs/music/joint-bachelor-of-music-and-bachelor-of-commerce/",
+            "https://www.mun.ca/undergrad/programs/nursing/",
+            "https://www.mun.ca/undergrad/programs/pharmacy/",
+            "https://www.mun.ca/undergrad/programs/science/",
+            "https://www.mun.ca/undergrad/programs/social-work/",
+            "https://www.mun.ca/undergrad/programs/social-work/bachelor-of-social-work-second-degree/",
+            "https://www.mun.ca/undergrad/media/production/memorial/administrative/undergraduate-admissions-and-programs/media-library/pdf/new-tuition-structure-backgrounder.pdf",
+            "https://www.mun.ca/undergrad/programs/engineering/civil-engineering/",
+            "https://www.mun.ca/undergrad/programs/engineering/computer-engineering/",
+            "https://www.mun.ca/undergrad/programs/engineering/electrical-engineering/",
+            "https://www.mun.ca/undergrad/programs/engineering/mechanical-engineering/",
+            "https://www.mun.ca/undergrad/programs/engineering/mechatronics-engineering/",
+            "https://www.mun.ca/undergrad/programs/engineering/ocean-naval-architectural-engineering/",
+            "https://www.mun.ca/undergrad/programs/engineering/process-engineering/",
+            "https://www.mun.ca/undergrad/first-year-information/course-criteria-charts/math-criteria-chart/"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "adobe-aem",
+      "institutionCount": 2,
+      "parallelism": 3,
+      "acquisitionMode": "shared-parser-probe-then-institution-configuration",
+      "records": [
+        {
+          "schoolId": "catalog-australia-19",
+          "name": "University of Canberra",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.canberra.edu.au/future-students/study-at-uc/find-a-course",
+            "https://www.canberra.edu.au/find-a-course",
+            "https://www.canberra.edu.au/future-students/study-at-uc/online-courses",
+            "https://www.canberra.edu.au/course/364JA/2"
+          ]
+        },
+        {
+          "schoolId": "catalog-australia-1",
+          "name": "University of Sydney",
+          "country": "Australia",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://www.sydney.edu.au/etc.clientlibs/courses/components/page/nd-search-page/clientlibs/courses-search.2dc5986ceef637cc70a888e475d915cf.css",
+            "https://www.sydney.edu.au/etc.clientlibs/courses/clientlibs/frontend-css.45d6cc95ec2f604f45fef444896f0b7f.css",
+            "https://www.sydney.edu.au/etc.clientlibs/courses/components/page/nd-course-page/clientlibs/css.4ebee719a0ebc088039cc6f5a3f16447.css",
+            "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-liberal-arts-and-science-advanced0.html"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "acalog",
+      "institutionCount": 1,
+      "parallelism": 3,
+      "acquisitionMode": "shared-parser-probe-then-institution-configuration",
+      "records": [
+        {
+          "schoolId": "catalog-united-states-37",
+          "name": "American University",
+          "country": "United States",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://kogod.american.edu/programs-admissions/undergraduate/business-administration",
+            "https://kogod.american.edu/programs-admissions?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/undergraduate?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/masters?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/online-programs?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/mba?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/certificates?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/undergraduate/accounting?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/undergraduate/business-analytics-and-ai?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/undergraduate/business-entertainment?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/undergraduate/language-and-culture?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/undergraduate/finance?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/undergraduate/minors?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/masters/accounting?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/masters/analytics-and-ai?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/masters/finance?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/masters/marketing?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/masters/sustainability-management-stem?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/online-programs/international-relations-and-business?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/online-programs/online-mba?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/mba/admissions?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/mba/tuition-fees-financial-aid?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/certificates/graduate-analytics?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/certificates/graduate-business-fundamentals?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/certificates/graduate-forensic-accounting?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/certificates/graduate-islamic-finance?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/certificates/graduate-real-estate?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/certificates/graduate-sustainability?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/certificates/graduate-taxation?hsLang=en",
+            "https://www.american.edu/degrees.cfm",
+            "https://kogod.american.edu/programs-admissions/undergraduate/majors?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/undergraduate/specializations?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/undergraduate/bachelors-masters?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/undergraduate/undergraduate-digital-technology?hsLang=en",
+            "https://kogod.american.edu/programs-admissions/undergraduate/honors?hsLang=en",
+            "https://catalog.american.edu/preview_program.php?catoid=19&poid=9195&returnto=3329",
+            "https://kogod.american.edu/news/kogod-partners-with-fortune-500-company-for-summer-internship-program?hsLang=en"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "squiz-funnelback",
+      "institutionCount": 1,
+      "parallelism": 3,
+      "acquisitionMode": "shared-parser-probe-then-institution-configuration",
+      "records": [
+        {
+          "schoolId": "catalog-united-kingdom-27",
+          "name": "Heriot-Watt University",
+          "country": "United Kingdom",
+          "exactPageDiscoveries": 1,
+          "catalogCandidates": [
+            "https://curriculum.hw.ac.uk/programmedetails/F750-ADS?termcode=202526"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "unclassified",
+      "institutionCount": 1,
+      "parallelism": 3,
+      "acquisitionMode": "shared-parser-probe-then-institution-configuration",
+      "records": [
+        {
+          "schoolId": "catalog-germany-16",
+          "name": "University of Bonn",
+          "country": "Germany",
+          "exactPageDiscoveries": 0,
+          "catalogCandidates": []
+        }
+      ]
+    }
+  ]
+}

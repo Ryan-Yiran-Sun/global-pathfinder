@@ -1,0 +1,88 @@
+{
+  "schoolId": "catalog-japan-21",
+  "schoolName": "Tokyo University of Agriculture and Technology",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.tuat.ac.jp/en/department/",
+  "expectedDomains": [
+    "tuat.ac.jp",
+    "google.com"
+  ],
+  "catalogAcademicYear": "Current official undergraduate structure checked 2026",
+  "platform": "Official Japanese undergraduate academic directory",
+  "discoveredCount": 10,
+  "verifiedCount": 10,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Parsed the complete undergraduate-only academic directory section, removed navigation and graduate/legacy rows through structural scope, deduplicated exact named identities and retained every current item.",
+  "note": "10 exact undergraduate identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.tuat.ac.jp/en/department/",
+    "https://web.tuat.ac.jp/~aaseisan",
+    "https://www.tuat.ac.jp/en/department",
+    "https://sites.google.com/go.tuat.ac.jp/kanshi",
+    "https://web.tuat.ac.jp/~region",
+    "https://web.tuat.ac.jp/~seimei/en/index.html",
+    "https://www.tuat.ac.jp/en/department/engineering",
+    "https://web.tuat.ac.jp/~frontier",
+    "https://www.tuat.ac.jp/en/department/engineering",
+    "https://web.tuat.ac.jp/~mech/english/index.html",
+    "https://www.tuat.ac.jp/en/department/engineering"
+  ],
+  "records": [
+    {
+      "officialName": "Department of Biological Production",
+      "degreeType": "Undergraduate department",
+      "programUrl": "https://web.tuat.ac.jp/~aaseisan"
+    },
+    {
+      "officialName": "Department of Applied Biological Science",
+      "degreeType": "Undergraduate department",
+      "programUrl": "https://www.tuat.ac.jp/en/department"
+    },
+    {
+      "officialName": "Department of Environmental and Natural Resource Sciences",
+      "degreeType": "Undergraduate department",
+      "programUrl": "https://sites.google.com/go.tuat.ac.jp/kanshi"
+    },
+    {
+      "officialName": "Department of Ecoregion Science",
+      "degreeType": "Undergraduate department",
+      "programUrl": "https://web.tuat.ac.jp/~region"
+    },
+    {
+      "officialName": "Department of Biotechnology and Life Science",
+      "degreeType": "Undergraduate department",
+      "programUrl": "https://web.tuat.ac.jp/~seimei/en/index.html"
+    },
+    {
+      "officialName": "Department of Biomedical Engineering",
+      "degreeType": "Undergraduate department",
+      "programUrl": "https://www.tuat.ac.jp/en/department/engineering"
+    },
+    {
+      "officialName": "Department of Applied Chemistry",
+      "degreeType": "Undergraduate department",
+      "programUrl": "https://web.tuat.ac.jp/~frontier"
+    },
+    {
+      "officialName": "Department of Applied Physics and Chemical Engineering",
+      "degreeType": "Undergraduate department",
+      "programUrl": "https://www.tuat.ac.jp/en/department/engineering"
+    },
+    {
+      "officialName": "Department of Mechanical Systems Engineering",
+      "degreeType": "Undergraduate department",
+      "programUrl": "https://web.tuat.ac.jp/~mech/english/index.html"
+    },
+    {
+      "officialName": "Department of Electrical Engineering and Computer Science",
+      "degreeType": "Undergraduate department",
+      "programUrl": "https://www.tuat.ac.jp/en/department/engineering"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

@@ -1,0 +1,2138 @@
+{
+  "schoolId": "catalog-netherlands-12",
+  "schoolName": "Fontys University of Applied Sciences",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.fontys.nl/en/Programmes.htm?page=all",
+  "expectedDomains": [
+    "fontys.nl"
+  ],
+  "catalogAcademicYear": "2026-2027",
+  "platform": "Fontys official unpaginated Study Programme Finder",
+  "discoveredCount": 351,
+  "verifiedCount": 144,
+  "excludedCount": 207,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official finder type is Course; outside bachelor scope.": 141,
+    "Official finder type is Associate degree; outside bachelor scope.": 25,
+    "Official finder type is Master; outside bachelor scope.": 41
+  },
+  "methodology": "Loaded the official finder with page=all, parsed every programme card, retained every publisher-labelled Bachelor route including Dutch, English, full-time and part-time routes, and explicitly excluded every non-Bachelor card by its published type.",
+  "note": "351 official finder cards = 144 verified bachelor routes + 207 explicit non-bachelor exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.fontys.nl/en/Programmes.htm?page=all",
+    "https://www.fontys.nl/Opleidingen/Accountancy-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Accountancy-bachelor-voltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Applied-MathematicsData-Science.htm",
+    "https://www.fontys.nl/en/Programmes/Applied-MathematicsData-Science-bachelor-full-time.htm",
+    "https://www.fontys.nl/en/Programmes/Applied-Physics-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Applied-Science-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Automotive-bachelor-voltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Automotive-Engineering-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Bedrijfskunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Bedrijfskunde-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Circus-and-Performance-Art-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Commerciele-Economie-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Commerciele-Economie-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Commerciele-Economie-Johan-Cruyff-Academy-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Commerciele-Economie-SPECO-Sportmarketing-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Communicatie-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Communicatie-SPECO-Sportcommunicatie-bachelor-voltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Communication-International-Communication-Management-bachelor-full-time.htm",
+    "https://www.fontys.nl/en/Programmes/Dance-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Dans-Musicaltheater-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Design-Art-Communication-and-Design-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Docent-Beeldende-Kunst-en-Vormgeving-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Docent-Beeldende-Kunst-en-Vormgeving-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Docent-Dans-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Docent-Muziek-bachelor-voltijd-en-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Docent-Theater-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Docent-Theater-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Electrical-Electronic-Engineering-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Elektrotechniek-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Elektrotechniek-bachelor-voltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Finance-Control.htm",
+    "https://www.fontys.nl/Opleidingen/Finance-Control-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Finance-and-Control-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Finance-Tax-and-Advice-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Finance-Tax-and-Advice-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Fysiotherapie-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Gezondheid-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Gezondheid-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/HBO-Rechten-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/HBO-Rechten-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Human-Resource-Management-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Human-Resource-Management-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/ICT-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/ICT-bachelor-voltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Information-Communication-Technology-bachelor-full-time.htm",
+    "https://www.fontys.nl/en/Programmes/Industrial-Design-Engineering-bachelor-full-time.htm",
+    "https://www.fontys.nl/en/Programmes/Industrial-Engineering-and-Management-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Industrieel-Product-Ontwerpen-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Informatica-bachelor-voltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Information-Technology-Venlo-bachelor-full-time.htm",
+    "https://www.fontys.nl/en/Programmes/International-Business-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Journalistiek-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Kopopleiding-lerarenopleidingen-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Aardrijkskunde-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Aardrijkskunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Basisonderwijs-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Basisonderwijs-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Basisonderwijs-ALO-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Biologie-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Biologie-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Consumptieve-Techniek-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Duits-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Duits-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Economie-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Economie-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Engels-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Engels-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Frans-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Frans-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Geschiedenis-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Geschiedenis-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Gezondheidszorg-en-Welzijn-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Gezondheidszorg-en-Welzijn-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Godsdienst-en-Levensbeschouwing-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Godsdienst-en-Levensbeschouwing-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Lichamelijke-Opvoeding-ALO-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Lichamelijke-Opvoeding-ALO-bachelor-duaal.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Maatschappijleer-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Maatschappijleer-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Natuurkunde-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Natuurkunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Nederlands-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Nederlands-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Omgangskunde-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Omgangskunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Pedagogiek-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Pedagogiek-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Scheikunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Scheikunde-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Spaans-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Spaans-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Techniek-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Technisch-Beroepsonderwijs-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Technisch-Beroepsonderwijs-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Technisch-Beroepsonderwijs-verkorte-opleiding-na-hbo-wo-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Wiskunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Wiskunde-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Logistics-Engineering-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Logistics-Engineering-bachelor-voltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Logistics-Management-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Logistics-Management-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Logopedie-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Logopedie-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Management-in-de-Zorg-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Marketing-Management-bachelor-full-time.htm",
+    "https://www.fontys.nl/en/Programmes/Marketing-Management-Digital-Business-Concepts-bachelor-full-time.htm",
+    "https://www.fontys.nl/en/Programmes/Mechanical-Engineering-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Mechatronica-bachelor-voltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Mechatronics-bachelor-full-time.htm",
+    "https://www.fontys.nl/en/Programmes/Medical-Imaging-and-Radiation-Therapy-MIRT-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Medisch-Beeldvormende-en-Radiotherapeutische-Technieken-bachelor-duaal.htm",
+    "https://www.fontys.nl/Opleidingen/Medisch-Beeldvormende-en-Radiotherapeutische-Technieken-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Mens-en-Techniek-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Mens-en-Techniek-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Conservatory-of-Music-bachelor.htm",
+    "https://www.fontys.nl/Opleidingen/Muziek-Muziektheater-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ondernemerschap-Retail-Management-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ondernemerschap-Retail-Management-bachelor-duaal.htm",
+    "https://www.fontys.nl/Opleidingen/Orientatiejaar-Lerarenopleiding-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Pedagogiek-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Pedagogiek-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Perioperatieve-Verpleegkunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Physiotherapy-bachelor-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Podotherapie-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Podotherapie-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Muziek-Rockacademie-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Social-Work-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Social-Work-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Sportkunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Technische-Bedrijfskunde-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Technische-Bedrijfskunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Technische-Natuurkunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Theologie-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Theologie-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Toegepaste-Psychologie-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Toegepaste-Psychologie-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Toegepaste-Wiskunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Trend-Research-Concept-Creation-in-Lifestyle-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Vastgoedkunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Verpleegkunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Verpleegkunde-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Verpleegkunde-bachelor-duaal.htm",
+    "https://www.fontys.nl/Opleidingen/Werktuigbouwkunde-bachelor-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Werktuigbouwkunde-bachelor-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Accelerate-IT-AI-for-Professionals-cursus.htm",
+    "https://www.fontys.nl/en/Programmes/Accelerate-IT-AI-For-Society-course.htm",
+    "https://www.fontys.nl/Opleidingen/Accelerate-IT-AI-For-Society-cursus.htm",
+    "https://www.fontys.nl/en/Programmes/Accelerate-IT-Cyber-Security-in-Industry-course.htm",
+    "https://www.fontys.nl/Opleidingen/Accelerate-IT-Cyber-Security-in-Industry-cursus.htm",
+    "https://www.fontys.nl/en/Programmes/Accelerate-IT-Data-Driven-Business-Lab-course.htm",
+    "https://www.fontys.nl/Opleidingen/Accelerate-IT-Data-Driven-Business-Lab-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Accelerate-IT-Digital-Marketing-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Accelerate-IT-Cyberweerbaarheid-cursus-1.htm",
+    "https://www.fontys.nl/Opleidingen/Active-ageing-Innovatief-leren-veranderen-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Accountancy-ad-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Commerciele-Economie-ad-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Commerciele-Economie-ad-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-Elektrotechniek-ad-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-Engineering-ad-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-Engineering-ad-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-Ervaringsdeskundigheid-in-Zorg-en-Welzijn-ad-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-Finance-ad-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-ICT-ad-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-ICT-ad-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-Logistiek-ad-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Management-in-de-Zorg-ad-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ondernemerschap-Retail-Management-ad-duaal.htm",
+    "https://www.fontys.nl/Opleidingen/Ondernemerschap-Retail-Management-ad-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Pedagogisch-Educatief-Professional-ad-voltijd-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-Sociaal-werk-ad-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-Sociaal-werk-ad-deeltijd-duaal.htm",
+    "https://www.fontys.nl/Opleidingen/Sport-ad-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-Technische-Bedrijfskunde-ad-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Ad-Werktuigbouwkunde-ad-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Zorg-en-Technologie-ad-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Zorg-en-Technologie-ad-deeltijd-duaal.htm",
+    "https://www.fontys.nl/en/Programmes/AI-Agents-for-Industry.htm",
+    "https://www.fontys.nl/en/Programmes/AI-Research-course.htm",
+    "https://www.fontys.nl/en/Programmes/AI-skills-in-practice-course.htm",
+    "https://www.fontys.nl/Opleidingen/AI-vaardigheden-in-de-praktijk-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/AI-voor-het-Onderwijs-Basis-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/AI-voor-het-Onderwijs-Compleet-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/AI-voor-het-Onderwijs-Verdieping-cursus.htm",
+    "https://www.fontys.nl/en/Programmes/Applied-Quantum-Technology.htm",
+    "https://www.fontys.nl/Opleidingen/Asset-Based-Community-Development-ABCD-cursus.htm",
+    "https://www.fontys.nl/en/Programmes/Associate-degree-ICT-ad-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Basis-Functieonderzoek-onderste-extremiteiten-voor-orthopedisch-technologen-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Basis-Functieonderzoek-onderste-extremiteiten-voor-schoentechnologen-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Basis-enof-Vakbekwaam-Schoolleider-i.c.m.-Master-EN-postbachelor.htm",
+    "https://www.fontys.nl/Opleidingen/Basiscursus-Wiskunde-en-Natuurkunde-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Basisondersteuning-gedrag-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Basistraining-werken-met-Positieve-Gezondheid-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Bedrijfsopleider-1-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Begeleide-Intervisie-methodische-werkbegeleiding-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Bewegen-in-de-openbare-ruimte-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Burgerschap-in-vo-en-mbo-cursus.htm",
+    "https://www.fontys.nl/Studeren/Werken-en-studeren/Opleidingen-en-cursussen/Chemische-Pathologie-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Chemische-Pathologie-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Coachen-met-impACT-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Coachvaardigheden-voor-leerkrachten-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Communicatie-voor-technici-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Coordinator-Engels-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Neurodiversiteit-op-de-werkvloer-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Cursus-praktijkgericht-lesgeven.htm",
+    "https://www.fontys.nl/Opleidingen/Data-Analyse-met-PowerBI-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Denkstimulerende-GespreksMethode-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Duplexonderzoek-Abdominale-Aorta-Aneurysma-voor-huisartsen-cursus.htm",
+    "https://www.fontys.nl/en/Programmes/Dutch-Language-Programme-A0-to-A1-course.htm",
+    "https://www.fontys.nl/en/Programmes/Dutch-Language-Programme-A1-to-A2-course.htm",
+    "https://www.fontys.nl/Opleidingen/Duurzaamheidstransities-master-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Echogeleid-injecteren-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Echografie-Fertiliteit-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Echografie-Hals-en-schildklier-voor-huisartsen-postbachelor.htm",
+    "https://www.fontys.nl/Opleidingen/Echografie-Scrotum-voor-huisartsen.htm",
+    "https://www.fontys.nl/Opleidingen/Onderwijsondersteuner-Technisch-Beroepsonderwijs-ad-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Educatief-Professional-Beroepsonderwijs.htm",
+    "https://www.fontys.nl/en/Programmes/Empower.htm",
+    "https://www.fontys.nl/Opleidingen/Empower-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Engels-Leren-is-Engels-Doen-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Engelse-taalvaardigheid-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Fontys-Dans-Next.htm",
+    "https://www.fontys.nl/Studeren/Vind-een-passende-opleiding/Fontys-Jong-Danstalent-PO.htm",
+    "https://www.fontys.nl/Opleidingen/Fontys-Jong-Danstalent-VO.htm",
+    "https://www.fontys.nl/en/Programmes/Fundamentals-of-Financial-Accounting-course.htm",
+    "https://www.fontys.nl/en/Programmes/Fundamentals-of-Management-Accounting-course.htm",
+    "https://www.fontys.nl/Opleidingen/Gangbeeld-analyse-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Gelukkig-en-gezond-ouderschap-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Gezonde-leefomgeving-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Groepsdynamica-cursus.htm",
+    "https://www.fontys.nl/en/Programmes/Hands-On-Manufacturing-Black-Belt-course.htm",
+    "https://www.fontys.nl/en/Programmes/Hands-On-Manufacturing-Green-Belt.htm",
+    "https://www.fontys.nl/Opleidingen/Cursus-Hematologie.htm",
+    "https://www.fontys.nl/Opleidingen/Herregistratie-Schoolleiders-PO-Kwaliteitskring-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Herregistratie-Schoolleiders-PO-Modules-Leiderschap-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Het-Positieve-Gezondheidsgesprek-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Human-Capital-Innovatie-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Implementatiecoach-Positieve-Gezondheid-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Inclusie-en-diversiteit-in-het-onderwijs-See-Through-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Innovatiemanager-Vitaliteit-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Instructeur-vovmbo-en-bedrijfsleven-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Intervisie-voor-Young-Professionals-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Intimiteit-en-Seksualiteit-als-gespreksonderwerp-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Introductie-tot-Life-Cycle-Analysis-LCA-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Ioniserende-straling-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Jonge-Kind-Specialist.htm",
+    "https://www.fontys.nl/Opleidingen/Kennismaken-met-CAD-CAM-in-de-orthopedische-technologie-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Kwaliteitskring-positieve-psychologie-en-waarderend-onderwijs-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Landschap-voor-professionals-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Lean-Startup-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Leiderschapsopleiding-Basisbekwaam-Schoolleider-postbachelor.htm",
+    "https://www.fontys.nl/Opleidingen/Leiderschapsopleiding-Vakbekwaam-Schoolleider-postbachelor.htm",
+    "https://www.fontys.nl/Opleidingen/Leiderschapsopleiding-Vakbekwaam-Schoolleider-van-Buiten-postbachelor.htm",
+    "https://www.fontys.nl/Opleidingen/Leiderschapsopleiding-Verkort-Basisbekwaam-postbachelor.htm",
+    "https://www.fontys.nl/Studeren/Werken-en-studeren/Opleidingen-en-cursussen/Leidinggeven-aan-professionals-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Leidinggeven-aan-professionals.htm",
+    "https://www.fontys.nl/Opleidingen/Leidinggeven-en-communiceren-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Limburgse-taal-en-cultuur-in-t-ongerwies.htm",
+    "https://www.fontys.nl/Opleidingen/Loopbaanbegeleidingsmethodiek-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Management-Dashboards-in-Power-BI-cursus.htm",
+    "https://www.fontys.nl/en/Programmes/Management-Dashboards-with-Power-BI-course.htm",
+    "https://www.fontys.nl/Opleidingen/Advanced-Nursing-Practice-master-duaal.htm",
+    "https://www.fontys.nl/en/Programmes/AI-Translator-master-full-time-and-part-time.htm",
+    "https://www.fontys.nl/en/Programmes/Applied-IT-master-full-time-and-part-time.htm",
+    "https://www.fontys.nl/en/Programmes/Architecture-master-part-time.htm",
+    "https://www.fontys.nl/en/Programmes/Choreography-master-part-time.htm",
+    "https://www.fontys.nl/en/Programmes/Data-Driven-Business-master-full-time.htm",
+    "https://www.fontys.nl/en/Programmes/Master-Digital-Technology-Engineering-master-part-time.htm",
+    "https://www.fontys.nl/en/Programmes/Master-Digital-Technology-Engineering-master-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Master-Educational-Needs-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Master-Gezonde-Samenleving-master-voltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Master-Gezonde-Samenleving-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Kunsteducatie-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Aardrijkskunde-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Algemene-Economie-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Bedrijfseconomie-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Biologie-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Duits-master-voltijd-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Engels-master-voltijd-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Frans-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Geschiedenis-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Informatica-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Maatschappijleer-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Natuurkunde-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Nederlands-master-voltijd-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Scheikunde-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Spaans-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Leraar-Wiskunde-master-voltijd-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Master-Leren-en-Innoveren-master-deeltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Master-of-Business-Administration-master-part-time.htm",
+    "https://www.fontys.nl/en/Programmes/Music-master-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Pedagogiek-master-deeltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Performing-Public-Space-master-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Master-Sport-en-Bewegingsonderwijs-master-deeltijd.htm",
+    "https://www.fontys.nl/Opleidingen/Strategische-Communicatie-master-voltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Master-System-Design-master-full-time.htm",
+    "https://www.fontys.nl/en/Programmes/Master-System-Design-master-part-time.htm",
+    "https://www.fontys.nl/Opleidingen/Master-Toets-en-Onderwijskwaliteit-master-deeltijd.htm",
+    "https://www.fontys.nl/en/Programmes/Urbanism-master-full-time.htm",
+    "https://www.fontys.nl/Opleidingen/Masterclass-Dyslexie-cursus.htm",
+    "https://www.fontys.nl/en/Programmes/Practitioner-in-Problem-Solving-Fundamentals/Mechatronical-Test-Engineer.htm",
+    "https://www.fontys.nl/Opleidingen/Middenmanagement-postbachelor.htm",
+    "https://www.fontys.nl/Opleidingen/MR-Cardiac-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Neurodiversiteit-in-het-onderwijs-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Normatieve-Professionalisering-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/NT2-docent-Assessment-competent-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Omgaan-met-agressie-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Online-Marketing.htm",
+    "https://www.fontys.nl/Opleidingen/Opleiding-Rekencoordinator-postbachelor.htm",
+    "https://www.fontys.nl/Opleidingen/Oplossingsgericht-Werken-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Opscholingstraject-voor-bevoegdheid-groepsleerkracht-onderbouw-vmbo-basis-kader-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Pedagogisch-Didactisch-Certificaat-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Perifeer-aterieel-vaatlijden-voor-huisartsen-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/PET-CT-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Positieve-Gezondheid-in-het-basisonderwijs-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Taalcoordinator-postbachelor.htm",
+    "https://www.fontys.nl/Opleidingen/Coordinator-burgerschapsonderwijs-opleiding.htm",
+    "https://www.fontys.nl/Opleidingen/Practitioner-Autisme-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Practitioner-Beeldbegeleiding-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Practitioner-De-interne-begeleider-als-kwaliteitscoordinator-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Practitioner-gedrag-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Practitioner-Remedial-Teaching-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Preoperatieve-Screening-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Professionalisering-voor-Lerarenopleider-op-de-Opleidingsschool-IOSO-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Professionaliseringstraject-DP-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Professionaliseringstraject-docent-PIE-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Professioneel-coachen-van-theorie-naar-praktijk-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Professionele-sensitiviteit-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Professionele-verdieping-huiselijk-geweld-en-kindermishandeling-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Professionele-Weerbaarheid-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/PROMPT-1-Introductie-techniek-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/PROMPT-2-van-techniek-naar-interventie-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Samenlevingsopbouw-masterclass.htm",
+    "https://www.fontys.nl/en/Programmes/SEO-in-2026-Staying-Visible-in-the-AI-Era.htm",
+    "https://www.fontys.nl/Opleidingen/SEO-in-2026-zichtbaar-blijven-in-het-AI-tijdperk.htm",
+    "https://www.fontys.nl/en/Programmes/Specialist-in-Problem-Solving-Fundamentals.htm",
+    "https://www.fontys.nl/Opleidingen/Post-hbo-opleiding-specialist-talige-diversiteit.htm",
+    "https://www.fontys.nl/Opleidingen/Spel-spelontwikkeling-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Stedenbouw-voor-Professionals-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Structureel-Echoscopisch-Onderzoek-eerste-trimester-cursus.htm",
+    "https://www.fontys.nl/en/Programmes/Systems-Engineering-Essentials-course.htm",
+    "https://www.fontys.nl/Opleidingen/Systems-Engineering-Essentials.htm",
+    "https://www.fontys.nl/en/Programmes/The-Moral-Food-Game.htm",
+    "https://www.fontys.nl/Opleidingen/TMS-medische-toepassingen-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Toekomst-van-Werk-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Training-voor-werkplekbegeleiders-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Vakspecialist-Muziek-postbachelor.htm",
+    "https://www.fontys.nl/Opleidingen/Verandermanagement-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Vitaal-Leiderschap-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Werkgelukexpert-cursus.htm",
+    "https://www.fontys.nl/Opleidingen/Workshop-Duurzame-Voedingskeuzes.htm",
+    "https://www.fontys.nl/Studeren/Vind-een-passende-opleiding/Young-Musicians-Academy-cursus.htm"
+  ],
+  "records": [
+    {
+      "officialName": "Accountancy — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Accountancy-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Accountancy — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Accountancy-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Applied Mathematics — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Applied-MathematicsData-Science.htm"
+    },
+    {
+      "officialName": "Applied Mathematics — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Applied-MathematicsData-Science-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Applied Physics — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Applied-Physics-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Applied Science — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Applied-Science-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Automotive — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Automotive-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Automotive Engineering — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Automotive-Engineering-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Bedrijfskunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Bedrijfskunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Bedrijfskunde — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Bedrijfskunde-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Circus and Performance Art — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Circus-and-Performance-Art-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Commerci le Economie — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Commerciele-Economie-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Commerci le Economie — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Commerciele-Economie-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Commerci le Economie - Johan Cruyff Academy — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Commerciele-Economie-Johan-Cruyff-Academy-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Commerci le Economie - SPECO Sportmarketing — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Commerciele-Economie-SPECO-Sportmarketing-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Communicatie — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Communicatie-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Communicatie - SPECO Sportcommunicatie — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Communicatie-SPECO-Sportcommunicatie-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Communication - International Communication Management — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Communication-International-Communication-Management-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Dance - Dance Arts in Context — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Dance-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Dans - Musicaltheater — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Dans-Musicaltheater-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Design - Art, Communication and Design — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Design-Art-Communication-and-Design-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Docent Beeldende Kunst en Vormgeving — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Docent-Beeldende-Kunst-en-Vormgeving-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Docent Beeldende Kunst en Vormgeving — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Docent-Beeldende-Kunst-en-Vormgeving-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Docent Dans — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Docent-Dans-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Docent Muziek — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Docent-Muziek-bachelor-voltijd-en-deeltijd.htm"
+    },
+    {
+      "officialName": "Docent Theater — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Docent-Theater-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Docent Theater — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Docent-Theater-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Electrical-Electronic-Engineering-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Elektrotechniek — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Elektrotechniek-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Elektrotechniek — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Elektrotechniek-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Finance & Control — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Finance-Control.htm"
+    },
+    {
+      "officialName": "Finance & Control — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Finance-Control-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Finance & Control — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Finance-and-Control-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Finance, Tax and Advice — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Finance-Tax-and-Advice-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Finance, Tax and Advice — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Finance-Tax-and-Advice-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Fysiotherapie — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Fysiotherapie-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Gezondheid — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Gezondheid-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Gezondheid — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Gezondheid-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "HBO-Rechten — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/HBO-Rechten-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "HBO-Rechten — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/HBO-Rechten-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Human Resource Management — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Human-Resource-Management-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Human Resource Management — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Human-Resource-Management-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "ICT — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/ICT-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "ICT — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/ICT-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "ICT: Information & Communication Technology — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Information-Communication-Technology-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Industrial Design Engineering — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Industrial-Design-Engineering-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Industrial Engineering and Management — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Industrial-Engineering-and-Management-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Industrieel Product Ontwerpen — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Industrieel-Product-Ontwerpen-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Informatica — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Informatica-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Information Technology — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Information-Technology-Venlo-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "International Business — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/International-Business-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Journalistiek — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Journalistiek-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Kopopleiding lerarenopleidingen — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Kopopleiding-lerarenopleidingen-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Aardrijkskunde — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Aardrijkskunde-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Aardrijkskunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Aardrijkskunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Basisonderwijs — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Basisonderwijs-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Basisonderwijs — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Basisonderwijs-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Basisonderwijs - ALO — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Basisonderwijs-ALO-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Biologie — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Biologie-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Biologie — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Biologie-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Consumptieve Techniek — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Consumptieve-Techniek-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Duits — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Duits-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Duits — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Duits-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Economie — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Economie-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Economie — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Economie-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Engels — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Engels-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Engels — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Engels-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Frans — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Frans-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Frans — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Frans-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Geschiedenis — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Geschiedenis-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Geschiedenis — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Geschiedenis-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Gezondheidszorg en Welzijn — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Gezondheidszorg-en-Welzijn-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Gezondheidszorg en Welzijn — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Gezondheidszorg-en-Welzijn-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Godsdienst en Levensbeschouwing — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Godsdienst-en-Levensbeschouwing-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Godsdienst en Levensbeschouwing — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Godsdienst-en-Levensbeschouwing-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Lichamelijke Opvoeding (ALO) — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Lichamelijke-Opvoeding-ALO-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Lichamelijke Opvoeding (ALO)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Lichamelijke-Opvoeding-ALO-bachelor-duaal.htm"
+    },
+    {
+      "officialName": "Leraar Maatschappijleer — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Maatschappijleer-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Maatschappijleer — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Maatschappijleer-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Natuurkunde — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Natuurkunde-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Natuurkunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Natuurkunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Nederlands — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Nederlands-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Nederlands — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Nederlands-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Omgangskunde — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Omgangskunde-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Omgangskunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Omgangskunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Pedagogiek — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Pedagogiek-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Pedagogiek — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Pedagogiek-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Scheikunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Scheikunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Scheikunde — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Scheikunde-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Spaans — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Spaans-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Spaans — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Spaans-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Techniek — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Techniek-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Technisch Beroepsonderwijs — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Technisch-Beroepsonderwijs-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Technisch Beroepsonderwijs — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Technisch-Beroepsonderwijs-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Technisch Beroepsonderwijs (verkorte opleiding hbo - wo) — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Technisch-Beroepsonderwijs-verkorte-opleiding-na-hbo-wo-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Leraar Wiskunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Wiskunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Leraar Wiskunde — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Leraar-Wiskunde-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Logistics Engineering — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Logistics-Engineering-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Logistics Engineering — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Logistics-Engineering-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Logistics Management — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Logistics-Management-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Logistics Management — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Logistics-Management-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Logopedie — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Logopedie-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Logopedie — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Logopedie-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Management in de Zorg — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Management-in-de-Zorg-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Marketing Management — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Marketing-Management-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Marketing Management - Digital Business Concepts — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Marketing-Management-Digital-Business-Concepts-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Mechanical Engineering — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Mechanical-Engineering-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Mechatronica — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Mechatronica-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Mechatronics — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Mechatronics-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Medical Imaging and Radiation Therapy — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Medical-Imaging-and-Radiation-Therapy-MIRT-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Medisch Beeldvormende en Radiotherapeutische Technieken",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Medisch-Beeldvormende-en-Radiotherapeutische-Technieken-bachelor-duaal.htm"
+    },
+    {
+      "officialName": "Medisch Beeldvormende en Radiotherapeutische Technieken — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Medisch-Beeldvormende-en-Radiotherapeutische-Technieken-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Mens en Techniek — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Mens-en-Techniek-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Mens en Techniek — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Mens-en-Techniek-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Music - Conservatory of Music Tilburg — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Conservatory-of-Music-bachelor.htm"
+    },
+    {
+      "officialName": "Muziek - Muziektheater — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Muziek-Muziektheater-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Ondernemerschap & Retail Management — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Ondernemerschap-Retail-Management-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Ondernemerschap & Retail Management",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Ondernemerschap-Retail-Management-bachelor-duaal.htm"
+    },
+    {
+      "officialName": "Ori ntatiejaar Lerarenopleiding — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Orientatiejaar-Lerarenopleiding-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Pedagogiek — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Pedagogiek-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Pedagogiek — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Pedagogiek-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Perioperatieve Verpleegkunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Perioperatieve-Verpleegkunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Physiotherapy — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/en/Programmes/Physiotherapy-bachelor-full-time.htm"
+    },
+    {
+      "officialName": "Podotherapie — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Podotherapie-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Podotherapie — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Podotherapie-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Rockacademie — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Muziek-Rockacademie-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Social Work — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Social-Work-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Social Work — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Social-Work-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Sportkunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Sportkunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Technische Bedrijfskunde — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Technische-Bedrijfskunde-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Technische Bedrijfskunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Technische-Bedrijfskunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Technische Natuurkunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Technische-Natuurkunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Theologie — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Theologie-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Theologie — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Theologie-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Toegepaste Psychologie — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Toegepaste-Psychologie-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Toegepaste Psychologie — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Toegepaste-Psychologie-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Toegepaste Wiskunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Toegepaste-Wiskunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Trend Research & Concept Creation in Lifestyle — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Trend-Research-Concept-Creation-in-Lifestyle-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Vastgoedkunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Vastgoedkunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Verpleegkunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Verpleegkunde-bachelor-voltijd.htm"
+    },
+    {
+      "officialName": "Verpleegkunde — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Verpleegkunde-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Verpleegkunde",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Verpleegkunde-bachelor-duaal.htm"
+    },
+    {
+      "officialName": "Werktuigbouwkunde — part-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Werktuigbouwkunde-bachelor-deeltijd.htm"
+    },
+    {
+      "officialName": "Werktuigbouwkunde — full-time",
+      "degreeType": "Bachelor",
+      "programUrl": "https://www.fontys.nl/Opleidingen/Werktuigbouwkunde-bachelor-voltijd.htm"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Accelerate IT: AI for Professionals",
+      "url": "https://www.fontys.nl/Opleidingen/Accelerate-IT-AI-for-Professionals-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Accelerate IT: AI For Society",
+      "url": "https://www.fontys.nl/en/Programmes/Accelerate-IT-AI-For-Society-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Accelerate IT: AI For Society",
+      "url": "https://www.fontys.nl/Opleidingen/Accelerate-IT-AI-For-Society-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Accelerate IT: Cyber Security in Industry",
+      "url": "https://www.fontys.nl/en/Programmes/Accelerate-IT-Cyber-Security-in-Industry-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Accelerate IT: Cyber Security in Industry",
+      "url": "https://www.fontys.nl/Opleidingen/Accelerate-IT-Cyber-Security-in-Industry-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Accelerate IT: Data Driven Business Lab",
+      "url": "https://www.fontys.nl/en/Programmes/Accelerate-IT-Data-Driven-Business-Lab-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Accelerate IT: Data Driven Business Lab",
+      "url": "https://www.fontys.nl/Opleidingen/Accelerate-IT-Data-Driven-Business-Lab-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Accelerate IT: Digital Marketing",
+      "url": "https://www.fontys.nl/Opleidingen/Accelerate-IT-Digital-Marketing-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Accelerate-IT: Cyberweerbaarheid",
+      "url": "https://www.fontys.nl/Opleidingen/Accelerate-IT-Cyberweerbaarheid-cursus-1.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Active ageing | Innovatief leren veranderen",
+      "url": "https://www.fontys.nl/Opleidingen/Active-ageing-Innovatief-leren-veranderen-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Accountancy",
+      "url": "https://www.fontys.nl/Opleidingen/Accountancy-ad-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Commerci le Economie",
+      "url": "https://www.fontys.nl/Opleidingen/Commerciele-Economie-ad-voltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Commerci le Economie",
+      "url": "https://www.fontys.nl/Opleidingen/Commerciele-Economie-ad-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Elektrotechniek",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-Elektrotechniek-ad-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Engineering",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-Engineering-ad-voltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Engineering",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-Engineering-ad-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Ervaringsdeskundigheid in Zorg en Welzijn",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-Ervaringsdeskundigheid-in-Zorg-en-Welzijn-ad-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Finance",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-Finance-ad-voltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad ICT",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-ICT-ad-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad ICT",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-ICT-ad-voltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Logistiek",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-Logistiek-ad-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Management in de Zorg",
+      "url": "https://www.fontys.nl/Opleidingen/Management-in-de-Zorg-ad-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Ondernemerschap & Retail Management",
+      "url": "https://www.fontys.nl/Opleidingen/Ondernemerschap-Retail-Management-ad-duaal.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Ondernemerschap & Retail Management",
+      "url": "https://www.fontys.nl/Opleidingen/Ondernemerschap-Retail-Management-ad-voltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Pedagogisch Educatief Professional",
+      "url": "https://www.fontys.nl/Opleidingen/Pedagogisch-Educatief-Professional-ad-voltijd-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Sociaal werk",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-Sociaal-werk-ad-voltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Sociaal werk",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-Sociaal-werk-ad-deeltijd-duaal.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Sport",
+      "url": "https://www.fontys.nl/Opleidingen/Sport-ad-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Technische Bedrijfskunde",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-Technische-Bedrijfskunde-ad-voltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Werktuigbouwkunde",
+      "url": "https://www.fontys.nl/Opleidingen/Ad-Werktuigbouwkunde-ad-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Zorg en Technologie",
+      "url": "https://www.fontys.nl/Opleidingen/Zorg-en-Technologie-ad-voltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Ad Zorg en Technologie",
+      "url": "https://www.fontys.nl/Opleidingen/Zorg-en-Technologie-ad-deeltijd-duaal.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "AI Agents for Industry",
+      "url": "https://www.fontys.nl/en/Programmes/AI-Agents-for-Industry.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "AI Research",
+      "url": "https://www.fontys.nl/en/Programmes/AI-Research-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "AI skills in practice",
+      "url": "https://www.fontys.nl/en/Programmes/AI-skills-in-practice-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "AI vaardigheden in de praktijk",
+      "url": "https://www.fontys.nl/Opleidingen/AI-vaardigheden-in-de-praktijk-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "AI voor het Onderwijs - Basis",
+      "url": "https://www.fontys.nl/Opleidingen/AI-voor-het-Onderwijs-Basis-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "AI voor het Onderwijs - Compleet",
+      "url": "https://www.fontys.nl/Opleidingen/AI-voor-het-Onderwijs-Compleet-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "AI voor het Onderwijs - Verdieping",
+      "url": "https://www.fontys.nl/Opleidingen/AI-voor-het-Onderwijs-Verdieping-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Applied Quantum Technology",
+      "url": "https://www.fontys.nl/en/Programmes/Applied-Quantum-Technology.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Asset Based Community Development (ABCD)",
+      "url": "https://www.fontys.nl/Opleidingen/Asset-Based-Community-Development-ABCD-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Associate degree ICT",
+      "url": "https://www.fontys.nl/en/Programmes/Associate-degree-ICT-ad-full-time.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Basis Functieonderzoek onderste extremiteiten voor orthopedisch technologen",
+      "url": "https://www.fontys.nl/Opleidingen/Basis-Functieonderzoek-onderste-extremiteiten-voor-orthopedisch-technologen-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Basis Functieonderzoek onderste extremiteiten voor schoentechnologen",
+      "url": "https://www.fontys.nl/Opleidingen/Basis-Functieonderzoek-onderste-extremiteiten-voor-schoentechnologen-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Basis- en/of Vakbekwaam Schoolleider i.c.m. Master EN",
+      "url": "https://www.fontys.nl/Opleidingen/Basis-enof-Vakbekwaam-Schoolleider-i.c.m.-Master-EN-postbachelor.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Basiscursus Wiskunde en Natuurkunde",
+      "url": "https://www.fontys.nl/Opleidingen/Basiscursus-Wiskunde-en-Natuurkunde-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Basisondersteuning Gedrag",
+      "url": "https://www.fontys.nl/Opleidingen/Basisondersteuning-gedrag-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Basistraining werken met Positieve Gezondheid",
+      "url": "https://www.fontys.nl/Opleidingen/Basistraining-werken-met-Positieve-Gezondheid-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Bedrijfsopleider 1",
+      "url": "https://www.fontys.nl/Opleidingen/Bedrijfsopleider-1-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Begeleide Intervisie / methodische werkbegeleiding",
+      "url": "https://www.fontys.nl/Opleidingen/Begeleide-Intervisie-methodische-werkbegeleiding-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Bewegen in de openbare ruimte",
+      "url": "https://www.fontys.nl/Opleidingen/Bewegen-in-de-openbare-ruimte-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Burgerschap in vo en mbo",
+      "url": "https://www.fontys.nl/Opleidingen/Burgerschap-in-vo-en-mbo-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Chemische Pathologie",
+      "url": "https://www.fontys.nl/Studeren/Werken-en-studeren/Opleidingen-en-cursussen/Chemische-Pathologie-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Chemische Pathologie",
+      "url": "https://www.fontys.nl/Opleidingen/Chemische-Pathologie-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Coachen met impACT",
+      "url": "https://www.fontys.nl/Opleidingen/Coachen-met-impACT-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Coachvaardigheden voor leerkrachten",
+      "url": "https://www.fontys.nl/Opleidingen/Coachvaardigheden-voor-leerkrachten-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Communicatie voor technici",
+      "url": "https://www.fontys.nl/Opleidingen/Communicatie-voor-technici-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Co rdinator Engels",
+      "url": "https://www.fontys.nl/Opleidingen/Coordinator-Engels-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Cursus Neurodiversiteit op de werkvloer",
+      "url": "https://www.fontys.nl/Opleidingen/Neurodiversiteit-op-de-werkvloer-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Cursus praktijkgericht lesgeven",
+      "url": "https://www.fontys.nl/Opleidingen/Cursus-praktijkgericht-lesgeven.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Data Analyse met PowerBI (cursus)",
+      "url": "https://www.fontys.nl/Opleidingen/Data-Analyse-met-PowerBI-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Denkstimulerende GespreksMethode",
+      "url": "https://www.fontys.nl/Opleidingen/Denkstimulerende-GespreksMethode-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Duplexonderzoek Abdominale Aorta Aneurysma voor huisartsen",
+      "url": "https://www.fontys.nl/Opleidingen/Duplexonderzoek-Abdominale-Aorta-Aneurysma-voor-huisartsen-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Dutch Language Programme A0 to A1",
+      "url": "https://www.fontys.nl/en/Programmes/Dutch-Language-Programme-A0-to-A1-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Dutch Language Programme A1 to A2",
+      "url": "https://www.fontys.nl/en/Programmes/Dutch-Language-Programme-A1-to-A2-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Duurzaamheidstransities",
+      "url": "https://www.fontys.nl/Opleidingen/Duurzaamheidstransities-master-voltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Echogeleid injecteren",
+      "url": "https://www.fontys.nl/Opleidingen/Echogeleid-injecteren-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Echografie Fertiliteit",
+      "url": "https://www.fontys.nl/Opleidingen/Echografie-Fertiliteit-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Echografie: Hals en schildklier voor huisartsen",
+      "url": "https://www.fontys.nl/Opleidingen/Echografie-Hals-en-schildklier-voor-huisartsen-postbachelor.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Echografie: Scrotum voor huisartsen",
+      "url": "https://www.fontys.nl/Opleidingen/Echografie-Scrotum-voor-huisartsen.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Educatief Professional Beroepsonderwijs",
+      "url": "https://www.fontys.nl/Opleidingen/Onderwijsondersteuner-Technisch-Beroepsonderwijs-ad-deeltijd.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Educatief Professional Beroepsonderwijs",
+      "url": "https://www.fontys.nl/Opleidingen/Educatief-Professional-Beroepsonderwijs.htm",
+      "reason": "Official finder type is Associate degree; outside bachelor scope."
+    },
+    {
+      "officialName": "Empower",
+      "url": "https://www.fontys.nl/en/Programmes/Empower.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Empower",
+      "url": "https://www.fontys.nl/Opleidingen/Empower-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Engels Leren is Engels Doen",
+      "url": "https://www.fontys.nl/Opleidingen/Engels-Leren-is-Engels-Doen-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Engelse taalvaardigheid",
+      "url": "https://www.fontys.nl/Opleidingen/Engelse-taalvaardigheid-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Fontys Dans Next",
+      "url": "https://www.fontys.nl/Opleidingen/Fontys-Dans-Next.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Fontys Jong Danstalent (PO)",
+      "url": "https://www.fontys.nl/Studeren/Vind-een-passende-opleiding/Fontys-Jong-Danstalent-PO.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Fontys Jong Danstalent (VO)",
+      "url": "https://www.fontys.nl/Opleidingen/Fontys-Jong-Danstalent-VO.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Fundamentals of Financial Accounting",
+      "url": "https://www.fontys.nl/en/Programmes/Fundamentals-of-Financial-Accounting-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Fundamentals of Management Accounting",
+      "url": "https://www.fontys.nl/en/Programmes/Fundamentals-of-Management-Accounting-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Gangbeeld analyse",
+      "url": "https://www.fontys.nl/Opleidingen/Gangbeeld-analyse-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Gelukkig en gezond ouderschap",
+      "url": "https://www.fontys.nl/Opleidingen/Gelukkig-en-gezond-ouderschap-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Gezonde leefomgeving",
+      "url": "https://www.fontys.nl/Opleidingen/Gezonde-leefomgeving-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Groepsdynamica",
+      "url": "https://www.fontys.nl/Opleidingen/Groepsdynamica-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Hands-On Manufacturing Black Belt",
+      "url": "https://www.fontys.nl/en/Programmes/Hands-On-Manufacturing-Black-Belt-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Hands-On Manufacturing Green Belt",
+      "url": "https://www.fontys.nl/en/Programmes/Hands-On-Manufacturing-Green-Belt.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Hematologie",
+      "url": "https://www.fontys.nl/Opleidingen/Cursus-Hematologie.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Herregistratie Schoolleider PO Kwaliteitskring",
+      "url": "https://www.fontys.nl/Opleidingen/Herregistratie-Schoolleiders-PO-Kwaliteitskring-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Herregistratie Schoolleiders PO Modules Leiderschap",
+      "url": "https://www.fontys.nl/Opleidingen/Herregistratie-Schoolleiders-PO-Modules-Leiderschap-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Het Positieve Gezondheidsgesprek",
+      "url": "https://www.fontys.nl/Opleidingen/Het-Positieve-Gezondheidsgesprek-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Human Capital Innovatie",
+      "url": "https://www.fontys.nl/Opleidingen/Human-Capital-Innovatie-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Implementatiecoach Positieve Gezondheid",
+      "url": "https://www.fontys.nl/Opleidingen/Implementatiecoach-Positieve-Gezondheid-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Inclusie en diversiteit in het onderwijs | See Through",
+      "url": "https://www.fontys.nl/Opleidingen/Inclusie-en-diversiteit-in-het-onderwijs-See-Through-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Innovatiemanager Vitaliteit",
+      "url": "https://www.fontys.nl/Opleidingen/Innovatiemanager-Vitaliteit-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Instructeur vo/vmbo en bedrijfsleven",
+      "url": "https://www.fontys.nl/Opleidingen/Instructeur-vovmbo-en-bedrijfsleven-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Intervisie voor Young Professionals",
+      "url": "https://www.fontys.nl/Opleidingen/Intervisie-voor-Young-Professionals-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Intimiteit en Seksualiteit als gespreksonderwerp",
+      "url": "https://www.fontys.nl/Opleidingen/Intimiteit-en-Seksualiteit-als-gespreksonderwerp-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Introductie tot Life Cycle Analysis (LCA)",
+      "url": "https://www.fontys.nl/Opleidingen/Introductie-tot-Life-Cycle-Analysis-LCA-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Ioniserende straling",
+      "url": "https://www.fontys.nl/Opleidingen/Ioniserende-straling-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Jonge Kind Specialist",
+      "url": "https://www.fontys.nl/Opleidingen/Jonge-Kind-Specialist.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Kennismaken met CAD CAM in de orthopedische technologie",
+      "url": "https://www.fontys.nl/Opleidingen/Kennismaken-met-CAD-CAM-in-de-orthopedische-technologie-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Kwaliteitskring positieve psychologie en waarderend onderwijs",
+      "url": "https://www.fontys.nl/Opleidingen/Kwaliteitskring-positieve-psychologie-en-waarderend-onderwijs-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Landschap voor professionals",
+      "url": "https://www.fontys.nl/Opleidingen/Landschap-voor-professionals-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Lean Startup",
+      "url": "https://www.fontys.nl/Opleidingen/Lean-Startup-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Leiderschapsopleiding Basisbekwaam Schoolleider",
+      "url": "https://www.fontys.nl/Opleidingen/Leiderschapsopleiding-Basisbekwaam-Schoolleider-postbachelor.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Leiderschapsopleiding Vakbekwaam Schoolleider",
+      "url": "https://www.fontys.nl/Opleidingen/Leiderschapsopleiding-Vakbekwaam-Schoolleider-postbachelor.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Leiderschapsopleiding Vakbekwaam Schoolleider van Buiten",
+      "url": "https://www.fontys.nl/Opleidingen/Leiderschapsopleiding-Vakbekwaam-Schoolleider-van-Buiten-postbachelor.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Leiderschapsopleiding Verkort Basisbekwaam Schoolleider",
+      "url": "https://www.fontys.nl/Opleidingen/Leiderschapsopleiding-Verkort-Basisbekwaam-postbachelor.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Leidinggeven aan professionals",
+      "url": "https://www.fontys.nl/Studeren/Werken-en-studeren/Opleidingen-en-cursussen/Leidinggeven-aan-professionals-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Leidinggeven aan professionals",
+      "url": "https://www.fontys.nl/Opleidingen/Leidinggeven-aan-professionals.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Leidinggeven en communiceren",
+      "url": "https://www.fontys.nl/Opleidingen/Leidinggeven-en-communiceren-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Limburgse taal en cultuur in 't ngerwies",
+      "url": "https://www.fontys.nl/Opleidingen/Limburgse-taal-en-cultuur-in-t-ongerwies.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Loopbaanbegeleidingsmethodiek",
+      "url": "https://www.fontys.nl/Opleidingen/Loopbaanbegeleidingsmethodiek-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Management Dashboards in Power BI",
+      "url": "https://www.fontys.nl/Opleidingen/Management-Dashboards-in-Power-BI-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Management Dashboards with Power BI",
+      "url": "https://www.fontys.nl/en/Programmes/Management-Dashboards-with-Power-BI-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Advanced Nursing Practice",
+      "url": "https://www.fontys.nl/Opleidingen/Advanced-Nursing-Practice-master-duaal.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master AI-Translator",
+      "url": "https://www.fontys.nl/en/Programmes/AI-Translator-master-full-time-and-part-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Applied IT",
+      "url": "https://www.fontys.nl/en/Programmes/Applied-IT-master-full-time-and-part-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Architecture",
+      "url": "https://www.fontys.nl/en/Programmes/Architecture-master-part-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Choreography",
+      "url": "https://www.fontys.nl/en/Programmes/Choreography-master-part-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Data Driven Business",
+      "url": "https://www.fontys.nl/en/Programmes/Data-Driven-Business-master-full-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Digital Technology Engineering",
+      "url": "https://www.fontys.nl/en/Programmes/Master-Digital-Technology-Engineering-master-part-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Digital Technology Engineering",
+      "url": "https://www.fontys.nl/en/Programmes/Master-Digital-Technology-Engineering-master-full-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Educational Needs",
+      "url": "https://www.fontys.nl/Opleidingen/Master-Educational-Needs-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Gezonde Samenleving",
+      "url": "https://www.fontys.nl/Opleidingen/Master-Gezonde-Samenleving-master-voltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Gezonde Samenleving",
+      "url": "https://www.fontys.nl/Opleidingen/Master-Gezonde-Samenleving-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Kunsteducatie",
+      "url": "https://www.fontys.nl/Opleidingen/Kunsteducatie-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Aardrijkskunde",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Aardrijkskunde-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Algemene Economie",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Algemene-Economie-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Bedrijfseconomie",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Bedrijfseconomie-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Biologie",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Biologie-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Duits",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Duits-master-voltijd-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Engels",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Engels-master-voltijd-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Frans",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Frans-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Geschiedenis",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Geschiedenis-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Informatica",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Informatica-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Maatschappijleer",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Maatschappijleer-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Natuurkunde",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Natuurkunde-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Nederlands",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Nederlands-master-voltijd-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Scheikunde",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Scheikunde-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Spaans",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Spaans-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leraar Wiskunde",
+      "url": "https://www.fontys.nl/Opleidingen/Leraar-Wiskunde-master-voltijd-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Leren en Innoveren",
+      "url": "https://www.fontys.nl/Opleidingen/Master-Leren-en-Innoveren-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master of Business Administration",
+      "url": "https://www.fontys.nl/en/Programmes/Master-of-Business-Administration-master-part-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master of Music",
+      "url": "https://www.fontys.nl/en/Programmes/Music-master-full-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Pedagogiek",
+      "url": "https://www.fontys.nl/Opleidingen/Pedagogiek-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Performing Public Space",
+      "url": "https://www.fontys.nl/en/Programmes/Performing-Public-Space-master-full-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Sport- en Bewegingsonderwijs",
+      "url": "https://www.fontys.nl/Opleidingen/Master-Sport-en-Bewegingsonderwijs-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Strategische Communicatie",
+      "url": "https://www.fontys.nl/Opleidingen/Strategische-Communicatie-master-voltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master System Design",
+      "url": "https://www.fontys.nl/en/Programmes/Master-System-Design-master-full-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master System Design",
+      "url": "https://www.fontys.nl/en/Programmes/Master-System-Design-master-part-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Toets- en Onderwijskwaliteit",
+      "url": "https://www.fontys.nl/Opleidingen/Master-Toets-en-Onderwijskwaliteit-master-deeltijd.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Master Urbanism",
+      "url": "https://www.fontys.nl/en/Programmes/Urbanism-master-full-time.htm",
+      "reason": "Official finder type is Master; outside bachelor scope."
+    },
+    {
+      "officialName": "Masterclass Dyslexie: cursus voor dyslexiespecialisten",
+      "url": "https://www.fontys.nl/Opleidingen/Masterclass-Dyslexie-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Mechatronical Test Engineer",
+      "url": "https://www.fontys.nl/en/Programmes/Practitioner-in-Problem-Solving-Fundamentals/Mechatronical-Test-Engineer.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Middenmanagement",
+      "url": "https://www.fontys.nl/Opleidingen/Middenmanagement-postbachelor.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "MR Cardiac",
+      "url": "https://www.fontys.nl/Opleidingen/MR-Cardiac-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Neurodiversiteit in het onderwijs",
+      "url": "https://www.fontys.nl/Opleidingen/Neurodiversiteit-in-het-onderwijs-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Normatieve Professionalisering",
+      "url": "https://www.fontys.nl/Opleidingen/Normatieve-Professionalisering-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "NT2-docent (Assessment competent)",
+      "url": "https://www.fontys.nl/Opleidingen/NT2-docent-Assessment-competent-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Omgaan met agressie",
+      "url": "https://www.fontys.nl/Opleidingen/Omgaan-met-agressie-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Online Marketing",
+      "url": "https://www.fontys.nl/Opleidingen/Online-Marketing.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Opleiding Rekenco rdinator",
+      "url": "https://www.fontys.nl/Opleidingen/Opleiding-Rekencoordinator-postbachelor.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Oplossingsgericht Werken",
+      "url": "https://www.fontys.nl/Opleidingen/Oplossingsgericht-Werken-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Opscholingstraject voor bevoegdheid groepsleerkracht onderbouw vmbo-basis/-kader",
+      "url": "https://www.fontys.nl/Opleidingen/Opscholingstraject-voor-bevoegdheid-groepsleerkracht-onderbouw-vmbo-basis-kader-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Pedagogisch Didactisch Certificaat",
+      "url": "https://www.fontys.nl/Opleidingen/Pedagogisch-Didactisch-Certificaat-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Perifeer aterieel vaatlijden voor huisartsen",
+      "url": "https://www.fontys.nl/Opleidingen/Perifeer-aterieel-vaatlijden-voor-huisartsen-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "PET-CT",
+      "url": "https://www.fontys.nl/Opleidingen/PET-CT-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Positieve Gezondheid in het basisonderwijs",
+      "url": "https://www.fontys.nl/Opleidingen/Positieve-Gezondheid-in-het-basisonderwijs-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Post-bacheloropleiding Taalco rdinator",
+      "url": "https://www.fontys.nl/Opleidingen/Taalcoordinator-postbachelor.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Post-hbo-opleiding Co rdinator burgerschapsonderwijs",
+      "url": "https://www.fontys.nl/Opleidingen/Coordinator-burgerschapsonderwijs-opleiding.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Practitioner Autisme",
+      "url": "https://www.fontys.nl/Opleidingen/Practitioner-Autisme-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Practitioner Beeldbegeleiding",
+      "url": "https://www.fontys.nl/Opleidingen/Practitioner-Beeldbegeleiding-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Practitioner De interne begeleider als kwaliteitsco rdinator",
+      "url": "https://www.fontys.nl/Opleidingen/Practitioner-De-interne-begeleider-als-kwaliteitscoordinator-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Practitioner Gedrag",
+      "url": "https://www.fontys.nl/Opleidingen/Practitioner-gedrag-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Practitioner Remedial Teaching",
+      "url": "https://www.fontys.nl/Opleidingen/Practitioner-Remedial-Teaching-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Preoperatieve Screening",
+      "url": "https://www.fontys.nl/Opleidingen/Preoperatieve-Screening-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Professionalisering voor Lerarenopleider op de Opleidingsschool (IO/SO)",
+      "url": "https://www.fontys.nl/Opleidingen/Professionalisering-voor-Lerarenopleider-op-de-Opleidingsschool-IOSO-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Professionaliseringstraject D&P",
+      "url": "https://www.fontys.nl/Opleidingen/Professionaliseringstraject-DP-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Professionaliseringstraject docent PIE",
+      "url": "https://www.fontys.nl/Opleidingen/Professionaliseringstraject-docent-PIE-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Professioneel coachen: van theorie naar praktijk",
+      "url": "https://www.fontys.nl/Opleidingen/Professioneel-coachen-van-theorie-naar-praktijk-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Professionele sensitiviteit",
+      "url": "https://www.fontys.nl/Opleidingen/Professionele-sensitiviteit-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Professionele verdieping huiselijk geweld en kindermishandeling",
+      "url": "https://www.fontys.nl/Opleidingen/Professionele-verdieping-huiselijk-geweld-en-kindermishandeling-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Professionele Weerbaarheid",
+      "url": "https://www.fontys.nl/Opleidingen/Professionele-Weerbaarheid-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "PROMPT 1 - Introductie techniek",
+      "url": "https://www.fontys.nl/Opleidingen/PROMPT-1-Introductie-techniek-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "PROMPT 2 - van techniek naar interventie",
+      "url": "https://www.fontys.nl/Opleidingen/PROMPT-2-van-techniek-naar-interventie-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Samenlevingsopbouw",
+      "url": "https://www.fontys.nl/Opleidingen/Samenlevingsopbouw-masterclass.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "SEO in 2026: Staying Visible in the AI Era",
+      "url": "https://www.fontys.nl/en/Programmes/SEO-in-2026-Staying-Visible-in-the-AI-Era.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "SEO in 2026: zichtbaar blijven in het AI-tijdperk",
+      "url": "https://www.fontys.nl/Opleidingen/SEO-in-2026-zichtbaar-blijven-in-het-AI-tijdperk.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Specialist in Problem Solving Fundamentals",
+      "url": "https://www.fontys.nl/en/Programmes/Specialist-in-Problem-Solving-Fundamentals.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Specialist talige diversiteit",
+      "url": "https://www.fontys.nl/Opleidingen/Post-hbo-opleiding-specialist-talige-diversiteit.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Spel & spelontwikkeling",
+      "url": "https://www.fontys.nl/Opleidingen/Spel-spelontwikkeling-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Stedenbouw voor Professionals",
+      "url": "https://www.fontys.nl/Opleidingen/Stedenbouw-voor-Professionals-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Structureel Echoscopisch Onderzoek - eerste trimester",
+      "url": "https://www.fontys.nl/Opleidingen/Structureel-Echoscopisch-Onderzoek-eerste-trimester-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Systems Engineering Essentials",
+      "url": "https://www.fontys.nl/en/Programmes/Systems-Engineering-Essentials-course.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Systems Engineering Essentials",
+      "url": "https://www.fontys.nl/Opleidingen/Systems-Engineering-Essentials.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "The Moral Food Game",
+      "url": "https://www.fontys.nl/en/Programmes/The-Moral-Food-Game.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "TMS medische toepassingen",
+      "url": "https://www.fontys.nl/Opleidingen/TMS-medische-toepassingen-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Toekomst van Werk",
+      "url": "https://www.fontys.nl/Opleidingen/Toekomst-van-Werk-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Training voor werkplekbegeleiders",
+      "url": "https://www.fontys.nl/Opleidingen/Training-voor-werkplekbegeleiders-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Vakspecialist Muziek",
+      "url": "https://www.fontys.nl/Opleidingen/Vakspecialist-Muziek-postbachelor.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Verandermanagement",
+      "url": "https://www.fontys.nl/Opleidingen/Verandermanagement-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Vitaal Leiderschap",
+      "url": "https://www.fontys.nl/Opleidingen/Vitaal-Leiderschap-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Werkgelukexpert - Implementatie op de werkvloer",
+      "url": "https://www.fontys.nl/Opleidingen/Werkgelukexpert-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Workshop Duurzame Voedingskeuzes",
+      "url": "https://www.fontys.nl/Opleidingen/Workshop-Duurzame-Voedingskeuzes.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    },
+    {
+      "officialName": "Young Musicians Academy Tilburg",
+      "url": "https://www.fontys.nl/Studeren/Vind-een-passende-opleiding/Young-Musicians-Academy-cursus.htm",
+      "reason": "Official finder type is Course; outside bachelor scope."
+    }
+  ],
+  "unresolved": []
+}

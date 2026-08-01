@@ -1,0 +1,721 @@
+{
+  "schoolId": "catalog-united-states-42",
+  "schoolName": "Iowa State University",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://catalog.iastate.edu/collegescurricula/",
+  "expectedDomains": [
+    "catalog.iastate.edu"
+  ],
+  "catalogAcademicYear": "2026–27",
+  "platform": "CourseLeaf undergraduate program list",
+  "discoveredCount": 138,
+  "verifiedCount": 126,
+  "excludedCount": 12,
+  "unresolvedCount": 0,
+  "exclusionReasons": {
+    "Official undergraduate catalog row without a current bachelor award in its displayed identity": 1,
+    "Cross-reference to an awarded major already represented elsewhere in the same official list": 5,
+    "Secondary-major cross-reference, not a primary bachelor identity": 6
+  },
+  "methodology": "Traversed the complete official Undergraduate Degrees list; retained every primary bachelor credential and explicitly excluded additional-major and non-degree preprofessional pathways.",
+  "note": "All 138 current official undergraduate rows were reconciled to 126 bachelor identities and 12 explicit exclusions.",
+  "sourceUrls": [
+    "https://catalog.iastate.edu/collegescurricula/"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/accounting/#undergraduatetext"
+    },
+    {
+      "officialName": "Actuarial Science, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/actuarialscience/#undergraduatemajortext"
+    },
+    {
+      "officialName": "Advertising, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/advertising"
+    },
+    {
+      "officialName": "Aerospace Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/aerospaceengineering"
+    },
+    {
+      "officialName": "Agricultural and Life Sciences Education, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/agriculturaleducationandstudies/#curriculuminagriculturalandlifescienceseducation"
+    },
+    {
+      "officialName": "Agricultural and Rural Policy Studies, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/agriculturalandruralpolicystudies"
+    },
+    {
+      "officialName": "Agricultural Business, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/agriculturalbusiness"
+    },
+    {
+      "officialName": "Agricultural Communication, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/agricultural-communication"
+    },
+    {
+      "officialName": "Agricultural Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/agriculturalengineering"
+    },
+    {
+      "officialName": "Agricultural Studies, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/agricultural_studies"
+    },
+    {
+      "officialName": "Agricultural Systems Technology, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/systemstechnology"
+    },
+    {
+      "officialName": "Agronomy, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/agronomy"
+    },
+    {
+      "officialName": "Animal Science, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/animalscience"
+    },
+    {
+      "officialName": "Animal Enterprise and Innovation, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/animalenterpriseandinnovation/#overviewtext"
+    },
+    {
+      "officialName": "Anthropology, B.A., B.S.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/anthropology"
+    },
+    {
+      "officialName": "Architecture, B.Arch.",
+      "degreeType": "Bachelor degree (B.A)",
+      "programUrl": "https://catalog.iastate.edu/collegeofdesign/architecture"
+    },
+    {
+      "officialName": "Art, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofdesign/artanddesign"
+    },
+    {
+      "officialName": "Art, B.F.A.",
+      "degreeType": "Bachelor degree (B.F.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofdesign/integratedstudioarts"
+    },
+    {
+      "officialName": "Art History, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofdesign/arthistory"
+    },
+    {
+      "officialName": "Biochemistry, B.S. (College of Agriculture and Life Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/biochemistry_biophysics_andmolecularbiology"
+    },
+    {
+      "officialName": "Biochemistry, B.S. (College of Liberal Arts and Sciences",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/biochemistry_biophysics_andmolecularbiology/#biochemistryorbiophysicsmajorsinthecollegeofliberalartsandsciences"
+    },
+    {
+      "officialName": "Bioinformatics and Computational Biology, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/bioinformaticsandcomputationalbiology_undergraduate"
+    },
+    {
+      "officialName": "Biological Systems Engineering, B.S",
+      "degreeType": "Bachelor degree (B.S)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/biologicalsystemsengineering"
+    },
+    {
+      "officialName": "Biology, B.S. (College of Agriculture and Life Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/biology"
+    },
+    {
+      "officialName": "Biology, B.S. (College of Liberal Arts and Sciences",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/biology"
+    },
+    {
+      "officialName": "Biomedical Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/biomedicalengineering"
+    },
+    {
+      "officialName": "Business Administration, B.B.A.",
+      "degreeType": "Bachelor degree (B.B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/businessadministration"
+    },
+    {
+      "officialName": "Business Analytics, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/businessanalytics/#undergraduatemajortext"
+    },
+    {
+      "officialName": "Business Economics, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/businesseconomics/#departmentstext"
+    },
+    {
+      "officialName": "Chemical Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/chemicalengineering"
+    },
+    {
+      "officialName": "Chemistry, B.A., B.S.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/chemistry"
+    },
+    {
+      "officialName": "Civil Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/civilengineering"
+    },
+    {
+      "officialName": "Climate Science, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/climatescience/#text"
+    },
+    {
+      "officialName": "Communication Studies, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/communicationstudies"
+    },
+    {
+      "officialName": "Computer Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/computerengineering"
+    },
+    {
+      "officialName": "Computer Science, B.A., B.S.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/computerscience"
+    },
+    {
+      "officialName": "Construction Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/constructionengineering"
+    },
+    {
+      "officialName": "Criminal Justice, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/criminaljustice"
+    },
+    {
+      "officialName": "Culinary Food Science, B.S. (College of Agriculture and Life Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/culinaryscience"
+    },
+    {
+      "officialName": "Culinary Food Science, B.S. (College of Health and Human Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/culinaryscience"
+    },
+    {
+      "officialName": "Cyber Security Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/cybersecurityengineering"
+    },
+    {
+      "officialName": "Dairy Science, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/dairyscience"
+    },
+    {
+      "officialName": "Data Science, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/datascience"
+    },
+    {
+      "officialName": "Diet and Exercise, B.S./M.S. (College of Agriculture and Life Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/dietandexercise"
+    },
+    {
+      "officialName": "Diet and Exercise, B.S./M.S. (College of Health and Human Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/dietandexercise"
+    },
+    {
+      "officialName": "Dietetics, B.S. (College of Agriculture and Life Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/dietetics"
+    },
+    {
+      "officialName": "Dietetics, B.S. (College of Health and Human Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/dietetics"
+    },
+    {
+      "officialName": "Digital Storytelling, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/digitalstorytelling"
+    },
+    {
+      "officialName": "Digital and Precision Agriculture, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/digitalandprecisionagriculture"
+    },
+    {
+      "officialName": "Early Childcare Education and Programming, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/early_childcare_educationandprogramming"
+    },
+    {
+      "officialName": "Early Childhood Education, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/earlychildhood_education"
+    },
+    {
+      "officialName": "Earth Science Education and Studies, B.A., Earth Science, B.S.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/earthscience"
+    },
+    {
+      "officialName": "Economics, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/economics"
+    },
+    {
+      "officialName": "Education Studies, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/educationstudies/#text"
+    },
+    {
+      "officialName": "Electrical Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/electricalengineering"
+    },
+    {
+      "officialName": "Elementary Education, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/elementaryeducation"
+    },
+    {
+      "officialName": "English, B.A., B.S.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/english"
+    },
+    {
+      "officialName": "Entrepreneurship, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/entrepreneurship"
+    },
+    {
+      "officialName": "Environmental Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/environmentalengineering"
+    },
+    {
+      "officialName": "Environmental Science, B.S. (College of Agriculture and Life Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/environmentalscience"
+    },
+    {
+      "officialName": "Environmental Science, B.S. (College of Liberal Arts and Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/environmentalscience"
+    },
+    {
+      "officialName": "Event Management, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/eventmanagement"
+    },
+    {
+      "officialName": "Family and Consumer Sciences Education and Studies, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/familyandconsumerscienceseducationandstudies"
+    },
+    {
+      "officialName": "Fashion Design and Merchandising, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/apparelmerchandisinganddesign/#undergraduatestudytext"
+    },
+    {
+      "officialName": "Finance, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/finance"
+    },
+    {
+      "officialName": "Financial Counseling and Planning, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/financial_counseling_planning"
+    },
+    {
+      "officialName": "Food Science, B.S. (College of Agriculture and Life Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/foodscience"
+    },
+    {
+      "officialName": "Food Science, B.S. (College of Health and Human Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/foodscience"
+    },
+    {
+      "officialName": "Forestry, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/forestry"
+    },
+    {
+      "officialName": "Game Design, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofdesign/gamedesign"
+    },
+    {
+      "officialName": "Genetics, B.S. (College of Agriculture and Life Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/genetics"
+    },
+    {
+      "officialName": "Genetics, B.S. (College of Liberal Arts and Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/genetics"
+    },
+    {
+      "officialName": "Geology, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/geology"
+    },
+    {
+      "officialName": "Global Resource Systems, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/globalresourcesystems"
+    },
+    {
+      "officialName": "Graphic Design, B.F.A.",
+      "degreeType": "Bachelor degree (B.F.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofdesign/graphicdesign/#curriculumtext"
+    },
+    {
+      "officialName": "Healthcare Management, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/healthcaremanagement"
+    },
+    {
+      "officialName": "History, B.A., B.S.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/history/#undergraduatetext"
+    },
+    {
+      "officialName": "Horticulture, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/horticulture"
+    },
+    {
+      "officialName": "Hospitality Management, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/hospitalitymanagement/#undergraduatetext"
+    },
+    {
+      "officialName": "Human Development and Family Studies, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/humandevelopment_familystudies"
+    },
+    {
+      "officialName": "Human Resource Management, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/humanresourcemanagement"
+    },
+    {
+      "officialName": "Illustration, B.F.A.",
+      "degreeType": "Bachelor degree (B.F.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofdesign/illustration/index.html#overviewtext"
+    },
+    {
+      "officialName": "Industrial Design, B.I.D.",
+      "degreeType": "Bachelor degree (B.I.D.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofdesign/industrialdesign"
+    },
+    {
+      "officialName": "Industrial Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/industrialengineering"
+    },
+    {
+      "officialName": "Industrial Technology, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/industrialtechnology"
+    },
+    {
+      "officialName": "Integrated Health Sciences, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/integrated-health-sciences"
+    },
+    {
+      "officialName": "Interdisciplinary Studies, B.A., B.S.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/interdisciplinaryprograms/interdisciplinarystudies"
+    },
+    {
+      "officialName": "Interior Design, B.F.A.",
+      "degreeType": "Bachelor degree (B.F.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofdesign/interiordesign"
+    },
+    {
+      "officialName": "Journalism and Mass Communication, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/journalism_and_mass_communication"
+    },
+    {
+      "officialName": "Kinesiology and Health, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/kinesiology/#text"
+    },
+    {
+      "officialName": "Landscape Architecture, B.L.A.",
+      "degreeType": "Bachelor degree (B.L.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofdesign/landscapearchitecture"
+    },
+    {
+      "officialName": "Liberal Studies, B.L.S.",
+      "degreeType": "Bachelor degree (B.L.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/liberalstudies/#curriculumtext"
+    },
+    {
+      "officialName": "Linguistics, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/linguistics"
+    },
+    {
+      "officialName": "Management, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/management"
+    },
+    {
+      "officialName": "Management Information Systems, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/managementinformationsystems"
+    },
+    {
+      "officialName": "Marketing, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/marketing"
+    },
+    {
+      "officialName": "Materials Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/materialsengineering"
+    },
+    {
+      "officialName": "Mathematics, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/mathematics"
+    },
+    {
+      "officialName": "Mechanical Engineering, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/mechanicalengineering"
+    },
+    {
+      "officialName": "Meteorology, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/meteorology"
+    },
+    {
+      "officialName": "Microbiology, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/microbiology"
+    },
+    {
+      "officialName": "Music, B.A., B.Mus.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/music"
+    },
+    {
+      "officialName": "Nursing, B.S.N. (College of Agriculture and Life Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/nursing"
+    },
+    {
+      "officialName": "Nursing, B.S.N. (College of Health and Human Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/nursing"
+    },
+    {
+      "officialName": "Nutritional Science, B.S. (College of Agriculture and Life Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/nutritionalscience"
+    },
+    {
+      "officialName": "Nutritional Science, B.S. (College of Health and Human Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofhumansciences/nutritionalscience"
+    },
+    {
+      "officialName": "Philosophy, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/philosophy"
+    },
+    {
+      "officialName": "Physics, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/physicsandastronomy"
+    },
+    {
+      "officialName": "Political Science, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/politicalscience"
+    },
+    {
+      "officialName": "Professional Studies, B.L.S.",
+      "degreeType": "Bachelor degree (B.L.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/liberalstudies/#professionalstudiesmajortext"
+    },
+    {
+      "officialName": "Psychology, B.A., B.S.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/psychology"
+    },
+    {
+      "officialName": "Public Relations, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/publicrelations"
+    },
+    {
+      "officialName": "Religious Studies, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/religious_studies"
+    },
+    {
+      "officialName": "Scientific Illustration and Visualization, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/scientificillustrationandvisualization"
+    },
+    {
+      "officialName": "Sociology, B.A., B.S.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/sociology"
+    },
+    {
+      "officialName": "Software Engineering, B.S. (College of Engineering)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofengineering/softwareengineering"
+    },
+    {
+      "officialName": "Software Engineering, B.S. (College of Liberal Arts and Sciences)",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/softwareengineering"
+    },
+    {
+      "officialName": "Sports Media and Communication, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/sportsmediacommunication"
+    },
+    {
+      "officialName": "Statistics, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/statistics"
+    },
+    {
+      "officialName": "Supply Chain Management, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofbusiness/supplychainmanagement"
+    },
+    {
+      "officialName": "Technical Communication, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/technicalcommunication"
+    },
+    {
+      "officialName": "Theatre, B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/theatreandperformingarts"
+    },
+    {
+      "officialName": "Urban and Regional Planning, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofdesign/urbanandregionalplanning"
+    },
+    {
+      "officialName": "Wildlife and Fisheries Conservation and Ecology, B.S.",
+      "degreeType": "Bachelor degree (B.S.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofagricultureandlifesciences/wildlifeand_fisheriesconservation_andecology"
+    },
+    {
+      "officialName": "Women’s and Gender Studies, B.A., B.S.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/womensandgenderstudies"
+    },
+    {
+      "officialName": "World Languages and Cultures B.A.",
+      "degreeType": "Bachelor degree (B.A.)",
+      "programUrl": "https://catalog.iastate.edu/collegeofliberalartsandsciences/worldlanguagesandcultures"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Athletic Training",
+      "url": "https://catalog.iastate.edu/collegeofhumansciences/athletictraining",
+      "reason": "Official undergraduate catalog row without a current bachelor award in its displayed identity"
+    },
+    {
+      "officialName": "Classical Studies - See Interdisciplinary Studies, B.A., B.S.",
+      "url": "https://catalog.iastate.edu/collegescurricula/#catalog-cross-reference-34",
+      "reason": "Cross-reference to an awarded major already represented elsewhere in the same official list"
+    },
+    {
+      "officialName": "Education Secondary - See Undergraduate Secondary Majors",
+      "url": "https://catalog.iastate.edu/collegescurricula/#undergraduatesecondarymajorstext",
+      "reason": "Secondary-major cross-reference, not a primary bachelor identity"
+    },
+    {
+      "officialName": "Environmental Studies - See Undergraduate Secondary Majors",
+      "url": "https://catalog.iastate.edu/collegescurricula/#undergraduatesecondarymajorstext",
+      "reason": "Secondary-major cross-reference, not a primary bachelor identity"
+    },
+    {
+      "officialName": "French - See World Languages and Cultures below",
+      "url": "https://catalog.iastate.edu/collegescurricula/#catalog-cross-reference-74",
+      "reason": "Cross-reference to an awarded major already represented elsewhere in the same official list"
+    },
+    {
+      "officialName": "German - See World Languages and Cultures below",
+      "url": "https://catalog.iastate.edu/collegescurricula/#catalog-cross-reference-79",
+      "reason": "Cross-reference to an awarded major already represented elsewhere in the same official list"
+    },
+    {
+      "officialName": "Interdisciplinary Design - See Undergraduate Secondary Majors",
+      "url": "https://catalog.iastate.edu/collegescurricula/#undergraduatesecondarymajorstext",
+      "reason": "Secondary-major cross-reference, not a primary bachelor identity"
+    },
+    {
+      "officialName": "International Agriculture - See Undergraduate Secondary Majors",
+      "url": "https://catalog.iastate.edu/collegescurricula/#undergraduatesecondarymajorstext",
+      "reason": "Secondary-major cross-reference, not a primary bachelor identity"
+    },
+    {
+      "officialName": "International Studies - See Undergraduate Secondary Majors",
+      "url": "https://catalog.iastate.edu/collegescurricula/#undergraduatesecondarymajorstext",
+      "reason": "Secondary-major cross-reference, not a primary bachelor identity"
+    },
+    {
+      "officialName": "Seed Science - See Undergraduate Secondary Majors",
+      "url": "https://catalog.iastate.edu/collegescurricula/#undergraduatesecondarymajorstext",
+      "reason": "Secondary-major cross-reference, not a primary bachelor identity"
+    },
+    {
+      "officialName": "Spanish - See World Languages and Cultures below",
+      "url": "https://catalog.iastate.edu/collegescurricula/#catalog-cross-reference-128",
+      "reason": "Cross-reference to an awarded major already represented elsewhere in the same official list"
+    },
+    {
+      "officialName": "U.S. Latino/a Studies - See Interdisciplinary Studies, B.A., B.S.",
+      "url": "https://catalog.iastate.edu/collegescurricula/#catalog-cross-reference-135",
+      "reason": "Cross-reference to an awarded major already represented elsewhere in the same official list"
+    }
+  ],
+  "unresolved": []
+}

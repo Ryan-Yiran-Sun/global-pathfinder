@@ -1,0 +1,764 @@
+{
+  "schoolId": "catalog-ireland-2",
+  "schoolName": "University College Cork",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.ucc.ie/en/study/undergrad/courses/",
+  "expectedDomains": [
+    "ucc.ie"
+  ],
+  "catalogAcademicYear": "Live listing checked 2026-07-30",
+  "platform": "UCC official embedded undergraduate course data array",
+  "discoveredCount": 122,
+  "verifiedCount": 119,
+  "excludedCount": 3,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Dip/DipDHyg diploma listing, not a bachelor or integrated undergraduate degree.": 1,
+    "Dip/DipDN diploma listing, not a bachelor or integrated undergraduate degree.": 1,
+    "Short non-degree summer school with N/A qualification and an obsolete 2020 duration, not a current undergraduate degree.": 1
+  },
+  "methodology": "Parsed all 122 rows in the official page embedded course array. Retained bachelor, honours, medicine, dentistry, pharmacy, engineering and exact degree-subject pathways; explicitly excluded only two diploma awards and one short summer school.",
+  "note": "122 official listing rows = 119 verified exact degree/pathway identities + 3 explicit non-degree exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.ucc.ie/en/study/undergrad/courses/",
+    "https://www.ucc.ie/en/ck102",
+    "https://www.ucc.ie/en/ck101/bealoideas",
+    "https://www.ucc.ie/en/ck101/folklore",
+    "https://www.ucc.ie/en/ck101/italian",
+    "https://www.ucc.ie/en/ck101/sociology",
+    "https://www.ucc.ie/en/ck101/portuguese",
+    "https://www.ucc.ie/en/ck101/french",
+    "https://www.ucc.ie/en/ck101/music",
+    "https://www.ucc.ie/en/ck101/greekromanciv",
+    "https://www.ucc.ie/en/ck101/latin",
+    "https://www.ucc.ie/en/ck101/english",
+    "https://www.ucc.ie/en/ck101/celtic",
+    "https://www.ucc.ie/en/ck101/politics",
+    "https://www.ucc.ie/en/ck413",
+    "https://www.ucc.ie/en/ck122",
+    "https://www.ucc.ie/en/ck121",
+    "https://www.ucc.ie/en/ck120",
+    "https://www.ucc.ie/en/ck115",
+    "https://www.ucc.ie/en/ck113",
+    "https://www.ucc.ie/en/ck112",
+    "https://www.ucc.ie/en/ck010",
+    "https://www.ucc.ie/en/ck111",
+    "https://www.ucc.ie/en/ck109",
+    "https://www.ucc.ie/en/ck105",
+    "https://www.ucc.ie/en/ck104",
+    "https://www.ucc.ie/en/ck701",
+    "https://www.ucc.ie/en/ck301",
+    "https://www.ucc.ie/en/ck202",
+    "https://www.ucc.ie/en/study/undergrad/courses/paramedicstudies",
+    "https://www.ucc.ie/en/ck204",
+    "https://www.ucc.ie/en/ck118",
+    "https://www.ucc.ie/en/ck213",
+    "https://www.ucc.ie/en/aspce",
+    "https://www.ucc.ie/en/nursingstudies",
+    "https://www.ucc.ie/en/ck114",
+    "https://www.ucc.ie/en/ck203",
+    "https://www.ucc.ie/en/ck201",
+    "https://www.ucc.ie/en/ck408/astrophysics",
+    "https://www.ucc.ie/en/ck740",
+    "https://www.ucc.ie/en/ck720",
+    "https://www.ucc.ie/en/ck730",
+    "https://www.ucc.ie/en/ck712",
+    "https://www.ucc.ie/en/ck710",
+    "https://www.ucc.ie/en/ck404/appliedplantbiology",
+    "https://www.ucc.ie/en/ck123",
+    "https://www.ucc.ie/en/ck401",
+    "https://www.ucc.ie/en/ck504",
+    "https://www.ucc.ie/en/ck302",
+    "https://www.ucc.ie/en/ck402/microbiology",
+    "https://www.ucc.ie/en/ck402/biotech",
+    "https://www.ucc.ie/en/ck215",
+    "https://www.ucc.ie/en/ck124",
+    "https://www.ucc.ie/en/ck600/elec",
+    "https://www.ucc.ie/en/ck108",
+    "https://www.ucc.ie/en/ck101",
+    "https://www.ucc.ie/en/ck125",
+    "https://www.ucc.ie/en/ck101/german",
+    "https://www.ucc.ie/en/ck101/spanish",
+    "https://www.ucc.ie/en/ck110",
+    "https://www.ucc.ie/en/ck412",
+    "https://www.ucc.ie/en/ck405",
+    "https://www.ucc.ie/en/ck307",
+    "https://www.ucc.ie/en/ck600/process",
+    "https://www.ucc.ie/en/ck600/civil",
+    "https://www.ucc.ie/en/ck600/energy",
+    "https://www.ucc.ie/en/ck606",
+    "https://www.ucc.ie/en/ck600",
+    "https://www.ucc.ie/en/ck505",
+    "https://www.ucc.ie/en/ck411",
+    "https://www.ucc.ie/en/ck408",
+    "https://www.ucc.ie/en/ck407",
+    "https://www.ucc.ie/en/ck404",
+    "https://www.ucc.ie/en/ck402",
+    "https://www.ucc.ie/en/ck707",
+    "https://www.ucc.ie/en/ck706",
+    "https://www.ucc.ie/en/ck705",
+    "https://www.ucc.ie/en/ck704",
+    "https://www.ucc.ie/en/ck301/international",
+    "https://www.ucc.ie/en/ck101/religion",
+    "https://www.ucc.ie/en/ck101/philosophy",
+    "https://www.ucc.ie/en/ck101/geography",
+    "https://www.ucc.ie/en/ck101/gaeilge",
+    "https://www.ucc.ie/en/ck101/economics",
+    "https://www.ucc.ie/en/ck101/computers",
+    "https://www.ucc.ie/en/ck101/chinesestudies",
+    "https://www.ucc.ie/en/study/undergrad/courses/busfinecon",
+    "https://www.ucc.ie/en/ck212",
+    "https://www.ucc.ie/en/ck404/zoology",
+    "https://www.ucc.ie/en/ck402/neuroscience",
+    "https://www.ucc.ie/en/ck404/ecology",
+    "https://www.ucc.ie/en/ck402/chemistry",
+    "https://www.ucc.ie/en/ck406/chem-physics",
+    "https://www.ucc.ie/en/mt871",
+    "https://www.ucc.ie/en/ck406",
+    "https://www.ucc.ie/en/ck703",
+    "https://www.ucc.ie/en/ck791",
+    "https://www.ucc.ie/en/ck304",
+    "https://www.ucc.ie/en/ck101/historyart",
+    "https://www.ucc.ie/en/ck101/archaeology",
+    "https://www.ucc.ie/en/ace/courses/acemodules/psych",
+    "https://www.ucc.ie/en/ck402/physiology",
+    "https://www.ucc.ie/en/ck402/biochemistry",
+    "https://www.ucc.ie/en/ck708",
+    "https://www.ucc.ie/en/ck702",
+    "https://www.ucc.ie/en/ck101/history",
+    "https://www.ucc.ie/en/ck101/mathstudy",
+    "https://www.ucc.ie/en/ck101/asian",
+    "https://www.ucc.ie/en/ck101/greek",
+    "https://www.ucc.ie/en/ck404/environmental",
+    "https://www.ucc.ie/en/ck407/financial-actuarial",
+    "https://www.ucc.ie/en/ck407/maths-physics",
+    "https://www.ucc.ie/en/ck408/physics",
+    "https://www.ucc.ie/en/ck404/geoscience",
+    "https://www.ucc.ie/en/study/undergrad/courses/paramedic",
+    "https://www.ucc.ie/en/study/undergrad/courses/mathematicalsciencessinglehonours",
+    "https://www.ucc.ie/en/ck301/clinical",
+    "https://www.ucc.ie/en/ck101/eurostudies",
+    "https://www.ucc.ie/en/ck406/chem-forensic",
+    "https://www.ucc.ie/en/ck402/chem-pharmaceutical",
+    "https://www.ucc.ie/en/dipdh/",
+    "https://www.ucc.ie/en/dipdentnurs/",
+    "https://www.ucc.ie/en/international/studyatucc/visitingusandnoneustudents/summer/"
+  ],
+  "records": [
+    {
+      "officialName": "Social Science — CK102",
+      "degreeType": "BSocSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck102"
+    },
+    {
+      "officialName": "Béaloideas - Arts — Subject available through multiple programmes",
+      "degreeType": "Undergraduate subject pathway",
+      "programUrl": "https://www.ucc.ie/en/ck101/bealoideas"
+    },
+    {
+      "officialName": "Folklore - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/folklore"
+    },
+    {
+      "officialName": "Italian - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/italian"
+    },
+    {
+      "officialName": "Sociology - Arts — Available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/sociology"
+    },
+    {
+      "officialName": "Portuguese - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/portuguese"
+    },
+    {
+      "officialName": "French - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/french"
+    },
+    {
+      "officialName": "Studies in Music - Arts — ck101",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/music"
+    },
+    {
+      "officialName": "Greek & Roman Civilisation - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/greekromanciv"
+    },
+    {
+      "officialName": "Latin - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/latin"
+    },
+    {
+      "officialName": "English - Arts — Subject available through multiple programmes.",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/english"
+    },
+    {
+      "officialName": "Celtic Civilisation - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/celtic"
+    },
+    {
+      "officialName": "Politics - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/politics"
+    },
+    {
+      "officialName": "Science Education — CK413",
+      "degreeType": "BEd (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck413"
+    },
+    {
+      "officialName": "Government & Political Science — CK122",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck122"
+    },
+    {
+      "officialName": "Psychology & Computing — CK121",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck121"
+    },
+    {
+      "officialName": "Applied Psychology — CK120",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck120"
+    },
+    {
+      "officialName": "Social Work — CK115",
+      "degreeType": "BSW (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck115"
+    },
+    {
+      "officialName": "Criminology — CK113",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck113"
+    },
+    {
+      "officialName": "Theatre & Performative Practices — CK112",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck112"
+    },
+    {
+      "officialName": "Sustainability BSc — CK010",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck010"
+    },
+    {
+      "officialName": "Early Years and Childhood Studies — CK111",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck111"
+    },
+    {
+      "officialName": "English — CK109",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck109"
+    },
+    {
+      "officialName": "Film & Screen Media — CK105",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck105"
+    },
+    {
+      "officialName": "Arts - Music — CK104",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck104"
+    },
+    {
+      "officialName": "Medicine — CK701",
+      "degreeType": "MB, BCh, BAO (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck701"
+    },
+    {
+      "officialName": "Law (Pathways) — CK301",
+      "degreeType": "BCL (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck301"
+    },
+    {
+      "officialName": "Accounting — CK202",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck202"
+    },
+    {
+      "officialName": "Paramedic Studies – Practitioner Entry — BSCPST",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/study/undergrad/courses/paramedicstudies"
+    },
+    {
+      "officialName": "Finance — CK204",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck204"
+    },
+    {
+      "officialName": "Digital Humanities & Information Technology — CK118",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck118"
+    },
+    {
+      "officialName": "Food Marketing & Entrepreneurship — CK213",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck213"
+    },
+    {
+      "officialName": "Applied Sports Performance and Coach Education — APSCE",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/aspce"
+    },
+    {
+      "officialName": "Nursing Studies — N/A",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/nursingstudies"
+    },
+    {
+      "officialName": "Youth & Community Work — CK114",
+      "degreeType": "BSocSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck114"
+    },
+    {
+      "officialName": "Business Information Systems — CK203",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck203"
+    },
+    {
+      "officialName": "Commerce — CK201",
+      "degreeType": "BComm (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck201"
+    },
+    {
+      "officialName": "Astrophysics — CK408",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck408/astrophysics"
+    },
+    {
+      "officialName": "Midwifery — CK740",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck740"
+    },
+    {
+      "officialName": "Mental Health Nursing — CK720",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck720"
+    },
+    {
+      "officialName": "Intellectual Disability Nursing — CK730",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck730"
+    },
+    {
+      "officialName": "Nursing (Children's & General Integrated) — CK712",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck712"
+    },
+    {
+      "officialName": "General Nursing — CK710",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck710"
+    },
+    {
+      "officialName": "Applied Plant Biology — CK404/CK402",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck404/appliedplantbiology"
+    },
+    {
+      "officialName": "Anthropology — CK123",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck123"
+    },
+    {
+      "officialName": "Computer Science — CK401",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck401"
+    },
+    {
+      "officialName": "Nutritional Sciences — CK504",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck504"
+    },
+    {
+      "officialName": "Law & French — CK302",
+      "degreeType": "BCL (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck302"
+    },
+    {
+      "officialName": "Microbiology — CK402",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck402/microbiology"
+    },
+    {
+      "officialName": "Biotechnology — CK402",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck402/biotech"
+    },
+    {
+      "officialName": "International Business with Languages — CK215",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck215"
+    },
+    {
+      "officialName": "Education Gaeilge — CK124",
+      "degreeType": "BEd (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck124"
+    },
+    {
+      "officialName": "Electrical & Electronic Engineering — CK600",
+      "degreeType": "BE (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck600/elec"
+    },
+    {
+      "officialName": "Arts (International) — CK108",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck108"
+    },
+    {
+      "officialName": "Arts — CK101",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101"
+    },
+    {
+      "officialName": "Physical Education, Sports Studies & Arts — CK125",
+      "degreeType": "BEd (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck125"
+    },
+    {
+      "officialName": "German - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/german"
+    },
+    {
+      "officialName": "Spanish - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/spanish"
+    },
+    {
+      "officialName": "World Languages — CK110",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck110"
+    },
+    {
+      "officialName": "Agricultural Science — CK412",
+      "degreeType": "BAgrSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck412"
+    },
+    {
+      "officialName": "Genetics — CK405",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck405"
+    },
+    {
+      "officialName": "Law & Business — CK307",
+      "degreeType": "BCL (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck307"
+    },
+    {
+      "officialName": "Process and Chemical Engineering — CK600",
+      "degreeType": "BE (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck600/process"
+    },
+    {
+      "officialName": "Civil, Structural & Environmental Engineering — CK600",
+      "degreeType": "BE (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck600/civil"
+    },
+    {
+      "officialName": "Energy Engineering — CK600",
+      "degreeType": "BE (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck600/energy"
+    },
+    {
+      "officialName": "Architecture (Joint Programme with MTU) — CK606",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck606"
+    },
+    {
+      "officialName": "Engineering — CK600",
+      "degreeType": "BE (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck600"
+    },
+    {
+      "officialName": "Food Science — CK505",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck505"
+    },
+    {
+      "officialName": "Data Science and Artificial Intelligence — CK411",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck411"
+    },
+    {
+      "officialName": "Physics & Astrophysics — CK408",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck408"
+    },
+    {
+      "officialName": "Mathematical Sciences — CK407",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck407"
+    },
+    {
+      "officialName": "Biological,  Environmental and Geological Sciences — CK404",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck404"
+    },
+    {
+      "officialName": "Biological & Chemical Sciences — CK402",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck402"
+    },
+    {
+      "officialName": "Medical & Health Sciences — CK707",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck707"
+    },
+    {
+      "officialName": "Public Health Sciences — CK706",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck706"
+    },
+    {
+      "officialName": "Speech and Language Therapy — CK705",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck705"
+    },
+    {
+      "officialName": "Occupational Therapy — CK704",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck704"
+    },
+    {
+      "officialName": "Law (International) — CK301",
+      "degreeType": "BCL (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck301/international"
+    },
+    {
+      "officialName": "Religions and Global Diversity - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/religion"
+    },
+    {
+      "officialName": "Philosophy - Arts — Subject available through multiple programmes.",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/philosophy"
+    },
+    {
+      "officialName": "Geography - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/geography"
+    },
+    {
+      "officialName": "Gaeilge / Irish - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/gaeilge"
+    },
+    {
+      "officialName": "Economics - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/economics"
+    },
+    {
+      "officialName": "Computer Science - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/computers"
+    },
+    {
+      "officialName": "Chinese Studies - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/chinesestudies"
+    },
+    {
+      "officialName": "Business and Financial Economics - International Direct Entry — BABFE / DipBFE",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/study/undergrad/courses/busfinecon"
+    },
+    {
+      "officialName": "Applied Economics — CK212",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck212"
+    },
+    {
+      "officialName": "Zoology — CK404",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck404/zoology"
+    },
+    {
+      "officialName": "Neuroscience — CK402",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck402/neuroscience"
+    },
+    {
+      "officialName": "Ecology & Environmental Biology — CK404",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck404/ecology"
+    },
+    {
+      "officialName": "Chemistry — CK402 & CK406",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck402/chemistry"
+    },
+    {
+      "officialName": "Chemical Physics — CK406; CK408",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck406/chem-physics"
+    },
+    {
+      "officialName": "Biomedical Science (Joint Programme with MTU) — MT871",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/mt871"
+    },
+    {
+      "officialName": "Chemical Sciences — CK406",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck406"
+    },
+    {
+      "officialName": "Pharmacy — CK703",
+      "degreeType": "MPharm",
+      "programUrl": "https://www.ucc.ie/en/ck703"
+    },
+    {
+      "officialName": "Medicine (Graduate Entry) — CK791",
+      "degreeType": "MB, BCh, BAO (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck791"
+    },
+    {
+      "officialName": "Law & Irish — CK304",
+      "degreeType": "BCL (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck304"
+    },
+    {
+      "officialName": "History of Art - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/historyart"
+    },
+    {
+      "officialName": "Archaeology - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/archaeology"
+    },
+    {
+      "officialName": "Arts - Studies in Psychology — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ace/courses/acemodules/psych"
+    },
+    {
+      "officialName": "Physiology — CK402",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck402/physiology"
+    },
+    {
+      "officialName": "Biochemistry — CK402",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck402/biochemistry"
+    },
+    {
+      "officialName": "Paramedicine — CK708",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck708"
+    },
+    {
+      "officialName": "Dentistry — CK702",
+      "degreeType": "BDS (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck702"
+    },
+    {
+      "officialName": "History - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/history"
+    },
+    {
+      "officialName": "Mathematical Studies - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/mathstudy"
+    },
+    {
+      "officialName": "Asian Studies - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/asian"
+    },
+    {
+      "officialName": "Greek - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/greek"
+    },
+    {
+      "officialName": "Environmental Science — CK404",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck404/environmental"
+    },
+    {
+      "officialName": "Financial Mathematics and Actuarial Science — CK407",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck407/financial-actuarial"
+    },
+    {
+      "officialName": "Mathematical Sciences & Physics — CK407, CK408",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck407/maths-physics"
+    },
+    {
+      "officialName": "Physics — CK408",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck408/physics"
+    },
+    {
+      "officialName": "Geoscience — CK404",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck404/geoscience"
+    },
+    {
+      "officialName": "Paramedic Studies — n/a",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/study/undergrad/courses/paramedic"
+    },
+    {
+      "officialName": "Mathematical Sciences (Single Honours) — CK407",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/study/undergrad/courses/mathematicalsciencessinglehonours"
+    },
+    {
+      "officialName": "Law (Clinical) — CK301",
+      "degreeType": "BCL (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck301/clinical"
+    },
+    {
+      "officialName": "European Studies - Arts — Subject available through multiple programmes",
+      "degreeType": "BA (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck101/eurostudies"
+    },
+    {
+      "officialName": "Chemistry with Forensic Science — CK402; CK406",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck406/chem-forensic"
+    },
+    {
+      "officialName": "Chemistry of Pharmaceutical Compounds — CK402",
+      "degreeType": "BSc (Hons)",
+      "programUrl": "https://www.ucc.ie/en/ck402/chem-pharmaceutical"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Dental Hygiene",
+      "url": "https://www.ucc.ie/en/dipdh/",
+      "reason": "Dip/DipDHyg diploma listing, not a bachelor or integrated undergraduate degree."
+    },
+    {
+      "officialName": "Dental Nursing",
+      "url": "https://www.ucc.ie/en/dipdentnurs/",
+      "reason": "Dip/DipDN diploma listing, not a bachelor or integrated undergraduate degree."
+    },
+    {
+      "officialName": "8-Week Intensive Greek and Latin Summer School",
+      "url": "https://www.ucc.ie/en/international/studyatucc/visitingusandnoneustudents/summer/",
+      "reason": "Short non-degree summer school with N/A qualification and an obsolete 2020 duration, not a current undergraduate degree."
+    }
+  ],
+  "unresolved": []
+}

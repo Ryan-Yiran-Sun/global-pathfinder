@@ -1,0 +1,48 @@
+{
+  "schoolId": "catalog-france-11",
+  "schoolName": "Grenoble Ecole de Management",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.grenoble-em.com/en/portfolio/undergraduate-programs/",
+  "expectedDomains": [
+    "grenoble-em.com"
+  ],
+  "catalogAcademicYear": "2026 live official directory",
+  "platform": "GEM official Undergraduate programs portfolio",
+  "discoveredCount": 3,
+  "verifiedCount": 2,
+  "excludedCount": 1,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "The exact official page identifies this as a short programme awarding a Certification (30 ECTS semester certificates), not a Bachelor degree.": 1
+  },
+  "methodology": "Exhausted the three entries displayed under GEM’s official Undergraduate programs group. Retained both degree awards and excluded the exact short certificate entry using its own Degree: Certification and Duration: Short program labels. The high-level-athlete Bachelor page is a delivery route of Bachelor in Management, not a second award identity.",
+  "note": "3 official undergraduate-group entries = 2 verified Bachelor/BBA awards + 1 explicit certificate exclusion + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.grenoble-em.com/en/portfolio/undergraduate-programs/",
+    "https://www.grenoble-em.com/en/programs/bachelor-management/",
+    "https://www.grenoble-em.com/en/programs/international-bba/",
+    "https://www.grenoble-em.com/en/programs/undergraduate-certificate/"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor in Management",
+      "degreeType": "Three-year undergraduate Bachelor in Management",
+      "programUrl": "https://www.grenoble-em.com/en/programs/bachelor-management"
+    },
+    {
+      "officialName": "International BBA",
+      "degreeType": "Four-year undergraduate Bachelor of Business Administration",
+      "programUrl": "https://www.grenoble-em.com/en/programs/international-bba"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Undergraduate certificate",
+      "url": "https://www.grenoble-em.com/en/programs/undergraduate-certificate/",
+      "reason": "The exact official page identifies this as a short programme awarding a Certification (30 ECTS semester certificates), not a Bachelor degree."
+    }
+  ],
+  "unresolved": []
+}

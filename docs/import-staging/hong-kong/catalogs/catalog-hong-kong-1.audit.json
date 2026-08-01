@@ -1,0 +1,556 @@
+{
+  "schoolId": "catalog-hong-kong-1",
+  "schoolName": "Hong Kong Baptist University",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://admissions.hkbu.edu.hk/en/programmes.html",
+  "expectedDomains": [
+    "hkbu.edu.hk"
+  ],
+  "catalogAcademicYear": "2026 admissions catalogue",
+  "platform": "HKBU Admissions AEM programme search JSON and exact programme pages",
+  "discoveredCount": 88,
+  "verifiedCount": 88,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Used every row returned by the official Admissions programme-search component: 7 faculty groups and 88 distinct admissions-route URLs. Each exact page had to confirm the published Bachelor credential, programme code when present, and Year 1/Senior Year route. English, Mainland JEE and senior-year routes are not collapsed because they are separately published application identities.",
+  "note": "88 official admissions-route records = 88 exact-page-verified Bachelor application identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://admissions.hkbu.edu.hk/en/programmes.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/jcr:content/root/layoutcontainer/layoutcontainer_992749188/programmesearch_copy_2038947330.programmesearch.json",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-chinese-language-and-literature-creative-and-professional-writing-english-language-and-literature-humanities-translation-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-religion-philosophy-and-ethics-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-bachelor-of-social-sciences-hons-european-studies-french-german-stream-geography-global-and-china-studies-government-and-international-studies-history-sociology-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-physical-education-and-recreation-management-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-work-hons-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-bachelor-of-science-hons-in-innovation-in-health-and-social-well-being-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-and-science-hons-in-digital-futures-and-humanities-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-chinese-language-and-literature-creative-and-professional-writing-english-language-and-literature-humanities-translation-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-religion-philosophy-and-ethics-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-bachelor-of-social-sciences-hons-european-studies-french-german-stream-geography-global-and-china-studies-government-and-international-studies-history-sociology-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-physical-education-and-recreation-management-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-work-hons-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-bachelor-of-science-hons-in-innovation-in-health-and-social-well-being-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-and-science-hons-in-digital-futures-and-humanities-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-work-hons-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-chinese-language-and-literature-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-creative-and-professional-writing-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-english-language-and-literature-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-history-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-humanities-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-physical-education-and-recreation-management-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-religion-philosophy-and-ethics-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-sports-industry-management-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-translation-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-in-global-and-china-studies-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-in-geography-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-in-government-and-international-studies-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-in-sociology-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-accounting-concentration-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-accounting-concentration-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-accounting-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-entrepreneurship-and-business-innovation-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-economics-and-data-analytics-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-finance-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-human-resources-management-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-information-systems-and-business-intelligence-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-marketing-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-strategic-retail-management-and-innovation-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-chinese-medicine/bachelor-of-chinese-medicine-and-bachelor-of-science-hons-in-biomedical-science-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-chinese-medicine/bachelor-of-pharmacy-hons-in-chinese-medicine-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-chinese-medicine/bachelor-of-chinese-medicine-and-bachelor-of-science-hons-in-biomedical-science-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-chinese-medicine/bachelor-of-pharmacy-hons-in-chinese-medicine-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-journalism-and-digital-media-public-relations-and-advertising-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-game-design-and-animation-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-journalism-and-digital-media-public-relations-and-advertising-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-game-design-and-animation-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-game-design-and-animation-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-public-relations-and-advertising-advertising-and-branding-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-public-relations-and-advertising-public-relations-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-interactive-media-publishing-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-journalism-and-digital-media-data-and-media-communication-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-journalism-and-digital-media-journalism-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-bachelor-of-music-hons-music-creative-industries-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-film-and-television-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-fine-arts-hons-in-acting-for-global-screen-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-visual-arts-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-and-science-hons-in-arts-and-technology-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-business-administration-global-entertainment-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-bachelor-of-music-hons-music-creative-industries-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-film-and-television-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-fine-arts-hons-in-acting-for-global-screen-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-visual-arts-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-and-science-hons-in-arts-and-technology-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-business-administration-global-entertainment-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-film-and-television-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-music-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-visual-arts-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-music-hons-in-creative-industries-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-business-computing-and-data-analytics-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-business-computing-and-data-analytics-year1-jee.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-applied-biology-biotechnology-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-applied-biology-environmental-science-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-business-computing-and-data-analytics-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-biochemical-and-testing-sciences-biomedical-chemistry-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-biochemical-and-testing-sciences-testing-and-certification-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-bioresource-and-agricultural-science-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-computer-science-artificial-intelligence-oncentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-computer-science-computing-and-software-technologies-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-computer-science-data-and-media-communication-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-computer-science-information-systems-and-analytics-concentration-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-green-energy-and-smart-technology-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-mathematics-and-statistics-senior-year.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/transdisciplinary-individualised-pathway-programmes/bachelor-of-arts-science-and-technology-hons-in-individualised-major-year1.html",
+    "https://admissions.hkbu.edu.hk/content/ao/en/programmes/transdisciplinary-individualised-pathway-programmes/bachelor-of-arts-science-and-technology-hons-in-individualised-major-year1-jee.html"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Arts (Hons) (Chinese Language and Literature / Creative and Professional Writing / English Language and Literature / Humanities / Translation) (Year 1)",
+      "degreeType": "Bachelor of Arts (Hons) (Chinese Language and Literature / Creative and Professional Writing / English Language and Literature / Humanities / Translation) (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-chinese-language-and-literature-creative-and-professional-writing-english-language-and-literature-humanities-translation-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Religion, Philosophy and Ethics (Year 1)",
+      "degreeType": "Bachelor of Arts (Hons) in Religion, Philosophy and Ethics (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-religion-philosophy-and-ethics-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) / Bachelor of Social Sciences (Hons) (European Studies [French/German Stream] / Geography / Global and China Studies/ Government and International Studies/ History/ Sociology) (Year 1)",
+      "degreeType": "Bachelor of Arts (Hons) / Bachelor of Social Sciences (Hons) (European Studies [French/German Stream] / Geography / Global and China Studies/ Government and International Studies/ History/ Sociology) (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-bachelor-of-social-sciences-hons-european-studies-french-german-stream-geography-global-and-china-studies-government-and-international-studies-history-sociology-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Physical Education and Recreation Management (Year 1)",
+      "degreeType": "Bachelor of Arts (Hons) in Physical Education and Recreation Management (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-physical-education-and-recreation-management-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Social Work (Hons) (Year 1)",
+      "degreeType": "Bachelor of Social Work (Hons) (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-work-hons-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences (Hons) / Bachelor of Science (Hons) in Innovation in Health and Social Well-Being (Year 1)",
+      "degreeType": "Bachelor of Social Sciences (Hons) / Bachelor of Science (Hons) in Innovation in Health and Social Well-Being (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-bachelor-of-science-hons-in-innovation-in-health-and-social-well-being-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science (Hons) in Digital Futures and Humanities (Year 1)",
+      "degreeType": "Bachelor of Arts and Science (Hons) in Digital Futures and Humanities (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-and-science-hons-in-digital-futures-and-humanities-year1.html"
+    },
+    {
+      "officialName": "文学士(荣誉) (中国语言文学 / 创意及专业写作 / 英国语言文学 / 人文学 / 翻译学) (一年级 内地高考生)",
+      "degreeType": "文学士(荣誉) (中国语言文学 / 创意及专业写作 / 英国语言文学 / 人文学 / 翻译学) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-chinese-language-and-literature-creative-and-professional-writing-english-language-and-literature-humanities-translation-year1-jee.html"
+    },
+    {
+      "officialName": "宗教、哲学及伦理文学士(荣誉) (一年级 内地高考生)",
+      "degreeType": "宗教、哲学及伦理文学士(荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-religion-philosophy-and-ethics-year1-jee.html"
+    },
+    {
+      "officialName": "文学士(荣誉) / 社会科学学士(荣誉) (欧洲研究 [法文/德文] / 地理 / 全球及中国研究 / 政治及国际关系学 / 历史 / 社会学) (一年级 内地高考生)",
+      "degreeType": "文学士(荣誉) / 社会科学学士(荣誉) (欧洲研究 [法文/德文] / 地理 / 全球及中国研究 / 政治及国际关系学 / 历史 / 社会学) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-bachelor-of-social-sciences-hons-european-studies-french-german-stream-geography-global-and-china-studies-government-and-international-studies-history-sociology-year1-jee.html"
+    },
+    {
+      "officialName": "体育及康乐管理文学士(荣誉) (一年级 内地高考生)",
+      "degreeType": "体育及康乐管理文学士(荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-physical-education-and-recreation-management-year1-jee.html"
+    },
+    {
+      "officialName": "社会工作学士 (荣誉)  (一年级 内地高考生)",
+      "degreeType": "社会工作学士 (荣誉)  (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-work-hons-year1-jee.html"
+    },
+    {
+      "officialName": "创新医疗及社会健康社会科学学⼠ (荣誉) / 理学⼠ (荣誉) (一年级 内地高考生)",
+      "degreeType": "创新医疗及社会健康社会科学学⼠ (荣誉) / 理学⼠ (荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-bachelor-of-science-hons-in-innovation-in-health-and-social-well-being-year1-jee.html"
+    },
+    {
+      "officialName": "数位未来与人文学科文理学士(荣誉) (一年级 内地高考生)",
+      "degreeType": "数位未来与人文学科文理学士(荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-and-science-hons-in-digital-futures-and-humanities-year1-jee.html"
+    },
+    {
+      "officialName": "Bachelor of Social Work (Hons) (Senior Year)",
+      "degreeType": "Bachelor of Social Work (Hons) (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-work-hons-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Chinese Language and Literature (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in Chinese Language and Literature (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-chinese-language-and-literature-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Creative and Professional Writing (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in Creative and Professional Writing (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-creative-and-professional-writing-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in English Language and Literature (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in English Language and Literature (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-english-language-and-literature-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in History (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in History (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-history-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Humanities (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in Humanities (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-humanities-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Physical Education and Recreation Management (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in Physical Education and Recreation Management (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-physical-education-and-recreation-management-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Religion, Philosophy and Ethics (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in Religion, Philosophy and Ethics (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-religion-philosophy-and-ethics-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Sports Industry Management (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in Sports Industry Management (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-sports-industry-management-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Translation (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in Translation (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-arts-hons-in-translation-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences (Hons) in Global and China Studies (Senior Year)",
+      "degreeType": "Bachelor of Social Sciences (Hons) in Global and China Studies (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-in-global-and-china-studies-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences (Hons) in Geography (Senior Year)",
+      "degreeType": "Bachelor of Social Sciences (Hons) in Geography (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-in-geography-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences (Hons) in Government and International Studies (Senior Year)",
+      "degreeType": "Bachelor of Social Sciences (Hons) in Government and International Studies (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-in-government-and-international-studies-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Social Sciences (Hons) in Sociology (Senior Year)",
+      "degreeType": "Bachelor of Social Sciences (Hons) in Sociology (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-arts-and-social-sciences/bachelor-of-social-sciences-hons-in-sociology-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Business Administration (Hons) - Accounting Concentration (Year 1)",
+      "degreeType": "Bachelor of Business Administration (Hons) - Accounting Concentration (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-accounting-concentration-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Business Administration (Hons) (Year 1)",
+      "degreeType": "Bachelor of Business Administration (Hons) (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-year1.html"
+    },
+    {
+      "officialName": "工商管理学士(荣誉) - 会计学专修 (一年级 内地高考生)",
+      "degreeType": "工商管理学士(荣誉) - 会计学专修 (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-accounting-concentration-year1-jee.html"
+    },
+    {
+      "officialName": "工商管理学士(荣誉) (一年级 内地高考生)",
+      "degreeType": "工商管理学士(荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-year1-jee.html"
+    },
+    {
+      "officialName": "Bachelor of Business Administration (Hons) - Accounting Concentration (Senior Year)",
+      "degreeType": "Bachelor of Business Administration (Hons) - Accounting Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-accounting-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Business Administration (Hons) - Entrepreneurship and Business Innovation Concentration  (Senior Year)",
+      "degreeType": "Bachelor of Business Administration (Hons) - Entrepreneurship and Business Innovation Concentration  (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-entrepreneurship-and-business-innovation-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Business Administration (Hons) - Economics and Data Analytics Concentration (Senior Year)",
+      "degreeType": "Bachelor of Business Administration (Hons) - Economics and Data Analytics Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-economics-and-data-analytics-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Business Administration (Hons) - Finance Concentration (Senior Year)",
+      "degreeType": "Bachelor of Business Administration (Hons) - Finance Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-finance-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Business Administration (Hons) - Human Resources Management Concentration (Senior Year)",
+      "degreeType": "Bachelor of Business Administration (Hons) - Human Resources Management Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-human-resources-management-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Business Administration (Hons) - Information Systems and Business Intelligence Concentration (Senior Year)",
+      "degreeType": "Bachelor of Business Administration (Hons) - Information Systems and Business Intelligence Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-information-systems-and-business-intelligence-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Business Administration (Hons) - Marketing Concentration (Senior Year)",
+      "degreeType": "Bachelor of Business Administration (Hons) - Marketing Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-marketing-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Business Administration (Hons) - Strategic Retail Management and Innovation Concentration (Senior Year)",
+      "degreeType": "Bachelor of Business Administration (Hons) - Strategic Retail Management and Innovation Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-business/bachelor-of-business-administration-hons-strategic-retail-management-and-innovation-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Chinese Medicine and Bachelor of Science (Hons) in Biomedical Science (Year 1)",
+      "degreeType": "Bachelor of Chinese Medicine and Bachelor of Science (Hons) in Biomedical Science (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-chinese-medicine/bachelor-of-chinese-medicine-and-bachelor-of-science-hons-in-biomedical-science-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Pharmacy (Hons) in Chinese Medicine  (Year 1)",
+      "degreeType": "Bachelor of Pharmacy (Hons) in Chinese Medicine  (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-chinese-medicine/bachelor-of-pharmacy-hons-in-chinese-medicine-year1.html"
+    },
+    {
+      "officialName": "中医学学士及生物医学理学士(荣誉)  (一年级 内地高考生)",
+      "degreeType": "中医学学士及生物医学理学士(荣誉)  (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-chinese-medicine/bachelor-of-chinese-medicine-and-bachelor-of-science-hons-in-biomedical-science-year1-jee.html"
+    },
+    {
+      "officialName": "中药学学士(荣誉) (一年级 内地高考生)",
+      "degreeType": "中药学学士(荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-chinese-medicine/bachelor-of-pharmacy-hons-in-chinese-medicine-year1-jee.html"
+    },
+    {
+      "officialName": "Bachelor of Communication (Hons) (Journalism and Digital Media / Public Relations and Advertising) (Year 1)",
+      "degreeType": "Bachelor of Communication (Hons) (Journalism and Digital Media / Public Relations and Advertising) (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-journalism-and-digital-media-public-relations-and-advertising-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Communication (Hons) in Game Design and Animation (Year 1)",
+      "degreeType": "Bachelor of Communication (Hons) in Game Design and Animation (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-game-design-and-animation-year1.html"
+    },
+    {
+      "officialName": "传理学学士(荣誉) (新闻与数码媒体 / 公关及广告) (一年级 内地高考生)",
+      "degreeType": "传理学学士(荣誉) (新闻与数码媒体 / 公关及广告) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-journalism-and-digital-media-public-relations-and-advertising-year1-jee.html"
+    },
+    {
+      "officialName": "传理学学士(荣誉) - 游戏设计与动画主修 (一年级 内地高考生)",
+      "degreeType": "传理学学士(荣誉) - 游戏设计与动画主修 (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-game-design-and-animation-year1-jee.html"
+    },
+    {
+      "officialName": "Bachelor of Communication (Hons) in Game Design and Animation (Senior Year)",
+      "degreeType": "Bachelor of Communication (Hons) in Game Design and Animation (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-game-design-and-animation-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Communication (Hons) in Public Relations and Advertising - Advertising and Branding Concentration (Senior Year)",
+      "degreeType": "Bachelor of Communication (Hons) in Public Relations and Advertising - Advertising and Branding Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-public-relations-and-advertising-advertising-and-branding-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Communication (Hons) in Public Relations and Advertising - Public Relations Concentration (Senior Year)",
+      "degreeType": "Bachelor of Communication (Hons) in Public Relations and Advertising - Public Relations Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-public-relations-and-advertising-public-relations-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Communication (Hons) in Interactive Media Publishing (Senior Year)",
+      "degreeType": "Bachelor of Communication (Hons) in Interactive Media Publishing (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-interactive-media-publishing-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Communication (Hons) in Journalism and Digital Media - Data and Media Communication Concentration (Senior Year)",
+      "degreeType": "Bachelor of Communication (Hons) in Journalism and Digital Media - Data and Media Communication Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-journalism-and-digital-media-data-and-media-communication-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Communication (Hons) in Journalism and Digital Media - Journalism Concentration (Senior Year)",
+      "degreeType": "Bachelor of Communication (Hons) in Journalism and Digital Media - Journalism Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-communication/bachelor-of-communication-hons-in-journalism-and-digital-media-journalism-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) / Bachelor of Music (Hons) (Music / Creative Industries) (Year 1)",
+      "degreeType": "Bachelor of Arts (Hons) / Bachelor of Music (Hons) (Music / Creative Industries) (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-bachelor-of-music-hons-music-creative-industries-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Film and Television (Year 1)",
+      "degreeType": "Bachelor of Arts (Hons) in Film and Television (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-film-and-television-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Fine Arts (Hons) in Acting for Global Screen (Year 1)",
+      "degreeType": "Bachelor of Fine Arts (Hons) in Acting for Global Screen (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-fine-arts-hons-in-acting-for-global-screen-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Visual Arts (Year 1)",
+      "degreeType": "Bachelor of Arts (Hons) in Visual Arts (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-visual-arts-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science (Hons) in Arts and Technology (Year 1)",
+      "degreeType": "Bachelor of Arts and Science (Hons) in Arts and Technology (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-and-science-hons-in-arts-and-technology-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Business Administration (Global Entertainment) (Year 1)",
+      "degreeType": "Bachelor of Arts (Hons) in Business Administration (Global Entertainment) (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-business-administration-global-entertainment-year1.html"
+    },
+    {
+      "officialName": "文学士(荣誉)/音乐学士(荣誉)(音乐/创意产业) (一年级 内地高考生)",
+      "degreeType": "文学士(荣誉)/音乐学士(荣誉)(音乐/创意产业) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-bachelor-of-music-hons-music-creative-industries-year1-jee.html"
+    },
+    {
+      "officialName": "电影电视文学士(荣誉) (一年级 内地高考生)",
+      "degreeType": "电影电视文学士(荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-film-and-television-year1-jee.html"
+    },
+    {
+      "officialName": "环球荧幕演技艺术学士(荣誉) (一年级 内地高考生)",
+      "degreeType": "环球荧幕演技艺术学士(荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-fine-arts-hons-in-acting-for-global-screen-year1-jee.html"
+    },
+    {
+      "officialName": "视觉艺术文学士(荣誉) (一年级 内地高考生)",
+      "degreeType": "视觉艺术文学士(荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-visual-arts-year1-jee.html"
+    },
+    {
+      "officialName": "艺术及科技文理学士 (荣誉) (一年级 内地高考生)",
+      "degreeType": "艺术及科技文理学士 (荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-and-science-hons-in-arts-and-technology-year1-jee.html"
+    },
+    {
+      "officialName": "工商管理文学士(荣誉)(全球娱乐) (一年级 内地高考生)",
+      "degreeType": "工商管理文学士(荣誉)(全球娱乐) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-business-administration-global-entertainment-year1-jee.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Film and Television (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in Film and Television (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-film-and-television-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Music (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in Music (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-music-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts (Hons) in Visual Arts (Senior Year)",
+      "degreeType": "Bachelor of Arts (Hons) in Visual Arts (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-arts-hons-in-visual-arts-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Music (Hons) in Creative Industries (Senior Year)",
+      "degreeType": "Bachelor of Music (Hons) in Creative Industries (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/school-of-creative-arts/bachelor-of-music-hons-in-creative-industries-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) (Year 1)",
+      "degreeType": "Bachelor of Science (Hons) (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-year1.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Business Computing and Data Analytics (Year 1)",
+      "degreeType": "Bachelor of Science (Hons) in Business Computing and Data Analytics (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-business-computing-and-data-analytics-year1.html"
+    },
+    {
+      "officialName": "理学士(荣誉) (一年级 内地高考生)",
+      "degreeType": "理学士(荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-year1-jee.html"
+    },
+    {
+      "officialName": "商业计算及数据分析理学士(荣誉) (一年级 内地高考生)",
+      "degreeType": "商业计算及数据分析理学士(荣誉) (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-business-computing-and-data-analytics-year1-jee.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Applied Biology - Biotechnology Concentration (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Applied Biology - Biotechnology Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-applied-biology-biotechnology-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Applied Biology - Environmental Science Concentration (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Applied Biology - Environmental Science Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-applied-biology-environmental-science-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Business Computing and Data Analytics (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Business Computing and Data Analytics (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-business-computing-and-data-analytics-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Biochemical and Testing Sciences - Biomedical Chemistry Concentration (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Biochemical and Testing Sciences - Biomedical Chemistry Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-biochemical-and-testing-sciences-biomedical-chemistry-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Biochemical and Testing Sciences - Testing and Certification Concentration (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Biochemical and Testing Sciences - Testing and Certification Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-biochemical-and-testing-sciences-testing-and-certification-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Bioresource and Agricultural Science (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Bioresource and Agricultural Science (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-bioresource-and-agricultural-science-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Computer Science—Artificial Intelligence Concentration (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Computer Science—Artificial Intelligence Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-computer-science-artificial-intelligence-oncentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Computer Science—Computing and Software Technologies Concentration (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Computer Science—Computing and Software Technologies Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-computer-science-computing-and-software-technologies-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Computer Science—Data and Media Communication Concentration (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Computer Science—Data and Media Communication Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-computer-science-data-and-media-communication-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Computer Science—Information Systems and Analytics Concentration (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Computer Science—Information Systems and Analytics Concentration (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-computer-science-information-systems-and-analytics-concentration-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Green Energy and Smart Technology (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Green Energy and Smart Technology (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-green-energy-and-smart-technology-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Science (Hons) in Mathematics and Statistics (Senior Year)",
+      "degreeType": "Bachelor of Science (Hons) in Mathematics and Statistics (Senior Year)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/faculty-of-science/bachelor-of-science-hons-in-mathematics-and-statistics-senior-year.html"
+    },
+    {
+      "officialName": "Bachelor of Arts, Science and Technology (Hons) in Individualised Major (Year 1)",
+      "degreeType": "Bachelor of Arts, Science and Technology (Hons) in Individualised Major (Year 1)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/transdisciplinary-individualised-pathway-programmes/bachelor-of-arts-science-and-technology-hons-in-individualised-major-year1.html"
+    },
+    {
+      "officialName": "文理及科技学士(荣誉)自订主修 (一年级 内地高考生)",
+      "degreeType": "文理及科技学士(荣誉)自订主修 (一年级 内地高考生)",
+      "programUrl": "https://admissions.hkbu.edu.hk/content/ao/en/programmes/transdisciplinary-individualised-pathway-programmes/bachelor-of-arts-science-and-technology-hons-in-individualised-major-year1-jee.html"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

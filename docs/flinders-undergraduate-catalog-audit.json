@@ -1,0 +1,2300 @@
+{
+  "schoolId": "catalog-australia-16",
+  "schoolName": "Flinders University",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://www.flinders.edu.au/study/courses",
+  "expectedDomains": [
+    "flinders.edu.au"
+  ],
+  "catalogAcademicYear": "2026 live course directory",
+  "platform": "Flinders AEM official Explore Courses server-rendered all-study-areas directory",
+  "discoveredCount": 453,
+  "verifiedCount": 176,
+  "excludedCount": 277,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official Undergraduate row does not identify a bachelor award or named undergraduate major": 19,
+    "Exact accepted Majors row repeats an identical title and URL already retained from another official group": 29,
+    "Exact accepted Honours row repeats an identical title and URL already retained from another official group": 24,
+    "Official Graduate row does not identify a bachelor award or named undergraduate major": 1,
+    "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope": 164,
+    "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope": 40
+  },
+  "methodology": "Parsed the server-rendered All study areas course directory, required all six official category groups, reconciled every displayed row, retained named Bachelor and undergraduate-major identities from the Undergraduate, Majors, Honours and Graduate groups, preserved different named majors even when they share a parent degree URL, collapsed only identical URL/title repeats, and assigned an explicit scope reason to every other displayed row.",
+  "note": "Official directory groups reconcile 453 displayed rows into 176 unique bachelor/major identities, 277 explicit out-of-scope or exact-repeat rows, and zero unresolved.",
+  "sourceUrls": [
+    "https://www.flinders.edu.au/study/courses"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Accounting",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-accounting"
+    },
+    {
+      "officialName": "Bachelor of Archaeology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-archaeology"
+    },
+    {
+      "officialName": "Bachelor of Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-arts"
+    },
+    {
+      "officialName": "Bachelor of Arts and Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-arts-science"
+    },
+    {
+      "officialName": "Bachelor of Business",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-business"
+    },
+    {
+      "officialName": "Bachelor of Business (Online)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/online/courses/bachelor-business"
+    },
+    {
+      "officialName": "Bachelor of Business Analytics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-business-analytics"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Event Management and Tourism",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-business/event-management-tourism"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Human Resource Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-business/human-resource-management"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in International Business",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-business/international-business"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Leading Change",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-business/leading-change"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-business/management"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Marketing",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-business/marketing"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Small Business Leadership",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-business/small-business-leadership"
+    },
+    {
+      "officialName": "Bachelor of Business majoring in Sports Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-business/sports-management"
+    },
+    {
+      "officialName": "Bachelor of Clinical Sciences, Doctor of Medicine",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-clinical-sciences-doctor-medicine"
+    },
+    {
+      "officialName": "Bachelor of Commerce",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-commerce"
+    },
+    {
+      "officialName": "Bachelor of Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Artificial Intelligence)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-computer-science-artificial-intelligence"
+    },
+    {
+      "officialName": "Bachelor of Computing and Mathematical Sciences (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-computing-mathematical-sciences-honours"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Costume Design)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-creative-arts-costume-design"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Costume Design) (VET pathway)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-creative-arts-costume-design-vet-pathway"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Dance)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-creative-arts-dance"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Fashion)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-creative-arts-fashion"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Fashion) (VET pathway)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-creative-arts-fashion-vet-pathway"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Interior Design)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-creative-arts-interior-design"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Visual Arts)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-creative-arts-visual-arts"
+    },
+    {
+      "officialName": "Bachelor of Creative Writing",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-creative-writing"
+    },
+    {
+      "officialName": "Bachelor of Criminology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-criminology"
+    },
+    {
+      "officialName": "Bachelor of Criminology (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-criminology-honours"
+    },
+    {
+      "officialName": "Bachelor of Disability and Community Inclusion",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-disability-community-inclusion"
+    },
+    {
+      "officialName": "Bachelor of Disability and Developmental Education",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-disability-developmental-education"
+    },
+    {
+      "officialName": "Bachelor of Early Childhood Education (Birth - 5)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-early-childhood-education-birth-5"
+    },
+    {
+      "officialName": "Bachelor of Early Childhood Education (Birth - 8)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-early-childhood-education-birth-8"
+    },
+    {
+      "officialName": "Bachelor of Education (Inclusive Education)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-education-inclusive"
+    },
+    {
+      "officialName": "Bachelor of Education (Primary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-education-primary"
+    },
+    {
+      "officialName": "Bachelor of Education (Secondary Health and Physical Education)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-education-secondary-health-physical-education"
+    },
+    {
+      "officialName": "Bachelor of Education (Secondary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-education-secondary"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Biomedical) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-biomedical-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Biomedical) (Honours) / Master of Engineering (Biomedical)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-biomedical-honours-master-engineering-biomedical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Civil) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-civil-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Civil) (Honours) / Master of Engineering Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-civil-honours-master-engineering-management"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Electrical and Electronic) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-electrical-electronic-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Electrical and Electronic) (Honours) / Master of Engineering (Mechanical)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-electrical-electronic-honours-master-engineering-mechanical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Electrical and Electronic) (Honours) / Master of Engineering Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-electrical-electronic-honours-master-engineering-management"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Environmental) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-environmental-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Environmental) (Honours) / Master of Engineering (Civil)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-environmental-honours-master-engineering-civil"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) - Flexible Entry",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-honours-flexible-entry"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) - General Entry",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-honours-general-entry"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Maritime) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-maritime-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Mechanical) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-mechanical-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Mechanical) (Honours) / Master of Engineering (Biomedical)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-mechanical-honours-master-engineering-biomedical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Mechanical) (Honours) / Master of Engineering Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-mechanical-honours-master-engineering-management"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Robotics) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-robotics-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Robotics) (Honours) / Master of Engineering (Electrical and Electronic)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-robotics-honours-master-engineering-electrical-electronic"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Software) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-software-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-science"
+    },
+    {
+      "officialName": "Bachelor of Engineering Science majoring in Design and User Experience",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-science/design-user-experience"
+    },
+    {
+      "officialName": "Bachelor of Engineering Technology (Advanced Manufacturing and Digital Design)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-engineering-technology-advanced-manufacturing-digital-design"
+    },
+    {
+      "officialName": "Bachelor of Exercise and Sport Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-exercise-sport-science"
+    },
+    {
+      "officialName": "Bachelor of Exercise and Sport Science / Master of Clinical Exercise Physiology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-exercise-sport-science-master-clinical-exercise-physiology"
+    },
+    {
+      "officialName": "Bachelor of Film and Television (Screen Industries)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-film-television-screen-industries"
+    },
+    {
+      "officialName": "Bachelor of Film and Television (Screen Production)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-film-television-screen-production"
+    },
+    {
+      "officialName": "Bachelor of Game Design",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-game-design"
+    },
+    {
+      "officialName": "Bachelor of Geospatial Information Systems",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-geospatial-information-systems"
+    },
+    {
+      "officialName": "Bachelor of Geospatial Information Systems / Bachelor of Surveying",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-geospatial-information-systems-bachelor-surveying"
+    },
+    {
+      "officialName": "Bachelor of Health Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-health-sciences"
+    },
+    {
+      "officialName": "Bachelor of Health Sciences (Vision Science) / Master of Optometry",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-health-science-vision-science-master-optometry"
+    },
+    {
+      "officialName": "Bachelor of Human Nutrition",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-human-nutrition"
+    },
+    {
+      "officialName": "Bachelor of Information Technology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-information-technology"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Business and Information Systems)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-information-technology-business-information-systems"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Data Analytics)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-information-technology-data-analytics"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Digital Forensics)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-information-technology-digital-forensics"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Game Development)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-information-technology-game-development"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Machine Learning)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-information-technology-machine-learning"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Network and Cybersecurity Systems)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-information-technology-network-cybersecurity-systems"
+    },
+    {
+      "officialName": "Bachelor of Information Technology (Online)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/online/courses/bachelor-information-technology"
+    },
+    {
+      "officialName": "Bachelor of International Relations and Political Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-international-relations-political-science"
+    },
+    {
+      "officialName": "Bachelor of International Relations and Political Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-international-relations-political-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Languages",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-languages"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours) - Legal Practice Entry",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-laws-honours"
+    },
+    {
+      "officialName": "Bachelor of Laws - Legal Practice Entry",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-laws"
+    },
+    {
+      "officialName": "Bachelor of Mathematical Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-mathematical-sciences"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-media-communication"
+    },
+    {
+      "officialName": "Bachelor of Medical Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-medical-science"
+    },
+    {
+      "officialName": "Bachelor of Medical Science (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-medical-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Medical Science (Laboratory Medicine)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-of-medical-science-laboratory-medicine"
+    },
+    {
+      "officialName": "Bachelor of Medical Science (Laboratory Medicine)(Regional External Program)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-of-medical-science-laboratory-medicine-regional-external-program"
+    },
+    {
+      "officialName": "Bachelor of Midwifery (Preregistration)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-midwifery-preregistration"
+    },
+    {
+      "officialName": "Bachelor of Nursing (Online)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/online/courses/bachelor-nursing"
+    },
+    {
+      "officialName": "Bachelor of Nursing (Preregistration)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-nursing-preregistration"
+    },
+    {
+      "officialName": "Bachelor of Nursing (Preregistration) Riverland",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-nursing-preregistration-riverland"
+    },
+    {
+      "officialName": "Bachelor of Nutrition and Dietetics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-nutrition-dietetics"
+    },
+    {
+      "officialName": "Bachelor of Nutrition and Exercise (Online)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/online/courses/bachelor-nutrition-exercise"
+    },
+    {
+      "officialName": "Bachelor of Occupational Therapy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-occupational-therapy"
+    },
+    {
+      "officialName": "Bachelor of Paramedicine",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-paramedicine"
+    },
+    {
+      "officialName": "Bachelor of Paramedicine (Northern Territory)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-paramedicine-nt"
+    },
+    {
+      "officialName": "Bachelor of Paramedicine (Regional External Program)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-paramedicine-regional-external-program"
+    },
+    {
+      "officialName": "Bachelor of Performance (Acting)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-performance-acting"
+    },
+    {
+      "officialName": "Bachelor of Performance (Directing)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-performance-directing"
+    },
+    {
+      "officialName": "Bachelor of Performance (Theatre Making)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-performance-theatre-making"
+    },
+    {
+      "officialName": "Bachelor of Physiotherapy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-physiotherapy"
+    },
+    {
+      "officialName": "Bachelor of Psychological Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-psychological-science"
+    },
+    {
+      "officialName": "Bachelor of Psychology (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-psychology-honours"
+    },
+    {
+      "officialName": "Bachelor of Public Health",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-public-health"
+    },
+    {
+      "officialName": "Bachelor of Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Advanced Science)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-science-advanced-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Animal Behaviour)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-science-animal-behaviour"
+    },
+    {
+      "officialName": "Bachelor of Science (Biodiversity and Conservation)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-science-biodiversity-conservation"
+    },
+    {
+      "officialName": "Bachelor of Science (Biotechnology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-science-biotechnology"
+    },
+    {
+      "officialName": "Bachelor of Science (Chemical Sciences)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-science-chemical-sciences"
+    },
+    {
+      "officialName": "Bachelor of Science (Environmental Science)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-science-environmental-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Forensic and Analytical Science Pathway)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-science-forensic-analytical-science-pathway"
+    },
+    {
+      "officialName": "Bachelor of Science (Forensic and Analytical Science)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-science-forensic-analytical-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Marine Biology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-science-marine-biology"
+    },
+    {
+      "officialName": "Bachelor of Science (Palaeontology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-science-palaeontology"
+    },
+    {
+      "officialName": "Bachelor of Social Work",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-social-work"
+    },
+    {
+      "officialName": "Bachelor of Speech Pathology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-speech-pathology"
+    },
+    {
+      "officialName": "Bachelor of Sport and Active Recreation",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-sport-active-recreation"
+    },
+    {
+      "officialName": "Bachelor of Urban and Regional Planning",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-urban-regional-planning"
+    },
+    {
+      "officialName": "Bachelor of Urban and Regional Planning (Online)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/online/courses/bachelor-urban-regional-planning"
+    },
+    {
+      "officialName": "Bachelor of Visual Effects and Entertainment Design",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-visual-effects-entertainment-design"
+    },
+    {
+      "officialName": "Major in Ancient, Medieval and Early Modern Studies",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-ancient-medieval-early-modern-studies"
+    },
+    {
+      "officialName": "Major in Applied Linguistics",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-applied-linguistics"
+    },
+    {
+      "officialName": "Major in Archaeology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-archaeology"
+    },
+    {
+      "officialName": "Major in Chemistry",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-chemistry"
+    },
+    {
+      "officialName": "Major in Creative Writing",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-creative-writing"
+    },
+    {
+      "officialName": "Major in Critical Indigenous Studies",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-critical-indigenous-studies"
+    },
+    {
+      "officialName": "Major in Digital Heritage",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-digital-heritage"
+    },
+    {
+      "officialName": "Major in Drama",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-drama"
+    },
+    {
+      "officialName": "Major in English",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-english"
+    },
+    {
+      "officialName": "Major in Film and Television",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-film-television-studies"
+    },
+    {
+      "officialName": "Major in French",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-french"
+    },
+    {
+      "officialName": "Major in Gender Studies",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-gender-studies"
+    },
+    {
+      "officialName": "Major in Geography and Environmental Studies",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-geography-environmental-studies"
+    },
+    {
+      "officialName": "Major in History",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-history"
+    },
+    {
+      "officialName": "Major in Indonesian",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-indonesian"
+    },
+    {
+      "officialName": "Major in Italian",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-italian"
+    },
+    {
+      "officialName": "Major in Mathematics",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-mathematics"
+    },
+    {
+      "officialName": "Major in Molecular Biology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-molecular-biology"
+    },
+    {
+      "officialName": "Major in Nuclear Engineering",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-nuclear-engineering"
+    },
+    {
+      "officialName": "Major in Philosophy",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-philosophy"
+    },
+    {
+      "officialName": "Major in Physics",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-physics"
+    },
+    {
+      "officialName": "Major in Political Science",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-political-science"
+    },
+    {
+      "officialName": "Major in Sociology",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-sociology"
+    },
+    {
+      "officialName": "Major in Spanish",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-spanish"
+    },
+    {
+      "officialName": "Major in Sustainability",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-sustainability"
+    },
+    {
+      "officialName": "Major in Visual Arts",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-visual-arts"
+    },
+    {
+      "officialName": "Major in Wireless Systems Security",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-wireless-systems-security"
+    },
+    {
+      "officialName": "Medical Science / Engineering (Biomedical) (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/medical-science-engineering-biomedical-science-honours"
+    },
+    {
+      "officialName": "Spanish",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/major-spanish"
+    },
+    {
+      "officialName": "TESOL (Teaching English to Speakers of Other Languages)",
+      "degreeType": "Undergraduate major",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-languages"
+    },
+    {
+      "officialName": "Bachelor of Archaeology (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-archaeology"
+    },
+    {
+      "officialName": "Bachelor of Arts (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-arts"
+    },
+    {
+      "officialName": "Bachelor of Business (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-business"
+    },
+    {
+      "officialName": "Bachelor of Commerce (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-commerce"
+    },
+    {
+      "officialName": "Bachelor of Creative Arts (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-creative-arts"
+    },
+    {
+      "officialName": "Bachelor of Creative Industries (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-creative-industries"
+    },
+    {
+      "officialName": "Bachelor of Criminology (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-criminology"
+    },
+    {
+      "officialName": "Bachelor of Design and Technology (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-design-technology"
+    },
+    {
+      "officialName": "Bachelor of Education (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-education"
+    },
+    {
+      "officialName": "Bachelor of Health Sciences (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-health-sciences"
+    },
+    {
+      "officialName": "Bachelor of International Relations and Political Science (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-international-relations-political-science"
+    },
+    {
+      "officialName": "Bachelor of Medical Science (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-medical-science"
+    },
+    {
+      "officialName": "Bachelor of Paramedicine (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-paramedicine"
+    },
+    {
+      "officialName": "Bachelor of Psychological Science (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-psychological-science"
+    },
+    {
+      "officialName": "Bachelor of Public Health (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-public-health"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-science"
+    },
+    {
+      "officialName": "Bachelor of Sport, Health and Physical Activity (Honours) 1 year",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/honours-bachelor-sport-health-physical-activity"
+    },
+    {
+      "officialName": "Bachelor of Letters (Archaeology) (Graduate Entry)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-letters-archaeology-graduate-entry"
+    },
+    {
+      "officialName": "Bachelor of Letters (Creative Writing) (Graduate Entry)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-letters-creative-writing-graduate-entry"
+    },
+    {
+      "officialName": "Bachelor of Letters (Health) (Graduate Entry)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-letters-health-graduate-entry"
+    },
+    {
+      "officialName": "Bachelor of Letters (History) (Graduate Entry)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-letters-history-graduate-entry"
+    },
+    {
+      "officialName": "Bachelor of Midwifery (Post-Registration) (Registered Nurse)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-midwifery-post-registration"
+    },
+    {
+      "officialName": "Bachelor of Nursing (Graduate Entry)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-nursing-graduate-entry"
+    },
+    {
+      "officialName": "Bachelor of Psychological Studies (Graduate Entry)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.flinders.edu.au/study/courses/bachelor-psychological-studies-graduate-entry"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Associate Degree in Disability and Community Practice",
+      "url": "https://www.flinders.edu.au/study/courses/associate-degree-disability-community-practice",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Associate Degree in Health Sciences",
+      "url": "https://www.flinders.edu.au/study/courses/associate-degree-health-sciences",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Associate Degree in Medical Science (Laboratory Medicine)",
+      "url": "https://www.flinders.edu.au/study/courses/associate-degree-medical-science-laboratory-medicine",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Arts",
+      "url": "https://www.flinders.edu.au/study/courses/diploma-arts",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Business",
+      "url": "https://www.flinders.edu.au/study/courses/diploma-business",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Business (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/diploma-business",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Criminology",
+      "url": "https://www.flinders.edu.au/study/courses/diploma-criminology",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Digital Content Creation (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/diploma-digital-content-creation",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Disability and Community Practice",
+      "url": "https://www.flinders.edu.au/study/courses/diploma-disability-community-practice",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Employment Pathways",
+      "url": "https://www.flinders.edu.au/study/courses/diploma-employment-pathways",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Health Sciences",
+      "url": "https://www.flinders.edu.au/study/courses/diploma-health-sciences",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Health Sciences (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/diploma-health-sciences",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Information Technology (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/diploma-information-technology",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Language",
+      "url": "https://www.flinders.edu.au/study/courses/diploma-language",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Laws",
+      "url": "https://www.flinders.edu.au/study/courses/diploma-laws",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Sports Management",
+      "url": "https://www.flinders.edu.au/study/courses/diploma-sports-management",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Diploma in Sports Management (Cricket)",
+      "url": "https://www.flinders.edu.au/study/courses/diploma-sports-management-cricket",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Undergraduate Certificate in Acting",
+      "url": "https://www.flinders.edu.au/study/courses/undergraduate-certificate-acting",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Undergraduate Certificate in Mental Health and Wellbeing (Workplace and Community)",
+      "url": "https://www.flinders.edu.au/study/courses/undergraduate-certificate-mental-health-wellbeing",
+      "reason": "Official Undergraduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Major in Ancient, Medieval and Early Modern Studies",
+      "url": "https://www.flinders.edu.au/study/courses/major-ancient-medieval-early-modern-studies",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Applied Linguistics",
+      "url": "https://www.flinders.edu.au/study/courses/major-applied-linguistics",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Archaeology",
+      "url": "https://www.flinders.edu.au/study/courses/major-archaeology",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Chemistry",
+      "url": "https://www.flinders.edu.au/study/courses/major-chemistry",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Creative Writing",
+      "url": "https://www.flinders.edu.au/study/courses/major-creative-writing",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Critical Indigenous Studies",
+      "url": "https://www.flinders.edu.au/study/courses/major-critical-indigenous-studies",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Digital Heritage",
+      "url": "https://www.flinders.edu.au/study/courses/major-digital-heritage",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Drama",
+      "url": "https://www.flinders.edu.au/study/courses/major-drama",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in English",
+      "url": "https://www.flinders.edu.au/study/courses/major-english",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Film and Television",
+      "url": "https://www.flinders.edu.au/study/courses/major-film-television-studies",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in French",
+      "url": "https://www.flinders.edu.au/study/courses/major-french",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Gender Studies",
+      "url": "https://www.flinders.edu.au/study/courses/major-gender-studies",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Geography and Environmental Studies",
+      "url": "https://www.flinders.edu.au/study/courses/major-geography-environmental-studies",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in History",
+      "url": "https://www.flinders.edu.au/study/courses/major-history",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Indonesian",
+      "url": "https://www.flinders.edu.au/study/courses/major-indonesian",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Italian",
+      "url": "https://www.flinders.edu.au/study/courses/major-italian",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Mathematics",
+      "url": "https://www.flinders.edu.au/study/courses/major-mathematics",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Molecular Biology",
+      "url": "https://www.flinders.edu.au/study/courses/major-molecular-biology",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Nuclear Engineering",
+      "url": "https://www.flinders.edu.au/study/courses/major-nuclear-engineering",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Philosophy",
+      "url": "https://www.flinders.edu.au/study/courses/major-philosophy",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Physics",
+      "url": "https://www.flinders.edu.au/study/courses/major-physics",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Political Science",
+      "url": "https://www.flinders.edu.au/study/courses/major-political-science",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Sociology",
+      "url": "https://www.flinders.edu.au/study/courses/major-sociology",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Spanish",
+      "url": "https://www.flinders.edu.au/study/courses/major-spanish",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Sustainability",
+      "url": "https://www.flinders.edu.au/study/courses/major-sustainability",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Visual Arts",
+      "url": "https://www.flinders.edu.au/study/courses/major-visual-arts",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Major in Wireless Systems Security",
+      "url": "https://www.flinders.edu.au/study/courses/major-wireless-systems-security",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Spanish",
+      "url": "https://www.flinders.edu.au/study/courses/major-spanish",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "TESOL (Teaching English to Speakers of Other Languages)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-languages",
+      "reason": "Exact accepted Majors row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Computing and Mathematical Sciences (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-computing-mathematical-sciences-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Criminology (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-criminology-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Biomedical) (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-biomedical-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Biomedical) (Honours) / Master of Engineering (Biomedical)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-biomedical-honours-master-engineering-biomedical",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Civil) (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-civil-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Civil) (Honours) / Master of Engineering Management",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-civil-honours-master-engineering-management",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Electrical and Electronic) (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-electrical-electronic-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Electrical and Electronic) (Honours) / Master of Engineering (Mechanical)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-electrical-electronic-honours-master-engineering-mechanical",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Electrical and Electronic) (Honours) / Master of Engineering Management",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-electrical-electronic-honours-master-engineering-management",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Environmental) (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-environmental-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Environmental) (Honours) / Master of Engineering (Civil)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-environmental-honours-master-engineering-civil",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) - Flexible Entry",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-honours-flexible-entry",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) - General Entry",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-honours-general-entry",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Maritime) (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-maritime-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Mechanical) (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-mechanical-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Mechanical) (Honours) / Master of Engineering Management",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-mechanical-honours-master-engineering-management",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Robotics) (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-robotics-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Robotics) (Honours) / Master of Engineering (Electrical and Electronic)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-robotics-honours-master-engineering-electrical-electronic",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Software) (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-engineering-software-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of International Relations and Political Science (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-international-relations-political-science-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Laws (Honours) - Legal Practice Entry",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-laws-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Medical Science (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-medical-science-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Bachelor of Psychology (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/bachelor-psychology-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Medical Science / Engineering (Biomedical) (Honours)",
+      "url": "https://www.flinders.edu.au/study/courses/medical-science-engineering-biomedical-science-honours",
+      "reason": "Exact accepted Honours row repeats an identical title and URL already retained from another official group"
+    },
+    {
+      "officialName": "Graduate Diploma in Psychology (Advanced)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-psychology-advanced",
+      "reason": "Official Graduate row does not identify a bachelor award or named undergraduate major"
+    },
+    {
+      "officialName": "Aquaculture",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-aquaculture",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Archaeology and Heritage Management",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-archaeology-heritage-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Arts, Women's Studies",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-womens-studies",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Audiology",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-audiology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Autism and Complex Disabilities",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-autism-complex-disabilities.html",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Biotechnology",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-biotechnology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Chemistry",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-chemistry",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Child and Family Health Nursing",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-child-family-health-nursing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Clinical Education",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-clinical-education",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Clinical Exercise Physiology",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-clinical-exercise-physiology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Computer Science",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-master-computer-science",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Computer Science (Artificial Intelligence)",
+      "url": "https://www.flinders.edu.au/study/courses/computer-science-artificial-intelligence",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Counselling (Behavioural Health)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-counselling-behavioural-health",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Critical Care Nursing",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-critical-care-nursing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Data Science",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-data-science",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Dementia Care and Leadership",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-dementia-care-leadership",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Diabetes Management and Education",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-diabetes-management-education",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Digital Innovation and Artificial Intelligence in Education",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-digital-innovation-artificial-intelligence.html",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Disability Policy and Leadership",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-disability-policy-leadership",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Disability Practice",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-disability-practice",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Disability Practice and Leadership",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-disability-practice-leadership",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Disability Practice and Leadership (Developmental Education)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-disability-practice-leadership-developmental-education",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Medicine",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-doctor-medicine",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Medicine / Master of Public Health",
+      "url": "https://handbook.flinders.edu.au/courses/current/MDMPHA",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Education Pedagogy and Practice",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-education-pedagogy-practice",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Electronic Warfare",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-electronic-warfare",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Emergency Nursing",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-emergency-nursing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Engineering (Biomedical)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-engineering-biomedical",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Engineering (Civil)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-engineering-civil",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Engineering (Electrical and Electronic)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-engineering-electrical-electronic",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Engineering (Mechanical)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-engineering-mechanical",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Engineering Management",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-engineering-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Engineering Science",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-engineering-science",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Environmental Health",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-environmental-health",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Environmental Management and Sustainability",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-environmental-management-sustainability",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Forensic Science",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-forensic-science",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Gender Mainstreaming Policy and Analysis",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-gender-mainstreaming-policy-analysis",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Geospatial Information Systems",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-geospatial-information-systems",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Advanced Manufacturing",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-advanced-manufacturing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Artificial Intelligence (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-artificial-intelligence",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Business Administration",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-business-administration",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Business Administration (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-business-administration",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Business Analytics",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-business-analytics",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Clinical Rehabilitation",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-clinical-rehabilitation",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Cybersecurity (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-cybersecurity",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Data Analytics (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-data-analytics",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Digital Health Management",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-digital-health-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Digital Innovation and Artificial Intelligence in Education (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-digital-innovation-ai",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Early Childhood Education (Birth to 5)",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-early-childhood-education-birth-to-5",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Early Childhood Education (Birth to 5) (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-early-childhood-education-birth-5",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Health Promotion",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-health-promotion",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Health Promotion (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-in-health-promotion",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Human Resource Management",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-human-resource-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Indigenous Education, Leadership and Pedagogy",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-indigenous-education-pedagogy-leadership",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Laws (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-laws",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Leadership in Education (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-leadership-education",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Marketing",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-marketing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Midwifery Prescribing and Primary Care",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-midwifery-prescribing-and-primary-care",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Nuclear Safety and Compliance (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-nuclear-safety-compliance",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Nuclear Workforce and Governance (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-nuclear-workforce-governance",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Nursing",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-nursing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Palliative and End-of-Life Care (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-palliative-end-life-care",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Project Management",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-project-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Project Management (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-project-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Public Health",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-public-health",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Public Health (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-public-health",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Public Sector Leadership (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-public-sector-leadership",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Radiological",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-radiological",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Registered Nurse Prescribing",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-registered-nurse-prescribing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Renewable and Sustainable Energy (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-renewable-sustainable-energy",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Research and Evaluation for Practice",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-research-and-evaluation-for-practice",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Research and Evaluation for Practice (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-research-evaluation",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Student Inclusion (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-certificate-student-inclusion",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Teaching Studies",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-certificate-teaching-studies",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Certificate in Trauma Responsive Practice",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-trauma-responsive-practice",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Diploma in Business Administration",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-diploma-business-administration",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Diploma in Business Administration (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-diploma-business-administration",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Diploma in Early Childhood Education (Birth to 5) (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-diploma-early-childhood-education-birth-5",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Diploma in Laws (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-diploma-laws",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Diploma in Palliative and End-of-Life Care (Online)",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-diploma-palliative-end-of-life-care",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Diploma in Project Management",
+      "url": "https://www.flinders.edu.au/study/courses/graduate-diploma-project-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Diploma in Project Management (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-diploma-project-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Diploma in Psychology (Advanced)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-psychology-advanced",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Graduate Diploma of Nuclear Science and Technology",
+      "url": "https://www.flinders.edu.au/online/courses/graduate-diploma-nuclear-science-technology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Groundwater Hydrology",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-groundwater-hydrology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Health Administration",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-health-administration",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Information Technology",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-information-technology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Information Technology (Network and Cybersecurity Systems)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-information-technology-network-cybersecurity-systems",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Intensive Care Paramedicine",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-intensive-care-paramedicine",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "International Relations",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-international-relations",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Juris Doctor (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/juris-doctor",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Leadership in Education",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-leadership-education",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Leading Mental Health and Wellbeing (Workplace and Community)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-mental-health-wellbeing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Maritime Archaeology",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-maritime-archaeology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Accounting",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-accounting",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Accounting / Graduate Certificate in Social Impact",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-accounting-social-impact",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Accounting and Finance",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Advanced Social Work Practice",
+      "url": "https://www.flinders.edu.au/study/courses/master-of-advanced-social-work-practice",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Applied Business Analytics",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-applied-business-analytics",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Artificial Intelligence, Data Science and Cybersecurity (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/master-ai-data-science-cybersecurity",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration (Business Analytics)",
+      "url": "https://www.flinders.edu.au/study/courses/master-business-administration-business-analytics",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration (Finance)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration-finance",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration (Healthcare Management)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration-health-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration (Human Resource Management)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration-human-resource-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration (International Business)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration-international-business",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration (Marketing)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration-marketing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration (Social Impact)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-social-impact",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration AI (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/master-business-administration-artificial-intelligence",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration Artificial Intelligence (MBA)",
+      "url": "https://www.flinders.edu.au/study/courses/master-business-administration-artificial-intelligence",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration Future Business",
+      "url": "https://www.flinders.edu.au/study/courses/master-business-administration-future-business",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration Future Business (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/master-business-administration-future-business",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Business Administration Industry Focused",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration-industry-focused",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Clinical Epidemiology",
+      "url": "https://www.flinders.edu.au/study/courses/master-clinical-epidemiology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Clinical Epidemiology (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/master-clinical-epidemiology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Clinical Rehabilitation (1.5 or 2 years)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-clinical-rehabilitation",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Clinical Rehabilitation (Neurological Occupational Therapy)",
+      "url": "https://www.flinders.edu.au/study/courses/master-clinical-rehabilitation-neurological-occupational-therapy",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Clinical Rehabilitation (Neurological Physiotherapy)",
+      "url": "https://www.flinders.edu.au/study/courses/master-clinical-rehabilitation-neurological-physiotherapy",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Education",
+      "url": "https://www.flinders.edu.au/study/courses/master-education",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Inclusive and Specialised Education",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-inclusive-specialised-education",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Nuclear Science and Technology",
+      "url": "https://www.flinders.edu.au/online/courses/master-nuclear-science-technology-online",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Nursing (1.5 or 2 years)",
+      "url": "https://www.flinders.edu.au/study/courses/master-nursing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Pallative Care",
+      "url": "https://www.flinders.edu.au/study/courses/master-palliative-care",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Professional Psychology",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-professional-psychology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Project Management",
+      "url": "https://www.flinders.edu.au/study/courses/master-project-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Project Management (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/master-project-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Psychology (Clinical)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-psychology-clinical",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Public Health",
+      "url": "https://www.flinders.edu.au/study/courses/master-public-health",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Public Health (Online)",
+      "url": "https://www.flinders.edu.au/online/courses/master-public-health",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Public Health / Master of Clinical Epidemiology",
+      "url": "https://handbook.flinders.edu.au/courses/2026/CMPHCEP",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Social Work (Graduate Entry)",
+      "url": "https://www.flinders.edu.au/study/courses/master-social-work-graduate-entry",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Teaching (Birth to 5)",
+      "url": "https://www.flinders.edu.au/study/courses/master-teaching-birth-to-5",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Teaching (Birth to 5) (Online+)",
+      "url": "https://www.flinders.edu.au/online/courses/master-teaching-birth-5",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Teaching (Early Childhood)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-teaching-early-childhood",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Teaching (Primary)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-teaching-primary",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Teaching (Secondary)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-teaching-secondary",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Mathematics",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-mathematics",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Media and Communication",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-media-communication",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Mental Health Nursing",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-mental-health-nursing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Nurse Practitioner",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-nursing-nurse-practitioner",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Nutrition and Dietetics",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-nutrition-dietetics",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Occupational Therapy",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-occupational-therapy",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Older Adult Care and Wellbeing",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-older-adult-care-wellbeing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Physics",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-physics",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Physiotherapy",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-physiotherapy",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Positive Behaviour Support",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-positive-behaviour-support",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Postgraduate Nursing (Grad Cert, Grad Dip, Masters)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-nursing",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Public Administration",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-public-administration",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Public Health",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-public-health",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Public Policy",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-public-policy",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Remote Health Practice",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-remote-health-practice",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Research Methods",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-research-methods",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "STEM Education",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-stem-education.html",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Science (Biology)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-biology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Science (Environmental Science)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-environmental-science",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Social Scientific Data Analysis and Communication",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-social-scientific-data-analysis-communication",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Society and the individual",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-society-individual",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Speech Pathology",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-speech-pathology",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Student Inclusion",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-student-inclusion",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Student Wellbeing",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-student-wellbeing.html",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Sustainable Development",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-sustainable-development",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Teaching English to Speakers of Other Languages (TESOL)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-teaching-english-as-a-second-language",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Virtual Production",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-virtual-production",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Water Resources Management",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-water-resources-management",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Women's Studies, Gender and Development",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-gender-development-womens-studies",
+      "reason": "Official all-study-areas row belongs to the Postgraduate group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Clinical Education",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-clinical-education",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy",
+      "url": "https://handbook.flinders.edu.au/courses/current/phd",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (Clinical Psychology)",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-doctor-philosophy-clinical-psychology",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) and Master of Business Administration (MBA)",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-mba",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) by Prior Published Work",
+      "url": "https://www.flinders.edu.au/study/courses/postgraduate-doctor-philosophy-pppw",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Biological Sciences",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-biological-sciences",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Business",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-business",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Chemical or Physical Sciences",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-chemical-physical-sciences",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Clinical",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-clinical",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Computing, Information Technology or Mathematical Sciences",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-computing-information-technology-mathematical-sciences",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Creative and Performing Arts",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-creative-performing-arts",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Criminology",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-criminology",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Disability and Community Inclusion",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-disability-community-inclusion",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Education",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-education",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Engineering",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-engineering",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Environmental Sciences",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-environmental-sciences",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Government and International Relations",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-government-international-relations",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Health Emergencies and Health Security",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-health-emergencies-security",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Health Sciences and Allied Health",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-health-sciences-allied-health",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Healthy Ageing and Aged Care",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-healthy-ageing-aged-care",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in History, Archaeology, Geography and Indigenous Studies",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-history-archaeology-geography-indigenous",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Language, Literature and Culture",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-language-literature-culture",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Law",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-law",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Medical Biosciences",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-medical-biosciences",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Nursing and Midwifery",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-nursing-midwifery",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Palliative Care and End of Life",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-palliative-care",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Psychology",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-psychology",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Public Health and Rural and Remote Health",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-public-rural-remote-health",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Social Sciences",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-social-sciences",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Doctor of Philosophy (PhD) in Social Work",
+      "url": "https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-social-work",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Arts by Research in Creative and Performing Arts at Flinders",
+      "url": "https://www.flinders.edu.au/study/courses/master-arts-research-creative-performing-arts",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Arts by Research in History and Archaeology at Flinders",
+      "url": "https://www.flinders.edu.au/study/courses/master-arts-research-history-archaeology",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Arts by Research in Language, Literature and Culture",
+      "url": "https://www.flinders.edu.au/study/courses/master-arts-research-language-literature-culture",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Arts by Research in Social Sciences at Flinders",
+      "url": "https://www.flinders.edu.au/study/courses/master-arts-research-social-sciences",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Clinical Epidemiology",
+      "url": "https://www.flinders.edu.au/study/courses/master-clinical-epidemiology",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Engineering",
+      "url": "https://handbook.flinders.edu.au/courses/current/MENGR",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Health and Clinical Research",
+      "url": "https://www.flinders.edu.au/study/courses/master-health-clinical-research",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Laws",
+      "url": "https://www.flinders.edu.au/study/courses/master-laws",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Science",
+      "url": "https://handbook.flinders.edu.au/courses/current/MSC",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    },
+    {
+      "officialName": "Master of Surgery",
+      "url": "https://handbook.flinders.edu.au/courses/current/MSURGR",
+      "reason": "Official all-study-areas row belongs to the Higher degree by research group, outside undergraduate bachelor/major catalog scope"
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,93 @@
+{
+  "schoolId": "catalog-japan-9",
+  "schoolName": "Kobe University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.kobe-u.ac.jp/en/schools/",
+  "expectedDomains": [
+    "kobe-u.ac.jp"
+  ],
+  "catalogAcademicYear": "Current official undergraduate structure checked 2026",
+  "platform": "Official Japanese undergraduate academic directory",
+  "discoveredCount": 11,
+  "verifiedCount": 11,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Parsed the complete undergraduate-only academic directory section, removed navigation and graduate/legacy rows through structural scope, deduplicated exact named identities and retained every current item.",
+  "note": "11 exact undergraduate identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.kobe-u.ac.jp/en/schools/",
+    "https://www.kobe-u.ac.jp/en/schools/undergraduate/lit",
+    "https://www.kobe-u.ac.jp/en/schools/undergraduate/fgh",
+    "https://www.kobe-u.ac.jp/en/schools/undergraduate/law",
+    "https://www.kobe-u.ac.jp/en/schools/undergraduate/econ",
+    "https://www.kobe-u.ac.jp/en/schools/undergraduate/b",
+    "https://www.kobe-u.ac.jp/en/schools/undergraduate/sci",
+    "https://www.kobe-u.ac.jp/en/schools/undergraduate/med",
+    "https://www.kobe-u.ac.jp/en/schools/undergraduate/eng",
+    "https://www.kobe-u.ac.jp/en/schools/undergraduate/sys",
+    "https://www.kobe-u.ac.jp/en/schools/undergraduate/ans",
+    "https://www.kobe-u.ac.jp/en/schools/undergraduate/ocean"
+  ],
+  "records": [
+    {
+      "officialName": "Faculty of Letters",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.kobe-u.ac.jp/en/schools/undergraduate/lit"
+    },
+    {
+      "officialName": "Faculty of Global Human Sciences",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.kobe-u.ac.jp/en/schools/undergraduate/fgh"
+    },
+    {
+      "officialName": "Faculty of Law",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.kobe-u.ac.jp/en/schools/undergraduate/law"
+    },
+    {
+      "officialName": "Faculty of Economics",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.kobe-u.ac.jp/en/schools/undergraduate/econ"
+    },
+    {
+      "officialName": "School of Business Administration",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.kobe-u.ac.jp/en/schools/undergraduate/b"
+    },
+    {
+      "officialName": "Faculty of Science",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.kobe-u.ac.jp/en/schools/undergraduate/sci"
+    },
+    {
+      "officialName": "School of Medicine",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.kobe-u.ac.jp/en/schools/undergraduate/med"
+    },
+    {
+      "officialName": "Faculty of Engineering",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.kobe-u.ac.jp/en/schools/undergraduate/eng"
+    },
+    {
+      "officialName": "Faculty of System Informatics",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.kobe-u.ac.jp/en/schools/undergraduate/sys"
+    },
+    {
+      "officialName": "Faculty of Agriculture",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.kobe-u.ac.jp/en/schools/undergraduate/ans"
+    },
+    {
+      "officialName": "Faculty of Ocean Science and Technology",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.kobe-u.ac.jp/en/schools/undergraduate/ocean"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

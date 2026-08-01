@@ -1,0 +1,1021 @@
+{
+  "schoolId": "polyu",
+  "schoolName": "The Hong Kong Polytechnic University",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://www.polyu.edu.hk/study/ug/programmes/programme-z",
+  "expectedDomains": [
+    "polyu.edu.hk"
+  ],
+  "catalogAcademicYear": "September 2026 entry",
+  "platform": "PolyU Drupal Programme A-Z with four applicant-route filters and complete infinite-scroll pagination",
+  "discoveredCount": 195,
+  "verifiedCount": 103,
+  "excludedCount": 92,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator.": 46,
+    "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator.": 46
+  },
+  "methodology": "Fetched all four pages for each of the official JUPAS, Non-JUPAS, Non-JUPAS AD/HD and International filters concurrently and asserted the terminal pagination boundary. Mainstream programme codes appear as three applicant-route mirrors, so the International page is retained as the canonical program identity and the JUPAS/Non-JUPAS mirrors are explicit exclusions. Every AD/HD graduate route is retained separately because it has an independent official programme code, URL and two-year advanced-standing structure.",
+  "note": "195 official audience rows = 103 route-aware exact bachelor programme identities + 92 applicant-mirror exclusions + 0 unresolved. The accepted set contains 46 mainstream International programme pages and 57 distinct AD/HD advanced-standing routes.",
+  "sourceUrls": [
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_jps&page=0",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_jps&page=1",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_jps&page=2",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_jps&page=3",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_nj&page=0",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_nj&page=1",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_nj&page=2",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_nj&page=3",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_njh&page=0",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_njh&page=1",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_njh&page=2",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_njh&page=3",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_international&page=0",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_international&page=1",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_international&page=2",
+    "https://www.polyu.edu.hk/study/ug/programmes/programme-z?ug_programmes_label_target_id_verf=prog_detail_international&page=3"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting and Finance (Accountancy / Accounting and Finance / Digital Finance and Investment) - BBA (Hons) Scheme - Bachelor of Business Administration (Honours) Scheme",
+      "degreeType": "Bachelor of Business Administration (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3060"
+    },
+    {
+      "officialName": "Applied Mathematics and Finance Analytics (Applied Mathematics / Investment Science and Finance Analytics / Quantitative Finance and FinTech) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "degreeType": "Bachelor of Science (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3220"
+    },
+    {
+      "officialName": "Applied Social Sciences (Social Work / Social Policy and Social Entrepreneurship) - BA (Hons) Scheme - Bachelor of Arts (Honours) Scheme",
+      "degreeType": "Bachelor of Arts (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3250"
+    },
+    {
+      "officialName": "Architectural Studies - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3214"
+    },
+    {
+      "officialName": "Aviation Engineering (Aeronautical Engineering / Air Transport Engineering) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "degreeType": "Bachelor of Engineering (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3140"
+    },
+    {
+      "officialName": "Biomedical Engineering - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3150"
+    },
+    {
+      "officialName": "Biotechnology and Chemical Technology - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "degreeType": "Bachelor of Science (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3011"
+    },
+    {
+      "officialName": "Building Engineering and Management - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3791"
+    },
+    {
+      "officialName": "Building Sciences and Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3211"
+    },
+    {
+      "officialName": "Business Administration - Bachelor’s Degree Scheme",
+      "degreeType": "Bachelor’s Degree Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3003"
+    },
+    {
+      "officialName": "Chinese History and Culture - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3320"
+    },
+    {
+      "officialName": "Civil Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3739"
+    },
+    {
+      "officialName": "Computer and Mathematical Sciences - Bachelor’s Degree Scheme",
+      "degreeType": "Bachelor’s Degree Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3006"
+    },
+    {
+      "officialName": "Computing and AI (Computer Science / Enterprise Information Systems) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "degreeType": "Bachelor of Science (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3868"
+    },
+    {
+      "officialName": "Construction and Environment - Bachelor’s Degree Scheme",
+      "degreeType": "Bachelor’s Degree Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3004"
+    },
+    {
+      "officialName": "Data Science and Artificial Intelligence (Artificial Intelligence / Artificial Intelligence with Financial Technology / Data Science and Analytics) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "degreeType": "Bachelor of Science (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3223"
+    },
+    {
+      "officialName": "Design (Advertising Design / Environmental Design / Immersive Media and Game Design / Information Design / Interaction Design / Interior Design / Product Design / Service Design / Social Design) - BA (Hons) Scheme - Bachelor of Arts (Honours) Scheme",
+      "degreeType": "Bachelor of Arts (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3569"
+    },
+    {
+      "officialName": "Electrical Engineering (Electrical Engineering / Transportation Systems Engineering) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "degreeType": "Bachelor of Engineering (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3170"
+    },
+    {
+      "officialName": "Engineering - Bachelor’s Degree Scheme",
+      "degreeType": "Bachelor’s Degree Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3005"
+    },
+    {
+      "officialName": "English and Applied Linguistics - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3240"
+    },
+    {
+      "officialName": "Environmental Engineering and Sustainable Development - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3375"
+    },
+    {
+      "officialName": "Fashion (Fashion Design / Knitwear Design / Contour Fashion and Activewear / Fashion Business / Fashion Innovation and Technology) - BA (Hons) Scheme - Bachelor of Arts (Honours) Scheme",
+      "degreeType": "Bachelor of Arts (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3050"
+    },
+    {
+      "officialName": "Food Science and Nutrition (Food Safety and Technology / Human Nutrition and Health) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "degreeType": "Bachelor of Science (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3255"
+    },
+    {
+      "officialName": "Global Business and Logistics, Aviation, Maritime, and Supply Chain Management - BBA (Hons) Scheme - Bachelor of Business Administration (Honours) Scheme",
+      "degreeType": "Bachelor of Business Administration (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3070"
+    },
+    {
+      "officialName": "Hotel and Tourism Management (Hotel Management / Smart Tourism and Hospitality / Event and Experience Management) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "degreeType": "Bachelor of Science (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3310"
+    },
+    {
+      "officialName": "Humanities - Bachelor’s Degree Scheme",
+      "degreeType": "Bachelor’s Degree Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3007"
+    },
+    {
+      "officialName": "Information and Artificial Intelligence Engineering (Internet-of-Things / Artificial Intelligence / Information Security) - BEng (Hons) / BSc (Hons) Scheme - Bachelor of Engineering (Honours) / Bachelor of Science (Honours) Scheme",
+      "degreeType": "Bachelor of Engineering (Honours) / Bachelor of Science (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3180"
+    },
+    {
+      "officialName": "Intelligent Supply Chain and Engineering Management (Intelligent Supply Chain / Engineering Management with Data Analytics / Aviation Operations and Systems) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "degreeType": "Bachelor of Science (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3237"
+    },
+    {
+      "officialName": "Interdisciplinary Studies - Bachelor’s Degree Scheme",
+      "degreeType": "Bachelor’s Degree Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3000"
+    },
+    {
+      "officialName": "Language Science and Technology - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3243"
+    },
+    {
+      "officialName": "Management and Marketing (Management / Marketing) - BBA (Hons) Scheme - Bachelor of Business Administration (Honours) Scheme",
+      "degreeType": "Bachelor of Business Administration (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3080"
+    },
+    {
+      "officialName": "Mechanical Engineering (Intelligent Robotics Engineering / Mechanical Engineering) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "degreeType": "Bachelor of Engineering (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3741"
+    },
+    {
+      "officialName": "Medical Laboratory Science - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3478"
+    },
+    {
+      "officialName": "Mental Health Nursing - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3337"
+    },
+    {
+      "officialName": "Nursing - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3648"
+    },
+    {
+      "officialName": "Occupational Therapy - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3624"
+    },
+    {
+      "officialName": "Optometry - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3290"
+    },
+    {
+      "officialName": "Physics with a Secondary Major in Artificial Intelligence & Data Analytics (AIDA) / Innovation and Entrepreneurship (IE) - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3030"
+    },
+    {
+      "officialName": "Physiotherapy - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3636"
+    },
+    {
+      "officialName": "Product Innovation and Smart Manufacturing (Product Innovation with Marketing / Smart Manufacturing) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "degreeType": "Bachelor of Engineering (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3236"
+    },
+    {
+      "officialName": "Radiography - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3612"
+    },
+    {
+      "officialName": "Science - Bachelor’s Degree Scheme",
+      "degreeType": "Bachelor’s Degree Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3008"
+    },
+    {
+      "officialName": "Spatial Data Science and Smart Cities (Land Surveying and Geo-Informatics / Urban Informatics and Smart Cities) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "degreeType": "Bachelor of Science (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3130"
+    },
+    {
+      "officialName": "Speech Therapy - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3242"
+    },
+    {
+      "officialName": "Sports Science and Technology - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3160"
+    },
+    {
+      "officialName": "Surveying - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/international/2026/js3789"
+    },
+    {
+      "officialName": "Accountancy - BBA (Hons) - Bachelor of Business Administration (Honours)",
+      "degreeType": "Bachelor of Business Administration (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/21453-sya"
+    },
+    {
+      "officialName": "Accounting and Finance - BBA (Hons) - Bachelor of Business Administration (Honours)",
+      "degreeType": "Bachelor of Business Administration (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/21453-syb"
+    },
+    {
+      "officialName": "Analytical Sciences for Testing and Certification - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/12456"
+    },
+    {
+      "officialName": "Applied Ageing Studies and Service Management - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/54458"
+    },
+    {
+      "officialName": "Applied Biology with Biotechnology - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/12461-sya"
+    },
+    {
+      "officialName": "Artificial Intelligence and Information Engineering - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/46409-sya"
+    },
+    {
+      "officialName": "Aviation Engineering (Aviation Engineering / Air Transport Engineering) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "degreeType": "Bachelor of Engineering (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/48403-sy"
+    },
+    {
+      "officialName": "Aviation Management and Finance - BBA (Hons) - Bachelor of Business Administration (Honours)",
+      "degreeType": "Bachelor of Business Administration (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/44493-sya"
+    },
+    {
+      "officialName": "Aviation Operations and Systems - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/45497"
+    },
+    {
+      "officialName": "Biomedical Engineering - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/47401-sy"
+    },
+    {
+      "officialName": "Building Engineering and Management - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/32405-syb"
+    },
+    {
+      "officialName": "Building Sciences and Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/33483-sye"
+    },
+    {
+      "officialName": "Chemical Technology - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/12461-syc"
+    },
+    {
+      "officialName": "Chinese History and Culture - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/77404-sy"
+    },
+    {
+      "officialName": "Civil Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/31476-syc"
+    },
+    {
+      "officialName": "Computing and AI - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "degreeType": "Bachelor of Science (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/61435-sy"
+    },
+    {
+      "officialName": "Data Science and Analytics - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/62401-syd"
+    },
+    {
+      "officialName": "Design (Advertising Design) - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/73416-syv"
+    },
+    {
+      "officialName": "Design (Environmental Design) - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/73416-syr"
+    },
+    {
+      "officialName": "Design (Information Design) - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/73416-syf"
+    },
+    {
+      "officialName": "Design (Interaction Design) - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/73416-syt"
+    },
+    {
+      "officialName": "Design (Interior Design) - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/73416-syi"
+    },
+    {
+      "officialName": "Design (Media Design) - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/73416-sym"
+    },
+    {
+      "officialName": "Design (Product Design) - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/73416-syd"
+    },
+    {
+      "officialName": "Design (Service Design) - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/73416-sys"
+    },
+    {
+      "officialName": "Design (Social Design) - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/73416-syo"
+    },
+    {
+      "officialName": "Digital Finance & Investment - BBA (Hons) - Bachelor of Business Administration (Honours)",
+      "degreeType": "Bachelor of Business Administration (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/21453-syd"
+    },
+    {
+      "officialName": "Electrical Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/46408-sye"
+    },
+    {
+      "officialName": "Electronic Systems and Internet-of-Things - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/46409-sye"
+    },
+    {
+      "officialName": "English and Applied Linguistics - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/71429-sy"
+    },
+    {
+      "officialName": "Enterprise Engineering with Management - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/45499-sye"
+    },
+    {
+      "officialName": "Environmental and Occupational Safety and Health - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/31470"
+    },
+    {
+      "officialName": "Fashion (Fashion Design / Knitwear Design / Contour Fashion and Activewear / Fashion Business / Fashion Innovation and Technology) - BA (Hons) Scheme - Bachelor of Arts (Honours) Scheme",
+      "degreeType": "Bachelor of Arts (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/14406-sy"
+    },
+    {
+      "officialName": "Financial Technology & Artificial Intelligence - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/62401-syf"
+    },
+    {
+      "officialName": "Food Safety and Technology - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/15455-syf"
+    },
+    {
+      "officialName": "Hotel and Tourism Management - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "degreeType": "Bachelor of Science (Honours) Scheme",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/24446-sy"
+    },
+    {
+      "officialName": "Industrial and Systems Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/45498-syi"
+    },
+    {
+      "officialName": "Information Security - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/46409-syi"
+    },
+    {
+      "officialName": "International Shipping and Transport Logistics - BBA (Hons) - Bachelor of Business Administration (Honours)",
+      "degreeType": "Bachelor of Business Administration (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/44493-syi"
+    },
+    {
+      "officialName": "Investment Science and Finance Analytics - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/63428-syf"
+    },
+    {
+      "officialName": "Land Surveying and Geo-Informatics - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/34480-syl"
+    },
+    {
+      "officialName": "Language Sciences & Analytics - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/72425-sya"
+    },
+    {
+      "officialName": "Linguistics and Translation - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/72425-syl"
+    },
+    {
+      "officialName": "Logistics Engineering with Management - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/45499-syl"
+    },
+    {
+      "officialName": "Management - BBA (Hons) - Bachelor of Business Administration (Honours)",
+      "degreeType": "Bachelor of Business Administration (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/23492-sym"
+    },
+    {
+      "officialName": "Marketing - BBA (Hons) - Bachelor of Business Administration (Honours)",
+      "degreeType": "Bachelor of Business Administration (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/23492-syk"
+    },
+    {
+      "officialName": "Mechanical Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/43499-sym"
+    },
+    {
+      "officialName": "Nursing - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/53455-sy"
+    },
+    {
+      "officialName": "Product Analysis and Engineering Design - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/43499-syp"
+    },
+    {
+      "officialName": "Product Engineering with Marketing - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/45498-syp"
+    },
+    {
+      "officialName": "Property Management - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/32405-syp"
+    },
+    {
+      "officialName": "Social Policy and Social Entrepreneurship - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/54439-sye"
+    },
+    {
+      "officialName": "Social Work - BA (Hons) - Bachelor of Arts (Honours)",
+      "degreeType": "Bachelor of Arts (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/54439-syw"
+    },
+    {
+      "officialName": "Supply Chain Management and Analytics - BBA (Hons) - Bachelor of Business Administration (Honours)",
+      "degreeType": "Bachelor of Business Administration (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/44493-sys"
+    },
+    {
+      "officialName": "Surveying - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/32405-sys"
+    },
+    {
+      "officialName": "Transportation Systems Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor of Engineering (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/46408-syt"
+    },
+    {
+      "officialName": "Urban Informatics & Smart Cities - BSc (Hons) - Bachelor of Science (Honours)",
+      "degreeType": "Bachelor of Science (Honours)",
+      "programUrl": "https://www.polyu.edu.hk/study/ug/non-jupas-adhd-grad/2026/34480-syu"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "JS3060 · Accounting and Finance (Accountancy / Accounting and Finance / Digital Finance and Investment) - BBA (Hons) Scheme - Bachelor of Business Administration (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3060",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3220 · Applied Mathematics and Finance Analytics (Applied Mathematics / Investment Science and Finance Analytics / Quantitative Finance and FinTech) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3220",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3250 · Applied Social Sciences (Social Work / Social Policy and Social Entrepreneurship) - BA (Hons) Scheme - Bachelor of Arts (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3250",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3214 · Architectural Studies - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3214",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3140 · Aviation Engineering (Aeronautical Engineering / Air Transport Engineering) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3140",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3150 · Biomedical Engineering - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3150",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3011 · Biotechnology and Chemical Technology - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3011",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3791 · Building Engineering and Management - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3791",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3211 · Building Sciences and Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3211",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3003 · Business Administration - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3003",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3320 · Chinese History and Culture - BA (Hons) - Bachelor of Arts (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3320",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3739 · Civil Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3739",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3006 · Computer and Mathematical Sciences - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3006",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3868 · Computing and AI (Computer Science / Enterprise Information Systems) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3868",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3004 · Construction and Environment - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3004",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3223 · Data Science and Artificial Intelligence (Artificial Intelligence / Artificial Intelligence with Financial Technology / Data Science and Analytics) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3223",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3569 · Design (Advertising Design / Environmental Design / Immersive Media and Game Design / Information Design / Interaction Design / Interior Design / Product Design / Service Design / Social Design) - BA (Hons) Scheme - Bachelor of Arts (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3569",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3170 · Electrical Engineering (Electrical Engineering / Transportation Systems Engineering) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3170",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3005 · Engineering - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3005",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3240 · English and Applied Linguistics - BA (Hons) - Bachelor of Arts (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3240",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3375 · Environmental Engineering and Sustainable Development - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3375",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3050 · Fashion (Fashion Design / Knitwear Design / Contour Fashion and Activewear / Fashion Business / Fashion Innovation and Technology) - BA (Hons) Scheme - Bachelor of Arts (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3050",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3255 · Food Science and Nutrition (Food Safety and Technology / Human Nutrition and Health) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3255",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3070 · Global Business and Logistics, Aviation, Maritime, and Supply Chain Management - BBA (Hons) Scheme - Bachelor of Business Administration (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3070",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3310 · Hotel and Tourism Management (Hotel Management / Smart Tourism and Hospitality / Event and Experience Management) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3310",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3007 · Humanities - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3007",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3180 · Information and Artificial Intelligence Engineering (Internet-of-Things / Artificial Intelligence / Information Security) - BEng (Hons) / BSc (Hons) Scheme - Bachelor of Engineering (Honours) / Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3180",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3237 · Intelligent Supply Chain and Engineering Management (Intelligent Supply Chain / Engineering Management with Data Analytics / Aviation Operations and Systems) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3237",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3000 · Interdisciplinary Studies - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3000",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3243 · Language Science and Technology - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3243",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3080 · Management and Marketing (Management / Marketing) - BBA (Hons) Scheme - Bachelor of Business Administration (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3080",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3741 · Mechanical Engineering (Intelligent Robotics Engineering / Mechanical Engineering) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3741",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3478 · Medical Laboratory Science - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3478",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3337 · Mental Health Nursing - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3337",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3648 · Nursing - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3648",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3624 · Occupational Therapy - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3624",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3290 · Optometry - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3290",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3030 · Physics with a Secondary Major in Artificial Intelligence & Data Analytics (AIDA) / Innovation and Entrepreneurship (IE) - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3030",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3636 · Physiotherapy - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3636",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3236 · Product Innovation and Smart Manufacturing (Product Innovation with Marketing / Smart Manufacturing) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3236",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3612 · Radiography - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3612",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3008 · Science - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3008",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3130 · Spatial Data Science and Smart Cities (Land Surveying and Geo-Informatics / Urban Informatics and Smart Cities) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3130",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3242 · Speech Therapy - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3242",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3160 · Sports Science and Technology - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3160",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3789 · Surveying - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/jupas/2026/js3789",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3170 · Electrical Engineering (Electrical Engineering / Transportation Systems Engineering) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3170",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3000 · Interdisciplinary Studies - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3000",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3060 · Accounting and Finance (Accountancy / Accounting and Finance / Digital Finance and Investment) - BBA (Hons) Scheme - Bachelor of Business Administration (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3060",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3220 · Applied Mathematics and Finance Analytics (Applied Mathematics / Investment Science and Finance Analytics / Quantitative Finance and FinTech) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3220",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3250 · Applied Social Sciences (Social Work / Social Policy and Social Entrepreneurship) - BA (Hons) Scheme - Bachelor of Arts (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3250",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3214 · Architectural Studies - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3214",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3140 · Aviation Engineering (Aeronautical Engineering / Air Transport Engineering) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3140",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3150 · Biomedical Engineering - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3150",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3011 · Biotechnology and Chemical Technology - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3011",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3791 · Building Engineering and Management - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3791",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3211 · Building Sciences and Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3211",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3003 · Business Administration - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3003",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3320 · Chinese History and Culture - BA (Hons) - Bachelor of Arts (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3320",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3739 · Civil Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3739",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3006 · Computer and Mathematical Sciences - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3006",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3868 · Computing and AI (Computer Science / Enterprise Information Systems) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3868",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3004 · Construction and Environment - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3004",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3223 · Data Science and Artificial Intelligence (Artificial Intelligence / Artificial Intelligence with Financial Technology / Data Science and Analytics) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3223",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3569 · Design (Advertising Design / Environmental Design / Immersive Media and Game Design / Information Design / Interaction Design / Interior Design / Product Design / Service Design / Social Design) - BA (Hons) Scheme - Bachelor of Arts (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3569",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3005 · Engineering - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3005",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3240 · English and Applied Linguistics - BA (Hons) - Bachelor of Arts (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3240",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3375 · Environmental Engineering and Sustainable Development - BEng (Hons) - Bachelor of Engineering (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3375",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3050 · Fashion (Fashion Design / Knitwear Design / Contour Fashion and Activewear / Fashion Business / Fashion Innovation and Technology) - BA (Hons) Scheme - Bachelor of Arts (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3050",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3255 · Food Science and Nutrition (Food Safety and Technology / Human Nutrition and Health) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3255",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3070 · Global Business and Logistics, Aviation, Maritime, and Supply Chain Management - BBA (Hons) Scheme - Bachelor of Business Administration (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3070",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3310 · Hotel and Tourism Management (Hotel Management / Smart Tourism and Hospitality / Event and Experience Management) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3310",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3007 · Humanities - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3007",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3180 · Information and Artificial Intelligence Engineering (Internet-of-Things / Artificial Intelligence / Information Security) - BEng (Hons) / BSc (Hons) Scheme - Bachelor of Engineering (Honours) / Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3180",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3237 · Intelligent Supply Chain and Engineering Management (Intelligent Supply Chain / Engineering Management with Data Analytics / Aviation Operations and Systems) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3237",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3243 · Language Science and Technology - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3243",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3080 · Management and Marketing (Management / Marketing) - BBA (Hons) Scheme - Bachelor of Business Administration (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3080",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3741 · Mechanical Engineering (Intelligent Robotics Engineering / Mechanical Engineering) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3741",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3478 · Medical Laboratory Science - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3478",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3337 · Mental Health Nursing - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3337",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3648 · Nursing - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3648",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3624 · Occupational Therapy - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3624",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3290 · Optometry - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3290",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3030 · Physics with a Secondary Major in Artificial Intelligence & Data Analytics (AIDA) / Innovation and Entrepreneurship (IE) - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3030",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3636 · Physiotherapy - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3636",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3236 · Product Innovation and Smart Manufacturing (Product Innovation with Marketing / Smart Manufacturing) - BEng (Hons) Scheme - Bachelor of Engineering (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3236",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3612 · Radiography - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3612",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3008 · Science - Bachelor’s Degree Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3008",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3130 · Spatial Data Science and Smart Cities (Land Surveying and Geo-Informatics / Urban Informatics and Smart Cities) - BSc (Hons) Scheme - Bachelor of Science (Honours) Scheme",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3130",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3242 · Speech Therapy - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3242",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3160 · Sports Science and Technology - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3160",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    },
+    {
+      "officialName": "JS3789 · Surveying - BSc (Hons) - Bachelor of Science (Honours)",
+      "url": "https://www.polyu.edu.hk/study/ug/non-jupas/2026/js3789",
+      "reason": "Applicant-route mirror of the same programme code retained through its official International programme page; non-jupas remains evidenced but does not inflate the programme denominator."
+    }
+  ],
+  "unresolved": []
+}

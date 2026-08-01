@@ -1,0 +1,831 @@
+{
+  "schoolId": "catalog-germany-14",
+  "schoolName": "TU Dresden",
+  "catalogUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start",
+  "expectedDomains": [
+    "tu-dresden.de"
+  ],
+  "catalogAcademicYear": "Information valid through May 2027",
+  "platform": "Official SINS result endpoint with Bachelor + undergraduate-entry filters and exact autoid pages",
+  "sourceUrls": [
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=297",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=10160",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=315",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=277",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=33352",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=279",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=317",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=31451",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=24362",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=281",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=439",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=289",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13043",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13041",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=323",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=34645",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=313",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=327",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=329",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=445",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13015",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=34840",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=21782",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=331",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=22950",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=30023",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=24395",
+    "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=337"
+  ],
+  "checkedAt": "2026-07-30",
+  "discoveredCount": 28,
+  "records": [
+    {
+      "id": "program-catalog-germany-14-angewandte-informatik-bachelor-297",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Angewandte Informatik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "angewandte",
+        "informatik"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=297",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 297; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:297",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-bauingenieurwesen-fernstudium-bachelor-10160",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Bauingenieurwesen Fernstudium (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "bauingenieurwesen",
+        "fernstudium"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=10160",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 10160; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:10160",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-chemie-bachelor-315",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Chemie (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "chemie"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=315",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 315; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:315",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-forstwissenschaften-bachelor-277",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Forstwissenschaften (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "forstwissenschaften"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=277",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 277; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:277",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-geistes-kultur-und-sozialwissenschaften-bachelor-33352",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Geistes-, Kultur- und Sozialwissenschaften (Bachelor)",
+      "degreeType": "Bachelor of Arts",
+      "subjectAreas": [
+        "geistes",
+        "kultur",
+        "und",
+        "sozialwissenschaften"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=33352",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 33352; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:33352",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-geodasie-und-geoinformation-bachelor-279",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Geodäsie und Geoinformation (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "geodasie",
+        "und",
+        "geoinformation"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=279",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 279; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:279",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-geographie-bachelor-317",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Geographie (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "geographie"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=317",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 317; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:317",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-hebammenkunde-bachelor-31451",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Hebammenkunde (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "hebammenkunde"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=31451",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 31451; 7 Semester; study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:31451",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-hydrowissenschaften-wasserwirtschaft-hydrologie-und-kreislaufwirtschaft-bachelor-24362",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Hydrowissenschaften: Wasserwirtschaft, Hydrologie und Kreislaufwirtschaft (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "hydrowissenschaften",
+        "wasserwirtschaft",
+        "hydrologie",
+        "und",
+        "kreislaufwirtschaft"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=24362",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 24362; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:24362",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-informatik-bachelor-281",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Informatik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "informatik"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=281",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 281; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:281",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-internationale-beziehungen-bachelor-439",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Internationale Beziehungen (Bachelor)",
+      "degreeType": "Bachelor of Arts",
+      "subjectAreas": [
+        "internationale",
+        "beziehungen"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=439",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 439; 6 Semester; study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:439",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-landschaftsarchitektur-bachelor-289",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Landschaftsarchitektur (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "landschaftsarchitektur"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=289",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 289; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:289",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-maschinenbau-bachelor-13043",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Maschinenbau (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "maschinenbau"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13043",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 13043; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:13043",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-maschinenbau-fernstudium-bachelor-13041",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Maschinenbau Fernstudium (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "maschinenbau",
+        "fernstudium"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13041",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 13041; duration published on exact page; study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:13041",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-mathematik-bachelor-323",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Mathematik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "mathematik"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=323",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 323; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:323",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-mobilitat-und-verkehrssysteme-bachelor-34645",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Mobilität und Verkehrssysteme (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "mobilitat",
+        "und",
+        "verkehrssysteme"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=34645",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 34645; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:34645",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-molekulare-biologie-und-biotechnologie-bachelor-313",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Molekulare Biologie und Biotechnologie (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "molekulare",
+        "biologie",
+        "und",
+        "biotechnologie"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=313",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 313; 6 Semester; study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:313",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-physik-bachelor-327",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Physik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "physik"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=327",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 327; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:327",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-psychologie-bachelor-329",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Psychologie (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "psychologie"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=329",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 329; 6 Semester; study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:329",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-sozialpadagogik-sozialarbeit-und-wohlfahrtswissenschaften-bachelor-445",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Sozialpädagogik, Sozialarbeit und Wohlfahrtswissenschaften (Bachelor)",
+      "degreeType": "Bachelor",
+      "subjectAreas": [
+        "sozialpadagogik",
+        "sozialarbeit",
+        "und",
+        "wohlfahrtswissenschaften"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=445",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 445; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:445",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-sprach-literatur-und-kulturwissenschaften-bachelor-13015",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Sprach-, Literatur- und Kulturwissenschaften (Bachelor)",
+      "degreeType": "Bachelor of Arts",
+      "subjectAreas": [
+        "sprach",
+        "literatur",
+        "und",
+        "kulturwissenschaften"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=13015",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 13015; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:13015",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-umweltinformatik-bachelor-34840",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Umweltinformatik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "umweltinformatik"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=34840",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 34840; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:34840",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-verfahrenstechnik-und-naturstofftechnik-bachelor-21782",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Verfahrenstechnik und Naturstofftechnik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "verfahrenstechnik",
+        "und",
+        "naturstofftechnik"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=21782",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 21782; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:21782",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-verkehrswirtschaft-bachelor-331",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Verkehrswirtschaft (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "verkehrswirtschaft"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=331",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 331; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:331",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-werkstoffwissenschaft-bachelor-22950",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Werkstoffwissenschaft (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "werkstoffwissenschaft"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=22950",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 22950; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:22950",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-wirtschaftsmathematik-bachelor-30023",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Wirtschaftsmathematik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "wirtschaftsmathematik"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=30023",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 30023; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:30023",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-wirtschaftspadagogik-bachelor-24395",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Wirtschaftspädagogik (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "wirtschaftspadagogik"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=24395",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 24395; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:24395",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    },
+    {
+      "id": "program-catalog-germany-14-wirtschaftswissenschaften-bachelor-337",
+      "schoolId": "catalog-germany-14",
+      "officialName": "Wirtschaftswissenschaften (Bachelor)",
+      "degreeType": "Bachelor of Science",
+      "subjectAreas": [
+        "wirtschaftswissenschaften"
+      ],
+      "programUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=337",
+      "sourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "sourceName": "TU Dresden official SINS Bachelor-filtered result endpoint and exact SINS pages",
+      "checkedAt": "2026-07-30",
+      "status": "verified-identity",
+      "discoveryMethod": "official-api",
+      "confidence": 0.999,
+      "note": "Official SINS autoid 337; 6 Semester (12 Semester); study type published on exact page. Teaching language is programme context only, not an applicant threshold. Fees and application evidence remain separate.",
+      "canonicalProgramKey": "tud-sins:337",
+      "catalogAcademicYear": "Information valid through May 2027",
+      "catalogSourceUrl": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start_results?studientyp=1&abschluss=2&listView=1",
+      "campus": "Dresden unless exact page states otherwise",
+      "teachingLanguage": [
+        "Deutsch"
+      ],
+      "attendanceMode": "full-time",
+      "deliveryMode": "on-campus",
+      "currentStatus": "current"
+    }
+  ],
+  "exclusions": [],
+  "unresolved": [],
+  "methodology": "Called the same public sins_start_results endpoint used by the official SINS page with studientyp=1 (undergraduate entry), abschluss=2 (Bachelor), and alphabetical listView=1. Deduplicated every official autoid, cached every exact sins_studiengang page with three controlled workers, and required each exact page to publish a Bachelor credential.",
+  "note": "28 official Bachelor-filtered SINS autoids = 28 verified exact identities + 0 excluded + 0 unresolved."
+}

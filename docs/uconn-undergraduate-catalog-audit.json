@@ -1,0 +1,1359 @@
+{
+  "schoolId": "catalog-united-states-49",
+  "schoolName": "University of Connecticut",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://catalog.uconn.edu/undergraduate/programs/",
+  "expectedDomains": [
+    "catalog.uconn.edu"
+  ],
+  "catalogAcademicYear": "Current official catalog checked 2026-07-30",
+  "platform": "CourseLeaf complete Undergraduate Programs Majors and Minors directory",
+  "discoveredCount": 265,
+  "verifiedCount": 114,
+  "excludedCount": 151,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official Majors-directory row without a standalone bachelor credential; pathway, integrated education route or other non-bachelor identity.": 2,
+    "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set.": 18,
+    "Associate of Applied Science major; not a bachelor identity.": 3,
+    "Professional Doctor of Pharmacy entry; not a bachelor identity.": 1,
+    "Official Minors-directory row; not a standalone bachelor identity.": 127
+  },
+  "methodology": "Parsed and canonicalized every official row in both the complete Majors and Minors tabs. Retained only Majors rows with a standalone bachelor award; minor, associate, integrated bachelor/master, professional-doctorate and uncredentialed pathway rows are explicit exclusions.",
+  "note": "265 official major/minor rows = 114 exact bachelor identities + 151 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://catalog.uconn.edu/undergraduate/programs/"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/accounting-bs"
+    },
+    {
+      "officialName": "Acting (BFA)",
+      "degreeType": "Bachelor degree (BFA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/acting-bfa"
+    },
+    {
+      "officialName": "Africana Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/africana-studies-ba"
+    },
+    {
+      "officialName": "Agriculture, Health and Natural Resources (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/agriculture-health-natural-resources-bs"
+    },
+    {
+      "officialName": "Allied Health Sciences (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/allied-health-sciences-bs"
+    },
+    {
+      "officialName": "American Sign Language Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/american-sign-language-ba"
+    },
+    {
+      "officialName": "American Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/american-studies-ba"
+    },
+    {
+      "officialName": "Analytics and Information Management (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/analytics-information-management-bs"
+    },
+    {
+      "officialName": "Animal Science (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/animal-science-bs"
+    },
+    {
+      "officialName": "Anthropology (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/anthropology-ba"
+    },
+    {
+      "officialName": "Applied Data Analysis (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/applied-data-analysis-ba"
+    },
+    {
+      "officialName": "Arabic and Islamic Civilizations (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/arabic-islamic-civilizations-ba"
+    },
+    {
+      "officialName": "Art (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/art-ba"
+    },
+    {
+      "officialName": "Art (BFA)",
+      "degreeType": "Bachelor degree (BFA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/art-bfa"
+    },
+    {
+      "officialName": "Art History (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/art-history-ba"
+    },
+    {
+      "officialName": "Biological Sciences (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/biological-sciences-ba-bs"
+    },
+    {
+      "officialName": "Biomedical Engineering (BSE)",
+      "degreeType": "Bachelor degree (BSE)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/biomedical-engineering-bse"
+    },
+    {
+      "officialName": "Business Administration (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/ba-bs"
+    },
+    {
+      "officialName": "Business Data Analytics (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/bda-bs"
+    },
+    {
+      "officialName": "Chemical Engineering (BSE)",
+      "degreeType": "Bachelor degree (BSE)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/chemical-engineering-bse"
+    },
+    {
+      "officialName": "Chemistry (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/chemistry-ba-bs"
+    },
+    {
+      "officialName": "Chinese (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/chinese-ba"
+    },
+    {
+      "officialName": "Civil Engineering (BSE)",
+      "degreeType": "Bachelor degree (BSE)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/civil-engineering-bse"
+    },
+    {
+      "officialName": "Classics and Ancient Mediterranean Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/classics-ancient-mediterranean-studies-ba"
+    },
+    {
+      "officialName": "Cognitive Science (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/cognitive-science-ba-bs"
+    },
+    {
+      "officialName": "Communication (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/communication-ba"
+    },
+    {
+      "officialName": "Computer Engineering (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/computer-engineering-bs"
+    },
+    {
+      "officialName": "Computer Science (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/computer-science-bs"
+    },
+    {
+      "officialName": "Computer Science and Engineering (BSE)",
+      "degreeType": "Bachelor degree (BSE)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/computer-science-engineering-bse"
+    },
+    {
+      "officialName": "Data Science and Engineering (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/data-science-engineering-bs"
+    },
+    {
+      "officialName": "Design and Technical Theatre (BFA)",
+      "degreeType": "Bachelor degree (BFA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/design-technical-bfa"
+    },
+    {
+      "officialName": "Diagnostic Genetic Sciences (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/diagnostic-genetic-sciences-bs"
+    },
+    {
+      "officialName": "Dietetics (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/dietetics-bs"
+    },
+    {
+      "officialName": "Digital Media Design (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/digital-media-design-ba"
+    },
+    {
+      "officialName": "Digital Media Design (BFA)",
+      "degreeType": "Bachelor degree (BFA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/digital-media-design-bfa"
+    },
+    {
+      "officialName": "Earth Sciences (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/earth-sciences-ba-bs"
+    },
+    {
+      "officialName": "Ecology and Evolutionary Biology (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/ecology-evolutionary-biology-ba-bs"
+    },
+    {
+      "officialName": "Economics (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/economics-ba-bs"
+    },
+    {
+      "officialName": "Economics of Sustainable Development and Management (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/economics-sustainable-development-management-bs"
+    },
+    {
+      "officialName": "Electrical Engineering (BSE)",
+      "degreeType": "Bachelor degree (BSE)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/electrical-engineering-bse"
+    },
+    {
+      "officialName": "Engineering Physics (BSE)",
+      "degreeType": "Bachelor degree (BSE)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/engineering-physics-bse"
+    },
+    {
+      "officialName": "English (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/english-ba"
+    },
+    {
+      "officialName": "Environmental and Natural Resource Economics (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/environmental-natural-resource-economics-bs"
+    },
+    {
+      "officialName": "Environmental Engineering (BSE)",
+      "degreeType": "Bachelor degree (BSE)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/environmental-engineering-bse"
+    },
+    {
+      "officialName": "Environmental Sciences (BS) CAHNR",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/environmental-sciences-bs"
+    },
+    {
+      "officialName": "Environmental Sciences (BS) CLAS",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/environmental-sciences-bs"
+    },
+    {
+      "officialName": "Environmental Studies (BA) CAHNR",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/environmental-studies-ba"
+    },
+    {
+      "officialName": "Environmental Studies (BA) CLAS",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/environmental-studies-ba"
+    },
+    {
+      "officialName": "Equine Science and Management (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/equine-science-management-bs"
+    },
+    {
+      "officialName": "Exercise Science (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/exercise-science-bs"
+    },
+    {
+      "officialName": "Finance (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/finance-bs"
+    },
+    {
+      "officialName": "Financial Management (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/fm-bs"
+    },
+    {
+      "officialName": "French and Francophone Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/french-francophone-studies-ba"
+    },
+    {
+      "officialName": "General Studies (BGS)",
+      "degreeType": "Bachelor degree (BGS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/general-studies-bgs"
+    },
+    {
+      "officialName": "Geographic Information Science (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/geographic-information-science-ba-bs"
+    },
+    {
+      "officialName": "Geography (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/geography-ba-bs"
+    },
+    {
+      "officialName": "German (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/german-ba"
+    },
+    {
+      "officialName": "Health Care Management (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/health-care-management-bs"
+    },
+    {
+      "officialName": "History (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/history-ba"
+    },
+    {
+      "officialName": "Human Development and Family Sciences (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/human-development-family-sciences-ba"
+    },
+    {
+      "officialName": "Human Rights (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/human-rights-ba"
+    },
+    {
+      "officialName": "Individualized (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/individualized-major-ba"
+    },
+    {
+      "officialName": "Italian Literary and Cultural Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/italian-literary-cultural-studies-ba"
+    },
+    {
+      "officialName": "Jazz Studies (BM)",
+      "degreeType": "Bachelor degree (BM)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/jazz-studies-bm"
+    },
+    {
+      "officialName": "Journalism (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/journalism"
+    },
+    {
+      "officialName": "Judaic Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/judaic-studies-ba"
+    },
+    {
+      "officialName": "Landscape Architecture (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/landscape-architecture-bs"
+    },
+    {
+      "officialName": "Latino and Latin American Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/latino-latin-american-studies-ba"
+    },
+    {
+      "officialName": "Linguistics (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/linguistics-ba-bs"
+    },
+    {
+      "officialName": "Management (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/management-bs"
+    },
+    {
+      "officialName": "Management and Engineering for Manufacturing (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/management-engineering-manufacturing-bs"
+    },
+    {
+      "officialName": "Management and Engineering for Manufacturing (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/management-engineering-manufacturing-bs"
+    },
+    {
+      "officialName": "Marine Sciences (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/marine-sciences-ba-bs"
+    },
+    {
+      "officialName": "Maritime Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/maritime-studies-ba"
+    },
+    {
+      "officialName": "Marketing (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/marketing-bs"
+    },
+    {
+      "officialName": "Marketing Management (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/marketing-management-bs"
+    },
+    {
+      "officialName": "Materials Science and Engineering (BSE)",
+      "degreeType": "Bachelor degree (BSE)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/materials-science-engineering-bse"
+    },
+    {
+      "officialName": "Mathematics (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/mathematics-ba-bs"
+    },
+    {
+      "officialName": "Mathematics-Actuarial Science (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/mathematics-actuarial-science-ba-bs"
+    },
+    {
+      "officialName": "Mathematics-Actuarial Science-Finance (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/mathematics-actuarial-science-finance-ba-bs"
+    },
+    {
+      "officialName": "Mathematics-Physics (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/mathematics-physics-bs"
+    },
+    {
+      "officialName": "Mathematics-Statistics (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/mathematics-statistics-ba-bs"
+    },
+    {
+      "officialName": "Mechanical Engineering (BSE)",
+      "degreeType": "Bachelor degree (BSE)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/mechanical-engineering-bse"
+    },
+    {
+      "officialName": "Medical Laboratory Sciences (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/medical-laboratory-sciences-bs"
+    },
+    {
+      "officialName": "Molecular and Cell Biology (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/molecular-cell-biology-bs"
+    },
+    {
+      "officialName": "Multidisciplinary Engineering (BSE)",
+      "degreeType": "Bachelor degree (BSE)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/multidisciplinary-engineering-bse"
+    },
+    {
+      "officialName": "Music (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/music-ba"
+    },
+    {
+      "officialName": "Music (BM)",
+      "degreeType": "Bachelor degree (BM)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/music-bm"
+    },
+    {
+      "officialName": "Natural Resources (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/natural-resources-bs"
+    },
+    {
+      "officialName": "Nursing (Accelerated Career Entry into Nursing (CEIN)) (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/nursing/nursing-cein-bs"
+    },
+    {
+      "officialName": "Nursing (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/nursing/nursing-bs"
+    },
+    {
+      "officialName": "Nutritional Sciences (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/nutritional-sciences-bs"
+    },
+    {
+      "officialName": "Pathobiology (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/pathobiology-bs"
+    },
+    {
+      "officialName": "Pharmacy Studies (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/pharmacy/pharmacy-studies-bs"
+    },
+    {
+      "officialName": "Philosophy (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/philosophy-ba"
+    },
+    {
+      "officialName": "Physics (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/physics-ba-bs"
+    },
+    {
+      "officialName": "Physiology and Neurobiology (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/physiology-neurobiology-bs"
+    },
+    {
+      "officialName": "Plant Science (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/plant-science-bs"
+    },
+    {
+      "officialName": "Political Science (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/political-science-ba"
+    },
+    {
+      "officialName": "Psychological Sciences (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/psychological-sciences"
+    },
+    {
+      "officialName": "Puppet Arts (BFA)",
+      "degreeType": "Bachelor degree (BFA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/puppet-arts-bfa"
+    },
+    {
+      "officialName": "Real Estate and Urban Economic Studies (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/business/real-estate-urban-economic-studies-bs"
+    },
+    {
+      "officialName": "Robotics Engineering (BSE)",
+      "degreeType": "Bachelor degree (BSE)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/engineering/robotics-engineering-bse"
+    },
+    {
+      "officialName": "Social Work (BSW)",
+      "degreeType": "Bachelor degree (BSW)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/social-work/social-work-bsw"
+    },
+    {
+      "officialName": "Sociology (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/sociology-ba"
+    },
+    {
+      "officialName": "Spanish (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/spanish-ba"
+    },
+    {
+      "officialName": "Speech, Language and Hearing Sciences (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/speech-language-hearing-sciences-ba"
+    },
+    {
+      "officialName": "Sport Management (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/neag-education/sport-management-bs"
+    },
+    {
+      "officialName": "Statistical Data Science (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/statistical-data-science-bs"
+    },
+    {
+      "officialName": "Statistics (BA or BS)",
+      "degreeType": "Bachelor degree (BA or BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/statistics-ba-bs"
+    },
+    {
+      "officialName": "Structural Biology and Biophysics (BS)",
+      "degreeType": "Bachelor degree (BS)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/structural-biology-biophysics-bs"
+    },
+    {
+      "officialName": "Theatre Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/fine-arts/theatre-studies-ba"
+    },
+    {
+      "officialName": "Urban and Community Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/urban-community-studies-ba"
+    },
+    {
+      "officialName": "Women's, Gender, and Sexuality Studies (BA)",
+      "degreeType": "Bachelor degree (BA)",
+      "programUrl": "https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/womens-gender-sexuality-studies-ba"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "W",
+      "url": "https://catalog.uconn.edu/undergraduate/programs",
+      "reason": "Official Majors-directory row without a standalone bachelor credential; pathway, integrated education route or other non-bachelor identity."
+    },
+    {
+      "officialName": "American Sign Language Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/american-sign-language-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Animal Science (AAS)",
+      "url": "https://catalog.uconn.edu/undergraduate/ratcliffe-hicks-agriculture/animal-science-aas",
+      "reason": "Associate of Applied Science major; not a bachelor identity."
+    },
+    {
+      "officialName": "Biology Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/biology-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Chemistry Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/chemistry-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Comprehensive Special Education (Grades PK-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/comprehensive-special-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Doctor of Pharmacy (Pharm.D.)",
+      "url": "https://catalog.uconn.edu/undergraduate/pharmacy/doctor-of-pharmacy-pharmd",
+      "reason": "Professional Doctor of Pharmacy entry; not a bachelor identity."
+    },
+    {
+      "officialName": "Earth Science Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/earth-science-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Elementary Education (Grades PK-6) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/elementary-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "English Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/english-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "French Language Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/french-language-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "General Science Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/general-science-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "German Language Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/german-language-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "History and Social Studies Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/history-social-studies-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Individualized Major",
+      "url": "https://catalog.uconn.edu/undergraduate/agriculture-health-natural-resources/individualized-major",
+      "reason": "Official Majors-directory row without a standalone bachelor credential; pathway, integrated education route or other non-bachelor identity."
+    },
+    {
+      "officialName": "Italian Language Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/italian-language-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Latin/Classics Language Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/latinclassics-language-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Mandarin Chinese Language Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/mandarin-chinese-language-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Mathematics Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/mathematics-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Music Education (Grades PK-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/music-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Physics Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/physics-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Plant Science (AAS)",
+      "url": "https://catalog.uconn.edu/undergraduate/ratcliffe-hicks-agriculture/plant-science-aas",
+      "reason": "Associate of Applied Science major; not a bachelor identity."
+    },
+    {
+      "officialName": "Spanish Language Education (Grades 4-12) (IB/M)",
+      "url": "https://catalog.uconn.edu/undergraduate/neag-education/spanish-language-education-ibm",
+      "reason": "Integrated bachelor/master education pathway; excluded from the standalone bachelor application identity set."
+    },
+    {
+      "officialName": "Urban Forestry and Arboriculture (AAS)",
+      "url": "https://catalog.uconn.edu/undergraduate/ratcliffe-hicks-agriculture/urban-forestry-arboriculture-aas",
+      "reason": "Associate of Applied Science major; not a bachelor identity."
+    },
+    {
+      "officialName": "W",
+      "url": "https://catalog.uconn.edu/undergraduate/programs",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Accounting for Finance Professionals Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/accounting-finance-professionals-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Accounting Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/accounting-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "African Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/african-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Africana Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/africana-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Agricultural and Health Biotechnology Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/agricultural-health-biotechnology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Agricultural Learning and Outreach Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/agricultural-learning-outreach-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "American Sign Language and Deaf Culture Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/american-sign-language-deaf-culture-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "American Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/american-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Analytics Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/analytics-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Animal Science Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/animal-science-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Anthropology Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/anthropology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Anthropology of Global Health Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/anthropology-global-health-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Arabic and Islamic Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/arabic-islamic-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Art History Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/art-history-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Asian American Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/asian-american-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Asian Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/asian-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Astrophysics Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/astrophysics-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Bioinformatics Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/bioinformatics-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Biological Sciences Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/biological-sciences-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Biomedical Engineering Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/biomedical-engineering-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Business Fundamentals Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/business-fundamentals-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Business Management and Marketing Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/business-management-marketing-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Cannabis Cultivation Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/cannabis-cultivation-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Chemistry Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/chemistry-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Chinese Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/chinese-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Classics and Ancient Mediterranean Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/classics-ancient-mediterranean-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Climate Science Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/climate-science-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Cognitive Science Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/cognitive-science-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Communication Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/communication-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Computer Science Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/computer-science-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Construction Engineering and Management Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/construction-engineering-management-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Crime and Justice Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/crime-justice-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Culture, Health, and Human Development Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/culture-health-human-development-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Dairy Management Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/dairy-management-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Development Economics and Policy Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/development-economics-policy-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Digital Humanities Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/digital-humanities-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Digital Marketing and Analytics Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/digital-marketing-analytics-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Digital Public History Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/digital-public-history-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Diversity Studies in American Culture Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/diversity-studies-american-culture-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Dramatic Arts Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/dramatic-arts-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Earth Sciences Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/geoscience-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Ecology and Evolutionary Biology Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/ecology-evolutionary-biology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Economics Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/economics-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Electronics and Systems Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/electronics-systems-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Engineering Management Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/engineering-management-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "English Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/english-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Entertainment Engineering Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/entertainment-engineering-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Entrepreneurship and Technology Innovation Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/entrepreneurship-technology-innovation-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Entrepreneurship Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/entrepreneurship-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Environmental Economics and Policy Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/environmental-economics-policy-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Environmental Engineering Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/environmental-engineering-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Environmental Health Specialist/Sanitarian Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/environmental-health-specialist-sanitarian-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Environmental Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/environmental-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Equine Business Management Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/equine-business-management-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Equine Sports Rehabilitation Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/equine-sports-rehabilitation-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "European Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/european-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Film Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/film-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Food Science and Technology",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/food-science-technology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "French and Francophone Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/french-francophone-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Geographic Information Science Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/geographic-information-science-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Geography Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/geography-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "German Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/german-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Gerontology Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/gerontology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Global Environmental Change Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/global-environmental-change-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Global Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/global-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Healthcare Management and Insurance Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/healthcare-management-insurance-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "History Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/history-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Human Development and Family Sciences Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/human-development-family-sciences-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Human Rights Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/human-rights-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "India Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/india-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Industrial Design Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/industrial-design-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Information Assurance Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/information-assurance-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Information Technology Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/information-technology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Integrated Pest Management Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/integrated-pest-management-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Interpreting Between American Sign Language and English Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/interpreting-between-american-sign-language-english-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Italian Literary and Cultural Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/italian-literary-cultural-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Judaic Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/judaic-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Latin American Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/latin-american-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Latino Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/latino-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Linguistics Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/linguistics-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Literary Translation Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/literary-translation-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Management Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/management-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Manufacturing Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/manufacturing-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Marine Biology Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/marine-biology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Marine Sciences Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/marine-sciences-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Maritime Archaeology Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/maritime-archaeology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Materials Science and Engineering Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/materials-science-engineering-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Mathematics Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/mathematics-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Medieval Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/medieval-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Middle Eastern Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/middle-eastern-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Molecular and Cell Biology Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/molecular-cell-biology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Music Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/music-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Nanotechnology Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/nanotechnology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Native American and Indigenous Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/native-american-indigenous-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Neuroscience Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/neuroscience-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Nutrition for Exercise and Sport Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/nutrition-exercise-sport-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "One Health Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/one-health-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Ornamental Horticulture Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/ornamental-horticulture-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Personal Brand Entrepreneurship Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/personal-brand-entrepreneurship-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Philosophy Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/philosophy-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Physics Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/physics-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Physiology and Neurobiology Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/physiology-neurobiology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Political Science Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/political-science-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Professional Sales Leadership Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/professional-sales-leadership-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Psychological Sciences Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/psychological-sciences-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Public Policy Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/public-policy-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Puppet Arts Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/puppet-arts-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Real Estate Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/real-estate-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Religion Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/religion-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Social Justice Organizing Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/social-justice-organizing-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Social Responsibility and Impact in Business Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/social-responsibility-impact-business-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Sociology Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/sociology-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Software Design Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/software-design-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Spanish Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/spanish-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Statistics Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/statistics-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Studio Art Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/studio-art-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Supply Chain Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/supply-chain-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Sustainable Community Food Systems Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/sustainable-community-food-systems-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Sustainable Environmental Systems Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/sustainable-environmental-systems-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Sustainable Food Crop Production Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/sustainable-food-crop-production-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Therapeutic Horsemanship Education Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/therapeutic-horsemanship-education-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Turfgrass Management Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/turfgrass-management-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Urban and Community Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/urban-community-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Wildlife Conservation Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/wildlife-conservation-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Women's, Gender, and Sexuality Studies Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/womens-gender-sexuality-studies-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    },
+    {
+      "officialName": "Writing Minor",
+      "url": "https://catalog.uconn.edu/undergraduate/minors/writing-minor",
+      "reason": "Official Minors-directory row; not a standalone bachelor identity."
+    }
+  ],
+  "unresolved": []
+}

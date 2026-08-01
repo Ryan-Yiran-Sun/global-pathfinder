@@ -1,0 +1,735 @@
+{
+  "schoolId": "catalog-united-states-13",
+  "schoolName": "University of Washington",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://admit.washington.edu/academics/majors/",
+  "expectedDomains": [
+    "admit.washington.edu"
+  ],
+  "catalogAcademicYear": "Live official admissions major directory checked 2026-07-31",
+  "platform": "University of Washington server-rendered complete admissions Majors directory",
+  "discoveredCount": 118,
+  "verifiedCount": 118,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Enumerated every server-rendered major card in the official UW admissions Majors directory, asserted the official three-type taxonomy, exact expected row count, unique official major URLs, and a recognized type for every row. The directory is undergraduate admissions-facing, so all published major identities are retained; credentials are not inferred where the directory does not state one in the official title.",
+  "note": "118 official undergraduate major rows = 118 verified identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://admit.washington.edu/academics/majors/",
+    "https://admit.washington.edu/majors/aeronautics-astronautics",
+    "https://admit.washington.edu/majors/american-ethnic-studies",
+    "https://admit.washington.edu/majors/american-indian-studies",
+    "https://admit.washington.edu/majors/anthropology",
+    "https://admit.washington.edu/majors/applied-computational-mathematical-sciences-acms",
+    "https://admit.washington.edu/majors/applied-mathematics",
+    "https://admit.washington.edu/majors/aquatic-conservation-ecology",
+    "https://admit.washington.edu/majors/architectural-design",
+    "https://admit.washington.edu/majors/architecture",
+    "https://admit.washington.edu/majors/art",
+    "https://admit.washington.edu/majors/art-history",
+    "https://admit.washington.edu/majors/asian-languages-cultures",
+    "https://admit.washington.edu/majors/asian-studies",
+    "https://admit.washington.edu/majors/astronomy",
+    "https://admit.washington.edu/majors/atmospheric-and-climate-science",
+    "https://admit.washington.edu/majors/biochemistry",
+    "https://admit.washington.edu/majors/bioengineering",
+    "https://admit.washington.edu/majors/biology",
+    "https://admit.washington.edu/majors/business-administration",
+    "https://admit.washington.edu/majors/chemical-engineering",
+    "https://admit.washington.edu/majors/chemistry",
+    "https://admit.washington.edu/majors/chinese",
+    "https://admit.washington.edu/majors/cinema-media-studies",
+    "https://admit.washington.edu/majors/civil-engineering",
+    "https://admit.washington.edu/majors/classical-studies",
+    "https://admit.washington.edu/majors/classics",
+    "https://admit.washington.edu/majors/communication",
+    "https://admit.washington.edu/majors/community-environment-planning",
+    "https://admit.washington.edu/majors/comparative-history-of-ideas-chid",
+    "https://admit.washington.edu/majors/comparative-literature",
+    "https://admit.washington.edu/majors/comparative-religion",
+    "https://admit.washington.edu/majors/computational-finance-risk-management",
+    "https://admit.washington.edu/majors/computer-engineering",
+    "https://admit.washington.edu/majors/computer-science",
+    "https://admit.washington.edu/majors/construction-management",
+    "https://admit.washington.edu/majors/dance",
+    "https://admit.washington.edu/majors/danish",
+    "https://admit.washington.edu/majors/design",
+    "https://admit.washington.edu/majors/disability-studies",
+    "https://admit.washington.edu/majors/drama",
+    "https://admit.washington.edu/majors/early-childhood-family-studies",
+    "https://admit.washington.edu/majors/earth-space-sciences",
+    "https://admit.washington.edu/majors/economics",
+    "https://admit.washington.edu/majors/education-studies",
+    "https://admit.washington.edu/majors/education-communities-organizations",
+    "https://admit.washington.edu/majors/electrical-and-computer-engineering",
+    "https://admit.washington.edu/majors/english-creative-writing",
+    "https://admit.washington.edu/majors/english",
+    "https://admit.washington.edu/majors/environmental-design-sustainablility",
+    "https://admit.washington.edu/majors/environmental-engineering",
+    "https://admit.washington.edu/majors/environmental-health",
+    "https://admit.washington.edu/majors/environmental-science-terrestrial-resource-management",
+    "https://admit.washington.edu/majors/environmental-studies",
+    "https://admit.washington.edu/majors/ethnomusicology-b-a",
+    "https://admit.washington.edu/majors/european-studies",
+    "https://admit.washington.edu/majors/finnish",
+    "https://admit.washington.edu/majors/food-systems-nutrition-health",
+    "https://admit.washington.edu/majors/french",
+    "https://admit.washington.edu/majors/gender-women-sexuality-studies",
+    "https://admit.washington.edu/majors/geography",
+    "https://admit.washington.edu/majors/german",
+    "https://admit.washington.edu/majors/global-literary-studies",
+    "https://admit.washington.edu/majors/greek",
+    "https://admit.washington.edu/majors/guitar-b-m",
+    "https://admit.washington.edu/majors/history",
+    "https://admit.washington.edu/majors/history-philosophy-of-science",
+    "https://admit.washington.edu/majors/hcde",
+    "https://admit.washington.edu/majors/individualized-studies",
+    "https://admit.washington.edu/majors/industrial-systems-engineering",
+    "https://admit.washington.edu/majors/informatics",
+    "https://admit.washington.edu/majors/international-studies",
+    "https://admit.washington.edu/majors/italian",
+    "https://admit.washington.edu/majors/japanese",
+    "https://admit.washington.edu/majors/jazz-studies-b-m",
+    "https://admit.washington.edu/majors/jewish-studies",
+    "https://admit.washington.edu/majors/korean",
+    "https://admit.washington.edu/majors/landscape-architecture",
+    "https://admit.washington.edu/majors/latin",
+    "https://admit.washington.edu/majors/latin-american-caribbean-studies",
+    "https://admit.washington.edu/majors/law-societies-justice",
+    "https://admit.washington.edu/majors/linguistics",
+    "https://admit.washington.edu/majors/marine-biology",
+    "https://admit.washington.edu/majors/materials-science-engineering",
+    "https://admit.washington.edu/majors/mathematics",
+    "https://admit.washington.edu/majors/mechanical-engineering",
+    "https://admit.washington.edu/majors/medical-laboratory-science",
+    "https://admit.washington.edu/majors/microbiology",
+    "https://admit.washington.edu/majors/middle-eastern-languages-cultures",
+    "https://admit.washington.edu/majors/music-composition-b-m",
+    "https://admit.washington.edu/majors/music-education-b-m",
+    "https://admit.washington.edu/majors/music-b-a",
+    "https://admit.washington.edu/majors/neuroscience",
+    "https://admit.washington.edu/majors/norwegian",
+    "https://admit.washington.edu/majors/nursing",
+    "https://admit.washington.edu/majors/oceanography",
+    "https://admit.washington.edu/majors/orchestral-instruments-b-m",
+    "https://admit.washington.edu/majors/organ-b-m",
+    "https://admit.washington.edu/majors/percussion-performance-b-m",
+    "https://admit.washington.edu/majors/philosophy",
+    "https://admit.washington.edu/majors/physics",
+    "https://admit.washington.edu/majors/piano-b-m",
+    "https://admit.washington.edu/majors/political-science",
+    "https://admit.washington.edu/majors/psychology",
+    "https://admit.washington.edu/majors/public-health",
+    "https://admit.washington.edu/majors/public-service-policy",
+    "https://admit.washington.edu/majors/real-estate",
+    "https://admit.washington.edu/majors/scandinavian-studies",
+    "https://admit.washington.edu/majors/slavic-languages-literatures",
+    "https://admit.washington.edu/majors/social-welfare",
+    "https://admit.washington.edu/majors/sociology",
+    "https://admit.washington.edu/majors/south-asian-languages",
+    "https://admit.washington.edu/majors/spanish",
+    "https://admit.washington.edu/majors/speech-hearing-sciences",
+    "https://admit.washington.edu/majors/statistics",
+    "https://admit.washington.edu/majors/strings-b-m",
+    "https://admit.washington.edu/majors/sustainable-bioresource-systems-engineering",
+    "https://admit.washington.edu/majors/swedish",
+    "https://admit.washington.edu/majors/voice-b-m"
+  ],
+  "records": [
+    {
+      "officialName": "Aeronautics & Astronautics",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/aeronautics-astronautics"
+    },
+    {
+      "officialName": "American Ethnic Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/american-ethnic-studies"
+    },
+    {
+      "officialName": "American Indian Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/american-indian-studies"
+    },
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/anthropology"
+    },
+    {
+      "officialName": "Applied & Computational Mathematical Sciences (ACMS)",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/applied-computational-mathematical-sciences-acms"
+    },
+    {
+      "officialName": "Applied Mathematics",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/applied-mathematics"
+    },
+    {
+      "officialName": "Aquatic Conservation & Ecology",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/aquatic-conservation-ecology"
+    },
+    {
+      "officialName": "Architectural Design",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/architectural-design"
+    },
+    {
+      "officialName": "Architectural Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/architecture"
+    },
+    {
+      "officialName": "Art",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/art"
+    },
+    {
+      "officialName": "Art History",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/art-history"
+    },
+    {
+      "officialName": "Asian Languages & Cultures",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/asian-languages-cultures"
+    },
+    {
+      "officialName": "Asian Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/asian-studies"
+    },
+    {
+      "officialName": "Astronomy",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/astronomy"
+    },
+    {
+      "officialName": "Atmospheric and Climate Science",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/atmospheric-and-climate-science"
+    },
+    {
+      "officialName": "Biochemistry",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/biochemistry"
+    },
+    {
+      "officialName": "Bioengineering",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/bioengineering"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/biology"
+    },
+    {
+      "officialName": "Business Administration",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/business-administration"
+    },
+    {
+      "officialName": "Chemical Engineering",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/chemical-engineering"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/chemistry"
+    },
+    {
+      "officialName": "Chinese",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/chinese"
+    },
+    {
+      "officialName": "Cinema & Media Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/cinema-media-studies"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/civil-engineering"
+    },
+    {
+      "officialName": "Classical Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/classical-studies"
+    },
+    {
+      "officialName": "Classics",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/classics"
+    },
+    {
+      "officialName": "Communication",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/communication"
+    },
+    {
+      "officialName": "Community, Environment & Planning",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/community-environment-planning"
+    },
+    {
+      "officialName": "Comparative History of Ideas (CHID)",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/comparative-history-of-ideas-chid"
+    },
+    {
+      "officialName": "Comparative Literature",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/comparative-literature"
+    },
+    {
+      "officialName": "Comparative Religion",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/comparative-religion"
+    },
+    {
+      "officialName": "Computational Finance & Risk Management",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/computational-finance-risk-management"
+    },
+    {
+      "officialName": "Computer Engineering",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/computer-engineering"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/computer-science"
+    },
+    {
+      "officialName": "Construction Management",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/construction-management"
+    },
+    {
+      "officialName": "Dance",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/dance"
+    },
+    {
+      "officialName": "Danish",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/danish"
+    },
+    {
+      "officialName": "Design",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/design"
+    },
+    {
+      "officialName": "Disability Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/disability-studies"
+    },
+    {
+      "officialName": "Drama",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/drama"
+    },
+    {
+      "officialName": "Early Childhood & Family Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/early-childhood-family-studies"
+    },
+    {
+      "officialName": "Earth & Space Sciences",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/earth-space-sciences"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/economics"
+    },
+    {
+      "officialName": "Education Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/education-studies"
+    },
+    {
+      "officialName": "Education, Communities & Organizations",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/education-communities-organizations"
+    },
+    {
+      "officialName": "Electrical & Computer Engineering",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/electrical-and-computer-engineering"
+    },
+    {
+      "officialName": "English – Creative Writing",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/english-creative-writing"
+    },
+    {
+      "officialName": "English – Language, Literature & Culture",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/english"
+    },
+    {
+      "officialName": "Environmental Design & Sustainability",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/environmental-design-sustainablility"
+    },
+    {
+      "officialName": "Environmental Engineering",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/environmental-engineering"
+    },
+    {
+      "officialName": "Environmental Public Health",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/environmental-health"
+    },
+    {
+      "officialName": "Environmental Science & Terrestrial Resource Management",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/environmental-science-terrestrial-resource-management"
+    },
+    {
+      "officialName": "Environmental Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/environmental-studies"
+    },
+    {
+      "officialName": "Ethnomusicology, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://admit.washington.edu/majors/ethnomusicology-b-a"
+    },
+    {
+      "officialName": "European Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/european-studies"
+    },
+    {
+      "officialName": "Finnish",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/finnish"
+    },
+    {
+      "officialName": "Food Systems, Nutrition, & Health",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/food-systems-nutrition-health"
+    },
+    {
+      "officialName": "French",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/french"
+    },
+    {
+      "officialName": "Gender, Women & Sexuality Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/gender-women-sexuality-studies"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/geography"
+    },
+    {
+      "officialName": "German",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/german"
+    },
+    {
+      "officialName": "Global Literary Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/global-literary-studies"
+    },
+    {
+      "officialName": "Greek",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/greek"
+    },
+    {
+      "officialName": "Guitar, B.M.",
+      "degreeType": "B.M.",
+      "programUrl": "https://admit.washington.edu/majors/guitar-b-m"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/history"
+    },
+    {
+      "officialName": "History & Philosophy of Science",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/history-philosophy-of-science"
+    },
+    {
+      "officialName": "Human Centered Design and Engineering",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/hcde"
+    },
+    {
+      "officialName": "Individualized Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/individualized-studies"
+    },
+    {
+      "officialName": "Industrial Engineering",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/industrial-systems-engineering"
+    },
+    {
+      "officialName": "Informatics",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/informatics"
+    },
+    {
+      "officialName": "International Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/international-studies"
+    },
+    {
+      "officialName": "Italian",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/italian"
+    },
+    {
+      "officialName": "Japanese",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/japanese"
+    },
+    {
+      "officialName": "Jazz Studies, B.M.",
+      "degreeType": "B.M.",
+      "programUrl": "https://admit.washington.edu/majors/jazz-studies-b-m"
+    },
+    {
+      "officialName": "Jewish Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/jewish-studies"
+    },
+    {
+      "officialName": "Korean",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/korean"
+    },
+    {
+      "officialName": "Landscape Architecture",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/landscape-architecture"
+    },
+    {
+      "officialName": "Latin",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/latin"
+    },
+    {
+      "officialName": "Latin American & Caribbean Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/latin-american-caribbean-studies"
+    },
+    {
+      "officialName": "Law, Societies & Justice",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/law-societies-justice"
+    },
+    {
+      "officialName": "Linguistics",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/linguistics"
+    },
+    {
+      "officialName": "Marine Biology",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/marine-biology"
+    },
+    {
+      "officialName": "Materials Science & Engineering",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/materials-science-engineering"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/mathematics"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/mechanical-engineering"
+    },
+    {
+      "officialName": "Medical Laboratory Science",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/medical-laboratory-science"
+    },
+    {
+      "officialName": "Microbiology",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/microbiology"
+    },
+    {
+      "officialName": "Middle Eastern Languages & Cultures",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/middle-eastern-languages-cultures"
+    },
+    {
+      "officialName": "Music Composition, B.M.",
+      "degreeType": "B.M.",
+      "programUrl": "https://admit.washington.edu/majors/music-composition-b-m"
+    },
+    {
+      "officialName": "Music Education, B.M.",
+      "degreeType": "B.M.",
+      "programUrl": "https://admit.washington.edu/majors/music-education-b-m"
+    },
+    {
+      "officialName": "Music, B.A.",
+      "degreeType": "B.A.",
+      "programUrl": "https://admit.washington.edu/majors/music-b-a"
+    },
+    {
+      "officialName": "Neuroscience",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/neuroscience"
+    },
+    {
+      "officialName": "Norwegian",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/norwegian"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/nursing"
+    },
+    {
+      "officialName": "Oceanography",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/oceanography"
+    },
+    {
+      "officialName": "Orchestral Instruments, B.M.",
+      "degreeType": "B.M.",
+      "programUrl": "https://admit.washington.edu/majors/orchestral-instruments-b-m"
+    },
+    {
+      "officialName": "Organ, B.M.",
+      "degreeType": "B.M.",
+      "programUrl": "https://admit.washington.edu/majors/organ-b-m"
+    },
+    {
+      "officialName": "Percussion Performance, B.M.",
+      "degreeType": "B.M.",
+      "programUrl": "https://admit.washington.edu/majors/percussion-performance-b-m"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/philosophy"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/physics"
+    },
+    {
+      "officialName": "Piano, B.M.",
+      "degreeType": "B.M.",
+      "programUrl": "https://admit.washington.edu/majors/piano-b-m"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/political-science"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/psychology"
+    },
+    {
+      "officialName": "Public Health – Global Health",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/public-health"
+    },
+    {
+      "officialName": "Public Service & Policy",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/public-service-policy"
+    },
+    {
+      "officialName": "Real Estate",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/real-estate"
+    },
+    {
+      "officialName": "Scandinavian Area Studies",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/scandinavian-studies"
+    },
+    {
+      "officialName": "Slavic Languages & Literatures",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/slavic-languages-literatures"
+    },
+    {
+      "officialName": "Social Welfare",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/social-welfare"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/sociology"
+    },
+    {
+      "officialName": "South Asian Languages & Cultures",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/south-asian-languages"
+    },
+    {
+      "officialName": "Spanish",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/spanish"
+    },
+    {
+      "officialName": "Speech & Hearing Sciences",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/speech-hearing-sciences"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/statistics"
+    },
+    {
+      "officialName": "Strings, B.M.",
+      "degreeType": "B.M.",
+      "programUrl": "https://admit.washington.edu/majors/strings-b-m"
+    },
+    {
+      "officialName": "Sustainable Bioresource Systems Engineering",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/sustainable-bioresource-systems-engineering"
+    },
+    {
+      "officialName": "Swedish",
+      "degreeType": "Undergraduate Major",
+      "programUrl": "https://admit.washington.edu/majors/swedish"
+    },
+    {
+      "officialName": "Voice, B.M.",
+      "degreeType": "B.M.",
+      "programUrl": "https://admit.washington.edu/majors/voice-b-m"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

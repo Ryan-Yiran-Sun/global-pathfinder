@@ -1,0 +1,1248 @@
+{
+  "schoolId": "catalog-australia-13",
+  "schoolName": "Swinburne University of Technology",
+  "checkedAt": "2026-07-29",
+  "status": "complete",
+  "catalogUrl": "https://www.swinburne.edu.au/courses/find-a-course/",
+  "expectedDomains": [
+    "swinburne.edu.au",
+    "sut-search.funnelback.squiz.cloud"
+  ],
+  "catalogAcademicYear": "2026 live course collection",
+  "platform": "Swinburne first-party configured Funnelback course collection",
+  "discoveredCount": 243,
+  "verifiedCount": 243,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Validated the course-only Funnelback collection published by Swinburne Find a Course, queried every Current row across the five official bachelor/double/honours course-type facets, required each response count to equal its returned row count, merged overlapping facets and local/international audience mirrors by canonical exact course URL, preserved CourseSubtitle as the exact specialization identity when present, retained awards explicitly identifying a Bachelor degree, and assigned explicit exclusion reasons to any filtered non-bachelor rows.",
+  "note": "Official facet counts {\"bachelor degree\":333,\"bachelor degree with honours\":56,\"bachelor degree with work placement\":92,\"double degree\":103,\"honours degree\":8} reconciled to 243 canonical current award/specialization URLs after collapsing local/international audience mirrors: 243 exact bachelor identities, 0 explicit non-bachelor exclusions and zero unresolved. Raw official responses are cached for offline replay.",
+  "sourceUrls": [
+    "https://www.swinburne.edu.au/courses/find-a-course/",
+    "https://sut-search.funnelback.squiz.cloud/s/search.json?collection=sut%7Esp-course-search&query=%21showall&num_ranks=500&f.AccreditationStatus%7CAccreditationStatus=current&f.Course+type%7CCourseTypes=bachelor+degree",
+    "https://sut-search.funnelback.squiz.cloud/s/search.json?collection=sut%7Esp-course-search&query=%21showall&num_ranks=500&f.AccreditationStatus%7CAccreditationStatus=current&f.Course+type%7CCourseTypes=bachelor+degree+with+honours",
+    "https://sut-search.funnelback.squiz.cloud/s/search.json?collection=sut%7Esp-course-search&query=%21showall&num_ranks=500&f.AccreditationStatus%7CAccreditationStatus=current&f.Course+type%7CCourseTypes=bachelor+degree+with+work+placement",
+    "https://sut-search.funnelback.squiz.cloud/s/search.json?collection=sut%7Esp-course-search&query=%21showall&num_ranks=500&f.AccreditationStatus%7CAccreditationStatus=current&f.Course+type%7CCourseTypes=double+degree",
+    "https://sut-search.funnelback.squiz.cloud/s/search.json?collection=sut%7Esp-course-search&query=%21showall&num_ranks=500&f.AccreditationStatus%7CAccreditationStatus=current&f.Course+type%7CCourseTypes=honours+degree"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Accounting",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-accounting"
+    },
+    {
+      "officialName": "Bachelor of Accounting/Bachelor of Applied Innovation",
+      "degreeType": "Double degree, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-accounting-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Accounting",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-accounting-online"
+    },
+    {
+      "officialName": "Bachelor of Accounting",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-accounting/accounting"
+    },
+    {
+      "officialName": "Bachelor of Animation",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-animation"
+    },
+    {
+      "officialName": "Bachelor of Animation/Bachelor of Applied Innovation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-animation-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Artificial Intelligence",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-artificial-intelligence"
+    },
+    {
+      "officialName": "Bachelor of Artificial Intelligence in Business (Business Artificial Intelligence)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-artificial-intelligence-in-business"
+    },
+    {
+      "officialName": "Bachelor of Artificial Intelligence (Professional)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-artificial-intelligence-professional"
+    },
+    {
+      "officialName": "Bachelor of Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Arts/Bachelor of Applied Innovation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Arts/Bachelor of Applied Innovation (Indigenous Studies)",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts-bachelor-of-applied-innovation/indigenous-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts/Bachelor of Business",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Arts/Bachelor of Psychological Sciences",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts-bachelor-of-psychological-sciences"
+    },
+    {
+      "officialName": "Bachelor of Arts/Bachelor of Science",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts-bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Arts (Climate and Social Justice)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts/climate-and-social-justice"
+    },
+    {
+      "officialName": "Bachelor of Arts (Criminology and Social Change)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts/criminology-and-social-change"
+    },
+    {
+      "officialName": "Bachelor of Arts (Ethics and Technology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts/ethics-and-technology"
+    },
+    {
+      "officialName": "Bachelor of Arts (Indigenous Studies)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts/indigenous-studies"
+    },
+    {
+      "officialName": "Bachelor of Arts (Literature and Creative Writing)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts/literature-and-creative-writing"
+    },
+    {
+      "officialName": "Bachelor of Arts (Perspectives on Globalisation)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts/perspectives-on-globalisation"
+    },
+    {
+      "officialName": "Bachelor of Arts (Politics, Power and Technology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts/politics-power-and-technology"
+    },
+    {
+      "officialName": "Bachelor of Arts (Screen Studies and Popular Culture)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-arts/screen-studies-and-popular-culture"
+    },
+    {
+      "officialName": "Bachelor of Aviation",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation"
+    },
+    {
+      "officialName": "Bachelor of Aviation and Piloting",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-and-piloting"
+    },
+    {
+      "officialName": "Bachelor of Aviation/Bachelor of Business",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Aviation Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-management"
+    },
+    {
+      "officialName": "Bachelor of Aviation Management/Bachelor of Applied Innovation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-management-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Aviation Management/Bachelor of Applied Innovation (Aviation Operations)",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-management-bachelor-of-applied-innovation/aviation-operations"
+    },
+    {
+      "officialName": "Bachelor of Aviation Management/Bachelor of Applied Innovation (Uncrewed Aircraft Systems)",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-management-bachelor-of-applied-innovation/uncrewed-aircraft-systems"
+    },
+    {
+      "officialName": "Bachelor of Aviation Management/Bachelor of Business",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-management-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Aviation Management (Professional)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-management-professional"
+    },
+    {
+      "officialName": "Bachelor of Aviation Management (Professional) (Aviation Operations)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-management-professional/aviation-operations"
+    },
+    {
+      "officialName": "Bachelor of Aviation Management (Professional) (Uncrewed Aircraft Systems)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-management-professional/uncrewed-aircraft-systems"
+    },
+    {
+      "officialName": "Bachelor of Aviation Management (Aviation Operations)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-management/aviation-operations"
+    },
+    {
+      "officialName": "Bachelor of Aviation Management (Uncrewed Aircraft Systems)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-management/uncrewed-aircraft-systems"
+    },
+    {
+      "officialName": "Bachelor of Biomedical Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-biomedical-science"
+    },
+    {
+      "officialName": "Bachelor of Business",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Business Analytics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-analytics"
+    },
+    {
+      "officialName": "Bachelor of Business Analytics and Analysis/Bachelor of Applied Innovation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-analytics-and-analysis-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Business Analytics/Bachelor of Applied Innovation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-analytics-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Business Analytics/Bachelor of Business",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-analytics-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Business Analytics/Bachelor of Cyber Security (Business Analysis)",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-analytics-bachelor-of-cyber-security"
+    },
+    {
+      "officialName": "Bachelor of Business Analytics (Business Analysis)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-analytics/business-analysis"
+    },
+    {
+      "officialName": "Bachelor of Business Analytics (Cyber Security Management)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-analytics/cyber-security-management"
+    },
+    {
+      "officialName": "Bachelor of Business/Bachelor of Applied Innovation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Business",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-online"
+    },
+    {
+      "officialName": "Bachelor of Business (Professional)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional"
+    },
+    {
+      "officialName": "Bachelor of Business (Professional) (Accounting)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional/accounting"
+    },
+    {
+      "officialName": "Bachelor of Business (Professional) (Business Administration)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional/business-administration"
+    },
+    {
+      "officialName": "Bachelor of Business (Professional) (Business Analytics and Analysis)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional/business-analytics-and-analysis"
+    },
+    {
+      "officialName": "Bachelor of Business (Professional) (Entrepreneurship)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional/entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Business (Professional) (Finance)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional/finance"
+    },
+    {
+      "officialName": "Bachelor of Business (Professional) (Human Resource Management)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional/human-resource-management"
+    },
+    {
+      "officialName": "Bachelor of Business (Professional) (Logistics and Supply Chain Management)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional/logistics-and-supply-chain-management"
+    },
+    {
+      "officialName": "Bachelor of Business (Professional) (Management)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional/management"
+    },
+    {
+      "officialName": "Bachelor of Business (Professional) (Marketing)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional/marketing"
+    },
+    {
+      "officialName": "Bachelor of Business (Professional) (Sports Management)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional/sports-management"
+    },
+    {
+      "officialName": "Bachelor of Business (Accounting)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business/accounting"
+    },
+    {
+      "officialName": "Bachelor of Business (Business Administration)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business/business-administration"
+    },
+    {
+      "officialName": "Bachelor of Business (Business Analytics and Analysis)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business/business-analytics-and-analysis"
+    },
+    {
+      "officialName": "Bachelor of Business (Entrepreneurship)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business/entrepreneurship"
+    },
+    {
+      "officialName": "Bachelor of Business (Finance)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business/finance"
+    },
+    {
+      "officialName": "Bachelor of Business (Human Resource Management)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business/human-resource-management"
+    },
+    {
+      "officialName": "Bachelor of Business (Logistics and Supply Chain Management)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business/logistics-and-supply-chain-management"
+    },
+    {
+      "officialName": "Bachelor of Business (Management)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business/management"
+    },
+    {
+      "officialName": "Bachelor of Business (Marketing)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business/marketing"
+    },
+    {
+      "officialName": "Bachelor of Business (Sports Management)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business/sports-management"
+    },
+    {
+      "officialName": "Bachelor of Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Computer Science/Bachelor of Applied Innovation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Honours)",
+      "degreeType": "Honours degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Professional)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-professional"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Professional) (Artificial Intelligence)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-professional/artificial-intelligence"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Professional) (Cyber Security)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-professional/cybersecurity"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Professional) (Data Science)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-professional/data-science"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Professional) (Games Development)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-professional/games-development"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Professional) (Internet of Things)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-professional/internet-of-things"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Professional) (Software Development)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-professional/software-development"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Artificial Intelligence)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science/artificial-intelligence"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Cyber Security)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science/cybersecurity"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Data Science)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science/data-science"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Games Development)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science/games-development"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Internet of Things)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science/internet-of-things"
+    },
+    {
+      "officialName": "Bachelor of Computer Science (Software Development)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science/software-development"
+    },
+    {
+      "officialName": "Bachelor of Construction Management (Honours)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-construction-management-honours"
+    },
+    {
+      "officialName": "Bachelor of Construction Management (Honours) (Professional)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-construction-management-honours-professional"
+    },
+    {
+      "officialName": "Bachelor of Criminal Justice and Criminology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-criminal-justice-and-criminology"
+    },
+    {
+      "officialName": "Bachelor of Criminal Justice and Criminology/Bachelor of Applied Innovation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-criminal-justice-and-criminology-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Criminal Justice and Criminology/Bachelor of Cyber Security",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-criminal-justice-and-criminology-bachelor-of-cyber-security"
+    },
+    {
+      "officialName": "Bachelor of Criminal Justice and Criminology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-criminal-justice-and-criminology-online"
+    },
+    {
+      "officialName": "Bachelor of Criminology and Criminal Justice",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-criminology-and-criminal-justice"
+    },
+    {
+      "officialName": "Bachelor of Cyber Security",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-cyber-security"
+    },
+    {
+      "officialName": "Bachelor of Data Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-data-science"
+    },
+    {
+      "officialName": "Bachelor of Design",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Architecture)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-architecture"
+    },
+    {
+      "officialName": "Bachelor of Design/Bachelor of Applied Innovation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Design/Bachelor of Business",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Design/Bachelor of Media and Communication",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-bachelor-of-media-and-communication"
+    },
+    {
+      "officialName": "Bachelor of Design (Communication Design) (Honours)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-communication-design-honours"
+    },
+    {
+      "officialName": "Bachelor of Design (Fashion) (Fashion Design)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-fashion"
+    },
+    {
+      "officialName": "Bachelor of Design (Honours)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-honours"
+    },
+    {
+      "officialName": "Bachelor of Design (Honours) (Communication Design)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-honours/communication-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Honours) (UX Interaction Design)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-honours/ux-interaction-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Industrial Design) (Honours)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-industrial-design-honours"
+    },
+    {
+      "officialName": "Bachelor of Design (Interior Architecture) (Honours)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-interior-architecture-honours"
+    },
+    {
+      "officialName": "Bachelor of Design (Branded Environments)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design/branded-environments"
+    },
+    {
+      "officialName": "Bachelor of Design (Communication Design)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design/communication-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Emerging Technology for Design Innovation)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design/emerging-technology-for-design-innovation"
+    },
+    {
+      "officialName": "Bachelor of Design (Experiential Design)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design/experiential-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Motion Design)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design/motion-design"
+    },
+    {
+      "officialName": "Bachelor of Design (Photography)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design/photography"
+    },
+    {
+      "officialName": "Bachelor of Design (Photomedia)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design/photomedia"
+    },
+    {
+      "officialName": "Bachelor of Design (UX Interaction Design)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design/ux-interaction-design"
+    },
+    {
+      "officialName": "Bachelor of Digital Construction Management",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-digital-construction-management"
+    },
+    {
+      "officialName": "Bachelor of Education (Early Childhood and Primary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-education-early-childhood-and-primary"
+    },
+    {
+      "officialName": "Bachelor of Education (Early Childhood and Primary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-education-early-childhood-primary-teaching-online"
+    },
+    {
+      "officialName": "Bachelor of Education (Early Childhood Teaching)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-education-early-childhood-teaching"
+    },
+    {
+      "officialName": "Bachelor of Education (Early Childhood Teaching)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-education-early-childhood-teaching-online"
+    },
+    {
+      "officialName": "Bachelor of Education (Primary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-education-primary"
+    },
+    {
+      "officialName": "Bachelor of Education (Primary)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-education-primary-teaching-online"
+    },
+    {
+      "officialName": "Bachelor of Education Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-education-studies"
+    },
+    {
+      "officialName": "Bachelor of Education Studies (Early Childhood Education)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-education-studies/bachelor-of-education-studies-early-childhood-and-education"
+    },
+    {
+      "officialName": "Bachelor of Education Studies (Primary Education)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-education-studies/bachelor-of-education-studies-primary-education"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) /Bachelor of Applied Innovation",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)/ Bachelor of Arts",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)/Bachelor of Business",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)/Bachelor of Computer Science",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-bachelor-of-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours)/Bachelor of Science",
+      "degreeType": "Bachelor degree with honours, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Professional)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-professional"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Professional) (Architectural)",
+      "degreeType": "Bachelor degree, Bachelor degree with honours, Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-professional/architectural"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Professional) (Biomedical)",
+      "degreeType": "Bachelor degree, Bachelor degree with honours, Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-professional/biomedical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Professional) (Civil)",
+      "degreeType": "Bachelor degree, Bachelor degree with honours, Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-professional/civil"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Professional) (Electrical and Electronic)",
+      "degreeType": "Bachelor degree, Bachelor degree with honours, Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-professional/electrical-and-electronic"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Professional) (Mechanical)",
+      "degreeType": "Bachelor degree, Bachelor degree with honours, Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-professional/mechanical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Professional) (Product Design)",
+      "degreeType": "Bachelor degree, Bachelor degree with honours, Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-professional/product-design"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Professional) (Robotics and Mechatronics)",
+      "degreeType": "Bachelor degree, Bachelor degree with honours, Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-professional/robotics-and-mechatronics"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Professional) (Software)",
+      "degreeType": "Bachelor degree, Bachelor degree with honours, Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-professional/software"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Architectural)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours/architectural"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Biomedical)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours/biomedical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Civil)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours/civil"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Electrical and Electronic)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours/electrical-and-electronic"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Mechanical)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours/mechanical"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Product Design)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours/product-design"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Robotics and Mechatronics)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours/robotics-and-mechatronics"
+    },
+    {
+      "officialName": "Bachelor of Engineering (Honours) (Software)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours/software"
+    },
+    {
+      "officialName": "Bachelor of Engineering Technology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-technology"
+    },
+    {
+      "officialName": "Bachelor of Engineering Technology (Mechanical Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-technology/mechanical-engineering"
+    },
+    {
+      "officialName": "Bachelor of Engineering Technology (Robotics and Mechatronic Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-technology/robotics-and-mechatronic"
+    },
+    {
+      "officialName": "Bachelor of Engineering Technology (Software Engineering)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-technology/software-engineering"
+    },
+    {
+      "officialName": "Bachelor of Exercise and Sport Science (Exercise Science)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-exercise-and-sport-science"
+    },
+    {
+      "officialName": "Bachelor of Film and Television (Honours)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-film-and-television-honours"
+    },
+    {
+      "officialName": "Bachelor of Forensic Psychological Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-forensic-psychological-sciences"
+    },
+    {
+      "officialName": "Bachelor of Games and Interactivity",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-games-and-interactivity"
+    },
+    {
+      "officialName": "Bachelor of Games and Interactivity/ Bachelor of Animation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-games-and-interactivity-bachelor-of-animation"
+    },
+    {
+      "officialName": "Bachelor of Games and Interactivity/Bachelor of Applied Innovation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-games-and-interactivity-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Games and Interactivity/Bachelor of Computer Science",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-games-and-interactivity-bachelor-of-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Health Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science"
+    },
+    {
+      "officialName": "Bachelor of Health Science/Bachelor of Applied Innovation",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Health Science/Bachelor of Arts",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Health Science/Bachelor of Business",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Health Science/Bachelor of Media and Communication",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-bachelor-of-media-and-communication"
+    },
+    {
+      "officialName": "Bachelor of Health Science/Bachelor of Science",
+      "degreeType": "Bachelor degree, Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Honours)",
+      "degreeType": "Honours degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Professional)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-professional"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Professional) (Artificial Intelligence and Digital Health)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-professional/artificial-intelligence-and-digital-health"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Professional) (Biomedical Science)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-professional/biomedical-science"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Professional) (Clinical Technologies)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-professional/clinical-technologies"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Professional) (Neuroscience)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-professional/neuroscience"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Professional) (Nutrition)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-professional/nutrition"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Professional) (Public Health and Health Promotion)",
+      "degreeType": "Bachelor degree with work placement",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science-professional/public-health-promotion"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Artificial Intelligence and Digital Health)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science/artificial-intelligence-and-digital-health"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Biomedical Science)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science/biomedical-science"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Clinical Technologies)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science/clinical-technologies"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Health Economics)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science/health-economics"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Health Service Management)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science/health-service-management"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Neuroscience)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science/neuroscience"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Nutrition)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science/nutrition"
+    },
+    {
+      "officialName": "Bachelor of Health Science (Public Health and Health Promotion)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-health-science/public-health-promotion"
+    },
+    {
+      "officialName": "Bachelor of Information and Communication Technology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology"
+    },
+    {
+      "officialName": "Bachelor of Information and Communication Technology/Bachelor of Applied Innovation",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Information and Communication Technology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology-online"
+    },
+    {
+      "officialName": "Bachelor of Information and Communication Technology (Professional)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology-professional"
+    },
+    {
+      "officialName": "Bachelor of Information and Communication Technology (Professional) (Information Technology)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology-professional/information-technology"
+    },
+    {
+      "officialName": "Bachelor of Information and Communication Technology (Professional) (Network Technology)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology-professional/network-technology"
+    },
+    {
+      "officialName": "Bachelor of Information and Communication Technology (Professional) (Software Technology)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology-professional/software-technology"
+    },
+    {
+      "officialName": "Bachelor of Information and Communication Technology (Information Technology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology/information-technology"
+    },
+    {
+      "officialName": "Bachelor of Information and Communication Technology (Network Technology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology/network-technology"
+    },
+    {
+      "officialName": "Bachelor of Information and Communication Technology (Software Technology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology/software-technology"
+    },
+    {
+      "officialName": "Bachelor of Laws",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws"
+    },
+    {
+      "officialName": "Bachelor of Laws/Bachelor of Arts",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-arts"
+    },
+    {
+      "officialName": "Bachelor of Laws/Bachelor of Business",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Laws/Bachelor of Business Analytics",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-business-analytics"
+    },
+    {
+      "officialName": "Bachelor of Laws/Bachelor of Business Analytics",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-business-analytics/business-analysis"
+    },
+    {
+      "officialName": "Bachelor of Laws/Bachelor of Business Analytics",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-business-analytics/cyber-security-management"
+    },
+    {
+      "officialName": "Bachelor of Laws/Bachelor of Computer Science",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-computer-science"
+    },
+    {
+      "officialName": "Bachelor of Laws/ Bachelor of Criminal Justice and Criminology",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-criminal-justice-and-criminology"
+    },
+    {
+      "officialName": "Bachelor of Laws/Bachelor of Cyber Security",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-cyber-security"
+    },
+    {
+      "officialName": "Bachelor of Laws/Bachelor of Engineering (Honours)",
+      "degreeType": "Double degree, Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-engineering-honours"
+    },
+    {
+      "officialName": "Bachelor of Laws / Bachelor of Psychological Sciences",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-psychological-sciences"
+    },
+    {
+      "officialName": "Bachelor of Laws/Bachelor of Science",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Laws",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-online"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication/Bachelor of Applied Innovation",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication/Bachelor of Business",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication-bachelor-of-business"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication-online"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication (Professional)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication-professional"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication (Advertising)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication/advertising"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication (Cinema and Screen Studies)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication/cinema-screen-studies"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication (Creative Writing and Publishing)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication/creative-writing-and-publishing"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication (Immersive Media)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication/immersive-media"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication (Journalism)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication/journalism"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication (Public Relations)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication/public-relations"
+    },
+    {
+      "officialName": "Bachelor of Media and Communication (Social Media)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication/social-media"
+    },
+    {
+      "officialName": "Bachelor of Nursing",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-nursing"
+    },
+    {
+      "officialName": "Bachelor of Nutrition",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-nutrition"
+    },
+    {
+      "officialName": "Bachelor of Psychological Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-psychological-sciences"
+    },
+    {
+      "officialName": "Bachelor of Psychological Sciences/Bachelor of Criminal Justice and Criminology",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-psychological-sciences-bachelor-of-criminal-justice-and-criminology"
+    },
+    {
+      "officialName": "Bachelor of Psychological Sciences (Honours)",
+      "degreeType": "Honours degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-psychological-sciences-honours"
+    },
+    {
+      "officialName": "Bachelor of Psychological Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-psychological-sciences-online"
+    },
+    {
+      "officialName": "Bachelor of Psychology and Cognitive Neuroscience",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-psychology-and-cognitive-neuroscience"
+    },
+    {
+      "officialName": "Bachelor of Psychology (Honours)",
+      "degreeType": "Bachelor degree with honours",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-psychology-honours"
+    },
+    {
+      "officialName": "Bachelor of Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science"
+    },
+    {
+      "officialName": "Bachelor of Science/Bachelor of Applied Innovation",
+      "degreeType": "Double degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-bachelor-of-applied-innovation"
+    },
+    {
+      "officialName": "Bachelor of Science (Honours)",
+      "degreeType": "Honours degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-honours"
+    },
+    {
+      "officialName": "Bachelor of Science (Professional)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-professional"
+    },
+    {
+      "officialName": "Bachelor of Science (Professional) (Applied Mathematics)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-professional/applied-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Science (Professional) (Astronomy and Astrophysics)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-professional/astronomy-and-astrophysics"
+    },
+    {
+      "officialName": "Bachelor of Science (Professional) (Biochemistry)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-professional/biochemistry"
+    },
+    {
+      "officialName": "Bachelor of Science (Professional) (Biotechnology)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-professional/biotechnology"
+    },
+    {
+      "officialName": "Bachelor of Science (Professional) (Chemistry)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-professional/chemistry"
+    },
+    {
+      "officialName": "Bachelor of Science (Professional) (Environmental Science)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-professional/environmental-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Professional) (Physics)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-professional/physics"
+    },
+    {
+      "officialName": "Bachelor of Science (Professional) (Space Technology)",
+      "degreeType": "Bachelor degree with work placement, Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-professional/space-technology"
+    },
+    {
+      "officialName": "Bachelor of Science (Applied Mathematics)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science/applied-mathematics"
+    },
+    {
+      "officialName": "Bachelor of Science (Astronomy and Astrophysics)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science/astronomy-and-astrophysics"
+    },
+    {
+      "officialName": "Bachelor of Science (Biochemistry)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science/biochemistry"
+    },
+    {
+      "officialName": "Bachelor of Science (Biotechnology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science/biotechnology"
+    },
+    {
+      "officialName": "Bachelor of Science (Chemistry)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science/chemistry"
+    },
+    {
+      "officialName": "Bachelor of Science (Environmental Science)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science/environmental-science"
+    },
+    {
+      "officialName": "Bachelor of Science (Physics)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science/physics"
+    },
+    {
+      "officialName": "Bachelor of Science (Space Technology)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science/space-technology"
+    },
+    {
+      "officialName": "Bachelor of Social Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-social-science-online"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

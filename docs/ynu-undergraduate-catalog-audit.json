@@ -1,0 +1,75 @@
+{
+  "schoolId": "catalog-japan-23",
+  "schoolName": "Yokohama National University",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.ynu.ac.jp/academics/",
+  "expectedDomains": [
+    "ynu.ac.jp"
+  ],
+  "catalogAcademicYear": "Current official undergraduate structure checked 2026",
+  "platform": "Official Japanese undergraduate academic directory",
+  "discoveredCount": 8,
+  "verifiedCount": 8,
+  "excludedCount": 0,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {},
+  "methodology": "Parsed the complete undergraduate-only academic directory section, removed navigation and graduate/legacy rows through structural scope, deduplicated exact named identities and retained every current item.",
+  "note": "8 exact undergraduate identities + 0 exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.ynu.ac.jp/academics/",
+    "https://www.edu.ynu.ac.jp",
+    "https://www.econ.ynu.ac.jp",
+    "https://www.cba.ynu.ac.jp",
+    "https://www.es.ynu.ac.jp",
+    "https://www.cus.ynu.ac.jp",
+    "https://www.gsedu.ynu.ac.jp",
+    "https://www.eis.ynu.ac.jp",
+    "https://ynuifgs.ynu.ac.jp"
+  ],
+  "records": [
+    {
+      "officialName": "教育学部 (Education)",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.edu.ynu.ac.jp"
+    },
+    {
+      "officialName": "経済学部 (Economics)",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.econ.ynu.ac.jp"
+    },
+    {
+      "officialName": "経営学部 (Business Administration)",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.cba.ynu.ac.jp"
+    },
+    {
+      "officialName": "理工学部 (Engineering Science)",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.es.ynu.ac.jp"
+    },
+    {
+      "officialName": "都市科学部 (Urban Sciences)",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.cus.ynu.ac.jp"
+    },
+    {
+      "officialName": "教育学研究科 (Education)",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.gsedu.ynu.ac.jp"
+    },
+    {
+      "officialName": "理工学府・工学研究院 (Engineering Science)",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://www.eis.ynu.ac.jp"
+    },
+    {
+      "officialName": "先進実践学環 (Innovative and Practical Studies)",
+      "degreeType": "Undergraduate faculty",
+      "programUrl": "https://ynuifgs.ynu.ac.jp"
+    }
+  ],
+  "excluded": [],
+  "unresolved": []
+}

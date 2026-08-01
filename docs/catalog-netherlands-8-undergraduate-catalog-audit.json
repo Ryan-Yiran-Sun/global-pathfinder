@@ -1,0 +1,176 @@
+{
+  "schoolId": "catalog-netherlands-8",
+  "schoolName": "Vrije Universiteit Amsterdam",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://vu.nl/en/education/bachelor/programmes",
+  "expectedDomains": [
+    "vu.nl"
+  ],
+  "catalogAcademicYear": "2026 live official directory",
+  "platform": "VU official widget-search backed by the university /api/search endpoint",
+  "discoveredCount": 29,
+  "verifiedCount": 25,
+  "excludedCount": 4,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official directory result is a named track within a parent Bachelor award, not a separate award identity.": 4
+  },
+  "methodology": "Reproduced the fixed filters declared by VU’s official Bachelor widget (Language EN; ItemType Study and Bachelor) against the university’s own public search endpoint. Reconciled all 29 returned rows, retaining exact award pages and excluding only /track/ child routes from independent award identity.",
+  "note": "29 official widget rows = 25 verified + 4 named-track exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://vu.nl/en/education/bachelor/programmes",
+    "https://vu.nl/api/search"
+  ],
+  "records": [
+    {
+      "officialName": "Ancient Studies",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/ancient-studies"
+    },
+    {
+      "officialName": "Archaeology",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/archaeology"
+    },
+    {
+      "officialName": "Artificial Intelligence",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/artificial-intelligence"
+    },
+    {
+      "officialName": "Biomedical Sciences",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/biomedical-sciences"
+    },
+    {
+      "officialName": "Business Analytics",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/business-analytics"
+    },
+    {
+      "officialName": "Communication Science",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/communication-science"
+    },
+    {
+      "officialName": "Communication and Information Studies",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/communication-and-information-studies"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/computer-science"
+    },
+    {
+      "officialName": "Creative Technology",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/creative-technology"
+    },
+    {
+      "officialName": "Cultural Anthropology and Development Sociology",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/cultural-anthropology-and-development-sociology"
+    },
+    {
+      "officialName": "Econometrics and Data Science",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/econometrics-and-data-science"
+    },
+    {
+      "officialName": "Econometrics and Operations Research",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/econometrics-and-operations-research"
+    },
+    {
+      "officialName": "Economics and Business Economics",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/economics-and-business-economics"
+    },
+    {
+      "officialName": "History and International Studies",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/history-and-international-studies"
+    },
+    {
+      "officialName": "International Business Administration",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/international-business-administration"
+    },
+    {
+      "officialName": "Law in Society",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/law-in-society"
+    },
+    {
+      "officialName": "Liberal Arts and Sciences",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/liberal-arts-and-sciences"
+    },
+    {
+      "officialName": "Literature and Society",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/literature-and-society"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/mathematics"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/mechanical-engineering"
+    },
+    {
+      "officialName": "Media, Art, Design and Architecture",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/media-art-design-and-architecture"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/philosophy"
+    },
+    {
+      "officialName": "Philosophy, Politics and Economics (PPE)",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/philosophy-politics-and-economics"
+    },
+    {
+      "officialName": "Political Science: Global Politics",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/political-science-global-politics"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor",
+      "programUrl": "https://vu.nl/en/education/bachelor/psychology"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Applied Linguistics",
+      "url": "https://vu.nl/en/education/bachelor/communication-and-information-studies/track/applied-linguistics",
+      "reason": "Official directory result is a named track within a parent Bachelor award, not a separate award identity."
+    },
+    {
+      "officialName": "Creative Writing Dutch",
+      "url": "https://vu.nl/en/education/bachelor/literature-and-society/track/creative-writing-dutch",
+      "reason": "Official directory result is a named track within a parent Bachelor award, not a separate award identity."
+    },
+    {
+      "officialName": "Language and Media",
+      "url": "https://vu.nl/en/education/bachelor/communication-and-information-studies/track/language-and-media",
+      "reason": "Official directory result is a named track within a parent Bachelor award, not a separate award identity."
+    },
+    {
+      "officialName": "Literature and Society English",
+      "url": "https://vu.nl/en/education/bachelor/literature-and-society/track/literature-and-society-english",
+      "reason": "Official directory result is a named track within a parent Bachelor award, not a separate award identity."
+    }
+  ],
+  "unresolved": []
+}

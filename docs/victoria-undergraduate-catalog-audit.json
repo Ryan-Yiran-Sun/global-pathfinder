@@ -1,0 +1,715 @@
+{
+  "schoolId": "catalog-canada-7",
+  "schoolName": "University of Victoria",
+  "checkedAt": "2026-07-31",
+  "status": "complete",
+  "catalogUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/programs.php",
+  "expectedDomains": [
+    "uvic.ca",
+    "continuingstudies.uvic.ca",
+    "imp.med.ubc.ca"
+  ],
+  "catalogAcademicYear": "Live official directory checked 2026-07-31",
+  "platform": "University of Victoria official complete Programs A-Z directory",
+  "discoveredCount": 134,
+  "verifiedCount": 84,
+  "excludedCount": 50,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Non-degree credential/option only: CT": 2,
+    "Non-degree credential/option only: MI": 20,
+    "Non-degree credential/option only: MI, ID": 8,
+    "Non-degree credential/option only: DP, ID, DS": 1,
+    "Non-degree credential/option only: CT, DS": 5,
+    "Non-degree credential/option only: DP, DS": 1,
+    "Non-degree credential/option only: DP": 1,
+    "External professional program without a UVic bachelor award": 1,
+    "Professional Juris Doctor degree rather than a bachelor degree": 1,
+    "Non-degree credential/option only: MI, DP, CT, DS": 1,
+    "Non-degree credential/option only: DP, CT, DS": 2,
+    "Non-degree credential/option only: MI, DP, ID": 1,
+    "Post-degree professional route requiring a prior degree": 3,
+    "Undeclared entry route rather than a named bachelor program": 3
+  },
+  "methodology": "Parsed every unique link in the official Programs A-Z directory and reconciled its publisher-defined DG Degree, MI Minor, DP Diploma, CT Certificate, ID Interdisciplinary and DS Distance labels. Duplicate Undecided links are canonicalized. DG entries are retained except the explicitly named JD, three post-degree professional teacher-education routes and three Undecided entry routes; every other non-DG entry is an explicit exclusion.",
+  "note": "134 official A-Z entries = 84 bachelor-degree program identities + 50 explicit non-bachelor/route exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/programs.php"
+  ],
+  "records": [
+    {
+      "officialName": "Anthropology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/anthropology.php"
+    },
+    {
+      "officialName": "Applied Linguistics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/applied-linguistics-degree.php"
+    },
+    {
+      "officialName": "Art History and Visual Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/art-history-and-visual-studies.php"
+    },
+    {
+      "officialName": "Astronomy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/astronomy.php"
+    },
+    {
+      "officialName": "Biology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/biology.php"
+    },
+    {
+      "officialName": "Biology and Earth Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/biology-and-earth-sciences.php"
+    },
+    {
+      "officialName": "Biology and Mathematics and Statistics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/biology-and-mathematics-and-statistics.php"
+    },
+    {
+      "officialName": "Biology and Psychology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/biology-and-psychology.php"
+    },
+    {
+      "officialName": "Biomedical Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/biomedical-engineering.php"
+    },
+    {
+      "officialName": "Business programs",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/business.php"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/chemistry.php"
+    },
+    {
+      "officialName": "Chemistry and Earth Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/chemistry-and-earth-sciences.php"
+    },
+    {
+      "officialName": "Chemistry and Mathematics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/chemistry-and-mathematics.php"
+    },
+    {
+      "officialName": "Chemistry and Ocean Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/chemistry-and-ocean-sciences.php"
+    },
+    {
+      "officialName": "Chemistry for the Medical Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/chemistry-for-the-medical-sciences.php"
+    },
+    {
+      "officialName": "Child and Youth Care",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/child-and-youth-care.php"
+    },
+    {
+      "officialName": "Civil Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/civil-engineering.php"
+    },
+    {
+      "officialName": "Climate Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/climate-science.php"
+    },
+    {
+      "officialName": "Commerce",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/commerce.php"
+    },
+    {
+      "officialName": "Computer Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/computer-engineering.php"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/computer-science.php"
+    },
+    {
+      "officialName": "Computer Science and Health Information Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/computer-science-and-health-information-science.php"
+    },
+    {
+      "officialName": "Computer Science and Mathematics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/computer-science-and-mathematics.php"
+    },
+    {
+      "officialName": "Data Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/data-science.php"
+    },
+    {
+      "officialName": "Earth Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/earth-sciences.php"
+    },
+    {
+      "officialName": "Economics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/economics.php"
+    },
+    {
+      "officialName": "Engineering and Computer Science LaunchPad",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/ecs-launchpad.php"
+    },
+    {
+      "officialName": "Electrical Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/electrical-engineering.php"
+    },
+    {
+      "officialName": "Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/engineering.php"
+    },
+    {
+      "officialName": "English",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/english.php"
+    },
+    {
+      "officialName": "Environmental Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/environmental-studies.php"
+    },
+    {
+      "officialName": "Financial Mathematics and Economics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/financial-mathematics-and-economics.php"
+    },
+    {
+      "officialName": "French and Francophone Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/french-and-francophone-studies.php"
+    },
+    {
+      "officialName": "Gender Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/gender-studies.php"
+    },
+    {
+      "officialName": "Geography",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/geography.php"
+    },
+    {
+      "officialName": "Geography and Computer Science (Geomatics)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/geography-and-computer-science.php"
+    },
+    {
+      "officialName": "Germanic Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/germanic-studies.php"
+    },
+    {
+      "officialName": "Greek and Latin Language and Literature",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/greek-and-latin-language-and-literature.php"
+    },
+    {
+      "officialName": "Greek and Roman Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/greek-and-roman-studies.php"
+    },
+    {
+      "officialName": "Health Information Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/health-information-science.php"
+    },
+    {
+      "officialName": "Hispanic Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/hispanic-studies.php"
+    },
+    {
+      "officialName": "History",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/history.php"
+    },
+    {
+      "officialName": "Indigenous Language Revitalization",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/indigenous-language-revitalization.php"
+    },
+    {
+      "officialName": "Indigenous Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/indigenous-studies.php"
+    },
+    {
+      "officialName": "Kinesiology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/kinesiology.php"
+    },
+    {
+      "officialName": "Latin American Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/latin-american-studies.php"
+    },
+    {
+      "officialName": "Linguistics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/linguistics.php"
+    },
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/mathematics.php"
+    },
+    {
+      "officialName": "Mathematics and Statistics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/mathematics-and-statistics.php"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/mechanical-engineering.php"
+    },
+    {
+      "officialName": "Medieval Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/medieval-studies.php"
+    },
+    {
+      "officialName": "Molecular Life Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/molecular-life-sciences.php"
+    },
+    {
+      "officialName": "Molecular Life Sciences and Chemistry",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/molecular-life-sciences-and-chemistry.php"
+    },
+    {
+      "officialName": "Music and Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/music-and-computer-science.php"
+    },
+    {
+      "officialName": "Music (BA)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/music-ba.php"
+    },
+    {
+      "officialName": "Music (BMus)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/music-bmus.php"
+    },
+    {
+      "officialName": "Nursing",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/nursing.php"
+    },
+    {
+      "officialName": "Pacific and Asian Studies",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/pacific-and-asian-studies.php"
+    },
+    {
+      "officialName": "Philosophy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/philosophy.php"
+    },
+    {
+      "officialName": "Physical and Health Education",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/physical-and-health-education.php"
+    },
+    {
+      "officialName": "Physical Geography and Earth and Ocean Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/physical-geography-and-earth-and-ocean-sciences.php"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/physics.php"
+    },
+    {
+      "officialName": "Physics and Astronomy",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/physics-and-astronomy.php"
+    },
+    {
+      "officialName": "Physics and Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/physics-and-computer-science.php"
+    },
+    {
+      "officialName": "Physics and Earth Sciences (Geophysics)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/physics-and-earth-sciences.php"
+    },
+    {
+      "officialName": "Physics and Mathematics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/physics-and-mathematics.php"
+    },
+    {
+      "officialName": "Physics and Molecular Life Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/physics-and-molecular-life-sciences.php"
+    },
+    {
+      "officialName": "Physics and Ocean-Atmosphere Sciences",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/physics-and-ocean-atmosphere-sciences.php"
+    },
+    {
+      "officialName": "Political Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/political-science.php"
+    },
+    {
+      "officialName": "Psychology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/psychology.php"
+    },
+    {
+      "officialName": "Psychology and Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/psychology-and-computer-science.php"
+    },
+    {
+      "officialName": "Public Health",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/public-health.php"
+    },
+    {
+      "officialName": "Recreation and Health Education",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/recreation-and-health-education.php"
+    },
+    {
+      "officialName": "Religion, Culture and Society",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/religion-culture-society.php"
+    },
+    {
+      "officialName": "Slavic Studies (Russian and Ukrainian)",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/slavic-studies-russian-and-ukrainian.php"
+    },
+    {
+      "officialName": "Social Work",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/social-work.php"
+    },
+    {
+      "officialName": "Sociology",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/sociology.php"
+    },
+    {
+      "officialName": "Software Engineering",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/software-engineering.php"
+    },
+    {
+      "officialName": "Statistics",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/statistics.php"
+    },
+    {
+      "officialName": "Teacher Education: Elementary Curriculum",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/teacher-education-elementary-curriculum.php"
+    },
+    {
+      "officialName": "Theatre",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/theatre.php"
+    },
+    {
+      "officialName": "Visual Arts",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/visual-arts.php"
+    },
+    {
+      "officialName": "Visual Arts and Computer Science",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/visual-arts-and-computer-science.php"
+    },
+    {
+      "officialName": "Writing",
+      "degreeType": "Bachelor degree",
+      "programUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/writing.php"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "American Sign Language",
+      "url": "https://www.uvic.ca/humanities/sllc/programs/asl/index.php",
+      "reason": "Non-degree credential/option only: CT"
+    },
+    {
+      "officialName": "Applications of Psychology and Leadership",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/applications-of-psychology-and-leadership.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Applied Ethics",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/applied-ethics.php",
+      "reason": "Non-degree credential/option only: MI, ID"
+    },
+    {
+      "officialName": "Art Education",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/art-education.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Arts of Canada",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/arts-of-canada.php",
+      "reason": "Non-degree credential/option only: MI, ID"
+    },
+    {
+      "officialName": "Business (minor)",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/business-minor.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Canadian Studies",
+      "url": "https://continuingstudies.uvic.ca/humanities-and-social-sciences/programs/diploma-program-in-canadian-studies",
+      "reason": "Non-degree credential/option only: DP, ID, DS"
+    },
+    {
+      "officialName": "Chinese Studies",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/chinese-studies.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Coastal Studies",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/coastal-studies.php",
+      "reason": "Non-degree credential/option only: MI, ID"
+    },
+    {
+      "officialName": "Collections Management",
+      "url": "https://continuingstudies.uvic.ca/culture-museums-and-indigenous-studies/programs/collections-management",
+      "reason": "Non-degree credential/option only: CT, DS"
+    },
+    {
+      "officialName": "Computer Systems",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/computer-systems.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Creative Writing",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/creative-writing.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Cultural Resource Management",
+      "url": "https://continuingstudies.uvic.ca/culture-museums-and-indigenous-studies/programs/cultural-resource-management",
+      "reason": "Non-degree credential/option only: DP, DS"
+    },
+    {
+      "officialName": "Digital and Interactive Media in the Arts",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/digital-and-interactive-media-in-the-arts.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Education",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/education.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Electrical Systems",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/electrical-systems.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Entrepreneurship",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/entrepreneurship.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "European Studies",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/european-studies.php",
+      "reason": "Non-degree credential/option only: MI, ID"
+    },
+    {
+      "officialName": "Film Studies",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/film-studies.php",
+      "reason": "Non-degree credential/option only: MI, ID"
+    },
+    {
+      "officialName": "Foundations in Indigenous Fine Arts",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/foundations-in-indigenous-fine-arts.php",
+      "reason": "Non-degree credential/option only: CT, DS"
+    },
+    {
+      "officialName": "Geographic Information Technology",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/geographic-information-technology.php",
+      "reason": "Non-degree credential/option only: MI, ID"
+    },
+    {
+      "officialName": "Global Development Studies",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/global-development-studies.php",
+      "reason": "Non-degree credential/option only: MI, ID"
+    },
+    {
+      "officialName": "Indigenous Community Development and Governance",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/indigenous-community-development-and-governance.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Information Communication Technology",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/information-communication-technology.php",
+      "reason": "Non-degree credential/option only: CT, DS"
+    },
+    {
+      "officialName": "Intercultural Studies and Practice",
+      "url": "https://continuingstudies.uvic.ca/humanities-and-social-sciences/programs/intercultural-studies-and-practice",
+      "reason": "Non-degree credential/option only: DP"
+    },
+    {
+      "officialName": "Island Medical Program",
+      "url": "https://imp.med.ubc.ca/prospective-students",
+      "reason": "External professional program without a UVic bachelor award"
+    },
+    {
+      "officialName": "Japanese Studies",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/japanese-studies.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Law",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/law.php",
+      "reason": "Professional Juris Doctor degree rather than a bachelor degree"
+    },
+    {
+      "officialName": "Mechanical Systems",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/mechanical-systems.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Media Studies",
+      "url": "https://www.uvic.ca/humanities/media-studies/index.php",
+      "reason": "Non-degree credential/option only: CT"
+    },
+    {
+      "officialName": "Museum Studies",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/museum-studies.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Ocean Sciences",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/ocean-sciences.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Physical Education",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/physical-education.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Professional Communication",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/professional-communication.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Professional Writing in Journalism and Publishing",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/professional-writing-in-journalism-and-publishing.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Public Administration",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/public-administration.php",
+      "reason": "Non-degree credential/option only: MI, DP, CT, DS"
+    },
+    {
+      "officialName": "Restoration of Natural Systems",
+      "url": "https://continuingstudies.uvic.ca/science-and-ecological-restoration/programs/restoration-of-natural-systems-diploma",
+      "reason": "Non-degree credential/option only: DP, CT, DS"
+    },
+    {
+      "officialName": "Social Justice Studies",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/social-justice-studies.php",
+      "reason": "Non-degree credential/option only: MI, DP, ID"
+    },
+    {
+      "officialName": "Software Development",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/software-development.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Southeast Asian Studies",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/southeast-asian-studies.php",
+      "reason": "Non-degree credential/option only: MI"
+    },
+    {
+      "officialName": "Special and Inclusive Education",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/special-and-inclusive-education.php",
+      "reason": "Non-degree credential/option only: DP, CT, DS"
+    },
+    {
+      "officialName": "Teacher Education: Elementary Curriculum (post-degree professional program)",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/teacher-education-elementary-post-degree.php",
+      "reason": "Post-degree professional route requiring a prior degree"
+    },
+    {
+      "officialName": "Teacher Education: Indigenous Education (post-degree professional program)",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/teacher-education-indigenous-education-post-degree.php",
+      "reason": "Post-degree professional route requiring a prior degree"
+    },
+    {
+      "officialName": "Teacher Education: Secondary Curriculum (post‑degree professional program)",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/teacher-education-secondary-post-degree.php",
+      "reason": "Post-degree professional route requiring a prior degree"
+    },
+    {
+      "officialName": "Technology and Society",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/technology-and-society.php",
+      "reason": "Non-degree credential/option only: MI, ID"
+    },
+    {
+      "officialName": "Teaching of English to Speakers of Other Languages",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/tesol.php",
+      "reason": "Non-degree credential/option only: CT, DS"
+    },
+    {
+      "officialName": "Transformative Climate Action",
+      "url": "https://continuingstudies.uvic.ca/humanities-social-sciences-and-law/programs/transformative-climate-action",
+      "reason": "Non-degree credential/option only: CT, DS"
+    },
+    {
+      "officialName": "Humanities (Undecided)",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/undecided-humanities.php",
+      "reason": "Undeclared entry route rather than a named bachelor program"
+    },
+    {
+      "officialName": "Science (Undecided)",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/undecided-science.php",
+      "reason": "Undeclared entry route rather than a named bachelor program"
+    },
+    {
+      "officialName": "Social Sciences (Undecided)",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/undecided-social-sciences.php",
+      "reason": "Undeclared entry route rather than a named bachelor program"
+    }
+  ],
+  "unresolved": []
+}

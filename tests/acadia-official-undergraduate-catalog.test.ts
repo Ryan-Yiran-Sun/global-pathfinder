@@ -1,0 +1,6 @@
+import assert from 'node:assert/strict'
+import { readFile } from 'node:fs/promises'
+import { resolve } from 'node:path'
+import { test } from 'node:test'
+import { buildAcadiaCatalog,parseAcadiaDetail,parseAcadiaDirectory } from '../scripts/adapters/acadia-official-undergraduate-catalog'
+test('Acadia official selector closes all 34 program choices',async()=>{const root=resolve(process.cwd(),'docs/catalog-evidence/canada/acadia'),rows=parseAcadiaDirectory(await readFile(resolve(root,'undergraduate-directory.official.html'),'utf8')),details=new Map();assert.equal(rows.length,34);for(const row of rows)details.set(row.programUrl,parseAcadiaDetail(row.slug,await readFile(resolve(root,'programs',`${row.slug}.official.html`),'utf8')));const result=buildAcadiaCatalog(rows,details,'2026-07-30');assert.equal(result.discoveredCount,34);assert.equal(result.records.length,34);assert.equal(result.exclusions.length,0);assert.equal(result.unresolved.length,0);assert.equal(result.discoveredCount,result.records.length+result.exclusions.length+result.unresolved.length);assert.ok(result.records.some(record=>record.officialName==='Theology'&&record.degreeType==='Bachelor of Theology'));assert.ok(result.records.some(record=>record.officialName==='Nursing'&&record.degreeType.includes('partnership')))})

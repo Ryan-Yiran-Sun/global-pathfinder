@@ -1,0 +1,2405 @@
+{
+  "schoolId": "catalog-united-states-44",
+  "schoolName": "Indiana University Bloomington",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://academics.iu.edu/degrees/index.html?campus=bloomington&program_type=2",
+  "expectedDomains": [
+    "iu.edu"
+  ],
+  "catalogAcademicYear": "Live official catalogue checked 2026-07-30",
+  "platform": "Indiana University Academics public degrees API",
+  "discoveredCount": 397,
+  "verifiedCount": 389,
+  "excludedCount": 8,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Duplicate official API row for the same campus, award, name and exact degree URL; school/interest metadata is merged into the retained identity.": 8
+  },
+  "methodology": "Used the same public degrees API referenced by Indiana University’s official Academics search page, with the official campus=bloomington and program_type=2 (Bachelor’s degrees) enumerations. Asserted the one-page API total, every campus label, every Bachelor badge and every unique exact URL.",
+  "note": "397 official Bloomington Bachelor API rows = 389 verified exact identities + 8 duplicate-row exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://academics.iu.edu/degrees/index.html?campus=bloomington&program_type=2",
+    "https://exdd-academics.webapps.iu.edu/api/public/v1/endpoint/degrees?campus=bloomington&program_type=2&perPage=500",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/accounting.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-st+religious-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-st+religious-studies-(intrdscst-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies-(intrdscst-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+english.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+english-(intrdscst-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+history.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+history-(intrdscst-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+sociology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+sociology-(intrdscst-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/american-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-animal-behavior.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/anthropology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/anthropology-(anthro-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/anthropology+linguistics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/anthropology+linguistics-(anthro-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/art-history.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/art-history-(history-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-arts-management.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/arts-culture-and-world-languages-education.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/astronomy+astrophysics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-astronomy-and-astrophysics/astronomy+astrophysics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-atmospheric-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-earth-geography-and-the-environment/atmospheric-science-(ege-bs).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-production/audio-engineering.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-production/audio-engineering+creation-and-production.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-ballet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/ballet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/ballet-(dance-bfa).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/bassoon.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/bassoon.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/biochemistry.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-biochemistry.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/biology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-biology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/biotechnology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-biotechnology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/bosnian-serbian-and-croatian-(llc-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business-intelligence-and-data-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/cello.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/central-eurasia-(rcs-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/central-eurasian-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/chemistry.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-chemistry.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---guitar.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---harp.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---organ.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---piano.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---trombone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/cinematic-arts.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/clarinet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/clarinet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/classical-studies-(history-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-clinical-psychological-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/cognitive-sci-(psychology-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/cognitive-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-cognitive-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-psychology/cognitive-science-(psychology-bs).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-health/community-health.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/comparative-literature.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---bassoon.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---bassoon.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---cello.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---cello.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---clarinet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---double-bass.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---double-bass.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---euphonium.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---euphonium.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---flute.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---flute.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---guitar.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---guitar.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---harp.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---harp.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---horn.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---horn.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---oboe.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---oboe.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---organ.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---organ.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---percussion.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---percussion.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---piano.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---piano.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---saxophone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---saxophone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---trombone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---trombone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---trumpet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---trumpet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---tuba.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---tuba.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---viola.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---viola.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---violin.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---violin.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-comprehensive-design.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-computational-linguistics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-computer-engineering.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-computer-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/computer-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/computer-science+philosophy.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/contemporary-dance-(dance-bfa).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/counseling-and-student-services.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-production/creation-and-production.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/criminology-and-criminal-justice-tsap.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/criminology-and-criminal-justice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-cybersecurity-and-global-policy.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/czech-(llc-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/dance-bfa.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-data-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-applied-health-science/dietetics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/double-bass.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/early-childhood-education.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/early-music---instrumental.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/early-music---voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/early-music-instrument.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/early-music-voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/earth-and-atmospheric-sciences.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/earth-and-atmospheric-sciences-(ege-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-earth-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-earth-geography-and-the-environment/earth-science-(ege-bs).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/east-asia-(rcs-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/east-asian-languages-and-cultures.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/east-asian-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/economic-consulting.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/economics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-economics-and-quantitative-methods.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/economics+mathematics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/economics+political-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/elementary-education.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/english.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/english+african-american-and-african-diaspora-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/entrepreneurship-and-corporate-innovation.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/environmental-and-sustainability-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-environmental-geoscience.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-earth-geography-and-the-environment/environmental-geoscience-(ege-bs).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-health/environmental-health.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/environmental-management.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-environmental-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-health/epidemiology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/euphonium.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-kinesiology/exercise-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/fashion-design.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/finance.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/flute.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/flute.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/folklore-and-ethnomusicology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/folklore-and-ethnomusicology-(anthro-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/french.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-game-design.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/gender-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/gender-studies-(intrdscst-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---bassoon.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---cello.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---clarinet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---double-bass.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---euphonium.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---flute.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---guitar.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---harp.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---horn.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---oboe.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---organ.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---percussion.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---piano.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---saxophone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---trombone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---trumpet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---tuba.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---viola.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---violin.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/geography.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-geography.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/geography-(ege-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-earth-geography-and-the-environment/geography-(ege-bs).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/germanic-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-health/global-health.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-global-media.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/guitar.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/harp.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-healthcare-management-and-policy.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/hispanic-literature-and-culture-(spanish-and-portuguese-major).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/historical-performance---instrumental.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/historical-performance---instrumental.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/historical-performance---voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/historical-performance---voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/history.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/history-(history-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/history+african-american-and-african-diaspora-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/history+african-american-and-african-diaspora-studies-(history-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/horn.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/human-biology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-human-biology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-applied-health-science/human-development-and-family-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/human-resource-management.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/individualized-major.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/individualized-major-(intrdscst-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-informatics-accelerated.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-informatics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/information-systems.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---bassoon.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---clarinet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---euphonium.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---flute.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---harp.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---horn.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---oboe.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---organ.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---percussion.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---piano.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---saxophone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---trombone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---trumpet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---tuba.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---double-bass.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---guitar.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---percussion.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---piano.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---saxophone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---trombone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---trumpet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---bassoon.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---cello.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---clarinet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---double-bass.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---euphonium.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---flute.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---guitar.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---harp.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---horn.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---oboe.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---percussion.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---piano.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---saxophone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---trombone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---trumpet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---tuba.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---viola.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---violin.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-intelligent-systems-engineering.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/interdept-mathematics-major:-mathematics+economics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-interior-design.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/international-law-and-institutions.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/international-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-international-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/italian.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---double-bass.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---double-bass.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---guitar.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---guitar.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---percussion.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---percussion.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---piano.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---piano.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---saxophone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---saxophone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---trombone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---trombone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---trumpet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---trumpet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/jewish-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts-in-journalism.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-labor-studies-online.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/law-and-public-policy.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-liberal-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/linguistics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/linguistics+anthropology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/management.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/management-tsap.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/management-and-human-organization.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/management-and-human-organization-(intrdscst-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/marketing.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/marketing-and-professional-sales.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/mathematics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-mathematics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/mathematics-(mathematics-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/media.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-media-advertising.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-merchandising.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/microbiology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-microbiology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/middle-east-(rcs-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/middle-eastern-languages-and-cultures.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-molecular-life-sciences.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-business.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/musical-theatre-bfa.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-neuroscience.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/nonprofit-management-and-leadership.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-nursing-online-tsap.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-nursing-online.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-nursing.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-applied-health-science/nutrition-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/oboe.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/oboe.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/operations-management.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/organ.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-health-and-wellness-design/parks-recreation-and-the-outdoors.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/percussion.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---bassoon.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---cello.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---clarinet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---double-bass.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---euphonium.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---flute.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---guitar.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---harp.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---horn.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---oboe.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---organ.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---percussion.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---piano.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---saxophone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---trombone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---trumpet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---tuba.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---viola.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---violin.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/philosophy.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/philosophy+computer-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/philosophy+political-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/philosophy+religious-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/physics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-physics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/piano.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/policy-analysis.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/polish-(llc-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/political-science.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/psychology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-psychology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/psychology-(psychology-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-psychology/psychology-(psychology-bs).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/public-financial-management.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/public-management-and-leadership.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/public-policy-analysis.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-relations.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/real-estate.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-health-and-wellness-design/recreational-therapy.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/relig-studies+african-american-andafr-diaspora-st-(history-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/religious-studies.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/religious-studies-(history-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/religious-studies+philosophy-(history-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-robotics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/russian-(llc-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-applied-health-science/safety-management.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/saxophone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/saxophone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/secondary-education.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/secondary-education-tsap.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-health/sexual-and-reproductive-health.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/slavic-east-european-languages-and-cultures.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-social-work.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-social-work-accelerated.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/sociology.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/spanish.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/special-education---elementary.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/special-education---secondary.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/speech-language-and-hearing-sciences.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-speech-language-and-hearing-sciences.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-kinesiology/sport-marketing-and-management.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-sports-media.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-statistics.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/statistics-(mathematics-ba).html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/studio-art.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/studio-art.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/supply-chain-management.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/theatre-and-drama.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-health-and-wellness-design/tourism-hospitality-and-event-management.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/trombone.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/trumpet.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/tuba.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/viola.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/violin.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/visual-arts-education.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/voice.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/world-languages-education.html",
+    "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-applied-health-science/youth-development.html"
+  ],
+  "records": [
+    {
+      "officialName": "Accounting — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/accounting.html"
+    },
+    {
+      "officialName": "African American & African Diaspora St/Religious Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-st+religious-studies.html"
+    },
+    {
+      "officialName": "African American & African Diaspora St/Religious Studies (IntrdscSt BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-st+religious-studies-(intrdscst-ba).html"
+    },
+    {
+      "officialName": "African American & African Diaspora Studies (IntrdscSt BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies-(intrdscst-ba).html"
+    },
+    {
+      "officialName": "African American & African Diaspora Studies/English — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+english.html"
+    },
+    {
+      "officialName": "African American & African Diaspora Studies/English (IntrdscSt BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+english-(intrdscst-ba).html"
+    },
+    {
+      "officialName": "African American & African Diaspora Studies/History — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+history.html"
+    },
+    {
+      "officialName": "African American & African Diaspora Studies/History (IntrdscSt BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+history-(intrdscst-ba).html"
+    },
+    {
+      "officialName": "African American & African Diaspora Studies/Sociology — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+sociology.html"
+    },
+    {
+      "officialName": "African American & African Diaspora Studies/Sociology (IntrdscSt BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/african-american-and-african-diaspora-studies+sociology-(intrdscst-ba).html"
+    },
+    {
+      "officialName": "American Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/american-studies.html"
+    },
+    {
+      "officialName": "Animal Behavior — Bachelor of Science in Animal Behavior",
+      "degreeType": "Bachelor of Science in Animal Behavior",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-animal-behavior.html"
+    },
+    {
+      "officialName": "Anthropology — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/anthropology.html"
+    },
+    {
+      "officialName": "Anthropology (Anthro BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/anthropology-(anthro-ba).html"
+    },
+    {
+      "officialName": "Anthropology/Linguistics — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/anthropology+linguistics.html"
+    },
+    {
+      "officialName": "Anthropology/Linguistics (Anthro BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/anthropology+linguistics-(anthro-ba).html"
+    },
+    {
+      "officialName": "Art History — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/art-history.html"
+    },
+    {
+      "officialName": "Art History (History BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/art-history-(history-ba).html"
+    },
+    {
+      "officialName": "Arts Management — Bachelor of Science in Arts Management",
+      "degreeType": "Bachelor of Science in Arts Management",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-arts-management.html"
+    },
+    {
+      "officialName": "Arts, Culture and World Languages Education — Bachelor of Science in Education",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/arts-culture-and-world-languages-education.html"
+    },
+    {
+      "officialName": "Astronomy/Astrophysics — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/astronomy+astrophysics.html"
+    },
+    {
+      "officialName": "Astronomy/Astrophysics — Bachelor of Science in Astronomy and Astrophysics",
+      "degreeType": "Bachelor of Science in Astronomy and Astrophysics",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-astronomy-and-astrophysics/astronomy+astrophysics.html"
+    },
+    {
+      "officialName": "Atmospheric Science — Bachelor of Science in Atmospheric Science",
+      "degreeType": "Bachelor of Science in Atmospheric Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-atmospheric-science.html"
+    },
+    {
+      "officialName": "Atmospheric Science (EGE BS) — Bachelor of Science in Earth, Geography, and the Environment",
+      "degreeType": "Bachelor of Science in Earth, Geography, and the Environment",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-earth-geography-and-the-environment/atmospheric-science-(ege-bs).html"
+    },
+    {
+      "officialName": "Audio Engineering — Bachelor of Science in Music Production",
+      "degreeType": "Bachelor of Science in Music Production",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-production/audio-engineering.html"
+    },
+    {
+      "officialName": "Audio Engineering/Creation and Production — Bachelor of Science in Music Production",
+      "degreeType": "Bachelor of Science in Music Production",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-production/audio-engineering+creation-and-production.html"
+    },
+    {
+      "officialName": "Ballet — Bachelor of Science in Ballet",
+      "degreeType": "Bachelor of Science in Ballet",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-ballet.html"
+    },
+    {
+      "officialName": "Ballet — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/ballet.html"
+    },
+    {
+      "officialName": "Ballet (Dance BFA) — Bachelor of Fine Arts",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/ballet-(dance-bfa).html"
+    },
+    {
+      "officialName": "Bassoon — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/bassoon.html"
+    },
+    {
+      "officialName": "Bassoon — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/bassoon.html"
+    },
+    {
+      "officialName": "Biochemistry — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/biochemistry.html"
+    },
+    {
+      "officialName": "Biochemistry — Bachelor of Science in Biochemistry",
+      "degreeType": "Bachelor of Science in Biochemistry",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-biochemistry.html"
+    },
+    {
+      "officialName": "Biology — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/biology.html"
+    },
+    {
+      "officialName": "Biology — Bachelor of Science in Biology",
+      "degreeType": "Bachelor of Science in Biology",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-biology.html"
+    },
+    {
+      "officialName": "Biotechnology — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/biotechnology.html"
+    },
+    {
+      "officialName": "Biotechnology — Bachelor of Science in Biotechnology",
+      "degreeType": "Bachelor of Science in Biotechnology",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-biotechnology.html"
+    },
+    {
+      "officialName": "Bosnian, Serbian, and Croatian (LLC BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/bosnian-serbian-and-croatian-(llc-ba).html"
+    },
+    {
+      "officialName": "Business — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business.html"
+    },
+    {
+      "officialName": "Business Intelligence and Data Science — Bachelor of Science in Business Intelligence and Data Science",
+      "degreeType": "Bachelor of Science in Business Intelligence and Data Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business-intelligence-and-data-science.html"
+    },
+    {
+      "officialName": "Cello — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/cello.html"
+    },
+    {
+      "officialName": "Central Eurasia (RCS BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/central-eurasia-(rcs-ba).html"
+    },
+    {
+      "officialName": "Central Eurasian Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/central-eurasian-studies.html"
+    },
+    {
+      "officialName": "Chemistry — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/chemistry.html"
+    },
+    {
+      "officialName": "Chemistry — Bachelor of Science in Chemistry",
+      "degreeType": "Bachelor of Science in Chemistry",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-chemistry.html"
+    },
+    {
+      "officialName": "Choral Teaching - Guitar — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---guitar.html"
+    },
+    {
+      "officialName": "Choral Teaching - Harp — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---harp.html"
+    },
+    {
+      "officialName": "Choral Teaching - Organ — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---organ.html"
+    },
+    {
+      "officialName": "Choral Teaching - Piano — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---piano.html"
+    },
+    {
+      "officialName": "Choral Teaching - Trombone — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---trombone.html"
+    },
+    {
+      "officialName": "Choral Teaching - Voice — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/choral-teaching---voice.html"
+    },
+    {
+      "officialName": "Cinematic Arts — Bachelor of Fine Arts",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/cinematic-arts.html"
+    },
+    {
+      "officialName": "Clarinet — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/clarinet.html"
+    },
+    {
+      "officialName": "Clarinet — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/clarinet.html"
+    },
+    {
+      "officialName": "Classical Studies (History BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/classical-studies-(history-ba).html"
+    },
+    {
+      "officialName": "Clinical Psychological Science — Bachelor of Science in Clinical Psychological Science",
+      "degreeType": "Bachelor of Science in Clinical Psychological Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-clinical-psychological-science.html"
+    },
+    {
+      "officialName": "Cognitive Sci (Psychology BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/cognitive-sci-(psychology-ba).html"
+    },
+    {
+      "officialName": "Cognitive Science — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/cognitive-science.html"
+    },
+    {
+      "officialName": "Cognitive Science — Bachelor of Science in Cognitive Science",
+      "degreeType": "Bachelor of Science in Cognitive Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-cognitive-science.html"
+    },
+    {
+      "officialName": "Cognitive Science (Psychology BS) — Bachelor of Science in Psychology",
+      "degreeType": "Bachelor of Science in Psychology",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-psychology/cognitive-science-(psychology-bs).html"
+    },
+    {
+      "officialName": "Community Health — Bachelor of Science in Public Health",
+      "degreeType": "Bachelor of Science in Public Health",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-health/community-health.html"
+    },
+    {
+      "officialName": "Comparative Literature — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/comparative-literature.html"
+    },
+    {
+      "officialName": "Composition — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition.html"
+    },
+    {
+      "officialName": "Composition — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition.html"
+    },
+    {
+      "officialName": "Composition - Bassoon — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---bassoon.html"
+    },
+    {
+      "officialName": "Composition - Bassoon — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---bassoon.html"
+    },
+    {
+      "officialName": "Composition - Cello — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---cello.html"
+    },
+    {
+      "officialName": "Composition - Cello — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---cello.html"
+    },
+    {
+      "officialName": "Composition - Clarinet — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---clarinet.html"
+    },
+    {
+      "officialName": "Composition - Double Bass — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---double-bass.html"
+    },
+    {
+      "officialName": "Composition - Double Bass — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---double-bass.html"
+    },
+    {
+      "officialName": "Composition - Euphonium — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---euphonium.html"
+    },
+    {
+      "officialName": "Composition - Euphonium — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---euphonium.html"
+    },
+    {
+      "officialName": "Composition - Flute — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---flute.html"
+    },
+    {
+      "officialName": "Composition - Flute — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---flute.html"
+    },
+    {
+      "officialName": "Composition - Guitar — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---guitar.html"
+    },
+    {
+      "officialName": "Composition - Guitar — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---guitar.html"
+    },
+    {
+      "officialName": "Composition - Harp — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---harp.html"
+    },
+    {
+      "officialName": "Composition - Harp — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---harp.html"
+    },
+    {
+      "officialName": "Composition - Horn — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---horn.html"
+    },
+    {
+      "officialName": "Composition - Horn — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---horn.html"
+    },
+    {
+      "officialName": "Composition - Oboe — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---oboe.html"
+    },
+    {
+      "officialName": "Composition - Oboe — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---oboe.html"
+    },
+    {
+      "officialName": "Composition - Organ — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---organ.html"
+    },
+    {
+      "officialName": "Composition - Organ — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---organ.html"
+    },
+    {
+      "officialName": "Composition - Percussion — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---percussion.html"
+    },
+    {
+      "officialName": "Composition - Percussion — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---percussion.html"
+    },
+    {
+      "officialName": "Composition - Piano — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---piano.html"
+    },
+    {
+      "officialName": "Composition - Piano — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---piano.html"
+    },
+    {
+      "officialName": "Composition - Saxophone — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---saxophone.html"
+    },
+    {
+      "officialName": "Composition - Saxophone — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---saxophone.html"
+    },
+    {
+      "officialName": "Composition - Trombone — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---trombone.html"
+    },
+    {
+      "officialName": "Composition - Trombone — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---trombone.html"
+    },
+    {
+      "officialName": "Composition - Trumpet — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---trumpet.html"
+    },
+    {
+      "officialName": "Composition - Trumpet — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---trumpet.html"
+    },
+    {
+      "officialName": "Composition - Tuba — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---tuba.html"
+    },
+    {
+      "officialName": "Composition - Tuba — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---tuba.html"
+    },
+    {
+      "officialName": "Composition - Viola — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---viola.html"
+    },
+    {
+      "officialName": "Composition - Viola — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---viola.html"
+    },
+    {
+      "officialName": "Composition - Violin — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---violin.html"
+    },
+    {
+      "officialName": "Composition - Violin — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---violin.html"
+    },
+    {
+      "officialName": "Composition - Voice — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/composition---voice.html"
+    },
+    {
+      "officialName": "Composition - Voice — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/composition---voice.html"
+    },
+    {
+      "officialName": "Comprehensive Design — Bachelor of Science in Comprehensive Design",
+      "degreeType": "Bachelor of Science in Comprehensive Design",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-comprehensive-design.html"
+    },
+    {
+      "officialName": "Computational Linguistics — Bachelor of Science in Computational Linguistics",
+      "degreeType": "Bachelor of Science in Computational Linguistics",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-computational-linguistics.html"
+    },
+    {
+      "officialName": "Computer Engineering — Bachelor of Science in Computer Engineering",
+      "degreeType": "Bachelor of Science in Computer Engineering",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-computer-engineering.html"
+    },
+    {
+      "officialName": "Computer Science — Bachelor of Science in Computer Science",
+      "degreeType": "Bachelor of Science in Computer Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-computer-science.html"
+    },
+    {
+      "officialName": "Computer Science — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/computer-science.html"
+    },
+    {
+      "officialName": "Computer Science/Philosophy — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/computer-science+philosophy.html"
+    },
+    {
+      "officialName": "Contemporary Dance (Dance BFA) — Bachelor of Fine Arts",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/contemporary-dance-(dance-bfa).html"
+    },
+    {
+      "officialName": "Counseling and Student Services — Bachelor of Science in Education",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/counseling-and-student-services.html"
+    },
+    {
+      "officialName": "Creation and Production — Bachelor of Science in Music Production",
+      "degreeType": "Bachelor of Science in Music Production",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-production/creation-and-production.html"
+    },
+    {
+      "officialName": "Criminology and Criminal Justice (TSAP) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/criminology-and-criminal-justice-tsap.html"
+    },
+    {
+      "officialName": "Criminology and Criminal Justice — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/criminology-and-criminal-justice.html"
+    },
+    {
+      "officialName": "Cybersecurity & Global Policy — Bachelor of Science in Cybersecurity and Global Policy",
+      "degreeType": "Bachelor of Science in Cybersecurity and Global Policy",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-cybersecurity-and-global-policy.html"
+    },
+    {
+      "officialName": "Czech (LLC BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/czech-(llc-ba).html"
+    },
+    {
+      "officialName": "Dance BFA — Bachelor of Fine Arts",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/dance-bfa.html"
+    },
+    {
+      "officialName": "Data Science — Bachelor of Science in Data Science",
+      "degreeType": "Bachelor of Science in Data Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-data-science.html"
+    },
+    {
+      "officialName": "Dietetics — Bachelor of Science in Applied Health Science",
+      "degreeType": "Bachelor of Science in Applied Health Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-applied-health-science/dietetics.html"
+    },
+    {
+      "officialName": "Double Bass — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/double-bass.html"
+    },
+    {
+      "officialName": "Early Childhood Education — Bachelor of Science in Education",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/early-childhood-education.html"
+    },
+    {
+      "officialName": "Early Music - Instrumental — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/early-music---instrumental.html"
+    },
+    {
+      "officialName": "Early Music - Voice — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/early-music---voice.html"
+    },
+    {
+      "officialName": "Early Music Instrument — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/early-music-instrument.html"
+    },
+    {
+      "officialName": "Early Music Voice — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/early-music-voice.html"
+    },
+    {
+      "officialName": "Earth and Atmospheric Sciences — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/earth-and-atmospheric-sciences.html"
+    },
+    {
+      "officialName": "Earth and Atmospheric Sciences (EGE BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/earth-and-atmospheric-sciences-(ege-ba).html"
+    },
+    {
+      "officialName": "Earth Science — Bachelor of Science in Earth Science",
+      "degreeType": "Bachelor of Science in Earth Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-earth-science.html"
+    },
+    {
+      "officialName": "Earth Science (EGE BS) — Bachelor of Science in Earth, Geography, and the Environment",
+      "degreeType": "Bachelor of Science in Earth, Geography, and the Environment",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-earth-geography-and-the-environment/earth-science-(ege-bs).html"
+    },
+    {
+      "officialName": "East Asia (RCS BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/east-asia-(rcs-ba).html"
+    },
+    {
+      "officialName": "East Asian Languages & Cultures — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/east-asian-languages-and-cultures.html"
+    },
+    {
+      "officialName": "East Asian Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/east-asian-studies.html"
+    },
+    {
+      "officialName": "Economic Consulting — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/economic-consulting.html"
+    },
+    {
+      "officialName": "Economics — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/economics.html"
+    },
+    {
+      "officialName": "Economics and Quantitative Methods — Bachelor of Science in Economics and Quantitative Methods",
+      "degreeType": "Bachelor of Science in Economics and Quantitative Methods",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-economics-and-quantitative-methods.html"
+    },
+    {
+      "officialName": "Economics/Mathematics — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/economics+mathematics.html"
+    },
+    {
+      "officialName": "Economics/Political Science — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/economics+political-science.html"
+    },
+    {
+      "officialName": "Elementary Education — Bachelor of Science in Education",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/elementary-education.html"
+    },
+    {
+      "officialName": "English — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/english.html"
+    },
+    {
+      "officialName": "English/African American & African Diaspora Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/english+african-american-and-african-diaspora-studies.html"
+    },
+    {
+      "officialName": "Entrepreneurship and Corporate Innovation — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/entrepreneurship-and-corporate-innovation.html"
+    },
+    {
+      "officialName": "Environmental & Sustainability Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/environmental-and-sustainability-studies.html"
+    },
+    {
+      "officialName": "Environmental Geoscience — Bachelor of Science in Environmental Geoscience",
+      "degreeType": "Bachelor of Science in Environmental Geoscience",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-environmental-geoscience.html"
+    },
+    {
+      "officialName": "Environmental Geoscience (EGE BS) — Bachelor of Science in Earth, Geography, and the Environment",
+      "degreeType": "Bachelor of Science in Earth, Geography, and the Environment",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-earth-geography-and-the-environment/environmental-geoscience-(ege-bs).html"
+    },
+    {
+      "officialName": "Environmental Health — Bachelor of Science in Public Health",
+      "degreeType": "Bachelor of Science in Public Health",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-health/environmental-health.html"
+    },
+    {
+      "officialName": "Environmental Management — Bachelor of Science in Public Affairs",
+      "degreeType": "Bachelor of Science in Public Affairs",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/environmental-management.html"
+    },
+    {
+      "officialName": "Environmental Science — Bachelor of Science in Environmental Science",
+      "degreeType": "Bachelor of Science in Environmental Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-environmental-science.html"
+    },
+    {
+      "officialName": "Epidemiology — Bachelor of Science in Public Health",
+      "degreeType": "Bachelor of Science in Public Health",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-health/epidemiology.html"
+    },
+    {
+      "officialName": "Euphonium — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/euphonium.html"
+    },
+    {
+      "officialName": "Exercise Science — Bachelor of Science in Kinesiology",
+      "degreeType": "Bachelor of Science in Kinesiology",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-kinesiology/exercise-science.html"
+    },
+    {
+      "officialName": "Fashion Design — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/fashion-design.html"
+    },
+    {
+      "officialName": "Finance — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/finance.html"
+    },
+    {
+      "officialName": "Flute — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/flute.html"
+    },
+    {
+      "officialName": "Flute — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/flute.html"
+    },
+    {
+      "officialName": "Folklore & Ethnomusicology — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/folklore-and-ethnomusicology.html"
+    },
+    {
+      "officialName": "Folklore & Ethnomusicology (Anthro BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/folklore-and-ethnomusicology-(anthro-ba).html"
+    },
+    {
+      "officialName": "French — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/french.html"
+    },
+    {
+      "officialName": "Game Design — Bachelor of Science in Game Design",
+      "degreeType": "Bachelor of Science in Game Design",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-game-design.html"
+    },
+    {
+      "officialName": "Gender Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/gender-studies.html"
+    },
+    {
+      "officialName": "Gender Studies (IntrdscSt BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/gender-studies-(intrdscst-ba).html"
+    },
+    {
+      "officialName": "General Music - Bassoon — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---bassoon.html"
+    },
+    {
+      "officialName": "General Music - Cello — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---cello.html"
+    },
+    {
+      "officialName": "General Music - Clarinet — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---clarinet.html"
+    },
+    {
+      "officialName": "General Music - Double Bass — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---double-bass.html"
+    },
+    {
+      "officialName": "General Music - Euphonium — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---euphonium.html"
+    },
+    {
+      "officialName": "General Music - Flute — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---flute.html"
+    },
+    {
+      "officialName": "General Music - Guitar — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---guitar.html"
+    },
+    {
+      "officialName": "General Music - Harp — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---harp.html"
+    },
+    {
+      "officialName": "General Music - Horn — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---horn.html"
+    },
+    {
+      "officialName": "General Music - Oboe — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---oboe.html"
+    },
+    {
+      "officialName": "General Music - Organ — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---organ.html"
+    },
+    {
+      "officialName": "General Music - Percussion — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---percussion.html"
+    },
+    {
+      "officialName": "General Music - Piano — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---piano.html"
+    },
+    {
+      "officialName": "General Music - Saxophone — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---saxophone.html"
+    },
+    {
+      "officialName": "General Music - Trombone — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---trombone.html"
+    },
+    {
+      "officialName": "General Music - Trumpet — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---trumpet.html"
+    },
+    {
+      "officialName": "General Music - Tuba — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---tuba.html"
+    },
+    {
+      "officialName": "General Music - Viola — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---viola.html"
+    },
+    {
+      "officialName": "General Music - Violin — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---violin.html"
+    },
+    {
+      "officialName": "General Music - Voice — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/general-music---voice.html"
+    },
+    {
+      "officialName": "Geography — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/geography.html"
+    },
+    {
+      "officialName": "Geography — Bachelor of Science in Geography",
+      "degreeType": "Bachelor of Science in Geography",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-geography.html"
+    },
+    {
+      "officialName": "Geography (EGE BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/geography-(ege-ba).html"
+    },
+    {
+      "officialName": "Geography (EGE BS) — Bachelor of Science in Earth, Geography, and the Environment",
+      "degreeType": "Bachelor of Science in Earth, Geography, and the Environment",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-earth-geography-and-the-environment/geography-(ege-bs).html"
+    },
+    {
+      "officialName": "Germanic Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/germanic-studies.html"
+    },
+    {
+      "officialName": "Global Health — Bachelor of Science in Public Health",
+      "degreeType": "Bachelor of Science in Public Health",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-health/global-health.html"
+    },
+    {
+      "officialName": "Global Media — Bachelor of Science in Global Media",
+      "degreeType": "Bachelor of Science in Global Media",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-global-media.html"
+    },
+    {
+      "officialName": "Guitar — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/guitar.html"
+    },
+    {
+      "officialName": "Harp — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/harp.html"
+    },
+    {
+      "officialName": "Healthcare Management & Policy — Bachelor of Science in Healthcare Management and Policy",
+      "degreeType": "Bachelor of Science in Healthcare Management and Policy",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-healthcare-management-and-policy.html"
+    },
+    {
+      "officialName": "Hispanic Literature and Culture (Spanish & Portuguese Major) — Bachelor of Science in Education",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/hispanic-literature-and-culture-(spanish-and-portuguese-major).html"
+    },
+    {
+      "officialName": "Historical Performance - Instrumental — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/historical-performance---instrumental.html"
+    },
+    {
+      "officialName": "Historical Performance - Instrumental — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/historical-performance---instrumental.html"
+    },
+    {
+      "officialName": "Historical Performance - Voice — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/historical-performance---voice.html"
+    },
+    {
+      "officialName": "Historical Performance - Voice — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/historical-performance---voice.html"
+    },
+    {
+      "officialName": "History — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/history.html"
+    },
+    {
+      "officialName": "History (History BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/history-(history-ba).html"
+    },
+    {
+      "officialName": "History/African American & African Diaspora Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/history+african-american-and-african-diaspora-studies.html"
+    },
+    {
+      "officialName": "History/African American & African Diaspora Studies (History BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/history+african-american-and-african-diaspora-studies-(history-ba).html"
+    },
+    {
+      "officialName": "Horn — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/horn.html"
+    },
+    {
+      "officialName": "Human Biology — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/human-biology.html"
+    },
+    {
+      "officialName": "Human Biology — Bachelor of Science in Human Biology",
+      "degreeType": "Bachelor of Science in Human Biology",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-human-biology.html"
+    },
+    {
+      "officialName": "Human Development and Family Studies — Bachelor of Science in Applied Health Science",
+      "degreeType": "Bachelor of Science in Applied Health Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-applied-health-science/human-development-and-family-studies.html"
+    },
+    {
+      "officialName": "Human Resource Management — Bachelor of Science in Public Affairs",
+      "degreeType": "Bachelor of Science in Public Affairs",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/human-resource-management.html"
+    },
+    {
+      "officialName": "Individualized Major — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/individualized-major.html"
+    },
+    {
+      "officialName": "Individualized Major (IntrdscSt BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/individualized-major-(intrdscst-ba).html"
+    },
+    {
+      "officialName": "Informatics — Bachelor of Science in Informatics",
+      "degreeType": "Bachelor of Science in Informatics",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-informatics-accelerated.html"
+    },
+    {
+      "officialName": "Informatics — Bachelor of Science in Informatics",
+      "degreeType": "Bachelor of Science in Informatics",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-informatics.html"
+    },
+    {
+      "officialName": "Information Systems — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/information-systems.html"
+    },
+    {
+      "officialName": "Instrumental Band - Bassoon — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---bassoon.html"
+    },
+    {
+      "officialName": "Instrumental Band - Clarinet — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---clarinet.html"
+    },
+    {
+      "officialName": "Instrumental Band - Euphonium — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---euphonium.html"
+    },
+    {
+      "officialName": "Instrumental Band - Flute — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---flute.html"
+    },
+    {
+      "officialName": "Instrumental Band - Harp — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---harp.html"
+    },
+    {
+      "officialName": "Instrumental Band - Horn — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---horn.html"
+    },
+    {
+      "officialName": "Instrumental Band - Oboe — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---oboe.html"
+    },
+    {
+      "officialName": "Instrumental Band - Organ — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---organ.html"
+    },
+    {
+      "officialName": "Instrumental Band - Percussion — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---percussion.html"
+    },
+    {
+      "officialName": "Instrumental Band - Piano — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---piano.html"
+    },
+    {
+      "officialName": "Instrumental Band - Saxophone — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---saxophone.html"
+    },
+    {
+      "officialName": "Instrumental Band - Trombone — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---trombone.html"
+    },
+    {
+      "officialName": "Instrumental Band - Trumpet — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---trumpet.html"
+    },
+    {
+      "officialName": "Instrumental Band - Tuba — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---tuba.html"
+    },
+    {
+      "officialName": "Instrumental Band - Voice — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-band---voice.html"
+    },
+    {
+      "officialName": "Instrumental Jazz - Double Bass — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---double-bass.html"
+    },
+    {
+      "officialName": "Instrumental Jazz - Guitar — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---guitar.html"
+    },
+    {
+      "officialName": "Instrumental Jazz - Percussion — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---percussion.html"
+    },
+    {
+      "officialName": "Instrumental Jazz - Piano — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---piano.html"
+    },
+    {
+      "officialName": "Instrumental Jazz - Saxophone — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---saxophone.html"
+    },
+    {
+      "officialName": "Instrumental Jazz - Trombone — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---trombone.html"
+    },
+    {
+      "officialName": "Instrumental Jazz - Trumpet — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-jazz---trumpet.html"
+    },
+    {
+      "officialName": "Instrumental String - Bassoon — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---bassoon.html"
+    },
+    {
+      "officialName": "Instrumental String - Cello — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---cello.html"
+    },
+    {
+      "officialName": "Instrumental String - Clarinet — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---clarinet.html"
+    },
+    {
+      "officialName": "Instrumental String - Double Bass — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---double-bass.html"
+    },
+    {
+      "officialName": "Instrumental String - Euphonium — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---euphonium.html"
+    },
+    {
+      "officialName": "Instrumental String - Flute — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---flute.html"
+    },
+    {
+      "officialName": "Instrumental String - Guitar — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---guitar.html"
+    },
+    {
+      "officialName": "Instrumental String - Harp — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---harp.html"
+    },
+    {
+      "officialName": "Instrumental String - Horn — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---horn.html"
+    },
+    {
+      "officialName": "Instrumental String - Oboe — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---oboe.html"
+    },
+    {
+      "officialName": "Instrumental String - Percussion — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---percussion.html"
+    },
+    {
+      "officialName": "Instrumental String - Piano — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---piano.html"
+    },
+    {
+      "officialName": "Instrumental String - Saxophone — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---saxophone.html"
+    },
+    {
+      "officialName": "Instrumental String - Trombone — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---trombone.html"
+    },
+    {
+      "officialName": "Instrumental String - Trumpet — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---trumpet.html"
+    },
+    {
+      "officialName": "Instrumental String - Tuba — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---tuba.html"
+    },
+    {
+      "officialName": "Instrumental String - Viola — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---viola.html"
+    },
+    {
+      "officialName": "Instrumental String - Violin — Bachelor of Music Education",
+      "degreeType": "Bachelor of Music Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music-education/instrumental-string---violin.html"
+    },
+    {
+      "officialName": "Intelligent Systems Engineering — Bachelor of Science in Intelligent Systems Engineering",
+      "degreeType": "Bachelor of Science in Intelligent Systems Engineering",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-intelligent-systems-engineering.html"
+    },
+    {
+      "officialName": "Interdept Mathematics Major: Mathematics/Economics — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/interdept-mathematics-major:-mathematics+economics.html"
+    },
+    {
+      "officialName": "Interior Design — Bachelor of Science in Interior Design",
+      "degreeType": "Bachelor of Science in Interior Design",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-interior-design.html"
+    },
+    {
+      "officialName": "International Law and Institutions — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/international-law-and-institutions.html"
+    },
+    {
+      "officialName": "International Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/international-studies.html"
+    },
+    {
+      "officialName": "International Studies — Bachelor of Science in International Studies",
+      "degreeType": "Bachelor of Science in International Studies",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-international-studies.html"
+    },
+    {
+      "officialName": "Italian — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/italian.html"
+    },
+    {
+      "officialName": "Jazz - Double Bass — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---double-bass.html"
+    },
+    {
+      "officialName": "Jazz - Double Bass — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---double-bass.html"
+    },
+    {
+      "officialName": "Jazz - Guitar — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---guitar.html"
+    },
+    {
+      "officialName": "Jazz - Guitar — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---guitar.html"
+    },
+    {
+      "officialName": "Jazz - Percussion — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---percussion.html"
+    },
+    {
+      "officialName": "Jazz - Percussion — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---percussion.html"
+    },
+    {
+      "officialName": "Jazz - Piano — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---piano.html"
+    },
+    {
+      "officialName": "Jazz - Piano — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---piano.html"
+    },
+    {
+      "officialName": "Jazz - Saxophone — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---saxophone.html"
+    },
+    {
+      "officialName": "Jazz - Saxophone — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---saxophone.html"
+    },
+    {
+      "officialName": "Jazz - Trombone — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---trombone.html"
+    },
+    {
+      "officialName": "Jazz - Trombone — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---trombone.html"
+    },
+    {
+      "officialName": "Jazz - Trumpet — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---trumpet.html"
+    },
+    {
+      "officialName": "Jazz - Trumpet — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---trumpet.html"
+    },
+    {
+      "officialName": "Jazz - Voice — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/jazz---voice.html"
+    },
+    {
+      "officialName": "Jazz - Voice — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/jazz---voice.html"
+    },
+    {
+      "officialName": "Jewish Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/jewish-studies.html"
+    },
+    {
+      "officialName": "Journalism — Bachelor of Arts in Journalism",
+      "degreeType": "Bachelor of Arts in Journalism",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts-in-journalism.html"
+    },
+    {
+      "officialName": "Labor Studies (100% online) — Bachelor of Science in Labor Studies",
+      "degreeType": "Bachelor of Science in Labor Studies",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-labor-studies-online.html"
+    },
+    {
+      "officialName": "Law & Public Policy — Bachelor of Science in Public Affairs",
+      "degreeType": "Bachelor of Science in Public Affairs",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/law-and-public-policy.html"
+    },
+    {
+      "officialName": "Liberal Studies — Bachelor of Liberal Studies",
+      "degreeType": "Bachelor of Liberal Studies",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-liberal-studies.html"
+    },
+    {
+      "officialName": "Linguistics — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/linguistics.html"
+    },
+    {
+      "officialName": "Linguistics/Anthropology — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/linguistics+anthropology.html"
+    },
+    {
+      "officialName": "Management — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/management.html"
+    },
+    {
+      "officialName": "Management (TSAP) — Bachelor of Science in Public Affairs",
+      "degreeType": "Bachelor of Science in Public Affairs",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/management-tsap.html"
+    },
+    {
+      "officialName": "Management and Human Organization — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/management-and-human-organization.html"
+    },
+    {
+      "officialName": "Management and Human Organization (IntrdscSt BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/management-and-human-organization-(intrdscst-ba).html"
+    },
+    {
+      "officialName": "Marketing — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/marketing.html"
+    },
+    {
+      "officialName": "Marketing and Professional Sales — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/marketing-and-professional-sales.html"
+    },
+    {
+      "officialName": "Mathematics — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/mathematics.html"
+    },
+    {
+      "officialName": "Mathematics — Bachelor of Science in Mathematics",
+      "degreeType": "Bachelor of Science in Mathematics",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-mathematics.html"
+    },
+    {
+      "officialName": "Mathematics (Mathematics BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/mathematics-(mathematics-ba).html"
+    },
+    {
+      "officialName": "Media — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/media.html"
+    },
+    {
+      "officialName": "Media Advertising — Bachelor of Science in Media Advertising",
+      "degreeType": "Bachelor of Science in Media Advertising",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-media-advertising.html"
+    },
+    {
+      "officialName": "Merchandising — Bachelor of Science in Merchandising",
+      "degreeType": "Bachelor of Science in Merchandising",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-merchandising.html"
+    },
+    {
+      "officialName": "Microbiology — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/microbiology.html"
+    },
+    {
+      "officialName": "Microbiology — Bachelor of Science in Microbiology",
+      "degreeType": "Bachelor of Science in Microbiology",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-microbiology.html"
+    },
+    {
+      "officialName": "Middle East (RCS BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/middle-east-(rcs-ba).html"
+    },
+    {
+      "officialName": "Middle Eastern Languages and Cultures — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/middle-eastern-languages-and-cultures.html"
+    },
+    {
+      "officialName": "Molecular Life Sciences — Bachelor of Science in Molecular Life Sciences",
+      "degreeType": "Bachelor of Science in Molecular Life Sciences",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-molecular-life-sciences.html"
+    },
+    {
+      "officialName": "Music Business — Bachelor of Science in Music Business",
+      "degreeType": "Bachelor of Science in Music Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-business.html"
+    },
+    {
+      "officialName": "Musical Theatre BFA — Bachelor of Fine Arts",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/musical-theatre-bfa.html"
+    },
+    {
+      "officialName": "Neuroscience — Bachelor of Science in Neuroscience",
+      "degreeType": "Bachelor of Science in Neuroscience",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-neuroscience.html"
+    },
+    {
+      "officialName": "Nonprofit Management & Leadership — Bachelor of Science in Public Affairs",
+      "degreeType": "Bachelor of Science in Public Affairs",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/nonprofit-management-and-leadership.html"
+    },
+    {
+      "officialName": "Nursing (100% online) (TSAP) — Bachelor of Science in Nursing",
+      "degreeType": "Bachelor of Science in Nursing",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-nursing-online-tsap.html"
+    },
+    {
+      "officialName": "Nursing (100% online) — Bachelor of Science in Nursing",
+      "degreeType": "Bachelor of Science in Nursing",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-nursing-online.html"
+    },
+    {
+      "officialName": "Nursing — Bachelor of Science in Nursing",
+      "degreeType": "Bachelor of Science in Nursing",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-nursing.html"
+    },
+    {
+      "officialName": "Nutrition Science — Bachelor of Science in Applied Health Science",
+      "degreeType": "Bachelor of Science in Applied Health Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-applied-health-science/nutrition-science.html"
+    },
+    {
+      "officialName": "Oboe — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/oboe.html"
+    },
+    {
+      "officialName": "Oboe — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/oboe.html"
+    },
+    {
+      "officialName": "Operations Management — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/operations-management.html"
+    },
+    {
+      "officialName": "Organ — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/organ.html"
+    },
+    {
+      "officialName": "Parks, Recreation, and the Outdoors — Bachelor of Science in Health & Wellness Design",
+      "degreeType": "Bachelor of Science in Health & Wellness Design",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-health-and-wellness-design/parks-recreation-and-the-outdoors.html"
+    },
+    {
+      "officialName": "Percussion — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/percussion.html"
+    },
+    {
+      "officialName": "Performance - Bassoon — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---bassoon.html"
+    },
+    {
+      "officialName": "Performance - Cello — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---cello.html"
+    },
+    {
+      "officialName": "Performance - Clarinet — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---clarinet.html"
+    },
+    {
+      "officialName": "Performance - Double Bass — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---double-bass.html"
+    },
+    {
+      "officialName": "Performance - Euphonium — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---euphonium.html"
+    },
+    {
+      "officialName": "Performance - Flute — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---flute.html"
+    },
+    {
+      "officialName": "Performance - Guitar — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---guitar.html"
+    },
+    {
+      "officialName": "Performance - Harp — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---harp.html"
+    },
+    {
+      "officialName": "Performance - Horn — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---horn.html"
+    },
+    {
+      "officialName": "Performance - Oboe — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---oboe.html"
+    },
+    {
+      "officialName": "Performance - Organ — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---organ.html"
+    },
+    {
+      "officialName": "Performance - Percussion — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---percussion.html"
+    },
+    {
+      "officialName": "Performance - Piano — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---piano.html"
+    },
+    {
+      "officialName": "Performance - Saxophone — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---saxophone.html"
+    },
+    {
+      "officialName": "Performance - Trombone — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---trombone.html"
+    },
+    {
+      "officialName": "Performance - Trumpet — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---trumpet.html"
+    },
+    {
+      "officialName": "Performance - Tuba — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---tuba.html"
+    },
+    {
+      "officialName": "Performance - Viola — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---viola.html"
+    },
+    {
+      "officialName": "Performance - Violin — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---violin.html"
+    },
+    {
+      "officialName": "Performance - Voice — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/performance---voice.html"
+    },
+    {
+      "officialName": "Philosophy — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/philosophy.html"
+    },
+    {
+      "officialName": "Philosophy/Computer Science — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/philosophy+computer-science.html"
+    },
+    {
+      "officialName": "Philosophy/Political Science — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/philosophy+political-science.html"
+    },
+    {
+      "officialName": "Philosophy/Religious Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/philosophy+religious-studies.html"
+    },
+    {
+      "officialName": "Physics — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/physics.html"
+    },
+    {
+      "officialName": "Physics — Bachelor of Science in Physics",
+      "degreeType": "Bachelor of Science in Physics",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-physics.html"
+    },
+    {
+      "officialName": "Piano — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/piano.html"
+    },
+    {
+      "officialName": "Policy Analysis — Bachelor of Science in Public Affairs",
+      "degreeType": "Bachelor of Science in Public Affairs",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/policy-analysis.html"
+    },
+    {
+      "officialName": "Polish (LLC BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/polish-(llc-ba).html"
+    },
+    {
+      "officialName": "Political Science — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/political-science.html"
+    },
+    {
+      "officialName": "Psychology — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/psychology.html"
+    },
+    {
+      "officialName": "Psychology — Bachelor of Science in Psychology",
+      "degreeType": "Bachelor of Science in Psychology",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-psychology.html"
+    },
+    {
+      "officialName": "Psychology (Psychology BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/psychology-(psychology-ba).html"
+    },
+    {
+      "officialName": "Psychology (Psychology BS) — Bachelor of Science in Psychology",
+      "degreeType": "Bachelor of Science in Psychology",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-psychology/psychology-(psychology-bs).html"
+    },
+    {
+      "officialName": "Public Financial Management — Bachelor of Science in Public Affairs",
+      "degreeType": "Bachelor of Science in Public Affairs",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/public-financial-management.html"
+    },
+    {
+      "officialName": "Public Management & Leadership — Bachelor of Science in Public Affairs",
+      "degreeType": "Bachelor of Science in Public Affairs",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-affairs/public-management-and-leadership.html"
+    },
+    {
+      "officialName": "Public Policy Analysis — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/public-policy-analysis.html"
+    },
+    {
+      "officialName": "Public Relations — Bachelor of Science in Public Relations",
+      "degreeType": "Bachelor of Science in Public Relations",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-relations.html"
+    },
+    {
+      "officialName": "Real Estate — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/real-estate.html"
+    },
+    {
+      "officialName": "Recreational Therapy — Bachelor of Science in Health & Wellness Design",
+      "degreeType": "Bachelor of Science in Health & Wellness Design",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-health-and-wellness-design/recreational-therapy.html"
+    },
+    {
+      "officialName": "Relig Studies/African American &Afr Diaspora St (History BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/relig-studies+african-american-andafr-diaspora-st-(history-ba).html"
+    },
+    {
+      "officialName": "Religious Studies — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/religious-studies.html"
+    },
+    {
+      "officialName": "Religious Studies (History BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/religious-studies-(history-ba).html"
+    },
+    {
+      "officialName": "Religious Studies/Philosophy (History BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/religious-studies+philosophy-(history-ba).html"
+    },
+    {
+      "officialName": "Robotics — Bachelor of Science in Robotics",
+      "degreeType": "Bachelor of Science in Robotics",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-robotics.html"
+    },
+    {
+      "officialName": "Russian (LLC BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/russian-(llc-ba).html"
+    },
+    {
+      "officialName": "Safety Management — Bachelor of Science in Applied Health Science",
+      "degreeType": "Bachelor of Science in Applied Health Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-applied-health-science/safety-management.html"
+    },
+    {
+      "officialName": "Saxophone — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/saxophone.html"
+    },
+    {
+      "officialName": "Saxophone — Bachelor of Music",
+      "degreeType": "Bachelor of Music",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-music/saxophone.html"
+    },
+    {
+      "officialName": "Secondary Education — Bachelor of Science in Education",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/secondary-education.html"
+    },
+    {
+      "officialName": "Secondary Education (TSAP) — Bachelor of Science in Education",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/secondary-education-tsap.html"
+    },
+    {
+      "officialName": "Sexual and Reproductive Health — Bachelor of Science in Public Health",
+      "degreeType": "Bachelor of Science in Public Health",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-public-health/sexual-and-reproductive-health.html"
+    },
+    {
+      "officialName": "Slavic East European Languages & Cultures — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/slavic-east-european-languages-and-cultures.html"
+    },
+    {
+      "officialName": "Social Work — Bachelor of Social Work",
+      "degreeType": "Bachelor of Social Work",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-social-work.html"
+    },
+    {
+      "officialName": "Social Work — Bachelor of Social Work",
+      "degreeType": "Bachelor of Social Work",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-social-work-accelerated.html"
+    },
+    {
+      "officialName": "Sociology — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/sociology.html"
+    },
+    {
+      "officialName": "Spanish — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/spanish.html"
+    },
+    {
+      "officialName": "Special Education - Elementary — Bachelor of Science in Education",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/special-education---elementary.html"
+    },
+    {
+      "officialName": "Special Education - Secondary — Bachelor of Science in Education",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/special-education---secondary.html"
+    },
+    {
+      "officialName": "Speech, Language and Hearing Sciences — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/speech-language-and-hearing-sciences.html"
+    },
+    {
+      "officialName": "Speech, Language and Hearing Sciences — Bachelor of Science in Speech, Language and Hearing Sciences",
+      "degreeType": "Bachelor of Science in Speech, Language and Hearing Sciences",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-speech-language-and-hearing-sciences.html"
+    },
+    {
+      "officialName": "Sport Marketing & Management — Bachelor of Science in Kinesiology",
+      "degreeType": "Bachelor of Science in Kinesiology",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-kinesiology/sport-marketing-and-management.html"
+    },
+    {
+      "officialName": "Sports Media — Bachelor of Science in Sports Media",
+      "degreeType": "Bachelor of Science in Sports Media",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-sports-media.html"
+    },
+    {
+      "officialName": "Statistics — Bachelor of Science in Statistics",
+      "degreeType": "Bachelor of Science in Statistics",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-statistics.html"
+    },
+    {
+      "officialName": "Statistics (Mathematics BA) — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/statistics-(mathematics-ba).html"
+    },
+    {
+      "officialName": "Studio Art — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/studio-art.html"
+    },
+    {
+      "officialName": "Studio Art — Bachelor of Fine Arts",
+      "degreeType": "Bachelor of Fine Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-fine-arts/studio-art.html"
+    },
+    {
+      "officialName": "Supply Chain Management — Bachelor of Science in Business",
+      "degreeType": "Bachelor of Science in Business",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-business/supply-chain-management.html"
+    },
+    {
+      "officialName": "Theatre & Drama — Bachelor of Arts",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/theatre-and-drama.html"
+    },
+    {
+      "officialName": "Tourism, Hospitality & Event Management — Bachelor of Science in Health & Wellness Design",
+      "degreeType": "Bachelor of Science in Health & Wellness Design",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-health-and-wellness-design/tourism-hospitality-and-event-management.html"
+    },
+    {
+      "officialName": "Trombone — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/trombone.html"
+    },
+    {
+      "officialName": "Trumpet — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/trumpet.html"
+    },
+    {
+      "officialName": "Tuba — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/tuba.html"
+    },
+    {
+      "officialName": "Viola — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/viola.html"
+    },
+    {
+      "officialName": "Violin — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/violin.html"
+    },
+    {
+      "officialName": "Visual Arts Education — Bachelor of Science in Education",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/visual-arts-education.html"
+    },
+    {
+      "officialName": "Voice — Bachelor of Science in Music and an Outside Field",
+      "degreeType": "Bachelor of Science in Music and an Outside Field",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-music-and-an-outside-field/voice.html"
+    },
+    {
+      "officialName": "World Languages Education — Bachelor of Science in Education",
+      "degreeType": "Bachelor of Science in Education",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-education/world-languages-education.html"
+    },
+    {
+      "officialName": "Youth Development — Bachelor of Science in Applied Health Science",
+      "degreeType": "Bachelor of Science in Applied Health Science",
+      "programUrl": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-applied-health-science/youth-development.html"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Comparative Literature — Bachelor of Arts",
+      "url": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/comparative-literature.html",
+      "reason": "Duplicate official API row for the same campus, award, name and exact degree URL; school/interest metadata is merged into the retained identity."
+    },
+    {
+      "officialName": "Computer Science — Bachelor of Science in Computer Science",
+      "url": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-computer-science.html",
+      "reason": "Duplicate official API row for the same campus, award, name and exact degree URL; school/interest metadata is merged into the retained identity."
+    },
+    {
+      "officialName": "Computer Science — Bachelor of Science in Computer Science",
+      "url": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-computer-science.html",
+      "reason": "Duplicate official API row for the same campus, award, name and exact degree URL; school/interest metadata is merged into the retained identity."
+    },
+    {
+      "officialName": "French — Bachelor of Arts",
+      "url": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/french.html",
+      "reason": "Duplicate official API row for the same campus, award, name and exact degree URL; school/interest metadata is merged into the retained identity."
+    },
+    {
+      "officialName": "Germanic Studies — Bachelor of Arts",
+      "url": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/germanic-studies.html",
+      "reason": "Duplicate official API row for the same campus, award, name and exact degree URL; school/interest metadata is merged into the retained identity."
+    },
+    {
+      "officialName": "Informatics — Bachelor of Science in Informatics",
+      "url": "https://academics.iu.edu/degrees/bloomington/bachelor-of-science-in-informatics.html",
+      "reason": "Duplicate official API row for the same campus, award, name and exact degree URL; school/interest metadata is merged into the retained identity."
+    },
+    {
+      "officialName": "Italian — Bachelor of Arts",
+      "url": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/italian.html",
+      "reason": "Duplicate official API row for the same campus, award, name and exact degree URL; school/interest metadata is merged into the retained identity."
+    },
+    {
+      "officialName": "Theatre & Drama — Bachelor of Arts",
+      "url": "https://academics.iu.edu/degrees/bloomington/bachelor-of-arts/theatre-and-drama.html",
+      "reason": "Duplicate official API row for the same campus, award, name and exact degree URL; school/interest metadata is merged into the retained identity."
+    }
+  ],
+  "unresolved": []
+}

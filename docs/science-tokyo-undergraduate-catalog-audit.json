@@ -1,0 +1,164 @@
+{
+  "schoolId": "catalog-japan-7",
+  "schoolName": "Institute of Science Tokyo",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://www.isct.ac.jp/en/011/education/departments",
+  "expectedDomains": [
+    "isct.ac.jp",
+    "titech.ac.jp",
+    "tmd.ac.jp"
+  ],
+  "catalogAcademicYear": "2026",
+  "platform": "Official Japanese bachelor organisation hierarchy",
+  "discoveredCount": 26,
+  "verifiedCount": 23,
+  "excludedCount": 3,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Official page labels this entry Graduate Program only.": 1,
+    "Official page labels this entry Doctoral Degree Program only.": 1,
+    "Official page labels this entry Professional Master's Degree Program.": 1
+  },
+  "methodology": "All 17 undergraduate departments on the official science and engineering page and all six application-facing schools/courses under Medicine and Dentistry were retained. Faculty overview links were not counted separately. Three entries explicitly labelled graduate-only or professional-master-only were excluded from the science/engineering denominator.",
+  "note": "All 26 entries on the official bachelor-organisation list were reconciled to 23 exact bachelor programme identities and 3 explicit non-award route exclusion. The official Science Tokyo science/engineering department list and medical/dental school list were inspected in a browser.",
+  "sourceUrls": [
+    "https://www.isct.ac.jp/en/011/education/departments"
+  ],
+  "records": [
+    {
+      "officialName": "Mathematics",
+      "degreeType": "Undergraduate department / School of Science",
+      "programUrl": "https://educ.titech.ac.jp/math/eng"
+    },
+    {
+      "officialName": "Physics",
+      "degreeType": "Undergraduate department / School of Science",
+      "programUrl": "https://educ.titech.ac.jp/phys/eng"
+    },
+    {
+      "officialName": "Chemistry",
+      "degreeType": "Undergraduate department / School of Science",
+      "programUrl": "https://educ.titech.ac.jp/chem/eng"
+    },
+    {
+      "officialName": "Earth and Planetary Sciences",
+      "degreeType": "Undergraduate department / School of Science",
+      "programUrl": "https://educ.titech.ac.jp/eps/eng"
+    },
+    {
+      "officialName": "Mechanical Engineering",
+      "degreeType": "Undergraduate department / School of Engineering",
+      "programUrl": "https://educ.titech.ac.jp/mech/eng"
+    },
+    {
+      "officialName": "Systems and Control Engineering",
+      "degreeType": "Undergraduate department / School of Engineering",
+      "programUrl": "https://educ.titech.ac.jp/sc/eng"
+    },
+    {
+      "officialName": "Electrical and Electronic Engineering",
+      "degreeType": "Undergraduate department / School of Engineering",
+      "programUrl": "https://educ.titech.ac.jp/ee/eng"
+    },
+    {
+      "officialName": "Information and Communications Engineering",
+      "degreeType": "Undergraduate department / School of Engineering",
+      "programUrl": "https://educ.titech.ac.jp/ict/eng"
+    },
+    {
+      "officialName": "Industrial Engineering and Economics",
+      "degreeType": "Undergraduate department / School of Engineering",
+      "programUrl": "https://educ.titech.ac.jp/iee/eng"
+    },
+    {
+      "officialName": "Materials Science and Engineering",
+      "degreeType": "Undergraduate department / School of Materials and Chemical Technology",
+      "programUrl": "https://educ.titech.ac.jp/mat/eng"
+    },
+    {
+      "officialName": "Chemical Science and Engineering",
+      "degreeType": "Undergraduate department / School of Materials and Chemical Technology",
+      "programUrl": "https://educ.titech.ac.jp/cap/eng"
+    },
+    {
+      "officialName": "Mathematical and Computing Science",
+      "degreeType": "Undergraduate department / School of Computing",
+      "programUrl": "https://educ.titech.ac.jp/is/eng"
+    },
+    {
+      "officialName": "Computer Science",
+      "degreeType": "Undergraduate department / School of Computing",
+      "programUrl": "https://educ.titech.ac.jp/cs/eng"
+    },
+    {
+      "officialName": "Life Science and Technology",
+      "degreeType": "Undergraduate department / School of Life Science and Technology",
+      "programUrl": "https://educ.titech.ac.jp/bio/eng"
+    },
+    {
+      "officialName": "Architecture and Building Engineering",
+      "degreeType": "Undergraduate department / School of Environment and Society",
+      "programUrl": "https://educ.titech.ac.jp/arch/eng"
+    },
+    {
+      "officialName": "Civil and Environmental Engineering",
+      "degreeType": "Undergraduate department / School of Environment and Society",
+      "programUrl": "https://educ.titech.ac.jp/cv/eng"
+    },
+    {
+      "officialName": "Transdisciplinary Science and Engineering",
+      "degreeType": "Undergraduate department / School of Environment and Society",
+      "programUrl": "https://educ.titech.ac.jp/tse/eng"
+    },
+    {
+      "officialName": "School of Medicine",
+      "degreeType": "Undergraduate medical programme / Faculty of Medicine",
+      "programUrl": "https://www.tmd.ac.jp/english/faculties/igaku/school_of_medicine"
+    },
+    {
+      "officialName": "School of Health Care Sciences — Nursing Sciences",
+      "degreeType": "Undergraduate programme / Nursing Sciences",
+      "programUrl": "https://www.tmd.ac.jp/english/faculties/igaku/school_of_health_care_sciences/nursing"
+    },
+    {
+      "officialName": "School of Health Care Sciences — Medical Technology",
+      "degreeType": "Undergraduate programme / Medical Technology",
+      "programUrl": "https://www.tmd.ac.jp/english/faculties/igaku/school_of_health_care_sciences/medical_technology"
+    },
+    {
+      "officialName": "School of Dentistry",
+      "degreeType": "Undergraduate dental programme / Faculty of Dentistry",
+      "programUrl": "https://www.dent.tmd.ac.jp/dentistry/en.html"
+    },
+    {
+      "officialName": "Course for Oral Health Care Sciences",
+      "degreeType": "Undergraduate course / Oral Health Care Sciences",
+      "programUrl": "https://www.dent.tmd.ac.jp/sohc/en.html"
+    },
+    {
+      "officialName": "Course for Oral Health Engineering",
+      "degreeType": "Undergraduate course / Oral Health Engineering",
+      "programUrl": "https://www.dent.tmd.ac.jp/ohe/en.html"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Social and Human Sciences",
+      "url": "https://educ.titech.ac.jp/shs/eng",
+      "reason": "Official page labels this entry Graduate Program only."
+    },
+    {
+      "officialName": "Innovation Science",
+      "url": "https://educ.titech.ac.jp/isc/eng",
+      "reason": "Official page labels this entry Doctoral Degree Program only."
+    },
+    {
+      "officialName": "Technology and Innovation Management",
+      "url": "https://educ.titech.ac.jp/isc/eng",
+      "reason": "Official page labels this entry Professional Master's Degree Program."
+    }
+  ],
+  "unresolved": []
+}

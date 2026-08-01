@@ -1,0 +1,1873 @@
+{
+  "schoolId": "catalog-united-states-40",
+  "schoolName": "Stevens Institute of Technology",
+  "checkedAt": "2026-07-30",
+  "status": "complete",
+  "catalogUrl": "https://stevens.catalog.prod.coursedog.com/programs",
+  "expectedDomains": [
+    "stevens.catalog.prod.coursedog.com"
+  ],
+  "catalogAcademicYear": "2026-2027 Academic Catalog",
+  "platform": "Coursedog current Programs directory using official catalog filter and public read-only search API",
+  "discoveredCount": 307,
+  "verifiedCount": 35,
+  "excludedCount": 272,
+  "unresolvedCount": 0,
+  "lifecycleStatus": "current",
+  "exclusionReasons": {
+    "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity.": 100,
+    "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity.": 172
+  },
+  "methodology": "Parsed the official Coursedog catalog bootstrap to obtain the active catalog ID, effective-date range and institution-maintained program filter, then queried the same public read-only search endpoint used by the visible Programs page with a 50,000-row limit. Every unique programGroupId in the filtered current result is accounted for. Only rows with an explicit bachelor title or bachelor degree designation are retained; non-bachelor rows are explicitly excluded, and ambiguous undergraduate rows remain unresolved rather than guessed.",
+  "note": "307 official current filtered program rows = 35 verified bachelor identities + 272 explicit exclusions + 0 unresolved.",
+  "sourceUrls": [
+    "https://stevens.catalog.prod.coursedog.com/programs",
+    "https://stevens.catalog.prod.coursedog.com/programs/QJig553SYoX9gLYVhRdC",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01083f28e84d44325278",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0151f073184f44321f79",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a1d5d826504432d879",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01939e1dbe494432f574",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0166833efb4b4432ce76",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015ad917345544325f7d",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f018a6c793e4444324a70",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012bc36a4b424432606e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0196db51154844329273",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0135c2dd4c484432bf73",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014e6590bb4844321e74",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01311d7bd64944320975",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0133ed68614d4432f377",
+    "https://stevens.catalog.prod.coursedog.com/programs/utgmblppqoR9ixfs86p2",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0102ffcde25044325e7a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01647e92d25944327780",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d0c9d9734644322172",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012264d3e85944328680",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d32fe7fe5944329580",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017bd43eb94744324973",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01200c2f594c44321677",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01833fbf204d4432be77",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0124fe2ace4f44329779",
+    "https://stevens.catalog.prod.coursedog.com/programs/qT6Ld1CzBAhQsVKYFNVv",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0173b0eae84b4432bf76",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f018a89136b544432d37c",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01835e4dea454432ae71",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01abb8067c4244328d6e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01922f0aa34444329f70",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016cec3c57484432c973",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010c45b5b54f44328879",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01eacdc2274f44322979",
+    "https://stevens.catalog.prod.coursedog.com/programs/e8ee5aacbf310191039acf3dfb015a40",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01daeb9e165a4432a480",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01af13e7dc4e4432f278",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b182b366554432837d",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0107f55f7f4444327c70",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f018d2c4856424432656e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b44fdca0424432b56e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b7ac351b4844329773",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d2dd42684d4432f877",
+    "https://stevens.catalog.prod.coursedog.com/programs/31ddbe9dbc88010082452e8e1c0224a2",
+    "https://stevens.catalog.prod.coursedog.com/programs/efd6f5d7194e0101ef13a58499410001",
+    "https://stevens.catalog.prod.coursedog.com/programs/0dae39c5d3a701e82f985cd1c1008f2e",
+    "https://stevens.catalog.prod.coursedog.com/programs/0dae39c5d3a7012b091c1066c100202e",
+    "https://stevens.catalog.prod.coursedog.com/programs/d1eb6e25eac00101f0b22e1a3df20001",
+    "https://stevens.catalog.prod.coursedog.com/programs/b39f5f8d3fc9014dd04be5df1700ba03",
+    "https://stevens.catalog.prod.coursedog.com/programs/31ddbe9dbc880162368003741b02e6a1",
+    "https://stevens.catalog.prod.coursedog.com/programs/31ddbe9dbc8801a9b29c46631c021aa2",
+    "https://stevens.catalog.prod.coursedog.com/programs/1fe212f47eb7011239381b2e12019c89",
+    "https://stevens.catalog.prod.coursedog.com/programs/b39f5f8d3fc9017f90db34c2f2012c8f",
+    "https://stevens.catalog.prod.coursedog.com/programs/31ddbe9dbc880153447c20401c0200a2",
+    "https://stevens.catalog.prod.coursedog.com/programs/31ddbe9dbc880177738858191c02f6a1",
+    "https://stevens.catalog.prod.coursedog.com/programs/0dae39c5d3a701b32e3bdb1ac100d02d",
+    "https://stevens.catalog.prod.coursedog.com/programs/0dae39c5d3a701397606e21d0b019560",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c139589c5a4432fd80",
+    "https://stevens.catalog.prod.coursedog.com/programs/2f72b3a467bc1001f07336ce2fd10001",
+    "https://stevens.catalog.prod.coursedog.com/programs/4a3e991f5b3410008c174f808a430000",
+    "https://stevens.catalog.prod.coursedog.com/programs/2f72b3a467bc1001f34f93a309660001",
+    "https://stevens.catalog.prod.coursedog.com/programs/2f72b3a467bc1001f190b9facfe50000",
+    "https://stevens.catalog.prod.coursedog.com/programs/4a3e991f5b3410008c73b4512e8d0001",
+    "https://stevens.catalog.prod.coursedog.com/programs/2f72b3a467bc1001f56974a60c690000",
+    "https://stevens.catalog.prod.coursedog.com/programs/4ce27538770910020a63471ff24d0001",
+    "https://stevens.catalog.prod.coursedog.com/programs/bs8wfZxZu0GTktvzgppx",
+    "https://stevens.catalog.prod.coursedog.com/programs/48c76f43cf531001563552fefeb00001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a461be14514432817a",
+    "https://stevens.catalog.prod.coursedog.com/programs/742f10b19f631000d91bfe6b2ce00000",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e3e0f0db4944320e75",
+    "https://stevens.catalog.prod.coursedog.com/programs/6d2775b23cea01601c3f66ecff017c49",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012bfc00f0454432b371",
+    "https://stevens.catalog.prod.coursedog.com/programs/b7d118b645be1002011e495f554d0001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0102e6657f4744321773",
+    "https://stevens.catalog.prod.coursedog.com/programs/d4394e6574d81000d88a46bf2fc00000",
+    "https://stevens.catalog.prod.coursedog.com/programs/82c74de0f9a3014b6d61fbf81900e408",
+    "https://stevens.catalog.prod.coursedog.com/programs/b73881b1f39201ce8d8bac5de3577ea8",
+    "https://stevens.catalog.prod.coursedog.com/programs/ageAmF4b2EQiqKjR9wFE",
+    "https://stevens.catalog.prod.coursedog.com/programs/ec3175a0e784100209f2040e60000001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0187eeba194a44324075",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01805fb3645844328f7f",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017912b0d64b4432b076",
+    "https://stevens.catalog.prod.coursedog.com/programs/95fd43a6d46701ac8b7315b5a4012f4a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f011a0df5ea4e4432fc78",
+    "https://stevens.catalog.prod.coursedog.com/programs/qOM75wlPOAHAzkgrC6U1",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012f4f6232514432957a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01feac2d0b4f44321579",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014d159be04844323c74",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010107cead5944326380",
+    "https://stevens.catalog.prod.coursedog.com/programs/4ce27538770910020725644e126e0000",
+    "https://stevens.catalog.prod.coursedog.com/programs/c3c67b1df3830130dc37dc9cbe007113",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e1a059a9444432a470",
+    "https://stevens.catalog.prod.coursedog.com/programs/95fd43a6d467017e32ec77bca501754a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017466b9b4444432ae70",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010a019fbe444432b870",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017005c1904744322673",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013337d0fd554432f07d",
+    "https://stevens.catalog.prod.coursedog.com/programs/5b999439718301870ec376aaef01c4db",
+    "https://stevens.catalog.prod.coursedog.com/programs/654a2dee3e4c1000c82d9ec457750001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012b4cffa3514432e57a",
+    "https://stevens.catalog.prod.coursedog.com/programs/KbwOD2UFi6guZ8uezr7p",
+    "https://stevens.catalog.prod.coursedog.com/programs/bd2be3133e4f10019dc6aa7dedfa0001",
+    "https://stevens.catalog.prod.coursedog.com/programs/teGaHQig9xcYTw2EqVIA",
+    "https://stevens.catalog.prod.coursedog.com/programs/WQZcVHB2sKp1Otg0BXbJ",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015ca88688484432f673",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0117c051b64144320c6e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b256418d5a4432f380",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012e7ad8534a44327075",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015dc61644414432da6d",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01954c2f5f4a44327a75",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d3c307654a44327f75",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013a3c9b794a44328e75",
+    "https://stevens.catalog.prod.coursedog.com/programs/d1eb6e25eac00101f16b1f2eb4a20001",
+    "https://stevens.catalog.prod.coursedog.com/programs/0b1f082d72a9015372b61f15990ee956",
+    "https://stevens.catalog.prod.coursedog.com/programs/15a5187f097f1000c16f292085af0001",
+    "https://stevens.catalog.prod.coursedog.com/programs/pDR6R7SYUfwUx1idq5FP",
+    "https://stevens.catalog.prod.coursedog.com/programs/pR0r6u1brTA6Vg1hlSqO",
+    "https://stevens.catalog.prod.coursedog.com/programs/wSu30IODu9YqQ3fD9Ws9",
+    "https://stevens.catalog.prod.coursedog.com/programs/pexMQNhU2RpS6uaXw5xL",
+    "https://stevens.catalog.prod.coursedog.com/programs/17e53855af461000c23ce7fc3ce90001",
+    "https://stevens.catalog.prod.coursedog.com/programs/15a5187f097f1000c2b5f49470220001",
+    "https://stevens.catalog.prod.coursedog.com/programs/fyPuieS7TLNtZ0JzLtqV",
+    "https://stevens.catalog.prod.coursedog.com/programs/XEg1CVuRdSWzMJZkrPnH",
+    "https://stevens.catalog.prod.coursedog.com/programs/17e53855af461000c3abfdb8bc860001",
+    "https://stevens.catalog.prod.coursedog.com/programs/w0Vrobl7qfvTtmgw0nZf",
+    "https://stevens.catalog.prod.coursedog.com/programs/17e53855af461000bf35dec0698e0000",
+    "https://stevens.catalog.prod.coursedog.com/programs/yncz0vGKGfsZ9FEeEZ0J",
+    "https://stevens.catalog.prod.coursedog.com/programs/48c76f43cf531001556c372dbe390001",
+    "https://stevens.catalog.prod.coursedog.com/programs/w8fn3wCaV9tSshgpIPT2",
+    "https://stevens.catalog.prod.coursedog.com/programs/48c76f43cf53100155caf77ee5470001",
+    "https://stevens.catalog.prod.coursedog.com/programs/RdbMzrorYHtFO7tu4MDH",
+    "https://stevens.catalog.prod.coursedog.com/programs/biNs4kywFtiv2zlmdB1t",
+    "https://stevens.catalog.prod.coursedog.com/programs/15a5187f097f1000c232a2bc340a0001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01538a7204564432f57d",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01031a7bb1414432076e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b28239064244322e6e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c8a712c3524432ad7b",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01fea106804a44329375",
+    "https://stevens.catalog.prod.coursedog.com/programs/f906cc38921b0111b8a9cbbbb4004c14",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0191a53a534c44321177",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014d8aa5aa5a44320781",
+    "https://stevens.catalog.prod.coursedog.com/programs/0bb91411db3b0133cbd187955409a918",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017f072a664c44322177",
+    "https://stevens.catalog.prod.coursedog.com/programs/19e4abbae0e01000cc08ea488b540000",
+    "https://stevens.catalog.prod.coursedog.com/programs/8d8a6cf48681018c459595410e011428",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01f64cb1ed4c44329477",
+    "https://stevens.catalog.prod.coursedog.com/programs/82c74de0f9a301ead4fec1ea18005508",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01dc53aea24d44321b78",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f011ffc8ab54d44322a78",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01f0fd6ac24d44323478",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e1a209bc4d44322f78",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f011f5c7e564e44328e78",
+    "https://stevens.catalog.prod.coursedog.com/programs/b73881b1f392013c137ce847e35752a8",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f011d0592945a4432f880",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01196551774e4432a778",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01144c0e954e4432bb78",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016f61b81f4f44322479",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a27ef46e4f44325b79",
+    "https://stevens.catalog.prod.coursedog.com/programs/d1eb6e25eac00101f22f848b66a00001",
+    "https://stevens.catalog.prod.coursedog.com/programs/9219220d003d1001f0b10cd9fe320000",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f019bc698a9544432ff7c",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e0ef98f94f4432b579",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a5a28600504432ba79",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010519ff33504432e279",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010b617f92504432227a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01763db1c65044324a7a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013df5e3f0504432687a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0162a6a027424432426e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a72854014444321370",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c0600df2444432ea70",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f019bed6b4d514432a97a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01f2ee9eb9514432f47a",
+    "https://stevens.catalog.prod.coursedog.com/programs/e8f8bcc88e7b1000c14822fdb7020001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016ad942b2514432ef7a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f019a7585ff514432267b",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0180235d0e524432307b",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01ebfcc11d5a4432a980",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0181dfb0065a44329a80",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0160868f7b494432be74",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01bb96e9464a44326675",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017a1d283c4c44320c77",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c3ddcc8d4a44329d75",
+    "https://stevens.catalog.prod.coursedog.com/programs/gXEbak0bepsDlSVfHLiH",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e8683b235144328b7a",
+    "https://stevens.catalog.prod.coursedog.com/programs/v63Nh8pwxreOJF03O7dn",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0195caf4e4454432a971",
+    "https://stevens.catalog.prod.coursedog.com/programs/UA3wvXAx36GGn6rLkRAL",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0151fa657a554432927d",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0138deb6ad4744323f73",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a8ee5564424432746e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d9da3d29484432a173",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01779eb4e74144321a6e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010c8881c74844322874",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01193f04e14a4432f075",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013eeee7464d4432df77",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0146f6c9754d44320278",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01da77cc634e44329878",
+    "https://stevens.catalog.prod.coursedog.com/programs/7a0c0e5778280111e955df977110194f",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015c1e725f4244326f6e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012f83d7c7514432fe7a",
+    "https://stevens.catalog.prod.coursedog.com/programs/3716768a9b101001f3a1066455a10001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0161f643f5454432b871",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01351ffce74944321875",
+    "https://stevens.catalog.prod.coursedog.com/programs/7ecdbcd45f001001572a12a96ca40000",
+    "https://stevens.catalog.prod.coursedog.com/programs/208ad217d70e1001b72c3fa0a80c0000",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01451155845344322a7c",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01ba0fa2aa4b44328b76",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0174efe568424432796e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01134704aa424432bf6e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c1d9f8b6424432ce6e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b84013af444432a970",
+    "https://stevens.catalog.prod.coursedog.com/programs/0bb91411db3b0109fd4cd53b5509d618",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c8782630484432a673",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01fd7431dd404432bc6d",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01aa095c634344327d6f",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01455fa0594a44327575",
+    "https://stevens.catalog.prod.coursedog.com/programs/a9ee7274327c1000bb8388b1b7db0001",
+    "https://stevens.catalog.prod.coursedog.com/programs/19e4abbae0e010011b1ae87d547e0001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01cd07e2b34a4432cd75",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c97946b84b44329576",
+    "https://stevens.catalog.prod.coursedog.com/programs/0bb91411db3b013afbf8cb5b53096218",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0133a5d8724c44322c77",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0145fd504d4d4432e477",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0173db2dc64f44329279",
+    "https://stevens.catalog.prod.coursedog.com/programs/23dde41abc7b0163fb42ab3ec600a1b6",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012f9f2da34e4432c578",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d6a77b364f44323379",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015850935c484432ce73",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01809fa9ff504432727a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01084b4946514432a47a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d7241c994c44325377",
+    "https://stevens.catalog.prod.coursedog.com/programs/53b8f41c387a0142df894989cf32766a",
+    "https://stevens.catalog.prod.coursedog.com/programs/aTtovafrXvxSTNudtMNY",
+    "https://stevens.catalog.prod.coursedog.com/programs/9a968dad026510010633ba4bf9db0000",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f018fb77d1a4d4432b777",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0100e8be5a4d4432ee77",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0137cd3baf4d44322578",
+    "https://stevens.catalog.prod.coursedog.com/programs/1f21b6b7b4450118e4c54c1a7200a707",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010be0155d4e44329378",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013f356ff84e44320679",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c3d9223d4f44323879",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0154fdb98b4f44326f79",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c841c2dc4f4432a179",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010e3b6a20504432d379",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f019df4116d5044320a7a",
+    "https://stevens.catalog.prod.coursedog.com/programs/79596a20954a01684f35d3371301f934",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01038187bd5944326d80",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a62ccdb9504432407a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d9fb8706514432777a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d55c7c54514432ae7a",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01cdfbb048524432587b",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012804253a534432f87b",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01825c4bcb5944327280",
+    "https://stevens.catalog.prod.coursedog.com/programs/350165385f1b100153d08a6583730001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017dd5b3615a4432d580",
+    "https://stevens.catalog.prod.coursedog.com/programs/742f10b19f631000d71c90e82e630001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b50c53695a4432da80",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e79c758b5344322f7c",
+    "https://stevens.catalog.prod.coursedog.com/programs/9c64c98a0fd3010a4ce0569d850ba022",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d73992d5534432657c",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0163157c705a4432df80",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f011a2788a5554432af7d",
+    "https://stevens.catalog.prod.coursedog.com/programs/40c643471ab31000b20a89a3b35e0000",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010f216fce554432cd7d",
+    "https://stevens.catalog.prod.coursedog.com/programs/WAHY61s8vz4mjNcotHQU",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01315cdfd4554432d27d",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a28899535644322c7e",
+    "https://stevens.catalog.prod.coursedog.com/programs/0b1f082d72a90181e71fc2a5da0ec85f",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a6e06d9f564432637e",
+    "https://stevens.catalog.prod.coursedog.com/programs/c0a1705881b41001b5c506e4fec80001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d95e56f35644329a7e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c7bf3a40574432d17e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01733b944f584432807f",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0188068a795844329e7f",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010b4fad83584432a37f",
+    "https://stevens.catalog.prod.coursedog.com/programs/JSTnCVNcXHyhqkBeWopH",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016da32503594432f87f",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014aa12637414432d56d",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016ec6a5e1404432c16d",
+    "https://stevens.catalog.prod.coursedog.com/programs/1f21b6b7b44501e0109f246a7500b708",
+    "https://stevens.catalog.prod.coursedog.com/programs/1f56de48b65a1000b948d3eaa5990001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016269c1f3404432c66d",
+    "https://stevens.catalog.prod.coursedog.com/programs/2043e4075776100115f996dfd9350000",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01338e0a2c4544320871",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e1665673524432767b",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014d41e8e34e4432f778",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013f2ddcaf4644325872",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01018bd5b7544432087d",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0198e1426d554432887d",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014430c86d484432dd73",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a30fbb6d4744320873",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01431ee25a4244326a6e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0184d479a5424432ba6e",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c9b5f5b15a44320d81",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0113b6fc204844329c73",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016cf89d35484432ab73",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0139f376c14844322374",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0141c9ab4d4a44326b75",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015d354af34a4432ff75",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e8624ba44b44328676",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01862989404d4432da77",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01191fe4be4f44328d79",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0130f9146f4d4432fd77",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01539c31504e44328978",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c854546a4e44329d78",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e4e18c2f4f44322e79",
+    "https://stevens.catalog.prod.coursedog.com/programs/742f10b19f631000d9f9653fd1be0001",
+    "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010243fc9b514432e07a"
+  ],
+  "records": [
+    {
+      "officialName": "Bachelor of Arts in Literature, Culture and Media",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/QJig553SYoX9gLYVhRdC"
+    },
+    {
+      "officialName": "Bachelor of Arts in Music and Technology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01083f28e84d44325278"
+    },
+    {
+      "officialName": "Bachelor of Arts in Philosophy",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0151f073184f44321f79"
+    },
+    {
+      "officialName": "Bachelor of Arts in Science Communication",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a1d5d826504432d879"
+    },
+    {
+      "officialName": "Bachelor of Arts in Visual Arts and Technology",
+      "degreeType": "Bachelor of Arts",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01939e1dbe494432f574"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Biomedical Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0166833efb4b4432ce76"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Chemical Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015ad917345544325f7d"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Civil Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f018a6c793e4444324a70"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Computer Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012bc36a4b424432606e"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Electrical Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0196db51154844329273"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Engineering Management",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0135c2dd4c484432bf73"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Environmental Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014e6590bb4844321e74"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Industrial and Systems Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01311d7bd64944320975"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Mechanical Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0133ed68614d4432f377"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Ocean Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/utgmblppqoR9ixfs86p2"
+    },
+    {
+      "officialName": "Bachelor of Engineering in Software Engineering",
+      "degreeType": "Bachelor of Engineering",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0102ffcde25044325e7a"
+    },
+    {
+      "officialName": "Bachelor of Science - Business in Accounting and Analytics",
+      "degreeType": "Bachelor of Science - Business",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01647e92d25944327780"
+    },
+    {
+      "officialName": "Bachelor of Science - Business in Business and Technology",
+      "degreeType": "Bachelor of Science - Business",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d0c9d9734644322172"
+    },
+    {
+      "officialName": "Bachelor of Science - Business in Economics",
+      "degreeType": "Bachelor of Science - Business",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012264d3e85944328680"
+    },
+    {
+      "officialName": "Bachelor of Science - Business in Finance",
+      "degreeType": "Bachelor of Science - Business",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d32fe7fe5944329580"
+    },
+    {
+      "officialName": "Bachelor of Science - Business in Information Systems",
+      "degreeType": "Bachelor of Science - Business",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017bd43eb94744324973"
+    },
+    {
+      "officialName": "Bachelor of Science - Business in Management",
+      "degreeType": "Bachelor of Science - Business",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01200c2f594c44321677"
+    },
+    {
+      "officialName": "Bachelor of Science - Business in Marketing Innovation and Analytics",
+      "degreeType": "Bachelor of Science - Business",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01833fbf204d4432be77"
+    },
+    {
+      "officialName": "Bachelor of Science - Business in Quantitative Finance",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0124fe2ace4f44329779"
+    },
+    {
+      "officialName": "Bachelor of Science in Artificial Intelligence",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/qT6Ld1CzBAhQsVKYFNVv"
+    },
+    {
+      "officialName": "Bachelor of Science in Biology",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0173b0eae84b4432bf76"
+    },
+    {
+      "officialName": "Bachelor of Science in Chemical Biology and Accelerated Chemical Biology Program",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f018a89136b544432d37c"
+    },
+    {
+      "officialName": "Bachelor of Science in Chemistry",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01835e4dea454432ae71"
+    },
+    {
+      "officialName": "Bachelor of Science in Computer Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01abb8067c4244328d6e"
+    },
+    {
+      "officialName": "Bachelor of Science in Cybersecurity",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01922f0aa34444329f70"
+    },
+    {
+      "officialName": "Bachelor of Science in Engineering Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016cec3c57484432c973"
+    },
+    {
+      "officialName": "Bachelor of Science in Mathematics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010c45b5b54f44328879"
+    },
+    {
+      "officialName": "Bachelor of Science in Physics",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01eacdc2274f44322979"
+    },
+    {
+      "officialName": "Bachelor of Science in Quantitative Social Science",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/e8ee5aacbf310191039acf3dfb015a40"
+    },
+    {
+      "officialName": "Bachelor of Science in Science, Technology and Society",
+      "degreeType": "Bachelor of Science",
+      "programUrl": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01daeb9e165a4432a480"
+    }
+  ],
+  "excluded": [
+    {
+      "officialName": "Degree of Engineer in Biomedical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01af13e7dc4e4432f278",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Degree of Engineer in Chemical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b182b366554432837d",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Degree of Engineer in Civil Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0107f55f7f4444327c70",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Degree of Engineer in Computer Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f018d2c4856424432656e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Degree of Engineer in Computer Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b44fdca0424432b56e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Degree of Engineer in Electrical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b7ac351b4844329773",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Degree of Engineer in Mechanical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d2dd42684d4432f877",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual Degree in Business Intelligence and Analytics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/31ddbe9dbc88010082452e8e1c0224a2",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual Degree in Chemical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/efd6f5d7194e0101ef13a58499410001",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual ME-MBA Engineering Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/0dae39c5d3a701e82f985cd1c1008f2e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual ME-MBA in Mechanical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/0dae39c5d3a7012b091c1066c100202e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual MS in Finance and Financial Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/d1eb6e25eac00101f0b22e1a3df20001",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual MS-MBA in Business Analytics and Artificial Intelligence",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/b39f5f8d3fc9014dd04be5df1700ba03",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual MS-MBA in Construction Engineering and Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/31ddbe9dbc880162368003741b02e6a1",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual MS-MBA in Enterprise Project Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/31ddbe9dbc8801a9b29c46631c021aa2",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual MS-MBA in Finance",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1fe212f47eb7011239381b2e12019c89",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual MS-MBA in Financial Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/b39f5f8d3fc9017f90db34c2f2012c8f",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual MS-MBA in Financial Technology and Analytics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/31ddbe9dbc880153447c20401c0200a2",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual MS-MBA in Information Systems",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/31ddbe9dbc880177738858191c02f6a1",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual MS-MBA in Pharmaceutical Manufacturing",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/0dae39c5d3a701b32e3bdb1ac100d02d",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual MS-MBA in Software Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/0dae39c5d3a701397606e21d0b019560",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual MS-MBA in Sustainability Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c139589c5a4432fd80",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual Master of Engineering-MBA in Applied Artificial Intelligence",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/2f72b3a467bc1001f07336ce2fd10001",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual Master of Engineering-MBA in Computer Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/4a3e991f5b3410008c174f808a430000",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual Master of Engineering-MBA in Electrical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/2f72b3a467bc1001f34f93a309660001",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual Master of Science-MBA in Applied Artificial Intelligence",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/2f72b3a467bc1001f190b9facfe50000",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual Master of Science-MBA in Computer Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/4a3e991f5b3410008c73b4512e8d0001",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Dual Master of Science-MBA in Electrical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/2f72b3a467bc1001f56974a60c690000",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Enterprise AI for Data Scientists",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/4ce27538770910020a63471ff24d0001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certifiace in Fundamentals in AI for Software Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/bs8wfZxZu0GTktvzgppx",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certifiace in Fundamentals in AI for Software Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/48c76f43cf531001563552fefeb00001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in AI-Driven Software Systems Architecture",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a461be14514432817a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in AI-Enabled Systems Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/742f10b19f631000d91bfe6b2ce00000",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Additive Manufacturing",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e3e0f0db4944320e75",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Advanced Certificate for Executives in Construction Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/6d2775b23cea01601c3f66ecff017c49",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Advanced Manufacturing",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012bfc00f0454432b371",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Aerospace Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/b7d118b645be1002011e495f554d0001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Algorithmic Trading Strategies",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0102e6657f4744321773",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Application of Machine Learning to Mechanical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/d4394e6574d81000d88a46bf2fc00000",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Application of Machine Learning to Pharmaceutical Development",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/82c74de0f9a3014b6d61fbf81900e408",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Applied Business Analytics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/b73881b1f39201ce8d8bac5de3577ea8",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Applied Data Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/ageAmF4b2EQiqKjR9wFE",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Applied Data Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/ec3175a0e784100209f2040e60000001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Applied Statistics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0187eeba194a44324075",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Artificial Intelligence for Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01805fb3645844328f7f",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Autonomous Robotics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017912b0d64b4432b076",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Biomechanical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/95fd43a6d46701ac8b7315b5a4012f4a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Biomedical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f011a0df5ea4e4432fc78",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Business Administration Professional",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/qOM75wlPOAHAzkgrC6U1",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Business Analytics and Artificial Intelligence",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012f4f6232514432957a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Business Process Management & Service Innovation",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01feac2d0b4f44321579",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Computational Finance",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014d159be04844323c74",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Computational Fluid Mechanics and Heat Transfer",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010107cead5944326380",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Computer Science Professional",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/4ce27538770910020725644e126e0000",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Corporate Innovation and Leadership",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/c3c67b1df3830130dc37dc9cbe007113",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in CyberSecurity",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e1a059a9444432a470",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Cybersecurity Risk Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/95fd43a6d467017e32ec77bca501754a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Data Engineering and Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017466b9b4444432ae70",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Data Exploration and Visualization for Risk and Decision Making",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010a019fbe444432b870",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Databases",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017005c1904744322673",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Design & Production Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013337d0fd554432f07d",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Drug Discovery",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/5b999439718301870ec376aaef01c4db",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Electromagnetic Warfare",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/654a2dee3e4c1000c82d9ec457750001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Engineering Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012b4cffa3514432e57a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Engineering Management Professional",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/KbwOD2UFi6guZ8uezr7p",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Enterprise AI",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/bd2be3133e4f10019dc6aa7dedfa0001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Enterprise AI for Data Scientists",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/teGaHQig9xcYTw2EqVIA",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Enterprise AI for Software Engineers",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/WQZcVHB2sKp1Otg0BXbJ",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Enterprise Security and Information Assurance",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015ca88688484432f673",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Enterprise and Cloud Computing",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0117c051b64144320c6e",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Environmental Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b256418d5a4432f380",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Financial Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012e7ad8534a44327075",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Financial Planning",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015dc61644414432da6d",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Financial Risk Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01954c2f5f4a44327a75",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Financial Services Analytics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d3c307654a44327f75",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Financial Statistics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013a3c9b794a44328e75",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Financial Technology",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/d1eb6e25eac00101f16b1f2eb4a20001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Foundations of Quantitative Data Science in Finance",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/0b1f082d72a9015372b61f15990ee956",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Biomedical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/15a5187f097f1000c16f292085af0001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Biomedical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/pDR6R7SYUfwUx1idq5FP",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Business",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/pR0r6u1brTA6Vg1hlSqO",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Chemistry and Chemical Biology",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/wSu30IODu9YqQ3fD9Ws9",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Civil Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/pexMQNhU2RpS6uaXw5xL",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Civil Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/17e53855af461000c23ce7fc3ce90001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Computer Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/15a5187f097f1000c2b5f49470220001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Computer Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/fyPuieS7TLNtZ0JzLtqV",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Electrical and Computer Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/XEg1CVuRdSWzMJZkrPnH",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Electrical and Computer Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/17e53855af461000c3abfdb8bc860001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Engineering Management / System Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/w0Vrobl7qfvTtmgw0nZf",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Engineering Management / System Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/17e53855af461000bf35dec0698e0000",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Mathematical Sciences",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/yncz0vGKGfsZ9FEeEZ0J",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Mechanical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/48c76f43cf531001556c372dbe390001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Mechanical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/w8fn3wCaV9tSshgpIPT2",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Physics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/48c76f43cf53100155caf77ee5470001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals in AI for Physics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/RdbMzrorYHtFO7tu4MDH",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals of AI for Chemical Engineering/Material Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/biNs4kywFtiv2zlmdB1t",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals of AI for Chemical Engineering/Material Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/15a5187f097f1000c232a2bc340a0001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals of Finance",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01538a7204564432f57d",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Fundamentals of Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01031a7bb1414432076e",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Geotechnical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b28239064244322e6e",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Health Informatics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c8a712c3524432ad7b",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Healthcare Leadership and Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01fea106804a44329375",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Healthcare Systems and Data Analytics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/f906cc38921b0111b8a9cbbbb4004c14",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Logistics and Supply Chain Analysis",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0191a53a534c44321177",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Machine Learning",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014d8aa5aa5a44320781",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Machine Learning in Finance",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/0bb91411db3b0133cbd187955409a918",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017f072a664c44322177",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Management Analytics and Advisory",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/19e4abbae0e01000cc08ea488b540000",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Management of Artificial Intelligence",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/8d8a6cf48681018c459595410e011428",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Marketing Analytics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01f64cb1ed4c44329477",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Materials Technology for Energy and Sustainability",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/82c74de0f9a301ead4fec1ea18005508",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Medical Devices",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01dc53aea24d44321b78",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Microdevices and Microsystems",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f011ffc8ab54d44322a78",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Microelectronics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01f0fd6ac24d44323478",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Microelectronics & Photonics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e1a209bc4d44322f78",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Ocean Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f011f5c7e564e44328e78",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Operational Excellence",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/b73881b1f392013c137ce847e35752a8",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Operations and Supply Chain Analytics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f011d0592945a4432f880",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Ordnance Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01196551774e4432a778",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Pharmaceutical Manufacturing",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01144c0e954e4432bb78",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Photonics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016f61b81f4f44322479",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Power Generation",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a27ef46e4f44325b79",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Power Systems Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/d1eb6e25eac00101f22f848b66a00001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Professional and Technical Communications",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/9219220d003d1001f0b10cd9fe320000",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Project Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f019bc698a9544432ff7c",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Real-time and Embedded Systems",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e0ef98f94f4432b579",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Robotics & Control",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a5a28600504432ba79",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Secure Network Systems Design",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010519ff33504432e279",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Ship Hydrodynamics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010b617f92504432227a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Software Design for Embedded & Infor Sys.",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01763db1c65044324a7a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Software Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013df5e3f0504432687a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Space Systems Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0162a6a027424432426e",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Structural Analysis and Design",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a72854014444321370",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Structural Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c0600df2444432ea70",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Sustainable Energy Systems",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f019bed6b4d514432a97a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Systems Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01f2ee9eb9514432f47a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Systems Engineering Foundations",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/e8f8bcc88e7b1000c14822fdb7020001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Systems Engineering Fundamentals",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016ad942b2514432ef7a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Systems Security Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f019a7585ff514432267b",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Systems Supportability Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0180235d0e524432307b",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Technology, Policy and Ethics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01ebfcc11d5a4432a980",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Validation, Compliance and Quality in Pharmaceutical Manufacturing",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0181dfb0065a44329a80",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Vibrations & Noise Control",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0160868f7b494432be74",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Water Resources Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01bb96e9464a44326675",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Wireless Communications",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017a1d283c4c44320c77",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Graduate Certificate in Wireless Communications",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c3ddcc8d4a44329d75",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Master of  Science in Aerospace Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/gXEbak0bepsDlSVfHLiH",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Business Administration (MBA)*",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e8683b235144328b7a",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Aerospace Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/v63Nh8pwxreOJF03O7dn",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Applied Artificial Intelligence",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0195caf4e4454432a971",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Applied Data Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/UA3wvXAx36GGn6rLkRAL",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Chemical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0151fa657a554432927d",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Civil Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0138deb6ad4744323f73",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Computer Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a8ee5564424432746e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Electrical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d9da3d29484432a173",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Engineering Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01779eb4e74144321a6e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Environmental Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010c8881c74844322874",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Integrated Product Development",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01193f04e14a4432f075",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Materials Science & Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013eeee7464d4432df77",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Mechanical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0146f6c9754d44320278",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Ocean Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01da77cc634e44329878",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Robotics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/7a0c0e5778280111e955df977110194f",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Space Systems Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015c1e725f4244326f6e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Engineering in Systems Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012f83d7c7514432fe7a",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Accounting and Analytics (MSAA)*",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/3716768a9b101001f3a1066455a10001",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Applied Artificial Intelligence",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0161f643f5454432b871",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Applied Mathematics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01351ffce74944321875",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Biomedical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/7ecdbcd45f001001572a12a96ca40000",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Business Analytics and Artificial Intelligence (BA-AI)*",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/208ad217d70e1001b72c3fa0a80c0000",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Chemical Biology",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01451155845344322a7c",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Chemistry",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01ba0fa2aa4b44328b76",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Computer Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0174efe568424432796e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Computer Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01134704aa424432bf6e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Construction Engineering and Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c1d9f8b6424432ce6e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in CyberSecurity",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b84013af444432a970",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Data Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/0bb91411db3b0109fd4cd53b5509d618",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Electrical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c8782630484432a673",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Enterprise Project Management (MS-EPM)",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01fd7431dd404432bc6d",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Finance (MFIN)*",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01aa095c634344327d6f",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Financial Engineering (MFE)*",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01455fa0594a44327575",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Financial Technology and Analytics (FTA)*",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/a9ee7274327c1000bb8388b1b7db0001",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Human-Centered AI",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/19e4abbae0e010011b1ae87d547e0001",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Information Systems (MSIS)*",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01cd07e2b34a4432cd75",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Interdisciplinary Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c97946b84b44329576",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Machine Learning",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/0bb91411db3b013afbf8cb5b53096218",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Management (MSM)",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0133a5d8724c44322c77",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Materials Science & Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0145fd504d4d4432e477",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Mathematics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0173db2dc64f44329279",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Mechanical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/23dde41abc7b0163fb42ab3ec600a1b6",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Pharmaceutical Manufacturing",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012f9f2da34e4432c578",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Physics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d6a77b364f44323379",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Quantum Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015850935c484432ce73",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Software Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01809fa9ff504432727a",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Sustainability Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01084b4946514432a47a",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Master of Science in Technology Management (MSTM)",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d7241c994c44325377",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Minor in Accounting",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/53b8f41c387a0142df894989cf32766a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Aerospace Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/aTtovafrXvxSTNudtMNY",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Artificial Intelligence",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/9a968dad026510010633ba4bf9db0000",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Astronomy",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f018fb77d1a4d4432b777",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Biochemical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0100e8be5a4d4432ee77",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Biology",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0137cd3baf4d44322578",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Biomedical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1f21b6b7b4450118e4c54c1a7200a707",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Chemical Biology",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010be0155d4e44329378",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Chemical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013f356ff84e44320679",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Chemistry",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c3d9223d4f44323879",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Coastal Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0154fdb98b4f44326f79",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Computer Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c841c2dc4f4432a179",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Computer Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010e3b6a20504432d379",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Cybersecurity",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f019df4116d5044320a7a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Data Visualization",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/79596a20954a01684f35d3371301f934",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Economics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01038187bd5944326d80",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Electrical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a62ccdb9504432407a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Engineering Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d9fb8706514432777a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Entrepreneurship",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d55c7c54514432ae7a",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Environmental Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01cdfbb048524432587b",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Film Studies",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f012804253a534432f87b",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Finance",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01825c4bcb5944327280",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Financial Technology",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/350165385f1b100153d08a6583730001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Gender Studies",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f017dd5b3615a4432d580",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in General Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/742f10b19f631000d71c90e82e630001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Green Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01b50c53695a4432da80",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in History",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e79c758b5344322f7c",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Industrial and Systems Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/9c64c98a0fd3010a4ce0569d850ba022",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Information Systems",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d73992d5534432657c",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in International Business",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0163157c705a4432df80",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Literature",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f011a2788a5554432af7d",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/40c643471ab31000b20a89a3b35e0000",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Marketing",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010f216fce554432cd7d",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Materials Science and Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/WAHY61s8vz4mjNcotHQU",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Mathematics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01315cdfd4554432d27d",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Media Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a28899535644322c7e",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Medical Humanities",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/0b1f082d72a90181e71fc2a5da0ec85f",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Music and Technology",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a6e06d9f564432637e",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Ocean Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/c0a1705881b41001b5c506e4fec80001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Philosophy",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01d95e56f35644329a7e",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Photonics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c7bf3a40574432d17e",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Physics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01733b944f584432807f",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Pre-law and Public Policy",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0188068a795844329e7f",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Quantitative Finance",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010b4fad83584432a37f",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Quantitative Social Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/JSTnCVNcXHyhqkBeWopH",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Science Communication",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016da32503594432f87f",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Science, Technology and Society",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014aa12637414432d56d",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Social Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016ec6a5e1404432c16d",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Software Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1f21b6b7b44501e0109f246a7500b708",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Sports Business",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1f56de48b65a1000b948d3eaa5990001",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Structural Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016269c1f3404432c66d",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Sustainability",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/2043e4075776100115f996dfd9350000",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Visual Arts and Technology",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01338e0a2c4544320871",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Minor in Water Resources",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e1665673524432767b",
+      "reason": "Minor, concentration, certificate, non-degree or advisory route; not a standalone bachelor application identity."
+    },
+    {
+      "officialName": "Ph.D. in Biomedical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014d41e8e34e4432f778",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Business Administration",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f013f2ddcaf4644325872",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Chemical Biology",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01018bd5b7544432087d",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Chemical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0198e1426d554432887d",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Chemistry",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f014430c86d484432dd73",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Civil Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01a30fbb6d4744320873",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Computer Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01431ee25a4244326a6e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Computer Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0184d479a5424432ba6e",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Data Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c9b5f5b15a44320d81",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Electrical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0113b6fc204844329c73",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Engineering Management",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f016cf89d35484432ab73",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Environmental Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0139f376c14844322374",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Financial Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0141c9ab4d4a44326b75",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Interdisciplinary Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f015d354af34a4432ff75",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Interdisciplinary Science",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e8624ba44b44328676",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Materials Science & Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01862989404d4432da77",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Mathematics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01191fe4be4f44328d79",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Mechanical Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f0130f9146f4d4432fd77",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Ocean Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01539c31504e44328978",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Operations Research",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01c854546a4e44329d78",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Physics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f01e4e18c2f4f44322e79",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Robotics",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/742f10b19f631000d9f9653fd1be0001",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    },
+    {
+      "officialName": "Ph.D. in Systems Engineering",
+      "url": "https://stevens.catalog.prod.coursedog.com/programs/1c00f8a04b1f010243fc9b514432e07a",
+      "reason": "Graduate, doctoral, professional or post-baccalaureate program; not a bachelor degree identity."
+    }
+  ],
+  "unresolved": []
+}
